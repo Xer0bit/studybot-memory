@@ -25,13 +25,13 @@ gh auth login
 gh repo clone Xer0bit/studybot-memory ~/studybot-memory
 # 4. Install the two skills
 mkdir -p ~/.hermes/skills/autonomous-ai-agents
-cp -r ~/studybot-memory/skills/studybot-memory ~/.hermes/skills/
+cp -r ~/studybot-memory/skills/studybot ~/.hermes/skills/
 cp -r ~/studybot-memory/skills/studybot-blackboard-automation ~/.hermes/skills/autonomous-ai-agents/
 # 5. Put the project text where the notes expect it
 mkdir -p ~/Desktop/StudyBot
 cp -r ~/studybot-memory/project/* ~/Desktop/StudyBot/
 # 6. Start a NEW Hermes session (skills load at session start), then say:
-#    "load the studybot-memory skill, read its README and continue the courses."
+#    "load the studybot skill, read its README and continue the courses."
 ```
 
 Other agents (not Hermes): paste this whole README into the chat and give the agent access to the repo files.
@@ -41,7 +41,7 @@ Untested end to end on a second machine, so expect small path fixes the first ti
 
 ```
 README.md                          entry point: rules, status, next steps, setup (paste into any agent)
-skills/studybot-memory/
+skills/studybot/
   SKILL.md                         skill wrapper, tells the agent what to read
   memory/studybot-memory.md        durable lessons and rules
   memory/current-status.md         where each course stands
@@ -62,9 +62,9 @@ Do NOT attempt, answer or submit any graded or proctored exam, and not the Exam 
 `skills/studybot-exam-prep/` instead: it prepares the student to sit his own exams (dates, formats, drills, mocks).
 
 ## Repo map
-- `skills/studybot-memory/memory/studybot-memory.md`  durable lessons and rules
-- `skills/studybot-memory/memory/current-status.md`    where each course stands
-- `skills/studybot-memory/scripts/blackboard_cdp.py`   helper to drive the browser (see below)
+- `skills/studybot/memory/studybot-memory.md`  durable lessons and rules
+- `skills/studybot/memory/current-status.md`    where each course stands
+- `skills/studybot/scripts/blackboard_cdp.py`   helper to drive the browser (see below)
 - `skills/studybot-exam-prep/`                         exam formats, revision plan, drills (preparation only)
 - `skills/studybot-blackboard-automation/`             full skill, scripts, references (read SKILL.md first)
 - `project/STUDY/*/notes`, `project/transcripts`       study notes and lecture transcripts

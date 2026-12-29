@@ -1,7 +1,7 @@
 ---
 name: studybot-exam-prep
 description: Prepare the student to pass his own closed-book exams.
-version: 0.1.0
+version: 1.0.0
 author: Muhammad Sameer (Xer0bit), Hermes Agent
 license: MIT
 platforms: [linux, macos]
@@ -42,6 +42,14 @@ forbid, and the exams are proctored. Everything here is preparation: notes, dril
 7. Exam day checklist (student does it himself): ID, charged laptop, stable internet, calculator if needed, quiet room, proctoring software tested the day before, notes out of reach.
 
 Done when: every course has a dated plan, a question bank with sources, two timed mocks logged, and a weak-topic list under 10 items.
+
+## Building the question bank (do this, it is the core of the skill)
+
+- Read one note at a time from `project/STUDY/<course>/notes` (and `lecture transcripts`). Write 10-15 questions per note in the real exam style: 4-option MCQ, True/False with traps, matching, and for Transport Modelling worked calculations with a method answer.
+- Every question gets: answer, one-line why, and the exact note + heading it came from. No source, no question.
+- Calculations (Transport Modelling): solve each yourself twice and compare; show steps; keep numbers small enough for a scientific calculator.
+- `scripts/make_quiz.py` exists as a cheap fallback that cuts cloze questions from bolded terms. Its output is rough (odd distractors); use it only to find key terms, never ship it as the question bank.
+- Store banks in `banks/<course>.md` with the answer key at the end, then drill: ask one question at a time, student answers, you mark and explain.
 
 ## Question patterns seen in this course platform (for building realistic drills)
 
