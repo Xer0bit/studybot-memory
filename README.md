@@ -15,6 +15,48 @@ quizzes and tests that unlock further content. Keep going until nothing openable
 5. Short replies, no em dashes, write like a person. Do not share project details with third parties.
 6. Never use `pkill -f`; use `pgrep -x`.
 
+## How to import this brain on another machine (Hermes)
+
+```
+# 1. Install Hermes, run it once so ~/.hermes exists
+# 2. Log in to GitHub (the repo is private)
+gh auth login
+# 3. Pull the brain
+gh repo clone Xer0bit/studybot-memory ~/studybot-memory
+# 4. Install the two skills
+mkdir -p ~/.hermes/skills/autonomous-ai-agents
+cp -r ~/studybot-memory/skills/studybot-memory ~/.hermes/skills/
+cp -r ~/studybot-memory/skills/studybot-blackboard-automation ~/.hermes/skills/autonomous-ai-agents/
+# 5. Put the project text where the notes expect it
+mkdir -p ~/Desktop/StudyBot
+cp -r ~/studybot-memory/project/* ~/Desktop/StudyBot/
+# 6. Start a NEW Hermes session (skills load at session start), then say:
+#    "load the studybot-memory skill, read its README and continue the courses."
+```
+
+Other agents (not Hermes): paste this whole README into the chat and give the agent access to the repo files.
+Untested end to end on a second machine, so expect small path fixes the first time.
+
+## Architecture
+
+```
+README.md                          entry point: rules, status, next steps, setup (paste into any agent)
+skills/studybot-memory/
+  SKILL.md                         skill wrapper, tells the agent what to read
+  memory/studybot-memory.md        durable lessons and rules
+  memory/current-status.md         where each course stands
+  scripts/blackboard_cdp.py        browser driver (Chrome DevTools Protocol)
+skills/studybot-blackboard-automation/   full operating manual, scripts, references
+project/                           text copy of ~/Desktop/StudyBot: Rust src, prompts, notes,
+                                   transcripts, drafts (SUBMIT_PACK), knowledge logs
+```
+
+Flow: the agent reads README + memory, attaches to the student's already logged-in Brave over the
+debug port, drives Blackboard with the helper script, and verifies every result from the portal.
+
+Gaps: Hermes's own injected memory store is not exported (the skill is re-read instead). Videos, slides,
+cookies and the browser login stay on the original machine: sign in again and re-download files if needed.
+
 ## Repo map
 - `skills/studybot-memory/memory/studybot-memory.md`  durable lessons and rules
 - `skills/studybot-memory/memory/current-status.md`    where each course stands
