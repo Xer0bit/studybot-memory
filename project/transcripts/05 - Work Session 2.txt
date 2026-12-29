@@ -1,0 +1,127 @@
+Okay, so now we move on to the problem that we have discussed last time as well in our
+lecture in our theory class which is about growth factor model and these are doubly
+trained growth factor model. You have provided with an old matrix. You have two zones here,
+zone A and zone B in your study area. The old matrix is that the number of trips produced
+from A is around 90 and number of trips produced from B is around 60. Similarly,
+number of trips detected towards A is 60 and number of trips detected towards B is 90. The
+old matrix is balanced because some of the production and some of the production are equal to each
+other which is one. Okay, now you have a trip generation model. You apply that trip generation
+model like your future year. Okay, and you obtain this result. It is the new production and attraction.
+The production from A based on the trip generation model that is available now is 100 and from
+B it is 80 and will give you the total sum of the production of both these zones is 180.
+Similarly, you may have an attraction model as well and you applied the attraction model for
+that future year and you obtain the new attraction which is 75 and 105 and you can clearly see that
+this is the sum here is 180. The sum here is 180. Both production and attraction for the
+new condition for future year is also equal to each other. What we need to do is to develop
+an OD matrix that reflects the new condition using this old matrix that is available to us.
+And in the theory lecture, we have already discussed what we mean by doubly constrained
+growth factor model. So you have to actually apply that doubly constrained growth factor model.
+And then we need to apply it. The future year is not too in future. For example,
+should be like, for example, if this old matrix is available for 2020, the future year will be
+2022 or 2021, but more than two years. And you also believe that the new production and
+attraction that we have generated or that we have obtained from our trip generation models are
+both accurate. Both of them are accurate. So if you believe that, that means now we need to
+move on towards the doubly constrained growth factor model. And also one more thing that has
+been provided in this slide is that the maximum difference of one person should be considered
+as a threshold value. So once you are applying the procedure of the doubly constrained growth
+factor model, the difference between the values that you obtained for the total production and
+attraction or for production and attraction should not be more than 1%. So at that point,
+you need to stop the process because it is an iterative process. And you keep on doing it.
+So at certain point, you need to set a threshold that, okay, I'm now stopping my attribution.
+And I am satisfied the result. There is a difference of one person.
+I think you know the procedure, what we need to do. So you have your pen and paper available you
+and use your calculator through the process. One exercise I have done for you, which is the
+regression analysis and the next one, you have to do yourself. Okay, so what is the first step?
+You have to do is to calculate the origin specific growth factor. And how you can calculate those?
+It is what is your target? What is the sum? It is available for the old matrix. And the target
+is 100. The sum was 90 for zone A. So for zone A, origin specific factor is 100 divided by 90.
+Similarly for zone B, it is 80 divided by 60. And you assume all the attraction specific growth
+factors equals to 1. So that will be part of one of your iteration. And then you multiply
+these values with the corresponding entries of your matrix. For example, zone A origin specific
+growth factor will multiply with where n and 80, which is the second value for zone A. And zone
+A origin specific factor will be multiplied with 50 and 10. Okay, then this you calculate,
+you will end up with new matrix. And that you can see on this slide.
+Just now 10 becomes 11.11, 80 becomes 80.9, 50 becomes 66.67, and then becomes 13.33.
+Then you can clearly see that if you sum across the columns, the total place you get is always around
+equals to what is your target value. There is no difference in the production, which you want
+to achieve, which is your target. However, you see that there is some difference between your
+attraction. The target is 75. What value you obtain? 77.78. The target is 105. And what value
+you have to achieve is 102.92. So you have to actually complete this part of an iteration.
+What do you have to do?
+You divide the target for traction, whatever the value that you have obtained is 77.78.
+So 75 divided by 77.78. And then 105 divided by 102.22.
+And then in this, the next step, what you need to assume is that for your origin-specific
+growth factor R equals to 1, which is fun in this case as well, because if you calculate
+the origin-specific growth factor, it will be equal to 1, because there is no difference.
+You can see. Okay, so the next of the same iteration is to
+calculate the attraction-specific ratios or coefficients or sorry, attraction-specific
+ratios. Then you have the first one as 0.964. Another one is 1.07. And the same process
+that you have done previously, this time you multiply 0.964 with 11.11 and 66.67, because
+these are attraction-specific. And 1.027 will be multiplied with 88.89 and 13.63. If you
+do this process, you will end up with this matrix that you can see this slide. And now
+it is completion of iteration 1. Once it is completed, the first iteration is completed,
+then you can actually create the differences. Then you see whether you have achieved what
+is required as a threshold. Then you can stop your iteration. Here you can clearly see the
+difference up almost zeroes. However, the difference in the sections is around 1.98% and 2.59%, which
+is more than 1%. Therefore, you have to actually do the second iteration. So you have to continue,
+unfortunately. The iteration 2 has been done as well. And for iteration 2, step 2 has been done.
+And still the differences are higher than 1%, CEL minus 1.04 and 1.4. You can clearly see that
+these differences are less than what we have seen in the previous iteration. That means you are
+going towards the convergence. That means you are going towards the percentage which is lower and
+lower and lower. It is kind of like a flip-flop process. In one iteration, you have higher,
+you can say, differences. In the next iteration, you may have much higher differences. It will
+keep on. So you are going towards the way this procedure has been devised. Make sure that the
+differences are always converging towards the lower values of percentage differences.
+Still higher than 1%, that means you have to continue. And in this slide, you can see the
+results which are the third iteration results. Both steps have been performed. Step 1 and
+step 2. And you again need to check what are the differences. And this time, the differences are
+lower than 1%. So minus 0.55. The percentage, the threshold is plus minus 1%, okay? So in the
+negative direction, you are not more than minus 1%. And in the positive direction, you are also
+below 1%. So then you can actually stop the iterative process. You can say that the final
+matrix is this one, okay? So you started with the old matrix. You have new corrections and
+attractions that you have obtained from your trip generation models. And you applied the
+code factor because the old matrix was available. And then the final matrix that you obtained
+after this. So what I have done is I have also provided these calculations in the actual sheet.
+And if someone of you want to work with Excel, because in the exam, you have to work, you have
+actually worked right now using calculators. But if you want to know that it can be done in Excel
+worksheet, and some of the parts of the process can be actually automated using the formulas,
+functionality of the Excel sheet. And I use that functionality to do these iterative steps more
+quickly as compared to how you have done it. So just wanted to explain this process in the Excel
+sheet. Okay, so the first thing is same. You have write down these numbers, actually start your
+work. So this is the given data. The old matrix is available. And the column sums and row sums
+attention. And then what are the target value, which is the new production and attractions is 180
+and 75 and 105. And you need to calculate the ratio. This is based on formulas that you can
+actually use in the Excel sheet. So you have divided the two things, which one? H is that you
+divide by the set. And if you want to perform the first step of your iteration, then you have to
+actually multiply this value that you obtained by dividing these two things together. So this one
+and this one. So how I have done this process here is $H5 and $G5, which is same value as H5,
+then this dollar sign is used to make the calculations in a way that if you drag that
+particular formula, H and G will not change. And however, the cell will keep changing,
+which is this E5 will actually change into F because there is no dollar sign. And in this
+particular, you can say cell. So he will change as well. And also I will change to well, if you
+are going towards this direction. So let me see what is the formula here is because you have
+restricted the change of columns, it will not change. Only this one will actually change to F.
+And because you are not working towards rows, so the five will be actually constant.
+In this way, you just need to write your formula once in one cell, then you drag on it to like
+this, and like this, and it will calculate all those four values for you if you want it.
+You have not need to repeat the calculation for this cell, this cell and this cell. This formula
+will automatically take care of this thing. For example, here what you want to see is this H6,
+this one needs to be divided by this one, give you the ratio, and then it should be multiplied
+with E6, which is this quantity. And it is correct. This is what you have actually of N as a result.
+And then you can have some formula as well. Yeah, the last cell, it will sum these two
+quantities. Here you can actually drag this formula. And similarly, you have to actually
+use some formula here as well to sum these two quantities. Once you have created your step one,
+your step two will be just changing the formula which is mentioned here as now E12 needs to be
+multiplied with E$15 and E$14. Once you have this formula written in a correct way, you just need
+to keep on it, just keep dragging it for the entire matrix, and it will calculate the numbers. You
+don't need to write down the formula again and again for each cell. In this way, you can actually
+use some of the automation, actually reduce the calculation time and make several iterations
+compared to just three iterations. Okay, so this excel sheet is also available on the blackboard.
+And not only this exercise has been solved in the excel sheet, the exercise that has been
+discussed in the class last time is also provided. The calculations are also provided an excel sheet
+as well. If you are interested, you can look around how it has been done in dice. Because last
+time I think in the class we have discussed the matrix which is containing four by four.
+So there was much more time involved in the calculation. If your matrix is very large,
+obviously you cannot do it manually. You have to do some automation process. This is just one way
+and another way to actually write a program. This is what the specialized software are actually
+doing behind. Okay, so this is what I wanted to discuss in this work session. Any question?

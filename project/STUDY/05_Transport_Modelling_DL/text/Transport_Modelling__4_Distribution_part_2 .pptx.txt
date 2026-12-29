@@ -1,0 +1,164 @@
+
+--- slide 1 ---
+Transport modelling
+Trip distribution – part 2
+Prof. Dr. Muhammad Adnan
+
+--- slide 2 ---
+Gravity models
+Newton's law of universal gravitation
+
+--- slide 3 ---
+Gravity models
+History of gravity models
+The number of trips between 2 points is determined by the distance between those points
+Casey (1955):                     →  too simplistic !
+2nd attempt:
+3th attempt:
+a generalized function of the costs with 1 or more parameters
+describes the relative willingness to make a
+trip as a function of the travel costs.
+with
+with
+power function
+combined function
+exponential function
+
+--- slide 4 ---
+Gravity models
+Examples of some
+cost functions
+(also known as
+deterrence functions
+)
+(remark: cost is expressed in terms of travel time in the figure below. Costs can be: distance, travel time, monetary cost, or linear combinations of the previous)
+
+--- slide 5 ---
+Gravity models
+Single and double boundary conditions: Replace the proportionality constant (
+α
+) with a set of balance factors:
+Balance factors are interdependent, which requires an iterative process
+Specifically: For a given cost function, first set (same as with Furness)
+B
+j
+equal to 1 and update
+A
+i
+;
+then use the just calculated values ​​for
+A
+i
+to update
+B
+j
+and continue until convergence is achieved
+and
+
+--- slide 6 ---
+Gravity models
+Example
+:
+Determine the trip distribution using a gravity model with cost function                              and
+β
+= 0.10 and
+the
+cost matrix
+(or
+skim matrix
+)
+given as below and
+make sure that there is a maximum of 1% difference with the given target values
+Also determine the total number of trips categorized according to the following cost intervals
+: 1-4; 4.1-8; 8.1-12; 12.1-16; 16.1-20; 20.1-24 min. As the cost is expressed in minutes, we are determining the trip travel time frequency distribution
+Cost matrix (in minutes)
+target
+
+--- slide 7 ---
+Gravity models
+Important! First set up a matrix with the cost function values ​​as input, then determine the base matrix by using a growth factor model based on the total number of trips and the total cost function value
+Matrix
+
+--- slide 8 ---
+Gravity models
+Next, prepare the base matrix: first calculate the cell ratio with which you must multiply each cost function value, and then perform that multiplication
+Cell ratio:
+Base matrix:
+This matrix forms the basis of comparison. In the
+iterations, the row and column totals must be
+reached as close as possible
+and
+target
+target
+
+--- slide 9 ---
+Gravity models
+After 4 complete iterations we get the matrix below
+Predicted matrix:
+If you calculate the ratio of the target values ​​over the calculated values, you will see that we are below the specified maximum of 1%
+target
+target
+
+--- slide 10 ---
+Gravity models
+Determine also the total number of trips divided according to the following cost categories
+: 1-4; 4.1-8; 8.1-12; 12.1-16; 16.1-20; 20.1-24 min.
+You do this by having a look in the original cost matrix in order to see where these trips are located and then look in the predicted matrix how many trips can be seen in the corresponding cells
+Example
+:
+For costs between 1 and 4, we must look at places 11 and 22. Now add that number of trips:
+This
+way
+you get the number of trips in the first cost category
+Categories (min.)
+Cost
+
+--- slide 11 ---
+Advantages and disadvantages
+Advantages:
+Relevance lies in the cost function
+No base matrix is ​​required, only costs and the target values
+Disadvantages:
+Calculations!
+
+--- slide 12 ---
+Practical considerations
+Sparseness
+:
+there are many zeros in the matrix
+Suppose you have a study area with 500 zones (250,000 cells) and that around 2.5 million trips (= T) are expected during the peak period; this means that on average there are about 10 trips per cell, but some O-D pairs contain more trips than others (eg from a residential zone to a high employment zone), so that there are many cells with a relatively small number of expected trips
+Example of a sparse matrix:
+target
+target
+Base
+
+--- slide 13 ---
+Practical considerations
+After 10 iterations, this yields the following
+:
+Add 1 trip to the zero in
+t
+24
+,
+this yields now (10 iterations):
+Base
+target
+Base
+target
+target
+target
+Base
+
+--- slide 14 ---
+Errors
+in original data are propagated in the predicted matrices
+External zones
+:
+Model that depends on cost or distance can be questioned when modeling E-E or E-I trips; solution: treat these trips separately
+Intrazonal trips
+:
+Only centroid costs are taken into account = rough approach
+Practical considerations
+
+--- slide 15 ---
+Questions ?

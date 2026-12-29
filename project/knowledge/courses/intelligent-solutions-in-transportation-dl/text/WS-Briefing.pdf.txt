@@ -1,0 +1,179 @@
+Group exercise 1: assessing ITS interventions
+
+Calculate how each ITS action changes transport performance.
+Then recommend one intervention for a field trial in your city.
+                                                                                  Random city allocation
+Minutes                Activity                                                   Group    City
+0–10                   Introduction and city allocation                           1        Dubai
+
+10–30                  Incident response                                          2        Hasselt
+                                                                                  3        Hasselt
+30–50                  Bus headways and waiting
+                                                                                  4        Dubai
+50–70                  Signal priority and recommendation
+                                                                                  5        Dubai
+70–85                  Group comparison
+                                                                                  6        Dubai
+85–90                  Debrief and submission                                     7        Hasselt
+
+The city data and teaching examples are fictional. Use the workbook or the app.
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                            1
+Task 1: how much waiting does the incident cause?
+ITS action: a quicker response clears the incident sooner. Generic example below.
+
+
+                            The queue rises, then clears               1. The queue builds for 8 minutes
+                   40
+                                                                       20 arrive and 15 pass each minute.
+                                                                       5 join the queue each minute.
+
+
+
+Waiting vehicles
+                   30
+                                                                       Peak queue = 5 × 8 = 40 vehicles.
+                   20
+                                                                       2. It takes 4 more minutes to clear
+                   10                                                  After clearance, 30 can pass each minute.
+                                                                       30 − 20 = 10 waiting vehicles leave/min.
+                   0                                                   40 ÷ 10 = 4 minutes to empty the queue.
+                        0           4                   8         12
+                               Minutes from incident start
+                                                                       3. Average queue × total time
+          Blue: actual queue. Brown: average of 20.                    With steady growth and clearance,
+                                                                       the average is half the peak: ½ × 40 = 20.
+          The queue is not full for all 12 minutes.                    Delay = 20 × (8 + 4)
+          It starts empty and ends empty.                              = 240 vehicle-minutes.
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                                     2
+Task 1: applying the method to your city
+Workbook pages 2–3. Complete both current and ITS cases, then explain the difference.
+
+
+Calculations to complete                                          Explain your result
+Use vehicles per minute: divide hourly flows by 60.               Sketch both queue triangles. Label the peak,
+Growth = (arrivals − incident capacity) ÷ 60.                     incident clearance and when the queue ends.
+Reduction = (normal capacity − arrivals) ÷ 60.                    Why does halving incident duration save
+                                                                  more than half the delay? Consider both
+Repeat the queue calculation with each duration.                  the height and width of the triangle.
+Only incident duration changes with ITS.
+                                                                  What if normal capacity equals arrivals?
+Delay avoided = current delay − ITS delay.                        There is no spare capacity to clear the queue.
+Reduction (%) = avoided ÷ current × 100.
+The percentage is the saving per 100 units                        Name the alert information, the action taken
+of current delay.                                                 and the response time you would measure.
+
+Model assumptions: no initial queue, constant flows, immediate capacity restoration,
+no diversion or upstream blockage. There must be spare capacity after clearance.
+
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                                    3
+Task 2: why regular buses mean less waiting
+ITS action: use bus location records to adjust departures. A headway is the gap between buses.
+
+
+              Same 20 minutes, different spacing                       1. Add everyone’s waiting time
+Regular                   10                               10          Passengers × their average wait:
+                                                                       (6 × 3) + (14 × 7) = 116 person-minutes.
+Current             6                               14
+                                                                       Divide by 20 passengers:
+          0                                10                     20   116 ÷ 20 = 5.8 minutes each.
+                                      Minutes
+
+Random arrivals, averaging 1 passenger/min.                            2. With regular 10-minute gaps
+
+Gap                Passengers                   Average wait           Some wait nearly 0 minutes, others nearly 10.
+                                                                       With random arrivals, the average is halfway:
+6 min              6 people                     3 min                  10 ÷ 2 = 5 minutes.
+
+14 min             14 people                    7 min                  3. The saving
+                                                                       5.8 − 5 = 0.8 minutes per passenger.
+Long gaps affect more people for longer.                               1,000/day × 0.8 = 800 person-min/day.
+
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                                        4
+Task 2: the worksheet formula and its limits
+Workbook pages 4–5. Use all four headways for your assigned city.
+
+
+The formula behind the example                                      What your group must explain
+Mean headway = sum of the four gaps ÷ 4.                            Calculate current and regular mean headway,
+Average wait = sum of squared gaps                                  average wait and daily waiting saved.
+÷ (2 × sum of gaps).                                                Why does waiting fall without adding buses?
+A square means gap × gap, for example 6² = 36.                      Identify the AVL data and dispatch action.
+
+Why the square? A longer gap brings more                            Assume random arrivals and repeating gaps.
+passengers, each waiting half that gap on average.                  Everyone can board the next bus.
+So their combined waiting grows with                                What changes if people follow the timetable
+gap × gap ÷ 2.                                                      or a full bus leaves them behind?
+                                                                    Name one observation to collect during a trial.
+Workbook example: 4- and 8-minute gaps.
+(4² + 8²) ÷ [2 × (4 + 8)] = 3.33 minutes.                           Terminal adjustments add no onboard delay
+The previous slide uses 6 and 14 minutes                            in this exercise. Holding occupied buses
+to illustrate exactly the same method.                              would require counting that extra delay.
+
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                                  5
+ Task 3: does the bus saving outweigh the extra waiting?
+ ITS action: give a bus extra green time. Other traffic may then wait longer.
+
+
+            One priority event: time across all people                   1. Time saved on the bus
+                                                                         20 passengers each save 30 seconds.
+Other delay                   360                                        People × seconds saved per person:
+                                                                         20 × 30 = 600 person-seconds saved.
+
+Bus saving                               600                             2. Extra waiting on the cross street
+                                                                         15 vehicles × 1.2 people/vehicle = 18 people.
+                0               200               400              600
+                                                                         Each waits 20 seconds longer.
+                                    Person-seconds
+                                                                         18 × 20 = 360 person-seconds added.
+
+  We compare people’s time.                                              3. The overall result
+  A bus can carry more people than several
+                                                                         600 − 360 = 240 person-seconds saved.
+  cars.
+                                                                         240 ÷ 60 = 4 person-minutes saved.
+  Here, the saving is larger than the added delay.                       Divide by 60: there are 60 seconds in a minute.
+
+ IMOB | Intelligent Solutions in Transportation | 7 October 2026                                                           6
+Task 3: turning the result into a priority decision
+Workbook page 6. Calculate the benefit for your city, then propose a selective rule.
+
+
+
+What the sign means                                                  What else the controller must check
+Positive net benefit: people save time overall.                      Use bus position and predicted arrival together
+Negative net benefit: total delay increases.                         with the signal state. The controller acts
+Zero: the saving and loss are equal.                                 within permitted timings.
+                                                                     Pedestrian clearance and safe signal changes
+Keep the sign in your answer.                                        remain requirements.
+
+Would you grant this request? Explain why.                           One event includes the signal’s recovery.
+                                                                     No other request overlaps. Check for other
+Suggest a condition such as bus load, lateness
+                                                                     people affected by the changed timings.
+or a limited cross-street queue.
+A late bus does not automatically justify priority.
+                                                         A positive time saving alone does not prove
+                                                         safety.
+Priority adjusts the normal timings within limits. Emergency pre-emption interrupts
+the normal sequence for an exceptional request.
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                                   7
+End Goal                        Your group’s decision
+Use your assigned city’s data. The worked examples show the method.
+
+
+
+1. Choose one intervention
+     Choose incident response, regular bus departures or selective signal priority.
+     Explain the problem, the information collected, who receives it and what action follows.
+
+
+2. Support your choice
+     Use two results with units. State an assumption and a measurement to test it fairly.
+     Name one practical concern and how the trial would address it.
+     Different units and time bases cannot be ranked by number alone.
+3. Hand in your group’s work
+     App: save progress and check answers, then export your group report.
+     Submit that report, or workbook pages 3, 5, 6 and 7 with your working,
+     to BB via discussion forum. Prepare a two-minute explanation for class.
+IMOB | Intelligent Solutions in Transportation | 7 October 2026                                 8
+

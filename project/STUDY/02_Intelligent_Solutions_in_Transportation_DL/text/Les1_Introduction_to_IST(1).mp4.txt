@@ -1,0 +1,821 @@
+Okay, welcome everyone to the course Intelligent Solutions and Transportation.
+My name is Ansar, I am one of the professors, again more focused on technology so I am responsible
+for Intelligent Transportation Systems also within IMUB, so IMUB of course by now you
+should know that science for transportation research institute.
+All of you are comfortable here, no problems with the crowded class but I cannot and do
+anything about it but this is something to do with planning, so this is our beautiful
+teaching team, of course starting with myself, there is a professor here who will probably
+come once, he was also a PhD student here, Yusuf and Dr. PhD student Satreya who is the
+course assistant to this course officially, so all your practical problems, daily issues,
+assignment related questions, please email Satreya first and I will first give you an
+overview about the program, the course itself and then we will go into the depth of the
+first lecture.
+So how will we learn, I always say please don't be scared, I will not be focusing on
+long or boring or text heavy slides, although today's lecture is text heavy so I apologize
+but because of your mixed background I had to do that I give you some background as well.
+There is no textbook so the slides are the key, just focus on the lecture slides, class
+notes, discussions in the class, practical sessions, we have an interactive perspective
+because you know intelligence solution inspiration is a block course or a quarter based course
+meaning that course ends in October and November you have an exam, so meaning we have a lot
+of everything is going to be super dense, so please try to study at home, yourselves
+try to be more active or proactive, so there will be different case studies we will focus
+on during the context of the course and of course there is one practical session on the
+13th of October, full lecture is practical session with Satreya, he has prepared a simulation
+tool for you hands on, so in the early phase of the course we used to teach sumo, the simulation
+of urban mobility, I don't know if you have ever used the simulation tool in your daily
+life but because the course has become dense, so we have removed sumo but we have added
+on a very nice hands on system that is in house developed for you to play with a little
+bit using, I mean you will have to play a role as a policy maker or the transport planner
+or whatever different use cases, we will give you explanation on the 12th of October, half
+of the class is mine and he will take about 30 minutes or 45 minutes from that date to
+give you some background about what we will do in this course, so I cannot move away too
+much from the laptop because I have to be close to the microphone also, please be active
+in the class, ask a lot of questions, I really do not like to teach to all, so when I have
+questions I really appreciate it, also thing goes for all the other sessions and be a little
+bit more involved in discussions and the interaction session.
+The course itself is built around a broad set of topics, we are not going to go into
+each of these topics, we are just giving you an idea about the topic, we will talk about
+the terminal, we will talk about the traffic flow measures, we will talk about payment
+solutions, pre-clearing systems, do not worry about the buzz words now because it is just
+a list of topics, we will go into the details later during the course, other managed facilities
+using technology, smart parking solutions, connected mobility, autonomous mobility which
+is one of my favorite, big data, remote sensing and surveillance, we will talk about drones
+as well and some other topics around sustainable mobility and so on, this does not necessarily
+mean they will go in this order, but I will try to keep the order to the best of the possibility
+of in terms of understanding, so for me to give you the best background, so the topics
+that are more related to the background will come first and then the topics more technology
+focused will come a little bit later, so for those of you who have background and transpiration
+I have done a bachelor's in transpiration sciences, especially from Harvard would see
+some of these topics overlapping, but not everything, for the structure see the study
+guide, but in general we will talk about some foundations, then some application areas as
+I explained you, some case studies using some examples and so on and your own work, so your
+own work is quite important for me, so just to give you an idea what is your own work,
+we will have one assignment during the whole course and that will go through the course
+of the course itself that you have to form a team and I would really appreciate if you
+can form a team with mixed backgrounds, especially educational backgrounds, so it's also important
+to mix also yourself between different countries if it's possible, make a group I will leave
+it to you, sometimes we use to force it in the past but I don't force it anymore, take
+two to four students and individual work is only by approval, which is I never give approval
+for that for regular students, but distance learning students they can only work individually,
+because this is too much work for an individual, so then you have to choose a topic, from the
+list of things we have seen we will study during the course, you will choose a topic
+and an outline, so what the idea about the topic itself is that the topic would only
+give you a hint about what I am trying to solve or address in the broad domain of mobility
+that I would like to solve for example congestion, parking, whatever, that I would like to solve
+using ITS, in simple words, right, so you have to first email the topic by 19th of October
+and then you have to send in your presentation, we will do the presentation in the class or
+pre-recorded presentation depending on the time we have, I am trying to find a slot for
+you guys to present it, for distance learning students they have to do a voiceover and send
+it by email, so that's it, but in general you have to do group presentations, have an
+international view on the presentation and the deadline is 26th of October, so we have
+this done before the exam, this is the only assignment, no more reports because all the
+reports, even the presentations make no sense these days because of this AI tools, so try to
+avoid getting ideas from the AI tools, use your own ideas, use your own brain and this is
+unavoidable that you will use AI eventually to improve things, that's fine, but try to avoid
+using AI because that will really drop down the ideas, some practical information, we will have
+some two guest speakers, industry or academia will be mixed but I will announce that during the
+coming days or weeks, my email, you can have always access to me through email, my office is
+next door but only by appointment or you have to be my PhD student to access me every day or
+always email Satire, make sure that you always put him an email in CC because he would be able
+to reply to you faster than I can and please allow two to three working days and I mentioned this
+and I am a little bit apologetic to mention this every time because I see sometimes every
+year there is a different trend where students send an email in the morning and then send another
+one at 12 o'clock and then send another one at 5 o'clock and then they start complaining that
+there was no reply, so don't think if you as a student have so much things to do, we also as
+professors have a lot of things to do, a lot of emails, a lot of students, a lot of responsibilities
+so we try to clear up the mailbox as fast as we can but so I gave you a tip, always contact
+the assistant before because he has access to a repository of answers much faster than I would
+have to be able to give you, so do you have any questions or or or confusions or concerns about
+this outline itself before we jump to the real part of the course today start with the first
+bit no questions try to keep it interactive groups I would really advise you to create I see
+diversity try to make groups I don't mind even if the group is five people or a six person group
+but make sure that everybody gets a task within the group so I would definitely be asking get
+during the presentation sessions because nowadays oral defense is the best way of evaluating how
+good you are in a particular skill with this writing skills in my opinion are going to be
+depleted completely in the coming coming years because writing makes no no more difference
+because of the I okay everything is clear so far okay good I tried to upload all the slides
+one day at least before on blackboard so you have access to everything on blackboard
+you can go to blackboard download it normally I used to upload them after the lecture slides
+because I tend to see less attendance in the class but I please don't force me to do that
+strategy again so it's better that you come to the class and attend and discuss so let's talk
+about the part one and I really would like to to to put the problem towards you
+uh so transport as a whole has a set of associated problems or set of associated issues
+and and that we like to to solve using different approaches some of the approaches are hard
+code approaches for example building new bridges building new buildings roads XYZ and then there
+are some solutions that have have to be designed based on the necessity because maybe the government
+doesn't have enough money or maybe construction is not the only solution right so all those solutions
+we try to call them intelligent but this is also one of the world most abused words in the world
+in the world of transfer world of transportation why because what is intelligent there are different
+perspectives around the meaning intelligent so what makes for example let's pick a few people
+here in the class and ask what do you think intelligence means for them so let's because I
+know umar very well so let's start with umar which is also one of our staff members that at iMob
+so umar what do you think what's intelligent transportation for you is sorry guy behind you
+who works for iMob you still do not work for iMob umar maybe there is another umar so I apologize
+sorry you know but but I'm asking umar don't be confused I will ask by name if I remember the
+names and I try to remember them okay so I will come back to you because you also raised a very
+interesting point who who else would like to give an input about this topic what is intelligence
+in your opinion I know there are certain transport planners in the class as well who is the transport
+planner in their own country or city guys something what what about you what is your name
+monika so monika what do you think
+okay some examples
+okay automated or anybody else from another perspective who are we trying to help who are
+we trying to help here human only human but umar's perspective was automation right this also means
+eliminating humans from the mix which is also a correct answer I know why he's saying this because
+his background is from making cars more autonomous anyone else before I go to further it yes
+what's your name first also give you okay yeah so in your country the authority takes an initiative
+therefore some AI camera in AFP roundabout so that the if any vehicles violate the law the
+you know the law is automatically inputted in there by their car so they take this initiative
+intelligence solution so they try to put some standards around to make
+in our country the people do not respect the traffic police so AI automatically they
+take legal action against the law the human okay I think all of you are are correct it is also
+for me anything that makes my life easier as a driver as a vehicle or as a passenger
+is is an intelligent solution this is again a buzzword using AI again the buzzword but anything
+that makes my life easier but how do we do that this is an action right this is an action that
+we need to do or an outcome that makes my life easier safer more coordinated more informed
+but we in order to do that we need to talk about also the entities involved the data about those
+entities rather its data is data about people is data about vehicle the data about
+environmental conditions that is subjective at the moment so you need to analyze that take
+some actions on the information that you get and give an outcome a solution that makes that part
+of your life in this discussion transportation life easier right so to itself this word intelligent
+solution is is very subjective very personal oriented or problem oriented yes
+again this is subjective so for example people have a choice they use some people prefer a
+certain brand of a phone certain brand or that they think it's very easy for me to use x brand
+and y brand is it is easier to use or easy to adapt for another person so it's a very personal
+choice so and that's what we call context aware solutions in the world of transportation and
+you're very right what you mentioned we'll talk about it later on that there is no global solution
+that fits all there could be a vehicle that is super good super easier to use for person a and
+person b would hate it how would that's why i in the beginning of the class i said people from
+also from psychology background are very important they need to understand why is this so why this
+person this genders this age classification ethnic group likes this and and doesn't like this and
+vice versa so this is something very interesting to learn because we need to again this is all
+about information so we need to capture that information to mimic human brain which is again
+a very difficult challenge so without mimicking human brain there is no intelligent solution
+in transportation in real sense of intelligence right so what we are trying to achieve what
+umar mentioned in the beginning of the class was autonomy which we were trying to lead towards
+autonomous vehicle so level four level five meaning either semi-autonomous or full-autonomous
+meaning driverless right this is the future either rather we like it or not uh uh it is coming
+so but it's how soon is it coming we don't know do you have an estimate how soon you think an
+autonomous vehicle would be among us that is very publicly used eliminating every other threat
+that we have around us has anyone here ever driven an autonomous taxi or autonomous bus
+or autonomous whatever no
+so you don't dare to sit in one or you're scared of this one yeah so luvin is a good example
+luvin is city in bergen so luvin has the land has started this initiative on the first of its kind
+public bus for smaller connectivity there is this this bus is a dedicated bus is fully autonomous
+it's from we ride this is chinese company but this is used now in public sphere to go from
+point A to point B in the public setting you can test it it used to be in um a public domain here in
+limber but that project failed in general because of people lack of people's interest now it's
+moving more towards public transportation in luvin it will come eventually but when I was a
+student people were telling me four or five years later we would have more and more and more autonomy
+and I was a student in centuries ago so for me right now it's still not there so there are
+many factors we will talk about during the the course as well in detail so not in the first
+lecture but it does give you I'm giving you food for thought for your for your topic as well
+that the most difficult thing to convince is in this whole mix is the human factor the human
+being itself to to be having enough trust in such a vehicle to sit right so because for example
+why not here I was in San Francisco as part of a delegation from the government we went to see
+Vemos this famous fully autonomous shuttles in the US in California and the first time you sit
+inside you have this anxiety of this feeling I'm not in control it's gonna it's gonna hit something
+it's gonna kill me at the end of the day right so this is the first thing that we have to deal with
+the human factor then other things really don't matter although it performed really nice of course
+there were some observations from us as experts but we as human drivers also make similar mistakes
+in our daily lives we are not perfect drivers right everyone with the same driver's driving
+license from the same country from the same examination authority doesn't have the same
+that driving style so all of these things are very very important and then the more important
+things that will come in the near future and that I don't want to talk in detail today but
+I'm just going to give you some hints is this is the ethical dilemma behind this level of autonomy
+because the sense intelligence transpiration is going towards a very big ethical dilemma of
+let's suppose there is a situation and I'm an owner or an operator or a user because this is
+again a discussion we'll have in in the course who owns do we really need to own a vehicle when the
+vehicles are autonomous vehicles do we need to share them or so this is another discussion
+but let's suppose we are the owners so if there is a situation where there is a situation it has to
+go through zebra crossing where there is a dog and a human being and a vehicle has no other
+chance then to overcome or over run over one of them what should it be human being dog
+if you say okay is the dog's life less valuable than a human's life and then if this discussion
+goes between an elderly and a young person and vice versa this discussion becomes more and more
+more complex and even if you go for charity or a Claude and see ethical models and Germany is
+trying to build those ethical models there is near impossible mission why because there are models
+that say ah we have to really calculate the socioeconomic value of life first to be able to
+take this decision and if the socioeconomic value of this life means killing the owner of the vehicle
+is the best solution let's try to do that right so if this kind of dilemma requires very careful
+manipulation maybe the solution is not to make autonomous vehicles global maybe only in controlled
+in mind first so we have billions and billions of kilometers first driven on them lessons learned
+problems solved before we can go to a stage we can say now it's safe to be deployed everywhere
+right so who who in this class loves to drive only how many one two three four people five people
+don't be scared and how many of you are scared to drive or don't have a driving license scared to
+drive or don't have a driver why personal choice or just thinking personal choice see for you for
+people like you or people like-minded people like you an autonomous vehicle of state mobility or
+mass mobility as a service or best solution because for you you need to meet your daily
+mobility needs without having to go through this headache of driving from point A to point B so
+which is also fine right and this is also a solution that we need to provide you as part of
+intelligence solution let's go a little bit backwards because I don't need to go into the
+philosophical stuff in a little bit more detail so what we need to do the core idea is to
+provide innovative services for transport users and transport management for traffic management
+so basically there are two things traffic users or transport users and traffic management so there
+are two principles that are both based on the provision of the right information and coordination
+means provisioning of a gain of this information to another entity at the right point in time so
+and it has to this this this meaning has to go across all modes of transport from bikes to
+steps to trains buses airplanes hyper loops whatever right so intelligence does not mean or
+does not require human like intelligence because this is very very difficult I'll be case some
+examples just a while ago what we need to do is to go near human intelligence try to ease out human
+operations and there are some good examples from power companies that make assistive systems
+for example when you are trying to go you are you're distracted and you're driving too fast
+and you're nearing another vehicle the car slows down gives you alerts so these systems are called
+ADAS systems you'll talk about them later in the course so such systems are good examples
+where we are assisting the human but not eliminating the human from the mix in the beginning
+as and again just some of these systems I will show you together in in the next part about in
+another class soon where we'll go and show you one of the vehicles we are right now busy
+with it's an instrumented vehicle that we are busy with a technology partner of ours
+within iMob and Omar is one of the engineers on the vehicle so we're trying to automate the
+driving examination system so you will see what sensors what just computations we use
+and why this is important because in a driving examination you will always
+some of those some of you who have done this examination in the past you would have seen
+some examiners being easier than others aggressive than others different from each other
+so we need to eliminate this human bias also from the mix we're trying to give this
+this possibility to the machine whether the machine is good or bad there's another discussion
+we will have later on but we will give the decision as automated as possible to remove
+this human bias from the fix so one big example that I always start with is congestion
+this is one of the top problems in the world of transportation you may disagree with me because
+there might be other problems that you may say but this is my personal favorite right
+there is no right or wrong best problem of course problems we need to eliminate
+because congestion causes a lot of horrible stuff economic losses
+for the users and traffic delays and delays are unacceptable so yesterday for example
+sorry I was in my class and there was one student came later sorry professor the train
+was running late and then what happens is the whole day for him the planning goes moving forward
+right he misses a lot of information same goes for trapping you have to go to work on time you
+have to take an exam on time you have to attend a class on time to be on time you need to compute
+clearly when to leave this also means adding a level of discomfort to your daily commute right
+so you have to have a discomfort factor then of course there are environmental factors that
+are very important to also consider but these are less important nowadays with more
+deployment of electric vehicles or more electrification because again this is a subjective
+discussion again how is the electricity produced that's another discussion I'm not going to do it
+now but let's assume let's assume we produce green energy the air pollution will be solved if we can
+remove internal combustion engines gas present vehicles diesel petrol vehicles from the mix
+so same congestion may also cause some safety issues risk of incidents or accidents as you may
+see it of course alongside cost and environmental issues so condition and why is condition
+cost how many of you have faced congestion in their lives or in experience congestion in their
+cities and how bad was this congestion I will start with my example then I would like to see
+couple of examples from the class so I was complaining about congestion driving between
+households and Brussels in the morning it was it is a nightmare but then I changed my words
+and I said I'm sorry because this is not a congestion when I visited Jakarta Indonesia
+is anybody here from Indonesia good then I can give you the example so my PhD student is from
+Indonesia and I was visiting for a conference and it was the main Jakarta city just to go
+three kilometers from my hotel to an event it took us more than more than two hours on a taxi
+congested in road and they were telling me don't go out take tissues blah blah blah but
+massive congestion I would like to see some examples from your city from perspective
+whoever who's going okay let's start with Bangladesh tell me and what was your experience
+from
+yes and what was your experience what do you do in order to avoid that congestion now
+okay what about you yeah
+my home is just about I think eight kilometers
+the day I asked for three hours just to reach home why don't you walk instead or take a scooter
+because there's no working
+safety issues yeah yes any any other examples yes
+yes
+so all these countries that the examples we talked about
+are these cities or countries how's the transit development at high
+welcome to the class if you're part of this class welcome try to be shown time next time
+but welcome so is your city the development or the transit development car oriented or
+if there is no seat you have to you can take a seat from the kitchen and try to bring a seat
+or there is a seat over there so is the development car oriented the development
+was done for people or cars was it done for public transit what about Dhaka let's start with
+examples on Dhaka so you have alternators in public transport yes or no
+but we'll talk about the bus we will talk about later so for now you have
+alternate in public transport what about you you have public transport you have no alternators
+right only option is go by car because now we have now we have updated trains you have the train
+now so good all right okay problem we'll talk about later what about Malaysia you have alternate
+no no underground
+in the RIT we have to only depend on the bike to commute
+so any any other examples okay you
+Istanbul I know has very good public transit
+so what was the issue
+but you have alternative the discussion right we'll not go into the depth of the discussion
+I'm sorry to cut you off because this discussion will come later a little bit later in the lecture
+today but I just wanted to prove a point okay you have uh alternate to cars for example in
+masses we will we'll see an example from US cities like US cities were built around cars right
+there was only way to commute was cars and then came the public transit except for few cities
+I'm not going to talk about all the cities as an example and and Europe started off with another
+way of building up transit modes but sometimes and I have an example I know personally
+Ahmed there are public transit options right yes or no why you still drive a car
+eat so whether phenomena because we'll talk about these phenomena as well we'll also talk
+about social anxiety so some parts of the world you have brilliant public transit available
+alternate modes of transport available but people don't want to do it why would I not ride a bike in
+Kuala Lumpur or in my hometown and I would love to ride it in in Belgium because there is no social
+anxiety for me to do that right you will talk about also those sectors we might need to also
+map them into technology factors and try to to to compute them so there are three strategic
+options to avoid congestion number one the classical construct new roads build build build build
+build but building is not easy so basically there are of course you are adding to physical
+capacity but you can have limitation in terms of landscape landscape land availability and so on
+the second option is to try to reduce traffic which is also very interesting by doing some smart
+travel demand management strategies or alternate modes of transport that we discussed
+but it again depends on variable travel choices that I discussed with you do you have this choice
+yes no then the third thing is try to map up all these options we're trying to use existing
+infrastructure better so this is more intelligent solutions where we try to do a mix of everything
+try to try to limit the expansion in terms of infrastructure trying to support some
+travel demand money and combination of them those will become eventually a best-case solution for
+us so as I said physical capacity itself you need to create new links new links redesigned
+infrastructure which is nice you see this massively in many parts many cities of the world so
+by the way every year part of intelligent transportation solutions be my course it is
+connected to a course called IPC the integrated traffic case so where we take one use case so
+in the past we took cases as Dubai city and this year it's Philippines Manila so every year we
+change the case and we let the students work on a real case to see what is and why is something
+not working so you will also have to work on intelligent solutions and transportation again
+in that course but only as a part of a physical solution and then for example construction
+costs are also too much I'm not going to go and talk about all these construction costs this is
+just to give you an example just example so it's approximately costing us 1 to 10 million dollars
+per lane per lane mile but it could be much more with construction costs higher it could be much
+more different with different cities in the world and availability of the material and so on so
+but this is just an example also from census of course one of the same as freeways or highways
+where you see city was built on the left hand side on a very transit oriented or car oriented basis
+with city looks ugly based on this kind of design and eventually getting them removed in the 90s
+early 90s to make it more walkable livable more sustainable why were these decisions taken to
+manage this urban space in a way is based on a number of factors we'll try to learn those things
+during the course so building is one option but then in order to build I'm sorry I'm using some
+free to use pictures that's why the pictures are sometimes old nowadays because everything I record
+has to be copyright free so there are some things like you have public transit operations of course
+the bus can be nicer looking but we have to have investment in terms of public transit
+rather it is a bus or a tram or a train or whatever and this expansion also costs money
+it is again subjective do we see a long term use of such systems in order to make it worthwhile
+or do we see a short term system to make it worthwhile then a little bit more interesting
+futuristic concepts sky trains or magnetically levitating trains or this could be also replaced
+by a drone taxi or hyper loops how many of you heard about hyper loops so with anyone so you
+know about hyper loops you know about hyper loops anyone else three four people so what we're trying
+to do in simple words we're trying to build tunnels under us because the capacity as human
+being we have consumed all the capacity above ground on the ground in the air is another problem
+we will talk about it later so what we're trying to do go is underground pick tunnels for dedicated
+vehicle passage from A to B or using another way where you can sit in a tube and being
+shot as a missile or a bullet inside this tube to go from point A to B different causes but
+it's just because we are running out of capacity this is just this is a fact if you go to a city
+a classical city in europe there is no more space available to expand option one physical roads
+impossible 25 years ago cities like hustles and lumen is still an older city than hustles
+you see there is no way we can build more roads what we are trying to do is try to optimize
+the way the utility of the roads are done so we're trying to go up in the air underground
+whatever this is the only way option available right now so the best way is to use the existing
+infrastructure in a better way and how do we do with this we need to know in order to do that
+so this is an alternative to the expensive expensive expansion mode in terms of constructions or
+buying new trains and trans and all those things we need to monitor as current situations
+and i'll give you some example to understand then we need to manage
+and then use the capacity in the best way possible and see the results see the impact of my policy
+maya so this in the simple word sometimes are called travel demand mayas right one example
+every day so we can see among us if you're sitting all of us are sitting here and we can
+give you an example if you're traveling in a city every day from eight o'clock to eight o'clock
+we have to see who is sitting in the train who is using this bus who is using this car
+are these people who really need to be there at that point in time so sometimes you observe and
+how do you observe by data collection strategies to see ah there are 50 percent of the bus is
+occupied by retired pensioners or elderly that can really we just first observe so we see okay
+50 percent of the bus is occupied by them and then what we try to manage it we try to incentivize
+because we cannot simply say it's not a police say by say tomorrow no elderly can come on the bus
+at eight o'clock it's not possible we try to incentivize them by reducing the fare of peak
+hours we say okay try to come up with a little bit later an hour later then i'll give you 20
+percent discount on the fare 50 percent discount on the fare so those people can then get incentive
+so this is try to manage the capacity by doing some countermeasures and then we see the results
+as an outcome did this may or work yes or no what did hassle do if you have already done your
+background hassle did a brilliant intelligent solution in the past there was a huge problem
+of car based commuting here as well so what they did although this region is known for its
+i would call them cycling super highways now they have built them very safely completely
+disconnected from the other modes of transport but in the past what they did in order to attract
+more people or do this shift was delaying in in hustles they made bus service free for everyone
+not only people with the house of residence id anyone coming to hustle had a bus for free right
+so actually this is at that time was a brilliant solution so it's after a couple of years you
+see more and more and more and people were said why should i waste money why should i waste money
+on parking on on fuel let's do an alternate mode of transport but that smart solution had a problem
+of its own that came 10 years later then we had too many people coming on the bus and the bus
+system was collapsing because of financial instability the government cannot cannot keep on
+subsidizing it so eventually they started charging people for who started off charging people who
+are not living in hustles then started charging everyone and now only you poor students you can
+only start travel for free but eventually maybe this will also change in the coming years but
+as a policy measure they achieve some good things and of course learn some
+some additional problems that is intelligent to solve um let's see how can we improve what is
+capacity so this is this is let's say this box that presents you to the highway capacity that
+we have around our road capacity or infrastructure capacity that we have around so this is full
+capacity everything is empty so if this is empty meaning ideally what i did as as per a planner
+means everything that i will put on this capacity will be will be handled by the system but
+what we forget as that we have incidents our best friends and a lot of times we lose not only time
+but also capacity effective capacity of the highway by having incident or accidents or
+other kind of anomalies on the road so the remaining effective capacity already is less
+is reduced what else we have work zones people traveling to Germany would also know this and
+Belgium is also known for it the road around the ring around the airport or Brussels airport
+has been in construction for more than five years causing huge amount of reduction in effective
+capacity of the of the roads but also make causing a lot of trouble a lot of problems
+around so a lot of problems around so work zones and this again in as as for an example from
+Caltron 20 percent of the highways are always under construction because maintenance something
+else has to be fixed and this and that then we have weather sometimes we have snow we have rain we
+have other weather phenomena sand so this could also eat up a part of the capacity
+so then we have special events and disasters sometimes an ambassador is going out on a president
+or a king somebody has to use part of the road and then there are sometimes periodic events so
+sometimes they are a car free sundays in a city or or car free whatever on us in a city that will
+eat up your capacity so in general what what is remaining is already really a small proportion
+to the full capacity of the system that we have so what we are trying to do
+by using ITS we try to reduce all of this sorry the innovation did not work what we
+trying to do is to control all those these anomalies try to reduce them manage them
+and learn about them and try to predict them somehow to be able to inform the users better
+road users who are the road users all of you right if I can inform you that there's an accident
+on a certain part of the road or there's a work zone there's a weather problem you may be able to
+avoid it or you may be able to change the mode of transport that you take from point A to point B
+so all those will make you better in terms of making informed decisions right this is part
+of intelligent transpiration solution so in general what we need to do detect coordinate act and
+review again the decision I took and we need to automate it as much as I can I don't know how many
+of you have been in a traffic control center of a city or has worked in a traffic control center of
+a city anyone no so just imagine a big room with big screens hundreds of screens showing you each
+intersection each segment of the road this used to be very manual people there used to be hundreds
+of operators used looking at those screens and making decisions to road the clone part of the
+road send services recovery services now this is being automated by you know course improvement in
+technology so in general we'll be focusing in terms of in order to do that effective management
+will be focused on five primary functional areas we'll be looking at advanced traffic management
+systems how to manage traffic better with what in terms of network operations then we'll look
+at the advanced traveler information systems in order to make the users more informed to make
+the travel decisions better then we look at commercial vehicle operations a little bit
+to make fright and compliance better and advanced transportation systems also to make transit
+operations better and advanced vehicle control systems that are very end of the day which we'll
+talk about ADAS and ABS and all those braking systems and in the vehicle to make the vehicle
+itself better at the end of the day but this is right now losing its importance with the gain in
+in technology where we are more going towards automation so this will become less and less
+this will become very important but will become less and less important in this mix because of
+this automation so can you give me some examples from each of this this picture so let's take
+advanced traffic management systems this may be a little bit more difficult let's talk about
+advanced public transportation systems what do you think a system that you use in your daily
+life makes your life easier that would fall under advanced public transportation system an idea system
+yes online ticketing wonderful examples but bus card okay this could also be very good examples
+yes anybody else yes
+transport priority signals that are also very good examples
+does anybody know what transport priority signals are we'll study about them later on
+this is just the concept where we give public transport priority on a signal on a traffic signal
+so they get faster access to the road to go from point A to B as compared to regular transport
+this is also incentivizing people to go to public transport because they can reach their
+destination faster other examples I heard somewhere from this this part of the class
+except for this one is very silent yes journey planning pre-emptive planning this is more
+in planning we'll talk about this as well let's take another example does it fall under here
+or advanced travel information system journey planning who do you do the journey planning for
+for the traveler so they could fit at is much better because advanced travel information system
+is job is to make the traveler more informed for those of you who drive what is one most advanced
+advanced traveling travel information system that you have been using for the past I don't know how
+many months here mapping GPS is just the way how it works based on the global positioning system
+but of course mapping because in the early days if you I don't know you're too young probably for
+that information I think I'm still at the borderline I used to still go at places where we had internet
+was not so easily accessible the phones were not smart enough and we have to go to a specific place
+by those maps maps your journey from point A to point B I think those of some of you do not even
+know how to read a map because you just tell google how to do it or or whatever service right
+so this is a skill we are losing also with unfortunately in terms of technology so GPS
+is very good example a navigation system that lets you go from point A to point B anyway so
+commercial vehicle operations I will give you the example to see the examples available later so
+this is starting with traffic management centers this kind of I mean this is a picture from a
+university lab but I would like you if you are my you were my bachelor student here we normally
+as a part of the bachelor we visit in Antwerp the Flemish Traffic Control Center unfortunately we
+are not allowed to take pictures there so I cannot put any picture here but it's much more advanced
+much more screens but it's more automated right now so what's the job of the center is to observe
+assess problems and decide what to do in case something goes wrong and respond to that anomaly
+could be an accident accident traffic congestion road problem animal on the road whatever
+and other examples include road condition where you have these sensors all around the road surface
+where you can enforce speed limits so these are these kind of screens are called variable message
+signs so you display whatever you want to display on this from speed limitations to
+hazard warning and so on something like weather phenomena on the road black eyes slippery roads
+whatever has to be captured first and then displayed on a trust control center what we
+do next after that is another part of this information where we take this information
+and we send it to the users to be able to take the journey planning very good so you can see
+this red and orange and yellow colored on the road so you try to avoid that part of the road
+this is just to give you an example I think some ghost is trying to come to the cell
+is there's a clock somebody wanted to come and what that what it does is to inform the travelers
+and about hazards about proper possible problems to avoid those problems in advance
+then for roadside for for especially for our big trucks what we do we have problems with
+these big logistic or freight operators one of the biggest problems we have with them if somebody
+can tell me now I'm going to buy you a coffee personally that is caused by freight transport
+especially for those of you who are from transport planning or traffic background they should know
+there is one problem that is caused by by trucks big trucks or small trucks
+not the eomer I know you you know the problem also so who else
+voila and why does it why do they do the damage to the infrastructure
+yes because of the payload so the payload capacity they are overloaded not as per
+the allowed payload so what we need to do we need to put in systems like rain motion system
+again I'm still talking about too much technology I should not talk about rain motion first so in
+the old days what we need to do in order to see the truck is allowed to be on the road or not
+they had to literally send the truck on a weighing scale and if the truck was under the
+allowed threshold they would let you go otherwise you have to charge pay a fine or whatever you do
+but this was also causing traffic in our sense also problems with traffic right stop and go
+traffic stop and go traffic a lot of delays in transit so what we have to come up with is weighing
+the trucks while they are moving which is very difficult calculating a mass of an object while
+it's in motion it's much more difficult in terms of achieving higher accuracy and plus
+capturing all that information for actual and trying to see only stopping the cars that are
+suspected of really overloading so we know don't need this system to be 100 accurate we just need
+system to be accurate enough so we don't have to stop every vehicle so we need to do calibrate
+make sure this is so accurate that don't need to stop everyone we will see them as well though
+you can put them on bridges you put them on roads and this makes your life easier
+public transport again for the picture it's connectivity connectivity between all those
+transit points what was the problem before a taxi operator did not know or a bus operator
+did not know if I take you from point A to B would there be a connection to CDEF
+we did not know the full because of my full journey could be I have to go from
+one city to another city different public operators so this connectivity this information
+about when it's arriving when it's where is it right now it's making my life much easier
+I'll give you an example of my own so when I did my masters in Sweden when I came from
+Sweden Sweden was much more advanced in terms of public transportation so every bus as a foreigner
+one of our so we're all mobility impaired this is my biggest statement I always give in my course
+and and this doesn't have to be a physical disability has also for example the one of the
+disability that maybe many of you have in Belgium is a language disability right they don't speak
+the same language whereas Sweden no idea no google maps how to go from point A to B which bus
+should I take where to press the button to get off the bus right and back in those days and
+I'm again talking about years and years and years ago each bus stop was connected with
+and they were connected with very expensive locators the buses used to announce the next bus
+stop so you can at least to make your life easier and I came to Belgium with none of it was here
+none of it there were buses but you have to do your best guess to get off a bus stop
+and you will miss bus stops 20 times to just make sure you reach the right
+cycle of pressing the bell so all those things make your life easier makes you not mobility
+impaired makes you more trusting the use of public transit and again as you mentioned sorry what's
+your name look so what Luke mentioned advanced public transportation so public transport
+single priority we have those single priorities where we the buses get prioritized they get
+preemptive alerts that a bus is coming on a traffic signal this is a simple simple example
+and the bus get prioritized then in terms of vehicle systems I always start with this example
+for advanced vehicle systems one of the best example that I always give is cruise control right
+in an early date when especially for loan trips Australia is keeping the speed 120 or 100 kilometers
+was giving you a lot of fatigue in terms of foot and error margin was there
+what was invented button in the old times where you simply press or you stop the pedal at a
+certain way when the bus the vehicle would lock in your speed now that cruise control
+revolve into becoming intelligent or adaptive when you set a speed it can reduce and the speed
+and accelerate the speed based on the environmental conditions so there is a truck or a bus or a car
+in front of me I would slow down or try to change the lane and and try to speed up as
+soon as there is nothing in production so this is what called adaptive cruise control so this is
+a feature one of the features inside a car whether it senses the environment it compares
+the conditions and the environment and gives you the certain actions or control functions
+and supervise them to make your life easier while you're driving there are many other
+examples we will see later on I have a video I will not show you this video now you have to see
+this video for inspiration yourself and it's a short video we're giving an idea about what is
+connectivity you have to see what can be improved what are these traffic signals doing what are
+these cameras doing because and somebody else said in the earlier as well they need to use
+cameras to enforce seat belts I mean some of them some of you were telling me I think somebody here
+that we have to put seat belts because they will don't like to use their seat belts so we have to
+put cameras so in order in order to find people if they are not wearing seat belts or put cameras
+for people who are speeding up so traffic enforcement systems all those systems there is
+the mix for this video is for project inspiration so look at the video short video and give you
+an inspiration but what I would like to do in the class now is to discuss about this picture
+okay and we'll do one by one I really don't mind if you want to create groups now
+so just do a small exercise what do you see in the photo this is a photo that gives you
+a city level an urban view of different modes of transportation or different users of
+transportation network so give you an example you see car you see people you see
+bands you see trucks you see police they are not laser beams just to for your explanation
+they are not going to chop you off but these are these are the examples that I took from Hussle
+so this is just a picture which is not depicting Hussle but we came up with this idea so I'll give
+you two minutes to think if you would like to discuss with me in a bit and I'm going to ask
+questions and we'll discuss what is what do you see in this picture so what do you see in terms of
+communication of course this signals or Wi-Fi signs means connectivity means they're talking to
+each other I'll be silent for two minutes drink my glass of water and let you think
+you can create groups I don't mind noise when I say make noise I do mind making noise when I
+I'm talking so
+aside
+Oh, yeah.
+I'm sure that I'm not kidding.
+If the equals are alone, then that's fine.
+All right.
+I think that's a good point.
+That's a good point.
+Good.
+Okay, then.
+I think that's a good point.
+I think that's a good point.
+That's a good point.
+That's a good point.
+I think that's a good point.
+Okay, a minute and a half.
+What do you like to say something?
+And each person or each group should talk about one phenomenon inside this picture.
+And why is it done?
+And why is it intelligent?
+So who would like to start?
+The group at the back who is trying to be shy.
+Yes.
+What do you like to say something?
+That I want to dimension.
+So why?
+Why?
+Yes.
+What are the group things?
+All of you are five, two of you are a group?
+So why do we have this red?
+Look, you're thinking too much technological.
+So today's lecture is not about technology.
+It is about technology, but it's about common sense also.
+So think of this picture from your perspective as a road user.
+What do you see here?
+Voila.
+This is for pedestrian safety, right?
+What are we trying to do here?
+If the right is red, don't cross, right?
+When the lights are green, you may cross, right?
+And why do we do that?
+Why did hustles have to come up with lights on the ground?
+This is not only hustles, but other cities also did that.
+Of course, they don't have red light because the UV factor and the lights are not illuminous enough during the day.
+Why?
+And this is because of all of you, including me.
+But more of your generation than my generation.
+Because of this, right?
+You don't care if the traffic is signal says stop, go and walk.
+And it's worse with even the younger generation.
+People, kids going to schools to increase the level of safety.
+What else we do because people are still putting sunglasses and don't care about the lights also.
+They are putting tactile feedback based tiles on the ground.
+You get feedback on the ground vibration or something, right?
+To give you a feeling, guys do not cross.
+This is dangerous.
+This is very interesting also to be used as a learning tool for young kids to teach them about traffic rules and traffic laws.
+Okay, what else?
+If you talk about connectivity, your group is okay.
+Let's talk about somebody from this side of the class now.
+What else?
+What are the, why is this exclamation mark on a speed sign?
+And what does it have to do with connectivity?
+So let's see the sign 60.
+There is a warning sign on top or an exclamation mark.
+And what does that have to do?
+Your group decides on something.
+So guys, be interactive.
+There is no wrong answer in my class, but there is only one wrong answer when you don't speak.
+Because then you don't get the ideas and I don't know how to, because if you master the skill of talking to me in the class,
+you will not, you will really get good grades in the exam.
+Because the most of my questions are, I'll talk about my exam later, but I'll give you a brief idea about my exam.
+So historically, I used to give exams open book, open notes, open internet.
+Still people fail.
+So now I made it close book, but it's, they are more brain teasing questions rather than define.
+In my exam, you will never see, please define what is zebra crossing.
+I will never say this.
+Never, ever, ever.
+So what do you think?
+Any ideas?
+No idea.
+Anybody else?
+Yes, you?
+This is again a subjective discussion.
+I like to speak, but I need to respect what is on the speech sign.
+Yes.
+No.
+Think.
+It's a warning sign.
+Think like this.
+The sign is talking to the vehicle or all the vehicles around us, warning us about speed limits.
+Because we don't know about the speed limits.
+Again, this is difficult, but think again, I said as a road user, because when you're driving,
+what does Google Maps nowadays does or another map these days do?
+They give you digital, they have digital mapping of this environment and they give you speed alerts.
+Don't drive above 50, don't drive about 30.
+When you're driving above, also gets, in the old times, there used to be a beacon between
+the sign and the car and the point-to-point communication.
+Okay, what about the police car?
+So there is an emergency vehicle here.
+What it has to do with connectivity with all those things?
+What do I get?
+This group somewhere, this part of the class answered this somehow in the beginning of the class.
+What about the middle group over there at the back?
+No, I already asked you.
+What about all of you?
+Okay, who is from Bangladesh?
+What is the problem with emergency vehicles?
+Look at the police, an ambulance, a fire brigade, a police car.
+What is the biggest challenge in your city or your country with emergency vehicles?
+You want to answer this question really fast?
+Priority, right?
+What do they get stuck in traffic most of the time with no possibilities?
+So what this connectivity could do?
+Make sure that all other modes of transport are somehow blocked, stopped.
+And the priority is given to the emergency search responders, right?
+And this could be a matter of seconds between reaching a hospital and not reaching a hospital,
+or reaching a fire, and not reaching a fire could be a difference between life and death.
+So this is one example.
+Then other examples that we see here, why there is connectivity among all of those modes of transport.
+They can also give each other preemptive alerts.
+Why do we need each vehicle to talk to each other?
+If the vehicles can communicate with each other or with infrastructure,
+they can alert each other about a real-time situation of traffic jams, incidents, accidents, other phenomena that we studied.
+Because what happened in the past in my generation?
+We used to have something called PMC, Traffic Management Channel.
+So I don't know how many of you ever listened to a radio.
+So when we used to have no expensive description of internet and no music, free music online,
+we used to listen to radio, FM.
+So you're good, this is very good.
+And in between your nice music or nice reporting of news, you had interrupts of traffic alerts.
+And there used to be few seconds saying between this road and this road, there is an accident, there is a traffic delay.
+But what was the problem with that information?
+Can anybody tell me?
+Not real-time.
+Not real-time.
+Either it was too late or too late to react to.
+So you're already almost there at the accident when the information comes to you.
+The usefulness of the information is only when I receive it at the right time, right?
+If I can receive the information, there is a strike of the buses before I leave from home, then it's valuable, not at the bus station, right?
+So this is also part of ITS, which is very, very, very important phenomenon to discuss.
+Then there are other things that we do deal with, pedestrians, alerts and other things that we'll talk about again.
+So this is a discussion we'll do at the end of the class because I need to stop the recording then.
+I don't want to bore the distance I'm showing with this discussion.
+This is a discussion task.
+But let's talk about some case studies here.
+The first case study. Who has been to London?
+It's called... Okay, look, we'll talk about the oyster card.
+Have you used oyster card your generation after the oyster card?
+You have never used transport for London, traffic for London?
+Yes.
+A day pass.
+And not oyster card, but just print it from a machine and use it for a day.
+Okay. You're still a good user.
+So it was started in 2003.
+And EFL stands for transport for London.
+It's a public transport operator for London-based public transit.
+I know personally when I started in UK, have you used oyster card?
+Yes.
+So what do you do with an oyster card? Can you explain to the class?
+So you have to buy a card, which is an NFC-enabled card, like your staff card or student card.
+Yeah, you have an NFC. Excellent.
+What do you do? You go to a shop or a kiosk,
+wherever, top up some money, put some money on it.
+Or there are subscription models.
+I'm not going to go into the details.
+It's a way to pay for your travel between point A to point B.
+So they say we try to give you discounts that can be to crash
+because you're using the card.
+Because I understand they were also, it was difficult for them to handle cash in every bus,
+take coins, same problem was for in Belgium, take coins, take cash, keep the cash,
+do some, there is always mismanagement of cash, missing things in accounts, all those things.
+But they spent almost 300 million on setting it up.
+It is not a small amount.
+Why did they do it?
+They were out of their gesture of goodwill because they love you so much
+that they would like to save you from paying in cash.
+Can you tell me the real reason, ITS reason behind the intelligent solutions
+and transportation reason behind this decision?
+What do we gain out of it?
+Data.
+Of course, they want to ease out your journey, attract more people,
+but that was not the primary reason.
+They would like to also collect data from you on boarding data, off boarding data,
+but not only in an evil sense.
+So don't think I'm saying this in an evil sense, but in a positive sense also.
+What do we feel in the early days when we did not use this card
+and I personally had it many times and I think many of you had this also many parts of the world
+where buses are over capacity.
+You have to stand squeezed in a bus or a train or a tram, right, during peak hours.
+What if I can predict the demand, passenger demand much more in advance?
+I can only do that by using, by collecting data about people, tap in, tap out.
+When people tap in, we know in this bus stop, 100 people come here between 8 a.m. and 8.15.
+So I can give two buses instead of one bus or a bigger bus instead of smaller bus, right?
+So we can do smart decisions to manage this travel.
+This is called traffic management or travel demand management, right?
+So the benefits were much more, but this, the biggest benefit behind this was also increasing
+the level of service levels, basically the level of service for the users, right?
+So when we have the higher level of service, higher reliability in public transit
+that I will be comfortable, I'll be safe, I'll be able to go from point A to point B.
+You may attract more users to public transit.
+People can get rid of their vehicles if they have trust
+that they can do the same journey in less time, less money
+than they can do in their traditional means that they use, for example, a car.
+Another problem, Alborg.
+So Alborg had a problem with parking, right?
+People used to spend a lot of time, Alborg is city in Denmark.
+They used to spend a lot of time looking for parking.
+How many of you have spent time in looking for parking?
+This is to do, give some examples.
+A lot, and why?
+Yes.
+So what would be your wish that I would get an alert that this parking space is available for me?
+And that may be a reserve for me.
+When I go there, I can, I'm willing to pay maybe X percent extra for that parking,
+but I need to have my reliability and relaxation.
+Not being, not having to park 20 kilometers away and having to walk
+or take a bus or whatever to reach.
+So what they did, they created a parking guidance system in Alborg
+with information about availability of parking
+so the people can, and which parking will lead to which area of the city
+so people can be guided to a better parking spot easier.
+This is an old example.
+And there are much more advanced solutions nowadays.
+We'll talk about them later on.
+Then one of the last problems before we go back to the study area
+which will, by the way, I'll upload those case studies
+and that work for you to read in detail as well.
+Another problem was access to the Rome city.
+This is again the picture.
+I don't know why it's got really bad.
+So Rome city access control.
+The problem was there were too many cars coming to the city center.
+The same problem is happening in London.
+So what they did, they did a classical stuff which is called congestion control.
+So they charge you for coming into the city during peak hours.
+And they do access control by cameras, by barriers, by whatever.
+And if you're, if you violated, you get punished.
+You get higher penalties.
+Or there are other cities that do this in another way where they say
+I do this control by emission control.
+So people with only the most modern vehicles with the lowest emission class
+can enter my city.
+So every city has made this decision of congestion control in one way or another, right?
+By putting in smart access control.
+If you do not adhere to my access control rules, you get penalized.
+You get penalties and fines.
+We'll talk about this carrot and stick approach later on.
+Let's go back to, and I'm going to stop the recording.
+Just give me a few seconds.
+Because this is for distance learning.
+And then we'll talk about your own city, your own town a little bit
+for let's say 15 minutes or so.
+What should your transport system achieve?
+What are your problems?
+I heard a few problems in the beginning of the class.
+What are the problems?
+How ideas you think can help?
+We learned about a few systems on a higher level.
+And how would you like to have this implemented?
+We'll just discuss it for brainstorming for a few minutes.
+And then we'll stop the lecture.
+Just let me stop the recording.
+Thank you.

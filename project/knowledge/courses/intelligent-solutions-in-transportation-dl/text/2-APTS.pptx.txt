@@ -1,0 +1,545 @@
+
+--- slide 1 ---
+Advanced Public Transportation System
+Prof. Dr. Ansar Yasar
+1
+
+--- slide 2 ---
+Content
+Current PT challenges
+Fleet Management System
+Traveler Information System
+Electronic Payment System
+
+--- slide 3 ---
+Challenges in Public Transport -
+How ITS can improve Public transport?
+3
+
+--- slide 4 ---
+Passenger Level-of-service Variables
+Cost
+Travel time
+Total journey time
+Reliability
+Comfort
+Safety
+Security
+--
+
+--- slide 5 ---
+Issues with public transportation
+Financially marginal
+Cash-poor
+Usually subsidized
+Not known for innovation
+Public-sector dominated
+Subject to political pressure
+Poor labor relations
+
+--- slide 6 ---
+Issues with public transportation
+Poor public image
+“Not the service for
+me
+!”
+Low-tech
+Not market-oriented
+Captive riders
+Information to travelers
+Intermodal connections
+Marginalized by sprawl and low-density land-use patterns
+Safety concerns
+Security concerns
+
+--- slide 7 ---
+The Challenges
+Create more efficient (cost-orientated) and effective (service-orientated) transit system -
+How can we use ITS to save money
+and
+improve service?
+
+--- slide 8 ---
+Consider Bus Service - What do we want to know?
+Where the buses are in real-time?
+How many people are riding the buses - where they board and alight?
+What the traffic conditions are on the route?
+
+--- slide 9 ---
+Consider Bus Service
+Basic operation/Service functions
+Headway keeping (as an antidote to bus bunching)
+Provide arrival time information to passengers
+Provide route information to passengers - How do you get from here to there on the system?
+
+--- slide 10 ---
+Issues ITS – APTS addresses
+To enhance operation efficiency and to reduce operating cost
+Using
+Enhance Fleet Productivity
+Enhance Labor Productivity
+Route Planning
+Fleet Maintenance
+
+--- slide 11 ---
+Issues ITS – APTS addresses
+About
+Customer Level of Service (LOS)
+Improve
+Travel Time
+Travel Time Reliability
+Via
+Headway Control
+“Green lights”
+Connections
+Intramodal
+Intermodal
+Enhanced Security
+Information
+Static or Dynamic
+-Real-Time
+Electronic Fare Payment
+
+--- slide 12 ---
+Fleet Management System
+12
+
+--- slide 13 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 14 ---
+Fleet Management System
+
+--- slide 15 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 16 ---
+Fleet Management System
+Automatic Vehicle Location System
+Computer-based vehicle tracking System
+Includes
+Specific location identification technology, e.g.
+Global Positioning System (GPS)
+Signpost and Odometer interpolation, both active and passive;
+Ground-based radio (Laron C)
+Dead Reckoning
+Each technology has some (dis)advantages
+Transmission of data from vehicle to a dispatch center
+Mobile data terminal (MDT) for driver for real time feedback to dispatch center.
+
+--- slide 17 ---
+Fleet Management System
+Automatic Vehicle Location System – An Example
+
+--- slide 18 ---
+Fleet Management System
+Automatic Vehicle Location System – An Example
+Driver with Mobile Data Terminal
+Mobile Data Terminal
+AVL System in Dispatch Center
+Dispatch Center
+
+--- slide 19 ---
+Fleet Management System
+Automatic Vehicle Location System – Challenges
+AVL System Implementation Challenges
+Very expensive
+Cost varies with new emerging technology
+Time consuming AVL system customization in dispatch center
+Behavior shift of bus drivers to accept the high tech monitoring
+
+--- slide 20 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 21 ---
+Fleet Management System
+Transit operation Software
+Transit operation applications help
+Route planning
+“
+runcutting
+”
+Driver scheduling
+Vehicle assignment
+Examples
+Computer-Aided Dispatching (CAD) combined with AVL – AVL/CAD
+Helps
+Control and monitor in real time
+Planning and scheduling in real time
+
+--- slide 22 ---
+Transit operation Software
+For Fixed-Route Bus Operation
+Transfer Connection Protection (TCP)
+Provides information to on-board passengers about
+Possibility to catch connections on the route
+Makes it possible to automate the dispatch decisions
+System for Service Restoration
+Collected daily statistics to assist decision-making to resolve service disruptions
+More useful in dispatching decision in urban environment having problems of
+Bus-bunching
+Overcrowding
+Problem on one route impact schedules connection with other transit route (interlining)
+
+--- slide 23 ---
+Transit operation Software
+For Fixed-Route Bus Operation
+Itinerary Planning Systems
+Offers best connection transit to a customer from origin to destination
+It uses same information used by CAD (route schedule data)
+Offered using WWW (World Wide Web) or portable standard devices
+Provides text-based directions and detailed map which shows
+Overall transit itinerary
+Directions for making key transfers
+Directions to access the transit system
+
+--- slide 24 ---
+Transit operation Software
+For Fixed-Route Bus Operation
+Service Based Applications
+Analysis of efficiency of fixed-route operation
+Data is collected from CAD/AVL to create operation statistics
+E.g.
+Provide average running time between two points to determine which route segments are not performing to schedule, by how much and why;
+Calculate headway measurements and running time variability to determine where service and scheduling should be adjusted for efficiency ;
+Mapping of analysis on geographical references for visual evaluations .
+
+--- slide 25 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 26 ---
+Fleet Management System
+Communication System
+Telecommunication infrastructure
+Vehicle-based communication technologies
+To transmit
+Voice and data between vehicles and operation center
+Commands between operator and technologies
+e.g. Signal preemption command to traffic signal system
+Short-range data links for traffic signal priority
+Communication-based train control
+
+--- slide 27 ---
+Fleet Management System
+Communication System
+Issues regarding implementation of communication system in APTS
+Cost of consistency with rapid technological advances
+Availability of radio/frequency spectrum
+Policy changes about frequency spectrum usage
+Third-party supplied services – availability issues
+
+--- slide 28 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 29 ---
+Fleet Management System
+Geographic Information System
+Powerful tool assist planning and information processing
+Usually used to visualize
+“who needs what from where to where and when”
+Provides spatial, interactive, and visual representation of transit system
+Allows to make queries and selection of database to analyze, e.g.
+Transportation planning and modeling
+Demographic analysis
+Route planning and monitoring
+Bus stop and facility inventory
+Accident reporting and analysis
+
+--- slide 30 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 31 ---
+Fleet Management System
+Automatic Passenger Counters
+Along the route counts Passengers at each stop
+On-boarding
+Alighting
+Equipped with location information
+Advantages
+Reduced cost to collect ridership information
+Improved quality of collected information
+No need of manual checkers
+Equipping 10% vehicles in fleet, 10%of the trips can be sampled (not possible to achieve in manual checking system)
+
+--- slide 32 ---
+Fleet Management System
+Automatic Vehicle Location System
+Transit operation Software
+Communication System
+Geographic Information System
+Automatic passenger Counter
+Traffic Signal priority
+
+--- slide 33 ---
+Fleet Management System
+Traffic Signal Priority
+A set of vehicles is given preference at traffic signals
+At right conditions
+Either anytime they arrive at the intersection
+Or only under certain conditions
+However priority is not same as emergency vehicles
+Two priority rules
+Signal Priority:
+Modifies
+normal signal operation
+Signal Pre-emption:
+Interrupts
+normal signal operation (e.g., for emergency event)
+
+--- slide 34 ---
+Fleet Management System
+Traffic Signal Priority
+PRIORITY processing rules
+There are several possible signal priority treatments possible to provide priority to the transit vehicles. These include:
+Passive priority
+Early green (red truncation)
+Green extension
+Actuated transit phase
+Phase insertion
+Phase rotation
+Adaptive/real-time control
+
+--- slide 35 ---
+Fleet Management System
+Traffic Signal Priority
+Types of TSP
+Local intersection TSP
+Bus communicated with individual signal
+Street Network-Based TSP
+Locate buses by AVL and transmit request to respective signal
+Controller
+Detector
+Bus driver sends priority signal
+AVLS
+
+--- slide 36 ---
+Fleet Management System
+Traffic Signal Priority
+Basic rule
+Maximize the number of people/hour rather than vehicles/hour
+Benefits
+Reduced travel time and improved schedule adherence for buses/streetcars
+Negative Impacts
+Cross-street traffic delayed
+
+--- slide 37 ---
+Traveler Information System
+37
+
+--- slide 38 ---
+Traveler Information System
+APTS  provides information to travelers
+Static information
+Route maps, schedules, fares
+Dynamic information
+Route delays, real-time arrival estimates
+Traffic data included freeway and arterial traffic flows conditions is updated continuously in automated, cohesive traveler information database
+This data can be passed to travelers via
+Websites, kiosks, email alerts, radio/television broadcasting
+Hand-held computing devices, automated telephone systems
+
+--- slide 39 ---
+Traveler Information System
+Three categories of traveler information system
+Pre-Trip Transit and multimodal traveler information system
+In-terminal/wayside transit information systems
+In-vehicle Transit Information System
+
+--- slide 40 ---
+Traveler Information System
+Pre-Trip Transit and multimodal traveler information system
+Pre-Trip information system can help travelers to
+Decision which include parameters before departure; like
+transport mode, route, departure time
+Four type of pre-trip information
+General Service information
+Itinerary planning
+Real-time information
+Multimodal traveler information
+Combined traffic and transit information
+Combined static data from one or more transit services
+To promote transit service and alternative commuting sources e.g. carpooling
+
+--- slide 41 ---
+Traveler Information System
+In-terminal/wayside transit information systems
+Information to meet the desire of traveler to know up-to-dated schedules while on route specially during delays
+Information about
+Estimated arrival time on stops and stations for waiting passengers
+AVL system provide real-time in-terminal information
+Primary devices used to provide information
+Video monitors
+Variable message signs
+Sometimes supplemented by audio announcements.
+Traveler information databases are continuously updated
+
+--- slide 42 ---
+Traveler Information System
+In-vehicle Transit Information System
+All stops and stations must be announced
+Automated announcement systems to announce
+Stops
+Transfer possibilities
+Points of interest
+Based on Vehicle’s location, route, and direction of travel
+Information using monitors placed inside the vehicle
+Provides support for
+Disabled persons
+For those who are unfamiliar with the route
+During crowded bus when outside view is blocked
+
+--- slide 43 ---
+Electronic Payment System
+43
+
+--- slide 44 ---
+Electronic Payment System
+Types of fare payments Systems in APTS
+Cash and tokens
+Paper passes and tickets
+Magnetic strip cards
+Smart cards
+
+--- slide 45 ---
+Electronic Payment System
+Advantages of each payment type
+Cash and Tokens
+Advantages
+Simplest form of payment
+Most widely used
+Disadvantages
+Most expensive form of payment to process
+Highly susceptible to theft
+High exposure to fraud
+State-of-the-art cash and token collection system is complex
+
+--- slide 46 ---
+Electronic Payment System
+Advantages of each payment type
+Paper passes and tickets
+Advantages
+Inexpensive to purchase stock
+Easily combined with other payment technologies such as magnetic strips and optimal coating
+Disadvantages
+Labor intensive
+Pre-printed stock needs to be treated like a currency
+susceptible to frauds
+
+--- slide 47 ---
+Electronic Payment System
+Advantages of each payment type
+Magnetic stripe cards
+Advantages
+Proven technology
+Inexpensive media
+Supports high number of uses
+Disadvantages
+Require complex equipment
+Maintenance intensive
+Susceptible to accidental erasure
+Have a large variance in reliability
+More susceptible to frauds than smart cards
+
+--- slide 48 ---
+Electronic Payment System
+Advantages of each payment type
+Smart Cards
+Advantages
+Secure data transfer
+No physical connection required for contactless application
+Large memory capacity
+Can perform complex security validation calculations (microprocessor cards)
+High reliability
+High resistance to fraud
+Disadvantages
+Cost – prohibits use for single ride
+
+--- slide 49 ---
+Electronic Payment System
+Goals for payment system
+Lower operational cost for fare collection system
+Increases revenue and customers convenience
+Technologies should have
+Increased automation
+More secure
+Data containment capabilities
+
+--- slide 50 ---
+Electronic Payment System
+Advantages of EPS
+Increased revenue
+Ridership grows with shorter and more convenient fare collection system
+Discounts and loyalty schemes for target users when combined with other modes
+Increased transaction data helps for transparent audits and prevents employee theft
+Increased customers information permits optimization of fares, schedules, and transit services
+Increased media security decreases fraud levels
+
+--- slide 51 ---
+Electronic Payment System
+Advantages of EPS
+Decreased operational cost
+Uses of Electronic fare medium decreases cash handling
+Automation of fare collection process decreases labor costs
+Uses of products without moving parts increases equipment reliability and reduces maintenance
+Customer’s convenience
+Simple process of payment (reduced stress and time saving)
+Balance protection and auto-load features
+Stolen/theft protection – get remaining balance back from authorities
+
+--- slide 52 ---
+Electronic Payment System
+examples of popular smart cards
+Contact cards
+Physical connection between chip of card and corresponding contact in the card reader.
+Contactless cards
+No contact – only communicates the using radio frequency with card reader (e.g. RFID chip cards)
+Hybrid cards
+Any combination of  magnetic strip, contact technology or contactless technology
+Multi-application cards
+Have more than one interface (technology)
+Multiple fare rules including stored rides, time-based rides, stored value electronic purses
+Can accommodate multiple fare types, loyalty schemes, discounts in same card
+
+--- slide 53 ---
+What did we learn?
+Important parameters which define level-of-service for customers
+Current issues in PT which can be addressed by ITS
+
+APTS
+APTS is collection of advanced intelligent systems which are used to make PT more reliable, convenient with higher efficiency and to provide travelers a greater access to information on system operations

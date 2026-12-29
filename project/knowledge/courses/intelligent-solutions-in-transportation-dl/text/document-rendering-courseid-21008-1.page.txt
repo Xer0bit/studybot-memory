@@ -1,0 +1,393 @@
+Page
+Page number
+of 55
+Traffic Detectors
+
+Prof. Dr. Ansar Yasar
+Aim
+
+
+ 
+To be familiar with different technologies used for traffic
+
+detection flow detection, measurement, surveillance...
+
+
+ 
+To understand the basis how different sensor systems
+
+work.
+
+
+ 
+To understand the capabilities and disadvantages of
+
+applied technologies.
+Traffic Flow Sensors
+*
+
+Definition
+
+Traffic flow sensor
+ 
+is a device that indicates the presence or
+
+passage of vehicles and provide data that supports traffic
+
+management.
+
+History
+
+First sensor is reported to be applied in 1928 (Philadelphia, US),
+
+microphone mounted on pole to switch the traffic light. An example
+
+of early passive acoustic sensor…
+
+* What is really meant is:
+ 
+road
+ 
+traffic sensors!
+Traffic Flow Sensor
+s
+
+Following
+ 
+sensor capabilities
+ 
+are of an importance:
+
+•
+ 
+Counting (axle, vehicle)
+
+•
+ 
+Detection of Presence
+
+•
+ 
+Detection of Moving
+
+•
+ 
+Speed Measurements
+
+•
+ 
+Weight Measurements
+
+•
+ 
+Heat
+ 
+Measurement
+
+•
+ 
+Classification
+
+Classification criteria
+ 
+could differ (length, height, weight, number of
+
+axles, but also more sophisticated classes
+ 
+are asked
+, like
+
+emergency vehicle, vehicle with special permission to enter certain
+
+area ....)
+Traffic Flow Sensors
+
+There are a lot of
+ 
+different types of sensors applied.
+
+T
+he most convenient is the classification on the basis of
+ 
+physical
+
+phenomenon
+ 
+used:
+
+•
+ 
+Mechanical pressure (also converted into pneumatic, electrical
+
+pulse ...)
+.
+
+•
+ 
+Sound (acoustic sensors).
+
+•
+ 
+Opacity
+;
+ 
+lacking transparency or translucence (optical and
+
+infrared sensors and video image processors).
+
+•
+ 
+Geomagnetism (magnetic sensors, magnetometers).
+
+•
+ 
+Reflection of transmitted energy (infrared laser radar, ultrasonic
+
+sensors, and microwave radar sensors).
+
+•
+ 
+Electromagnetic induction (inductive
+-
+loop detectors).
+
+•
+ 
+Vibration (triboelectric, seismic, and inertia
+-
+switch sensors).
+Traffic Flow Sensors
+
+Important is to understand the:
+
+•
+ 
+Functionality
+:
+
+•
+ 
+what the sensor really can do in normal/abnormal
+
+conditions, how robust/sensitive is the sensor,
+
+•
+ 
+how accurate,
+
+•
+ 
+how reliable ...
+
+•
+ 
+Strengths and Weaknesses of each technology (and not
+
+necessarily all the technical details).
+
+•
+ 
+Costs
+:
+ 
+purchase, installation,
+ 
+maintenance & external
+
+cost
+, removing
+Traffic Detectors
+
+Prof. Dr. Ansar Yasar
+Aim
+
+
+ 
+To be familiar with different technologies used for traffic
+
+detection flow detection, measurement, surveillance...
+
+
+ 
+To understand the basis how different sensor systems
+
+work.
+
+
+ 
+To understand the capabilities and disadvantages of
+
+applied technologies.
+Traffic Flow Sensors
+*
+
+Definition
+
+Traffic flow sensor
+ 
+is a device that indicates the presence or
+
+passage of vehicles and provide data that supports traffic
+
+management.
+
+History
+
+First sensor is reported to be applied in 1928 (Philadelphia, US),
+
+microphone mounted on pole to switch the traffic light. An example
+
+of early passive acoustic sensor…
+
+* What is really meant is:
+ 
+road
+ 
+traffic sensors!
+Traffic Flow Sensor
+s
+
+Following
+ 
+sensor capabilities
+ 
+are of an importance:
+
+•
+ 
+Counting (axle, vehicle)
+
+•
+ 
+Detection of Presence
+
+•
+ 
+Detection of Moving
+
+•
+ 
+Speed Measurements
+
+•
+ 
+Weight Measurements
+
+•
+ 
+Heat
+ 
+Measurement
+
+•
+ 
+Classification
+
+Classification criteria
+ 
+could differ (length, height, weight, number of
+
+axles, but also more sophisticated classes
+ 
+are asked
+, like
+
+emergency vehicle, vehicle with special permission to enter certain
+
+area ....)
+Traffic Flow Sensors
+
+There are a lot of
+ 
+different types of sensors applied.
+
+T
+he most convenient is the classification on the basis of
+ 
+physical
+
+phenomenon
+ 
+used:
+
+•
+ 
+Mechanical pressure (also converted into pneumatic, electrical
+
+pulse ...)
+.
+
+•
+ 
+Sound (acoustic sensors).
+
+•
+ 
+Opacity
+;
+ 
+lacking transparency or translucence (optical and
+
+infrared sensors and video image processors).
+
+•
+ 
+Geomagnetism (magnetic sensors, magnetometers).
+
+•
+ 
+Reflection of transmitted energy (infrared laser radar, ultrasonic
+
+sensors, and microwave radar sensors).
+
+•
+ 
+Electromagnetic induction (inductive
+-
+loop detectors).
+
+•
+ 
+Vibration (triboelectric, seismic, and inertia
+-
+switch sensors).
+Traffic Flow Sensors
+
+Important is to understand the:
+
+•
+ 
+Functionality
+:
+
+•
+ 
+what the sensor really can do in normal/abnormal
+
+conditions, how robust/sensitive is the sensor,
+
+•
+ 
+how accurate,
+
+•
+ 
+how reliable ...
+
+•
+ 
+Strengths and Weaknesses of each technology (and not
+
+necessarily all the technical details).
+
+•
+ 
+Costs
+:
+ 
+purchase, installation,
+ 
+maintenance & external
+
+cost
+, removing

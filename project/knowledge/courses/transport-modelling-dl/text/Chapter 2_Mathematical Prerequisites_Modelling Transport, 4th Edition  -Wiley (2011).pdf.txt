@@ -1,0 +1,1341 @@
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar    February 24, 2011   8:26   Printer Name: Yet to Come
+
+
+
+
+               2
+               Mathematical Prerequisites
+
+               2.1     Introduction
+               This book is aimed at practitioners and students in transport modelling and planning. Some of these may
+               have a sound mathematical background; they may skip this chapter without loss of continuity. Other
+               readers may have a weaker mathematical background or may simply welcome the opportunity to refresh
+               ideas and notation. This chapter is addressed to these readers. It aims only to outline the most important
+               mathematical prerequisites needed to benefit from this book.
+                   Most of the mathematical prerequisites, however, are not that demanding; the reader can get by with
+               little more than school algebra and some calculus. We introduce first the idea of functions and some
+               specialised notation together with the idea of plotting functions in Cartesian (orthogonal) coordinates.
+               After introducing the concept of series we treat the very important topic of matrix algebra; this is
+               particularly important in transport as we often deal with trip and other matrices. Elements of calculus
+               come next, including differentiation and integration. Logarithmic and exponential functions deserve
+               some special attention as we will find them often in transport models. Finding maxima and minima
+               of functions plays an important role in model development and the generation of solution algorithms.
+               Finally, a few statistical concepts are introduced in the last section of this chapter. Statistics play a key
+               part in contemporary transport modelling techniques and this section provides only an elementary entry
+               point to the subject. A few other statistical concepts and techniques will be introduced in subsequent
+               chapters as needed.
+                   There are several books available as reference works for the more informed reader and as first textbooks
+               for readers needing to brush up their mathematical background. These include those by Morley (1972),
+               Stone (1966), Wilson and Kirby (1980) and Wonnacott and Wonnacott (1990) for the statistical elements
+               discussed. We have seen transport modelling practice moving steadily away from expedience through
+               shortcuts and ‘fudge factors’, and increasingly adopting models with sounder theoretical backing. This
+               trend results from the need to provide consistent advice to decision makers; this advice should not
+               depend on an arbitrarily chosen number of iterations or starting points, or on models likely to produce
+               pathological results when used to forecast completely new options. This increased rigour will rely on
+               better mathematical and statistical representations of problems and therefore requires further reading in
+               these areas.
+
+
+
+
+               Modelling Transport, Fourth Edition. Juan de Dios Ortúzar and Luis G. Willumsen.
+               © 2011 John Wiley & Sons, Ltd. Published 2011 by John Wiley & Sons, Ltd.
+
+
+
+
+                                                                     29
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar     February 24, 2011   8:26     Printer Name: Yet to Come
+
+
+
+
+              30                                                                                         Modelling Transport
+
+
+              2.2     Algebra and Functions
+              2.2.1    Introduction
+              Elementary algebra consists of forming expressions using the four basic operations of ordinary math-
+              ematics on letters which stand for numbers. It is useful to distinguish between variables (generally
+              denoted by letters such as x, y and z), which represent measured quantities, and constants or parameters
+              (generally denoted by letters such as a, b, c, . . ., k, m, n, . . ., or by letters from the Greek alphabet). The
+              value of a constant is supposed to remain invariant for the particular situation examined.
+                Variables, and constants, are related through equations such as:
+
+                                                                 y = a + bx                                               (2.1)
+
+              and if we were interested in x, we could ‘solve’ (2.1) for x, obtaining:
+
+                                                                x = (y − a)/b                                             (2.2)
+
+                The variables x and y in (2.1) and (2.2) are related by the ‘=’ sign. However, in algebra we may also
+              have inequalities of the following four types:
+
+                      < which means less than
+                      ≤ which means less than or equal to
+                      > which means greater than, and
+                      ≥ which means greater than or equal to
+
+              and which are used to constrain variables, for example:
+
+                                                                 x + 2y ≤ 5                                               (2.3)
+
+                This expression, unlike an equation, cannot be ‘solved’ for x or y, but note that both variables can take
+              only a restricted range of values. For example, if we restrict them further to be positive integers, it can
+              easily be seen that x cannot be greater than 3 and y cannot be greater than 2.
+                It is possible to manipulate inequalities in much the same way as equations, thus:
+
+              r we can add or subtract the same quantity to/from each side;
+              r we can also multiply or divide each side by the same quantity, but if the number which is being
+                multiplied or divided is negative, the inequality is reversed.
+
+              Example 2.1 If we subtract 5 on both sides of (2.3) we get
+
+                                                               x + 2y − 5 ≤ 0
+
+              which is certainly the same constraint. However, if we multiply it by −2 we obtain:
+
+                                                               −2x − 4y ≥ −10
+
+              which can be checked by the reader to provide the same constraint as (2.3).
+
+                  The use of different letters to denote each variable is only convenient up to a certain point. Soon it
+              becomes necessary to use indices (e.g. subscripts or superscripts) to define additional variables, as in x1 ,
+              x2 , x3 , . . ., xn , which we can conveniently summarise as xi , i = 1, 2, . . ., n; it does not matter if we use
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar     February 24, 2011       8:26     Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                       31
+
+
+               another letter for the index if it has the same numerical range. For example, we could have defined also
+               xk , k = 1, 2, . . ., n.
+                   The use of indices facilitates a very convenient notation for summations and products:
+                                                          
+                                                          n
+                                                                 xi = x 1 + x2 + x 3 + . . . + xn                            (2.4)
+                                                          i=1
+
+               or
+                                                                  
+                                                                  m
+                                                                        y j = y1 y2 y3 . . . ym                              (2.5)
+                                                                  j=1
+
+                 In certain cases a single index is not enough and two or more may be used. For example we could
+               define the following six variables, T 11 , T 12 , T 21 , T 22 , T 31 , T 32 as Tij , i = 1, 2, 3, and j = 1, 2. With
+               two-subscript variables we can have double summations or double products, as in:
+                                    
+                                    3 
+                                      2                  
+                                                         3
+                                                Ti j =         (Ti1 + Ti2 ) = T11 + T12 + T21 + T22 + T31 + T32              (2.6)
+                                    i=1   j=1            i=1
+
+
+
+               2.2.2    Functions and Graphs
+               We have already referred to variables as being related by equations and inequalities; in general these can
+               be called functional relations. A particular function is some specific kind of relationship between two or
+               more variables. For example, the power function:
+                                                                           y = φx n                                          (2.7)
+               yields values of the dependent variable y, given values of the parameters φ and n, and of the independent
+               variable x; a function requires that for every value of x in some range, a corresponding value of y is
+               specified. Often we do not wish to refer to a particular function, but only to state that y is ‘some function
+               of x’ or vice versa; this can be written as:
+                                                                          y = f (x)                                          (2.8)
+                  A large range of functions exists and readers should familiarise themselves with these as they arise. It
+               is usually convenient to plot functions graphically on a Cartesian co-ordinate system (see Figure 2.1).
+                  A dependent variable may be a function of several independent variables, for example:
+                                                                  y = f (x 1 , x2 , . . . , xn )                             (2.9)
+               but this would require n + 1 dimensions to represent it (n for the independent variables and 1 for y).
+               Cartesian coordinates can be used in three or more dimensions, in the case of three dimensions the
+               orientation of the third axis is out of this side of the paper in Figure 2.1. More than three dimensions
+               cannot be easily visualised physically but are dealt with algebraically in just the same way as one, two
+               and three dimensions. For example, in the case of n = 2 the function can be represented by a surface
+               over the relevant part of the (x 1 , x2 ) plane.
+                  Generally, any equation for an unknown quantity x can be put in the form f (x) = 0; for example, the
+               linear equation:
+                                                                            ax = b
+               is equivalent to
+                                                                         ax − b = 0
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar    February 24, 2011   8:26      Printer Name: Yet to Come
+
+
+
+
+              32                                                                                    Modelling Transport
+
+
+
+
+                                                Figure 2.1     Plot of various power functions
+
+
+              where f (x) = ax − b. Solving the equation is therefore equivalent to finding the points on the curve
+              y = f (x) which meet the x axis. These points are called real solutions or zeros of f (x); for example, x1
+              and x2 in Figure 2.2.
+                 We are sometimes interested in what happens to the value of a function f (x), as x increases indefinitely
+              (x → ∞); it can easily be seen that the possibilities are only the following:
+
+              r tend to infinity (e.g. when f (x) = x2 )
+              r tend to minus infinity (e.g. when f (x) = −x)
+
+
+
+
+                                              Figure 2.2     Real solutions of a general function
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar    February 24, 2011   8:26    Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                 33
+
+
+                r oscillate infinitely (e.g. when f (x) = (−1)x x2 )
+                r tend to a finite limit (e.g. f (x) = 1 + 1/x).
+
+                   For more complex functions some ingenuity may be required to find out if they tend to a finite limit
+               when x → ∞.
+                   We may also be interested in finding the limit when x approaches a finite value. For example, if
+               f (x) = 1/(x + 3), it can easily be seen that the limit when x → 0 is 1/3. If for some value α we have that
+               f (x) → ∞ as x → α, the curve y = f (x) is said to have an asymptote x = α (see Figure 2.3).
+
+
+
+
+                                               Figure 2.3   General function with asymptote at α
+
+
+
+                  One of the most important functions is the straight line, shown in Figure 2.4 and whose general
+               equation is (2.1). It can easily be seen that b is the value of y when x = 0; this is usually called the
+               intercept on the y axis. The constant a is called the gradient and it can be shown to be given by:
+
+                                                                       y2 − y1
+                                                                a=                                                    (2.10)
+                                                                       x2 − x 1
+
+               where (x1 , y1 ) and (x2 , y2 ) are any two points on the line (see Figure 2.4a). Although a straight line has
+               by definition a constant gradient, this can be either positive or negative as shown in the figure.
+                 Unless two straight lines are parallel they will intersect at one point; this can be represented either
+               graphically (as in Figure 2.5) or algebraically as a system of equations as follows:
+
+
+                                                                  y = x +2                                           (2.11a)
+                                                                 y = −x + 4                                          (2.11b)
+
+
+
+                 Solving for x in (2.11b) and replacing this value (i.e. −y + 4) in (2.11a) we get that the solution is
+               point P with coordinates (x = 1, y = 3).
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar     February 24, 2011    8:26     Printer Name: Yet to Come
+
+
+
+
+              34                                                                                            Modelling Transport
+
+
+
+
+                             Figure 2.4   Two straight lines y = ax + b: (a) positive gradient, (b) negative gradient
+
+
+
+
+                                                 Figure 2.5     Intersection of two straight lines
+
+
+              2.2.3     Sums of Series
+              A series is simply defined as a sequence of numbers un , n = 1, 2, . . . , N. In many cases it may be
+              interesting to find its sum given by:
+                                                                                
+                                                 SN = u 1 + u 2 + . . . + u N =   un                          (2.12)
+                                                                                        n
+
+                   In some cases, such as the arithmetic progression given by:
+
+                                                                 u n = u n−1 + d                                         (2.13)
+
+              it can be shown that the series has a sum to N terms. For example, if the first term is b the sum can be
+              shown to be:
+
+                                                         S N = N b + N (N − 1)d/2                                        (2.14)
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar     February 24, 2011   8:26      Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                  35
+
+
+                 The geometric progression (2.15), formed by multiplying successive terms by a constant factor r, also
+               has an expression for the sum of N terms. If b is again the first term, the sum can be shown to be given
+               by (2.16) if r is different from 1:
+
+                                                                     u n = r u n−1                                      (2.15)
+                                                                            b(1 − r )n
+                                                                    SN =                                                (2.16)
+                                                                              1−r
+
+                  In other cases the series may have a simple expression for its sum, such as in:
+
+                                   u n = n, where the sum is given by S N = N (N + 1)/2,
+                                or u n = x n , where it is given by SN = x (1 − x N )/(1 − x) for x different from 1;
+
+               but still diverge (i.e. SN keeps increasing indefinitely when N tends to infinity). That happens to un = n;
+               it also happens to un = xn if x > 1 above; however, the latter converges to SN = x/(1 − x) for the range
+               0 < x < 1.
+
+
+               2.3     Matrix Algebra
+               2.3.1    Introduction
+               Any variable with two subscripts can be called a matrix. We will denote matrices by the notation
+               B = {Bij }, where the variables Bij , i = 1, 2, . . ., N; j = 1, 2, . . ., M are the elements of B. This can be
+               written as follows:
+                                                       ⎛                                    ⎞
+                                                         B11 B12 B13 . . . B1M
+                                                       ⎜ B21 B22 B23 . . . B2M ⎟
+                                                       ⎜                                    ⎟
+                                               B=⎜ .                                        ⎟                           (2.17)
+                                                       ⎝ ..                                 ⎠
+                                                             BN 1    BN 2    BN 3        ...   BN M
+
+                  As can be seen, the matrix has N rows and M columns; for this reason it is known as a N × M matrix.
+               A vector is an important special case, being a one-dimensional array or a N × 1 matrix. In these cases
+               the second index is redundant, so we write:
+                                                                    ⎛     ⎞
+                                                                      V1
+                                                                    ⎜ V2 ⎟
+                                                                    ⎜     ⎟
+                                                                    ⎜     ⎟
+                                                        V = {Vi } = ⎜ V3 ⎟                                     (2.18)
+                                                                    ⎜ . ⎟
+                                                                    ⎝ .. ⎠
+                                                                      VN
+
+                 Formally, a non-indexed variable, or even a constant, can be thought of as a 1 × 1 matrix and it is
+               known as a scalar.
+                 If we interchange rows and columns we obtain an M × N matrix known as the transpose BT of B,
+               which is given by:
+                                                  ⎛                                ⎞
+                                                     B11 B21 B31 . . . B N 1
+                                                  ⎜ B12 B22 B32 . . . B N 2 ⎟
+                                                  ⎜                                ⎟
+                                            BT = ⎜ .                               ⎟                         (2.19)
+                                                  ⎝ ..                             ⎠
+                                                    B1M B2M B3M . . . B N M
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar     February 24, 2011   8:26        Printer Name: Yet to Come
+
+
+
+
+              36                                                                                     Modelling Transport
+
+
+                   Similarly, the transpose of an N × 1 vector (also known as a column vector) is a row vector:
+                                                          VT = [V1 V2 V3 . . . VN ]                                 (2.20)
+                 A square matrix S is one where N = M; a square matrix such that S = ST is called symmetric. A
+              diagonal matrix D = {Dij } is one where Dij = 0 unless i = j. The unit matrix is a square diagonal matrix
+              with each diagonal element equal to 1, that is:
+                                                        ⎛                     ⎞
+                                                           1 0 0 ... 0
+                                                        ⎜0 1 0 . . . 0 ⎟
+                                                        ⎜                     ⎟
+                                                        ⎜                     ⎟
+                                                   I = ⎜0 0 1 . . . 0 ⎟                                          (2.21)
+                                                        ⎜.                    ⎟
+                                                        ⎝ ..                  ⎠
+                                                                0     0    0 ... 1
+
+
+              2.3.2     Basic Operations of Matrix Algebra
+              We will define the operations between two matrices A and B by setting a new matrix C which will
+              represent the combination required. First matrix addition:
+                                                          C=A+B=B+A                                                 (2.22)
+              is defined by Cij = Aij + Bij and requires that both matrices being combined are of the same size, say
+              both N × M matrices; then C is also an N × M matrix. This is also a requirement for matrix subtraction:
+                                                                    C=A−B                                           (2.23)
+              similarly defined as Cij = Aij − Bij . An operation which is unique to matrix algebra is multiplication by
+              a scalar:
+                                                                      C = kA                                        (2.24)
+              defined by Cij = k Aij , where obviously the new ‘grossed up’ matrix has the same size as the old one.
+                Matrix multiplication is more complex, as:
+                                                                     C = AB                                         (2.25)
+              is defined by Cij = k Aik Bkj , where A is an N × M matrix and B is any M × L matrix (i.e. the number
+              of columns in A must equal the number of rows in B but there are no other restrictions). In this case C
+              is an N × L matrix.
+                 It is easy to see that in general AB is not equal to BA, i.e. the operation is non-commutative, as
+              opposed to elementary algebra. However, this is not the case with the unit matrix I; in fact, it can easily
+              be checked that:
+                                                                 IA = AI = A                                        (2.26)
+                 Thus, although it is possible to define the product of any number of matrices, order must always
+              be preserved. In fact we refer to pre-multiplication of A by B to form the product BA, and to post-
+              multiplication to form AB.
+                 To define division it is convenient to use the concept of inverse of a matrix. Unfortunately this only
+              exists for square matrices and then not always. If the inverse exists, it is denoted as B−1 and is the matrix
+              that satisfies:
+                                                               B−1 B = BB−1 = I                                     (2.27)
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar    February 24, 2011    8:26      Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                         37
+
+
+                  In this case B is said to be non-singular. Another related interesting concept is that of a positive
+               definite matrix. A real symmetric matrix M is positive definite if wT ·M·w > 0 for all non-zero vectors w
+               with real entries. We will not give a procedure for the calculation of the elements of the inverse matrix
+               as it is fairly complicated. It is sufficient to know that under suitable conditions it exists. Division is then
+               just pre- or post-multiplication by B−1 .
+                  In this book matrices and vectors are mostly used to provide a shorthand notation for such things as
+               sets of simultaneous equations and for obtaining their solution in terms of the inverse matrix.
+
+
+               2.4     Elements of Calculus
+               The two main branches of calculus are differentiation and integration; their basic nature can be intuitively
+               identified by reference to the function y = f (x) depicted in Figure 2.6. Consider the points P and Q and the
+               straight line (chord) connecting them. Differentiation is concerned with the calculation of the gradient
+               of a curve at a point. To do this, it is useful to consider Q approaching P; in the limit the chord PQ
+               becomes the tangent to the curve at P = Q (i.e. when their horizontal ‘distance’ h is 0) and by definition
+               its gradient is equal to that of the curve.
+                  Integration, on the other hand, is concerned with calculating the area under a curve, say the shaded
+               area in Figure 2.6; as we will see below these two operations are closely related.
+
+
+
+
+                                             Figure 2.6      Gradient at a point and area under a curve
+
+
+
+
+               2.4.1    Differentiation
+               Using (2.10) the gradient of the chord PQ in Figure 2.6 can be written as:
+
+                                                        δ(x) = [ f (x 0 + h) − f (x 0 )] / h
+
+                  If the limit of δ (x) when h → 0 exists and is the same whether h tends to zero from above or below, it
+               is called the derivative of y, or of f (x), with respect to x at x0 and it is often written as f  (x0 ) or dy/dx|x0 .
+               The process of finding the derivative is called differentiation.
+                  If f (x) is given as an expression in x, it is usually not difficult to find f  (x) as a function of x using the
+               results in Table 2.1, plus others we will give below.
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar        February 24, 2011      8:26    Printer Name: Yet to Come
+
+
+
+
+              38                                                                                                            Modelling Transport
+
+
+                         Table 2.1     Common derivatives
+
+                         Function f (x)                                                                           Derivative f  (x)
+
+                         k                                      (k constant)                                      0
+                         xb                                     (b constant, x > 0)                               bxb−1
+                         ku(x)                                  (k constant)                                      ku (x)
+                         u(x) + ν(x)                                                                              u (x) + ν  (x)
+                         u(x)ν(x)                                                                                 u (x)ν(x) + u(x)ν  (x)
+                         u[ν(x)]                                                                                  u [ν(x)]ν  (x)
+
+
+                 Since derivatives are themselves functions of x, we can also define second-and higher-order derivatives
+              (i.e. f 0 (x) or d2 y/dx2 and so on). For example, if we differentiate the first derivative of y = xb in Table 2.1,
+              we get:
+                                                                 d2 y
+                                                                      = b(b − 1)x b−2                                                        (2.28)
+                                                                 dx 2
+
+              2.4.2    Integration
+              This is the reverse of differentiation; if we know the gradient of some curve at every point then the
+              equation of the curve itself is known as the integral. For example, if g = g(x) is the gradient, the equation
+              of the curve is written
+                                                                     y=           g(x) d x
+                                                                              x
+
+              and this result is always arbitrary up to an additive constant; for example, if g = bxb−1 we know from
+              Table 2.1 that the indefinite integral of g(x) is given by:
+
+                                                       y = G(x) =             bx b−1 dx = x b + C                                            (2.29)
+                                                                          x
+
+              where C is an arbitrary constant of integration (i.e. the derivative of xb + C is bxb−1 no matter the value
+              of C). The most practical elementary use of integration is to obtain the area under a curve as the definite
+              integral, as shown in Figure 2.7a.
+                                                                                                 b                b
+                                     Area abcd = [F(x)]ab = F(b) − F(a) =                            y dx =           f (x) dx               (2.30)
+                                                                                             a                a
+
+
+                 For example, if we take the simple case of a straight line parallel to the x axis at height h and want to
+              integrate between the values a and b (see Figure 2.7b), we get:
+                                                                     y = f (x) = h
+              and
+                                                                     F(x) = hx + C
+              then
+                                                           Area = F(b) − F(a) = h(b − a)
+              which is indeed the area of the shaded rectangle in the figure.
+                Table 2.1 can be used in reverse to help to find indefinite integrals. In particular, if
+
+                                               u(x)dx = U (x) + C 1 and                v(x)dx = V (x) + C2
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar   February 24, 2011   8:26     Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                             39
+
+
+
+
+                                 Figure 2.7    Areas under a curve: (a) general case, (b) line parallel to x axis
+
+
+               then
+
+                                                       u[v(x)]v  (x) dx = U [v(x)] + C 3
+
+               and
+
+                                                U (x)v(x) dx = U (x)V (x) −          u(x)V (x) dx
+
+                  Of course not all functions, even some that are deceptively simple in appearance, have indefinite
+               integrals which are similarly simple expressions. However, for those that do not it is still possible to
+               evaluate definite integrals numerically.
+
+
+               2.4.3    The Logarithmic and Exponential Functions
+               Among the functions we have considered so far, the simplest one with no indefinite integral is the inverse
+               function f (x) = 1/x, depicted in Figure 2.8.
+
+
+
+
+                                              Figure 2.8   Inverse function and Nepper’s constant
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar      February 24, 2011     8:26     Printer Name: Yet to Come
+
+
+
+
+              40                                                                                     Modelling Transport
+
+
+                The integral of this function has been defined as the natural logarithm of x, or loge (x), where e is
+              Nepper’s constant. Its value of approximately 2.7183 corresponds to the point on the x axis of Figure 2.8
+              such that the shaded area is 1, i.e. loge (e) = 1. As in this book we will only use natural logarithms, we
+              will drop the base e from our notation.
+                In common with any other logarithm, log (x) has the following properties:
+                                                         log(1) = 0;
+                                                         As t → ∞, log (t) → ∞;
+                                                         As t → 0, log (t) → −∞;
+                                                         log (uv) = log (u) + log (v).
+                Another useful related function is the exponential function exp (x) or ex for short, defined as the
+              number w such that log (w) = x. Then, as expected of a power function, we have:
+
+                                                                   e(x+y) = ex e y ;
+
+              moreover,
+
+                                                                     elog(x) = x
+
+                   Both functions log (x) and exp (x) are easy to differentiate; by definition:
+                                                                   d           1
+                                                                     log (x) =                                    (2.31)
+                                                                  dx           x
+              and it is not difficult to show that:
+                                                                    d
+                                                                      (ex ) = ex                                  (2.32)
+                                                                   dx
+                   Thus the exponential is the function which remains unaltered under differentiation.
+
+
+              2.4.4      Finding Maximum and Minimum Values of Functions
+              This is one important use of differentiation. Consider Figure 2.9 for example; the function shown has a
+              maximum at x1 and a minimum at x2 . Both are characterised by the gradient of the curve being zero at
+              those points, so the first step in finding them is to solve the equation f  (x) = 0.
+
+
+
+
+                                            Figure 2.9     Maximum, minimum and point of inflexion
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar    February 24, 2011    8:26    Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                41
+
+
+                  It is important to note, however, that not all zeros are maxima or minima; an example of one that is
+               not (called a point of inflexion) is x3 in Figure 2.9. To find out more precisely what a zero gradient stands
+               for, it is necessary to evaluate f  (x) at each zero of f  (x). Thus, for a maximum we require:
+
+                                                                     f  (x) < 0                                    (2.33)
+
+                  For a minimum we need:
+
+                                                                     f  (x) > 0                                    (2.34)
+
+               and for a point of inflexion,
+
+                                                                     f  (x) = 0                                    (2.35)
+
+                  These cases are illustrated in Figure 2.10, which suggests a good mnemonic. Consider the function as
+               a cup of water; if it is facing downwards as in the case of the maximum, the liquid will drop (i.e. a minus
+               sign). Conversely if it is facing upwards (e.g. a minimum) the liquid will stay (i.e. a plus sign).
+
+
+
+
+                                Figure 2.10    Stationary points: (a) maximum, (b) minimum, (c) point of inflexion
+
+
+                  In order to develop a theory directed toward characterising global, rather than local, minimum (or
+               maximum) points mathematicians have found it necessary to introduce the complementary notions of
+               convexity and concavity. These result not only in a more powerful (although more restrictive) theory, but
+               also provide an interesting geometric interpretation of the second-order conditions (2.33) to (2.35).
+                  Figure 2.11 presents some examples of convex and non-convex functions. Geometrically, a func-
+               tion is convex if the line joining two points on its graph lies nowhere below the graph, as shown in
+               Figure 2.11a; in two dimensions, a convex function would have a bowl-shaped graph. Similarly and
+               simply, a function g is said to be concave if the function f = −g is convex. A nice property of convex
+               functions is that the sum of two such functions is also convex.
+
+
+               2.4.5    Functions of More Than One Variable
+               It is useful to consider the application of differential and integral calculus to this kind of function.
+               Suppose that we have:
+
+                                                             y = f (x 1 , x2 , . . . , xn )                          (2.36)
+
+                 Then the derivative of y with respect to one of these variables may be calculated assuming the other
+               variables remain constant during the operation. This is known as a partial derivative and is written ∂y/∂xi .
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar       February 24, 2011     8:26      Printer Name: Yet to Come
+
+
+
+
+              42                                                                                         Modelling Transport
+
+
+
+
+                             Figure 2.11     Convex and nonconvex functions: (a) convex, (b) convex, (c) nonconvex
+
+
+              Example 2.2 Consider the following function:
+                                                                   y = 2x1 + x23 x 3
+              then the partial derivatives are given by:
+                                                                      ∂y
+                                                                           =2
+                                                                      ∂ x1
+                                                                      ∂y
+                                                                           = 3x 22 x3
+                                                                      ∂ x2
+                                                                      ∂y
+                                                                           = x23
+                                                                      ∂ x3
+
+                It can be shown that maxima and minima of a function such as (2.36) can be found by setting all the
+              partial derivatives to zero:
+                                                          ∂y
+                                                               = 0,            i = 1, 2, . . . , n                    (2.37)
+                                                          ∂ xi
+              which gives a set of simultaneous equations to solve. A particularly interesting case is that of the restricted
+              maximum or minimum. Assume we wish to maximise (2.36) subject to the following restrictions:
+                                                            r1 (x 1 , x2 , . . . , x n ) = b1
+                                                            r2 (x 1 , x2 , . . . , xn ) = b2
+                                                                              ..                                      (2.38)
+                                                                               .
+                                                            r K (x 1 , x 2 , . . . , xn ) = b K
+                 This can be done by defining Lagrangian multipliers λ1 , λ2 , . . ., λK for each of the equations (2.38)
+              in turn, and maximising
+                                                                     
+                                    L = f (x1 , x 2 , . . . , xn ) +   λk [rk (x 1 , . . . , xn ) − bk ]           (2.39)
+                                                                              k
+
+              as a function of x1 , x2 , . . ., xn and λ1 , λ2 , . . ., λK . Thus, we solve:
+                                                           ∂L
+                                                                = 0,      i = 1, 2, . . . , n                         (2.40)
+                                                           ∂ xi
+              and
+                                                       ∂L
+                                                           = 0,               k = 1, 2, . . . , K                     (2.41)
+                                                       ∂λk
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar    February 24, 2011    8:26       Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                         43
+
+
+                 The equations (2.41) are simply the restrictions (2.38) in another form; the device of introducing the
+               multipliers as additional variables enables the restricted maximum to be found.
+               The Hessian Matrix This is the matrix of second-order partial derivates of a function. Given the real
+               value function: y = f (x1 , x2 , . . . , xn ) if all second partial derivatives of f exist, then the ij element of its
+               Hessian matrix is h i j = ∂ x∂i ∂yx j ; thus, the matrix is given by:
+                                              2
+
+
+                                                       ⎡                                                 ⎤
+                                                       ∂2 y                 ∂2 y                 ∂2 y
+                                                   ⎢ ∂ x1 ∂ x1                         ···
+                                                   ⎢                      ∂ x1 ∂ x2            ∂ x1 ∂ xn ⎥
+                                                                                                         ⎥
+                                                   ⎢ ∂2 y                   ∂2 y                 ∂2 y ⎥
+                                                   ⎢                                                     ⎥
+                                                   ⎢                                   ···               ⎥
+                                                   ⎢ ∂ x2 ∂ x1            ∂ x2 ∂ x2            ∂ x2 ∂ xn ⎥
+                                                   ⎢                                                     ⎥
+                                                 H=⎢ ·                        ·        ···         ·     ⎥
+                                                   ⎢                                                     ⎥
+                                                   ⎢ ·                        ·        ···         ·     ⎥
+                                                   ⎢                                                     ⎥
+                                                   ⎢ ·                        ·        ···         ·     ⎥
+                                                   ⎢                                                     ⎥
+                                                   ⎣ ∂2 y                   ∂2 y                 ∂ y ⎦
+                                                                                                   2
+                                                                                       ···
+                                                           ∂ xn ∂ x1      ∂ xn ∂ x2           ∂ xn ∂ xn
+               and it is often used in optimisation problems as we will see in Chapters 7 and 8.
+
+
+               2.4.6    Multiple Integration
+               In the case of integration, multiple integrals can be defined. For example, given (2.36) we might have:
+
+                                          V =          ...        f (x 1 , x 2 , . . . , xn ) dx1 dx 2 , . . . dxn            (2.42)
+
+               with n integral signs. In order to get an intuitive feeling of its meaning it is useful to consider the
+               two-dimensional case. The function
+                                                                       S = f (x 1 , x 2 )                                     (2.43)
+               may be considered as defining a surface in a three-dimensional Cartesian system. Therefore,
+
+                                                           V =              f (x1 , x 2 ) dx 1 dx2                            (2.44)
+
+               measures a volume under this surface, in a similar way to the single variable measuring an area under
+               a curve.
+
+
+               2.4.7    Elasticities
+               The elasticity of a dependent variable y with respect to another variable xi in a function such as (2.9) is
+               given by the expression:
+                                                                                   ∂ y xi
+                                                                 E(y, xi ) =                                                  (2.45)
+                                                                                   ∂ xi y
+               and can be interpreted as the percentage change in the dependent variable with respect to a given
+               percentage change in the relevant independent variable.
+                  In econometrics we will often be interested in the elasticities of a given demand function with respect to
+               changes in the values of some explanatory variables or attributes. We will generally distinguish between
+               direct- and cross-elasticities; the first relate to attributes of the service or good under consideration and
+               the second to attributes of competing options or goods. For example, it is often stated that the elasticity of
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar       February 24, 2011        8:26      Printer Name: Yet to Come
+
+
+
+
+              44                                                                                                          Modelling Transport
+
+
+              public transport demand to fares is around −0.33; this means that if we increase fares by 1% we should
+              expect patronage to decrease by approximately 0.3%.
+
+
+              2.4.8     Series Expansions
+              It is sometimes necessary to estimate the values of a function f (x) in the neighbourhood of a particular
+              value x0 of x, in terms of the values of the function and its derivatives at this value. For suitable functions
+              this can be done by means of Taylor’s series expansion; first we require to define the concept of a factorial
+              number (n!) which applies to non-negative integers:
+
+                                                          n! = n(n − 1)(n − 2) . . . 3 · 2 · 1
+                                                                                                                                       (2.46)
+                                                          0! = 1
+
+                   A Taylor’s series expansion is defined as:
+
+                                  f (x 0 + h) = f (x 0 ) + h f  (x 0 ) + (h 2 /2!) f  (x 0 ) + (h 3 /3!) f  (x 0 ) + . . .       (2.47)
+
+              and it is most useful when h is small enough for the higher-order terms to become rapidly smaller so
+              that a good approximation is obtained by stopping the summation after just a few terms – even just after
+              two terms.
+                 The special case when x0 = 0 is known as Maclaurin’s series, which upon setting h to x in the left-hand
+              side of (2.47) yields:
+
+                                        f (x) = f (0) + h f  (0) + (h 2 /2!) f  (0) + (h 3 /3!) f  (0) + . . .                   (2.48)
+
+                   This provides a method of expressing certain functions as power series, for example:
+
+                                                         e x = 1 + x + x 2 /2! + x 3 /3! + . . .
+
+              which allows us very easily to see why expression (2.32) holds.
+
+
+              2.5       Elementary Mathematical Statistics
+              In this section we provide only a basic review of the more fundamental statistical concepts. In the rest of
+              the book we take for granted that the reader is not only aware of the most important distributions (e.g.
+              binomial, normal, Student, chi-squared and Fisher) but also has some knowledge about basic statistical
+              inference (e.g. estimators, confidence intervals and tests of hypotheses). As there are very good textbooks
+              about this subject, the reader is strongly advised to consult them for further reference. In particular we
+              recommend Wonnacott and Wonnacott (1990) and Chapter 7 of Wilson and Kirby (1980).
+                 Certain specialised subjects, such as basic sampling theory and linear regression analysis are presented
+              at greater length in the relevant chapters (i.e. 3 and 4 respectively).
+
+
+
+              2.5.1     Probabilities
+              The most intuitive definition of the probability that a certain result will occur (e.g. obtaining a six by
+              rolling a dice) is given by the limit of its relative frequency, that is:
+                                                                                            ni
+                                                                  P(ei ) = pi = lim                                                    (2.49)
+                                                                                     n→∞ n
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar    February 24, 2011     8:26     Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                 45
+
+
+               where ei is the desired result, n is the number of times the experiment is repeated and ni the number of
+               times ei occurs. Expression (2.49) allows deducing certain basic properties of probabilities:
+                                                                    0 ≤ pi ≤ 1                                        (2.50)
+               as ni can take both the values 0 and n, and
+                                                                     
+                                                                             pi = 1                                   (2.51)
+                                                                         i
+
+               as n1 + n2 + . . . = n. An alternative view of the expected probability of the result can be expressed in
+               terms of a fair bet. If a person regards as fair a bet in which they win $35 if ei happens and loses $x
+               if it does not, then their estimate of pi is x/(x + 35). This is so because they have solved the following
+               equation which makes their expected gains or losses equal to zero, i.e. a fair bet:
+                                                               35 pi − x(1 − pi ) = 0
+                  On many occasions the probabilities of certain experiments are not simple to calculate. It is convenient
+               to define an event (E) as a subset of the set of possible results of an experiment, E = {e1 , . . ., ei }. The
+               probability of an event is the sum of the probabilities of the results it is composed of,
+                                                              
+                                                    P(E) =        pi ,         ei ∈ E
+                                                                     i
+
+
+               Example 2.3 The event E: {to obtain at least two heads in three throws of a coin} includes (the first)
+               four results out of the eight possible ones: (H, H, H), (H, H, T), (H, T, H), (T, H, H), (T, T, H), (T, H, T),
+               (H, T, T) and (T, T, T). As each of these results has a probability of 1/8 (if the probabilities of getting
+               heads and tails are equal), the probability of the event is 1/2.
+                 For combinations of events (i.e. two heads but such that not all throws give the same result) it becomes
+               necessary to work with the concepts of union (∪) and intersection (∩) of set theory as presented in
+               Figure 2.12. The rectangle in the figure represents the event space and A and B are events within it.
+
+
+
+
+                                             Figure 2.12      Venn diagram for events and probabilities
+
+               In general, it is true that
+                                                     P(A ∪ B) = P(A) + P(B) − P(A ∩ B)                                (2.52)
+               and if A and B are mutually exclusive,
+                                                           P(A ∪ B) = P(A) + P(B)                                     (2.53)
+               The conditional probability P(A/B), of A happening given that B is true, is:
+                                                           P( A/B) = P(A ∩ B)/P(B)                                    (2.54)
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar    February 24, 2011   8:26       Printer Name: Yet to Come
+
+
+
+
+              46                                                                                    Modelling Transport
+
+
+                An event F is statistically independent of another event E, if and only if (iff) P(F|E) is equal to P(F).
+              Therefore, for independent events we have:
+
+
+                                                        P(E ∩ F) = P(E)P(F)                                        (2.55)
+
+
+              which we applied intuitively when estimating event probability in Example 2.1.
+
+
+
+              2.5.2   Random Variables
+              These can be defined as those which take values following a certain probability distribution
+              (see Figure 2.13).
+
+
+
+
+                                        Figure 2.13    Random variable mapping from sample space
+
+
+
+
+              Example 2.4 The experiment ‘spinning a coin twice’, can yield only the following results (sample
+              space): S = {HH, HT, TH, TT}. If we define the random variable X = number of heads, it is easy to
+              see that it can only take the following three values: X(HH) = 2, X(HT) = X(TH) = 1 and X(TT) = 0.
+              Therefore, an advantage of the random variable concept becomes immediately apparent: the set of results
+              (sample space) is reduced to a smaller, more convenient, numerical set (the range of the variable). The
+              probabilities of X are as follows:
+
+
+                                        P(X = 1) = P(HT ∪ TH) = P(HT) + P(TH) = 1/2
+                                        P(X = 2) = P(X = 0) = 1/4.
+
+
+                 Random variables may be discrete or continuous. In the former case they can take values from a finite
+              set with probabilities belonging to a set P(X) which satisfy (2.51) and p(xi ) ≥ 0. In the latter case it is
+              necessary to define a probability density function f (x), such that:
+
+
+                                                                  f (x)dx = 1
+                                                              x                                                    (2.56)
+                                                              f (x) ≥ 0,        ∀x
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar   February 24, 2011      8:26           Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                              47
+
+
+               2.5.3     Moments around Zero
+               2.5.3.1   Expected Value
+               If X is a random variable, then its expected value E(X) is the function obtained by taking the weighted
+               average of the xi values times their probabilities, thus:
+                                                       
+                                             E(X ) =       xi pi (xi ),  discrete case
+                                                              i
+                                                                  b
+                                                                                                                   (2.57)
+                                               E(X ) =                    x f (x) dx,     continuous case
+                                                              a
+
+               where f (x) is defined for the range (a ≤ x ≤ b). The expected value corresponds to the concept of mean
+               ( X̄ ) of a sample in descriptive statistics and is normally found by direct application of the expectation
+               operator to the random variable X. It can be applied also to functions of random variables; the operator
+               has the important property of linearity, whereby for any random variables X and Y, and constants a, b
+               and c we have:
+                                                    E(a + bX + cY ) = a + bE(X ) + cE(Y )                          (2.58)
+                  When dealing with statistical data, summary information may be provided conveniently by specifying
+               certain key features rather than the whole of a distribution. For example, the distribution of a random
+               variable might be described with reference to its mean value and the dispersion around it. These
+               descriptive statistics can be used to make simple comparisons between distributions without going into
+               full details. More interestingly, certain standard distributions can be completely specified by just a few
+               descriptive statistics.
+                  Another two usual descriptive statistics that attempt to indicate the ‘middle’ of a distribution (i.e.
+                                                               ∗
+               measures of central tendency) are the mode X , which is the value of X which maximises pi (xi ), and the
+               median X 0.5 is the value of X below which lies half of the distribution, that is:
+                                                                  
+                                                                  X 0.5
+                                               P(X 0.5 ) =                  P(X ) = 0.5      discrete case
+                                                                  x=1                                              (2.59)
+                                                                    X 0.5
+                                         P(x < X 0.5 ) =                       f (x) dx = 0.5 continuous case
+                                                                      a
+
+                  Neither the median nor the mode can be found by direct calculation, but need the solution of a problem.
+
+
+               2.5.3.2   Variance
+               The variance of a random variable X is defined as:
+                                                Var(X ) = E{[X − μ]2 } = E(x 2 ) − E 2 (x)                         (2.60)
+               where μ denotes the population mean. Unlike expectation, the variance is not a linear operator, so:
+
+                r Var (a + bX) = b2 Var (X), i.e. adding a constant does not affect the spread of the distribution.
+                r Var (aX + bY) = a2 Var (X) + b2 Var (Y) + 2ab Cov (X, Y), where the covariance of X and Y is
+                  given by:
+
+
+
+                                    Cov (X, Y ) = E((X − μx ) · (Y − μ y )) = E(X Y ) − E(X )E(Y )                 (2.61)
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar     February 24, 2011     8:26   Printer Name: Yet to Come
+
+
+
+
+              48                                                                                     Modelling Transport
+
+
+                 Thus, the variance is a special case of covariance, for X = Y; it is also easy to see that the covariance
+              of two mutually independent random variables is 0. In the continuous case the variance is written as:
+
+                                                        Var (X ) =       (x − μ)2 f (x) d x
+
+                   On the other hand, the population variance is usually denoted as σ 2 and is given by:
+                                                                           
+                                           σ2 =     (x i − μ)2 · pi (xi ) =   xi2 · pi (xi ) − μ2
+                                                   i                             i
+
+                   An important concept for the rest of this text is the covariance matrix which has the general form:
+                                                  ⎛                                          ⎞
+                                                        σ12      ρ1,2 σ1 σ2 ρ1,3 σ1 σ3 · · ·
+                                                  ⎜ρ1,2 σ1 σ2        σ2   2
+                                                                             ρ2,3 σ2 σ3 · · ·⎟
+                                                  ⎜                                          ⎟
+                                               =⎜ ⎜
+                                                          ..           ..       ..           ⎟                     (2.62)
+                                                  ⎝        .            .            .  · · ·⎟
+                                                                                             ⎠
+                                                         ..           ..          ..
+                                                          .            .           .    σ2    n
+
+              where the variances are in the diagonal, ρ ij is the coefficient of correlation and ρ ij σ i σ j denotes the
+              covariance between variables i and j; the coefficient of correlation lies between −1 and 1 and when
+              it is zero indicates that the variables are independent. In descriptive statistics we compute the sample
+              dispersion s2 that is given by:
+                                                                         2
+                                                                   xi − X̄
+                                                                     i
+                                                             s2 =                                                   (2.63)
+                                                                          n−1
+              and the reason for (n – 1) in the denominator is due to the fact that we lost one degree of freedom when
+              we calculated X̄ from the xi .
+                The standard deviation se (x) is the square root of the variance. This, in contrast with the variance,
+              has the same dimensions as the random variable X and the measures of central tendency. Finally, the
+              coefficient of variation CV, is the ratio of the standard deviation to the mean, and constitutes a useful
+              dimensionless measure of spread.
+
+
+              2.5.4     More Advanced Statistical Concepts
+              In this section we will present a few more advanced statistical concepts that will be heavily used
+              throughout the book. Most of them refer to the Normal distribution and extensions that can be made
+              using it as a starting point. For this reason, we will first present this important distribution (also called
+              Gauss distribution) in some detail.
+
+
+              2.5.4.1    The Normal or Gauss Distribution
+              This is undoubtedly the more useful function in statistics. Not only do many random processes have
+              a Normal distribution, but also many other useful probability distributions can be approximated (e.g.
+              the Binomial distribution) or are related to the Normal (i.e. the Student t distribution, the Fisher F
+              distribution). The probability density function of a standard Normal random variable Z is defined as:
+                                                                              
+                                                                1           1
+                                                     f (Z ) = √      exp − Z 2
+                                                                2π          2
+              where the constant √12π appears so that condition (2.56) is fulfilled in this case.
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar   February 24, 2011   8:26    Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                  49
+
+
+                  It is easy to show that the mean μz of f (Z) is equal to zero and that its variance σz2 is equal to one; for
+               this reason the standard Normal is also known as N(0, 1). In general a variable X distributes N(μ, σ 2 ) if
+               its density function is given by:
+                                                                                    
+                                                              1            1 x −μ 2
+                                                 f (Z ) = √        exp −                                               (2.64)
+                                                             2π σ          2      σ
+
+               and from here it is easy to see that X can be ‘standardised’ by applying the transformation Z = X −μ
+                                                                                                                 σ
+                                                                                                                    . The
+               advantage of standardising is that one can use tabulated values of the function (see Figure 2.14). Note
+               that, conversely, if one wants to generate Normal values with mean b and variance s2 these are given as
+               X = b + s·Z; this will come in handy when we need to generate draws of Normal (and other) distributions
+               for various simulation procedures in Chapters 3, 8, 10 and 14.
+
+                                                                            p(z)
+
+                                                                   .4
+
+
+
+                                                                   .3
+
+
+                                                                   .2
+
+
+                                                                   .1
+
+
+                                                                                                    z
+                                           –3       –2      –1          0          1    2      3
+
+                                                    Figure 2.14   Standard Normal curve
+
+
+                  Some useful properties of this well-known bell-shaped function are that:
+                                               ⎧                 ⎧
+                                               ⎨ μ±σ             ⎨ 68.20% of the distribution
+                                     between μ ± 2σ we find 95.44% of the distribution
+                                               ⎩                 ⎩
+                                                 μ ± 3σ            99.73% of the distribution.
+
+               and we will see later that precisely 95% of the distribution lies in the range μ ± 1.96 σ . Another
+               interesting property is that if we have n variables x that distribute with any distribution with finite
+               variance, according to the Central Limit Theorem (see Wonnacott and Wonnacott 1990) it can be
+               shown that:
+                                                     x −μ
+                                                       √ ∼ N (0, 1)            if n ≥ 30.                              (2.65)
+                                                     σ/ n
+                  Finally, it is important to mention that the Normal distribution is closed to algebraic summation, i.e.
+               the sum and the difference (and indeed any linear combination) of Normal variables is also Normal
+               distributed. This will come in very handy in several parts of the text.
+                                                                   2
+               Defining the Quadratic Form The portion x−μ        σ
+                                                                       in (2.64) is known as quadratic form (QF) and
+               distributes Chi-squared with one degree of freedom (χ12 ).
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar     February 24, 2011    8:26   Printer Name: Yet to Come
+
+
+
+
+              50                                                                                     Modelling Transport
+
+
+                   For the bivariate Normal distribution we have:
+                                                                                T     
+                                                 x = (x1 , x 2 )T ∼ N x̄ = x̄1 x̄2 ,  x
+
+              where  x is the covariance matrix. In this case, the quadratic form is given by:
+                                                        QF 2 = (x − x̄)T  −1
+                                                                           x (x − x̄)
+
+              and this distributes χ22 (i.e. with two degrees of freedom). In this case the density function is given by:
+                                                                                          
+                                                                    | x |1/2         1
+                                                    f (x1 , x 2 ) =           exp   −   QF
+                                                                     2π 2/2           2 2
+              where | x | is the determinant of the covariance matrix (note that if it was a p-variate Normal the
+              denominator above would be 2π p/2 ). The covariance matrix in this case is:
+                                                                           
+                                                              σ12   ρσ1 σ2
+                                                    x =
+                                                             ρσ1 σ2    σ12
+              and the quadratic form can for the last time be written in extended (rather than matrix) form:
+                                                                                                   
+                                        1        x1 − x̄ 1 2 2ρ (x1 − x̄ 1 ) (x2 − x̄ 2 )     x2 − x̄ 2 2
+                             QF 2 =                          −                            +
+                                     1 − ρ2         σ1                   σ1 σ2                   σ2
+
+                 Finally note that the following theorem holds for quadratic forms in multivariate Normal distributions.
+              If X = (x1 , . . ., xn ) distributes multivariate Normal with mean x̄ and non-singular covariance matrix
+               (i.e. || = 0), then the random scalar variable QFn , defined by QF n = (x − x̄)  −1 (x − x̄)T distributes
+              χ 2 with n degrees of freedom.
+              Choleski Decomposition for the Multivariate Normal As described above, a univariate Normal
+              variable with mean b and variance s2 is obtained as x = b + s·z where z is a standard Normal. An
+              analogous procedure can be used to take draws from a multivariate Normal distribution.
+                 Let x be a vector with n elements distributed N(b, ). A Choleski transformation (or factorisation)
+              of the matrix  is defined as a lower triangular matrix L such that L·LT = (see Daganzo 1979). It can
+              also be called generalised square root of  or generalised standard deviation of x; in fact, when n = 1
+              the Choleski factor is precisely s (see Train 2009). Nowadays, most statistical packages have routines to
+              calculate a Choleski factorisation for any positive definite symmetric matrix.
+
+
+              2.5.4.2    The Extreme Value Type I (Gumbel or Weibull) Distribution
+              This is another distribution that will feature heavily in this book, as it is the basis of the famous family
+              of Logit models (as the Normal distribution is the basis for the Probit model), which have found use in
+              all models associated with transport systems.
+                 The cumulative distribution function of the EV1 distribution (as it is now more generally called) is
+              given by the following expression:
+                                                                
+                                                  F (ε) = exp − exp (−λ (ε − η))
+              and deriving it we get the following density function:
+                                                                        
+                                          f (ε) = λ exp [−λ (ε − η)] exp − exp (−λ (ε − η))                          (2.66)
+              where η is the mode of the function and λ is a scale factor; these two parameters allow to represent the
+              EV1 function completely, so it is generally said that ε ∼ EV1(η, λ).
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar        February 24, 2011     8:26     Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                   51
+
+
+                  The mean of the distribution is at η + γ /λ where γ is Euler’s constant (γ ≈ 0,577), and the variance
+               is given by π 2 /6λ2 . The shape of the distribution is shown in Figure 2.15 for conditions that allow the
+               mean to be zero.
+                           0.4
+
+                 f (ε)
+                           0.3
+
+
+
+                           0.2
+
+
+
+                           0.1
+
+
+
+                                0
+                                    -3              -2                -1                   0          1      2             3
+
+                                             Figure 2.15     EV1 density function for λ= 1 and η = −0,577.
+
+                  An important characteristic of this distribution is that it is closed to maximisation; this will come in
+               very handy for deriving the most popular discrete choice models in Chapter 7. Also, the difference of two
+               variables independent and identically distributed (i.e. with the same variance) EV1 follows the logistic
+               distribution.
+
+               2.5.4.3   Some Notions about Statistical Inference
+               The goal of statistical inference is to deduce certain characteristics of a population from a sample taken
+               from it. The population parameters are usually indicated by Greek letters (i.e. μ and σ ) and are unknown;
+               the sample parameters are denoted by Latin letters (x̄ and s) and must estimated from the data. If we
+               denote by θ̂ an estimator of the population characteristic θ, it is easy to see that this must be a function
+               of the sampled data:
+                                                                  θ̂ = f (x 1 , x2 , . . . ., x n )
+                  For example, it is well-known that μ̂ = x̄ and σ̂ = s. There are several methods for estimating param-
+               eters, but probably the most popular is maximum likelihood (and we will use it extensively throughout
+               the text). The main hypotheses of this method are:
+
+                r The sample is random, all draws xi (i= 1, . . ., n) taken from the population are independent of each
+                  other and the whole sample corresponds to the same population.
+                r The distribution function is known in the population, with the exception of the parameter θ.
+
+                 If every value xi is assumed to have a density function f (xi , θ ), as they are independent the joint density
+               function for all x can be written as:
+                                                                                     
+                                                  g (x 1 , x 2 , . . . , x n , θ ) =   f (xi , θ )
+                                                                                            n
+
+                 Note that the usual interpretation of this density function is with x as unknown variables and θ fixed.
+               Inverting the process, the previous equation can be interpreted as a likelihood function L(θ); if we
+P1: TIX/XYZ      P2: ABC
+JWST054-02      JWST054-Ortuzar         February 24, 2011     8:26      Printer Name: Yet to Come
+
+
+
+
+              52                                                                                                          Modelling Transport
+
+
+              maximise it with respect to θ, the result θ̂ is called maximum likelihood estimate, because it corresponds
+              to the parameter value which has the greatest probability of having generated the observed sample. Of
+              course the idea may be extended to several parameters; for example, in Linear Regression models (see
+              section 4.2.1) it can be shown that the least squares coefficients are in fact maximum likelihood estimates.
+              We will come back to these in section 8.4.1 and others.
+                 In calculating the maximum, it is easier to work with the logarithm of L(θ), which is called log-
+              likelihood function l(θ); as the logarithm of a function increases with x the maximisation procedure
+              yields the same results. In this latter case then, we would maximise the function:
+                                                                                      
+                                           l (θ) = ln g (x1 , x2 , . . . , xn , θ ) =   ln f (xn , θ )
+                                                                                                  n
+
+
+              Example 2.5 We wish to estimate the mean μ of a N(μ, σ 2 ) distribution from a random sample of size
+              n. If each xi ∼ N(μ, σ 2 ), we have that:
+                                                                                               !    "2
+                                                                                     1      − 1 x−μ
+                                                             f (xi , μ) = √                 e 2  σ
+
+                                                                                 2π σ
+              then
+                                                                                           n                          2 
+                                                                                                       1
+                                                                                                          n
+                                                                                     1                             x −μ
+                                  l(μ) = g (x 1 , x 2 , . . . , x n , μ) =       √               exp −
+                                                                                     2π σ              2 i=1         σ
+
+              Taking logarithm, we get:
+                                                                    n      n     
+                                                                1         1  xi − μ 2
+                                                   l (μ) = ln √         −
+                                                                2π σ      2 i=1  σ
+
+              deriving, and equalising to zero, we get:
+                                                                 ∂l     
+                                                                    =0=   xi − n μ̂
+                                                                 ∂μ
+
+              so finally: μ̂ =    n
+                                   xi
+                                        = x̄ as we had commented above.
+
+              Properties of a Good Estimator It is usually accepted that a good estimator should first be unbiased.
+              That means that   θ̂) = θ . If this is not possible, at least it should be asymptotically unbiased; this
+                              E(
+              means: lim E θ̂ = θ, i.e. any possible bias should tend to zero as sample size increases. A second
+                      n→∞
+              useful property is that the estimator should be efficient, that is, it should have minimum variance. Finally,
+              a good estimator should be consistent. This happens when:
+                                                                         2
+                                                          lim E θ̂ − θ = 0
+                                                                  n→∞
+
+              and this can be shown to mean that both any bias and the variance will tend to zero when the sample
+              tends to infinity.
+              A Note on Hypothesis Testing A test of hypothesis has the objective of verifying, using a sample, if a
+              certain property of a process is actually taking place. For this the analyst expresses a null hypothesis (H 0 )
+              and an alternative hypothesis (H 1 ), where between them the universe of possible values of the parameter
+              θ has to be covered. The test is a rule that allows accepting or rejecting H 0 on the basis of the sample
+              values and the confidence intervals that can be established for each parameter.
+                Table 2.2 shows the possible results of this test:
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar     February 24, 2011        8:26       Printer Name: Yet to Come
+
+
+
+
+               Mathematical Prerequisites                                                                                        53
+
+
+                                Table 2.2      Type I and type II errors
+                                                      Accept H0                                  Reject H0
+                                 H0 is true           Desirable result                           Type I error
+                                                      (P = 1−α, “confidence level”)              (P = α, “significance level”)
+                                 H0 is false          Type II error                              Desirable result
+                                                      (P = β)                                    (P = 1 − β, “power”)
+
+
+                 It is ideal to have a low probability of incurring in both types of error. Unfortunately, looking at
+               Figure 2.16 it can be seen that if α decreases β increases and vice versa. The figure incorporates an
+               acceptance region C0 defined as the confidence interval θ inf ≤ θ 0 ≤ θ sup , where θ 0 is the value of the
+               parameter consistent with the null hypothesis and θ 1 an inconsistent value (which has also associated a
+               certain confidence interval)
+                                         √In fact it is only possible to diminish both types of errors by increasing the
+               sample size n (as σx̄ = σ/ n, see 2.65) but this has associated higher costs.
+
+
+
+
+                                                            (1– α)                        (1– β)
+
+
+
+                                      α /2                                          α /2
+
+                                                                            β
+
+                                               inf.          0                     sup.
+                                                                                             1                            ∋
+                                                          C0
+
+                                                        Figure 2.16      The relation between α and β
+P1: TIX/XYZ    P2: ABC
+JWST054-02    JWST054-Ortuzar   February 24, 2011   8:26   Printer Name: Yet to Come
+

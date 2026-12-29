@@ -1,0 +1,55 @@
+
+--- slide 1 ---
+Video analytics for transportation analysis
+Day 1 | Concepts for the Hasselt workshop
+IMOB  |  Intelligent Solutions in Transportation  |  October 2026
+1
+Main Components:
+Object Detectors
+Object Tracking
+BEV Map
+Counting and observation zones
+Illustration of the video analytics
+
+--- slide 2 ---
+What does the detector do?
+Detection: road-user class, location and confidence
+IMOB  |  Intelligent Solutions in Transportation  |  October 2026
+2
+How object detection works
+
+--- slide 3 ---
+Why do we need tracking?
+Tracking: connecting observations across video frames
+IMOB  |  Intelligent Solutions in Transportation  |  October 2026
+3
+Tracks connect detections using a road-user ID
+IDs can change or fragment, causing count errors
+The same ID crossing a line can produce one count
+Object detection vs tracking
+
+--- slide 4 ---
+Camera view and bird’s-eye view
+A road-contact point is mapped onto the calibrated ground plane.
+IMOB  |  Intelligent Solutions in Transportation  |  Traffic Video Lab
+7
+IMAGE PIXELS
+Camera
+Calibration
+GROUND COORDINATES (m)
+Perspective, calibration error and track instability affect distance and speed estimates.
+
+--- slide 5 ---
+Tomorrow: use the video as traffic engineers
+Two predefined investigations
+IMOB  |  Intelligent Solutions in Transportation  |  October 2026
+5
+Source: https://
+imobwww.uhasset.be
+/labs/object-detection
+Case A
+: traffic flow and composition
+Case B
+: pedestrian activity at the crossing
+Use lines, zones, histograms and exported events
+Calculate, check, interpret and report limitations

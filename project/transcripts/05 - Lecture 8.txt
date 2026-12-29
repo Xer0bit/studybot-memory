@@ -1,0 +1,582 @@
+recording the session and now you can actually find the correct uploaded
+presentation for today's class. Okay, so just let me share the content.
+Okay. Okay, so we were discussing traffic assignment in the last few lectures. We have
+also discussed traffic assignment part one, where we have seen the definition of traffic
+assignment, two methods. One is all nothing and the other one is user equilibrium. And then we
+also mentioned that in all methods of traffic assignment, we first need to know what is shortest
+path. So there is one algorithm that we have discussed that could help us determining the
+shortest path for the network, okay, from a particular origin point that is given. And we
+also discuss one method, which is under user equilibrium, there are two methods. One method
+under user equilibrium is incremental assignment. And in the last lecture, we also discuss what
+is incremental assignment as well. Okay, so if you need to assign a particular traffic onto
+the network, how you can use this incremental assignment method. There are a few questions
+in relation to that method. So we will try to resolve those few questions when we do some
+exercises about incremental assignment and work session. Today's class will be focused more
+on another method beside incremental assignment, which is known as method of successive averages.
+And it is a particular form of Frank Wolf algorithm as well. So we'll try to discuss that one. And
+then we will discuss one more issue in relation to traffic assignment, which is known as the
+brace paradox. So we move on further. These are the same set of slides in the initial few
+slides that we have discussed already. These are the mutations, which is actually very necessary
+in order to remember that we are solving a problem that is related to user equilibrium. So again,
+BPR type functions are very important in relation to use, so I'll use an assignment. We need to
+know what are these BPR type road functions. This is which is also known as travel time
+functions for a particular link of your own network. Okay, this is the slide which is representing
+the first principle of wardrobe on which user equilibrium assignment is actually based. It says
+that there is no incentive, there will be a condition on the network, which will be considered
+as an equilibrium condition, when there is no incentive available to travel traveler to actually
+reduce their travel time or reduce travel resistance by selecting different routes.
+So under this condition, there is a conclusion that you can actually draw that from origin to
+destination, if there are several routes available, all routes which are used by the traffic,
+they should have the same travel time. And the unused routes may have the travel time,
+which may be higher than those which are actually used routes. So according to this condition,
+if you are actually solving a very network, okay, which we have discussed last time as well,
+for example, two routes, one is the bypass route and one is the route which is actually going
+from the city center, which route the individual is. So here we are actually talking about used
+routes are actually being used by the travelers. So there is no unused routes here. Imagine there
+may be thousands routes available from going from A to B, and not all of the thousand routes will
+be actually used because the cost is very, very high. So nobody will actually use those routes.
+However, those which are actually used by the traffic from A to B, they should have similar
+travel time. At the moment, there are just only two routes. They should have the same travel time.
+We also know the cost function as well. Okay, so the cost function is composed of
+free flow travel time. Just for the town center route, it is 10 minutes. And for bypass, it is 15.
+And then as soon as the traffic will actually arrive on those routes, there will be some flow,
+the travel time will keep increasing. And both routes have travel time with a different slope.
+Then you can actually solve the wardrobe equilibrium using by just equating the travel times of the
+two used routes. And then if you equate the travel times, you may have one equation in which
+there are two variables. If you see these two equations, you are equating it. So there are
+two variables in this equation. Once you equated it, the one variable is VB and the another
+variable is VT. VB is the bypass route and VT is the traffic on the town center route.
+Okay, so you have one equation in which two variables are there. So in order to solve
+equation that contains two variables, you must have one more equation,
+composing of these two variables. And then you may end up with solving the two set of
+equation that contains two variables. So that would be easy. So you may need to find out one
+more equation. And because the condition here is that you are actually given with the total
+amount of traffic that needs to go from A to B. And let's suppose that traffic is equal to
+2,000 individuals or 2,000 cars or vehicles that actually want to go from A to B.
+So another equation that you can develop is the composition of these two
+volume will be equal to how much? 2,000. So VB plus VT is equal to 2,000. So there is
+another equation now that is available. And the first equation is basically the equation that
+is based on composition of these two while you have equated it. And then another equation is
+basically based on this combination. Okay, so now you have two equations, two
+variables. You can easily solve the problem. And when we have solved the problem,
+first find out what is the volume on town center route or what is the volume on bypass route.
+And then you can actually find out the volume on town center route. And once this is available,
+then you can put these volumes into these equations
+to obtain what is the value of the travel times, the equilibrium condition.
+So these values are being calculated. It is reflecting on this slide and it is 22 minutes.
+Okay, so this is one way to solve the order of the equilibrium. But you see that
+you need to equate the travel times on those routes which are being used by the traffic.
+So the travel time remains similar. And then you calculate how much amount of volume that is
+actually present on this route. So for a small network, it is very easy to solve,
+as you have seen here in this case. But if the network is very, very large,
+in order to find out the condition, we are actually using a definition of delta,
+which is the difference of travel time, which is the weighted difference of the travel time
+with respect to the equilibrium condition. So if this delta is very, very small,
+that means the travel time among the used routes is equal to each other or almost similar to each
+other. Okay, because this definition of delta is actually based on the difference of the cost
+between the routes. And it is weighted as well based on how much amount of traffic volume is
+coming onto a particular route. Okay, so this we have also discussed last time as well.
+We have discussed two methods of equilibrium assignment. We need to discuss two methods,
+and one have already been discussed, which is incremental assignment. And now we are trying
+to discuss what is the mean by a method of successive average. So far, whatever we have
+discussed, it is just a recap of previous two lectures. And now we need to focus on MSA,
+method of successive average. So in incremental assignment, we have seen that what we are actually
+doing, we have actually partitioned our total assignment matrix, which is an OD matrix,
+in terms of proportion 0.4, 0.3, 0.2, and 0.1. Okay, last time we have actually discussed this one.
+But in method of successive average, you don't need to do this kind of like proportion
+of the matrix, you have to actually allocate total matrix per equation.
+Then you simply used an equation, which is you can see in the blue
+where the algorithm is actually mentioned, which is the equation is actually representing
+a kind of a weighting equation. Some volume that has been assigned previously to a particular link,
+it has been used in that equation, and the new volume that is based on the first step of this
+particular algorithm. And this phi that you see in that equation is basically a weight factor.
+So here two cost are actually calculated. So it is like a very similar method that you have seen in
+the case of incremental assignment. But the way it has been designed, it is different,
+because in each iteration, this weighting factor is keep changing.
+Anyway, so we go to discuss algorithm, determine volumes of a flow of particular link,
+making use of all or nothing assignment with the distance is CA. That is,
+whichever is actually giving you the least cost.
+Okay, so in the first assignment or the first iteration, when i equals zero,
+we consider that that resistances are actually free flow resistance because there is no flow
+on network. However, as you move on along the next iterations, you will change the resistance
+according to the definition of the cost that are actually being provided for each link.
+Anyway, we will solve one exercise that so that you can understand it more.
+Then you need to use this equation, calculate new cost for all links. Once you have
+determined the current volumes, then you need to calculate the new cost. And then you need to go
+back to the step one and repeat all the subsequent step until only small differences are observed
+between current and previous volumes. Okay, so one very important thing that you need to see here
+is the definition of phi, how you are actually defining this weight factor.
+In MSA algorithm, this definition of phi is usually one over the iteration number.
+Okay, one over the iteration number. So if it is in the first iteration,
+this weight factor is always considered as one. However, as soon as the iterations
+numbers are available, then you can use this definition of phi.
+Okay, so we try to solve the same problem that you have seen in the case of incremental assignment
+via user equilibrium. So that you can actually realize what are the differences between
+incremental assignment and this MSA algorithm. So the problems remain the same. So we have
+some traffic that is given that wanted to go from A to B, but we wanted to determine how much from
+each root. One root is town center, another one is bypass. And these are the cost function available
+for these two roots. Okay, so we move on to the first iteration.
+Okay, so the first iteration looked like whatever the working that you need to do is
+something like this. So in each iteration, you are basically working out two lines
+that you can also see in this particular slide. Okay, what is the first step? The first step is to
+assign traffic volume onto the network based on all or nothing assignment. Okay.
+So how much traffic that actually want to go from A to B is 2000. Okay. And
+and whichever is providing the shortest path.
+Okay, so which route has providing the shortest path, there is bypass route that is town center
+and based on the cost function, you know that there is no traffic on each route at this point.
+Okay, so this is zero, this is zero, the total cost is bypass is 15 and the cost at the town center is
+10. Obviously, in the first assignment is tab. The town center is kind of like a very attractive
+route. And based on all or nothing assignment, you assign all the traffic to this town center route.
+Okay, because the travel time is very, very low. So this is the first step that you need to do.
+So you find out the definition of F based on all or nothing assignment. So all traffic
+is assigned to the city is to the city. Okay, and there is no flow to the bypass that you
+can see is zero. The next step of the first iteration, okay, because the first this is your
+first iteration, what you need to do you need to apply this equation that you have seen in the
+previous slide where algorithm definition is given. Okay, so the phi is equals to one
+because we are actually using this definition of fire, it is based on one over i. So at the
+moment your i is equals to one. Okay, so if you your so if your i is equals to one,
+so this one minus five is equals to one as well. So this becomes zero.
+And so this equation says that this becomes zero. And whatever the value of F that you
+have actually have for the city flow, this needs to be multiplied by one.
+That becomes 2000 as well. So there's the same thing that you need to actually apply here as
+well for the bypass flow, because this is zero, five values equals to one. So this is zero,
+and then you don't have any value of F as well for this link. This is zero as well. Okay, so that's
+why you have zero here and 2000 based on this billu formula that you can see here.
+Okay, then the next step is to actually update the cost. So based on whatever the flow that has
+been obtained after this calculation, you need to update the cost of each link that you have in
+your network. So how you can update the cost based on these cost functions that are provided.
+Now you know that from town center, there are 22,000 vehicles that that wanted to travel
+2000 multiplied by 0.02. Then you need to add this 10. This gives you the value which is equals
+to 50. Okay, and because there is no traffic on the bypass, this is zero. And the cost that is
+available or the cost of traveling on bypass is just 15 the same. So this completes the first
+iteration. Now you need to move on to the next iteration. Okay, and now what you will see is
+which one is the shortest path based on the updated costs that are you actually calculated
+in the previous step. So the cost of the city is 50. The cost from the bypass is 15. Okay, so
+obviously, for the next iteration, the bypass is the shortest route. Okay, so all traffic will now
+actually move on to the bypass because what is the first step? All or nothing assignment.
+So you take the 2000 amount of vehicle and assign it to the into the bypass route.
+So you see you have to calculate the flow for the bypass and the flow for the city is now equal to
+zero. And what you need to do next is to apply the same equation. Okay, now your iteration is
+second iteration. So the value of phi is equals to one by two. Okay, because value of phi, the
+definition is one over I is the iteration number. Because of the second iteration, so because of
+the second iteration, you have you have this value equals to half. Now applying the same equation,
+what is this one? It is the link volume that is assigned at the previous step I minus one. Okay,
+what is the link volume at the previous step on the city flow, which is equals to 2000.
+So one minus one by two, which is one by two is point five. So one minus point five is equals to
+point five. Okay, and the value of VAI in the previous step was equals to 2000 for this link
+for the city, for that route that is actually going from the city. So 2000 multiplied by point
+five will actually give you what 1000 for this one. And there is no value of FA for the current
+step. Okay, because this is zero, you only remain with one value, which is equals to 1000. It is
+coming out from from this. Okay, now for the bypass flow, again, you need to apply the same formula.
+So what was the volume at the previous step, zero. So here you will put zero. So zero multiplied by
+point five will remain zero. However, in this step, you have some volume available,
+which is 2000. 2000 is the value of FA here, just needs to be multiplied by five, which is equals
+to point five, 2000 multiplied by point five. So now it is 1000. So once you calculated these two
+updated flows, okay, now you need to update the cost, based on whatever the flow that you have.
+So again, you need to multiply those, you need to use those cost function.
+In this step, now you can clearly see that you have,
+you have some volume assigned to both routes, which is equals to around 1000. So
+1000 multiplied by 0.02. And then it needs to be added 10. Again, 1000 needs to be multiplied
+by 0.005 plus 15. Based on this, you have updated the cost, and the cost is now 40 and 20.
+So this is how you need to complete your second iteration.
+Okay, so we move on to the third iteration. The goal is to have these two cost equal to each
+other. So once these two costs are equal to each other, we will actually stop our iteration process.
+Okay. So now you can see that which one, after the second iteration, which one is the shortest route?
+The cost from the bypass is 20 and the cost from the city route is equal to 40. Obviously,
+if you are on the third iteration, you will clearly see that the 20 is the shortest path,
+based on the shortest path, you assign all the traffic to your bypass. So
+this is how you need to do this. The first step of the process of the third iteration,
+all or nothing assignment. Okay, so this is 2000 that is coming out for the bypass.
+And this step has been done. You need to repeat or update your cost. Okay, using this formula.
+So previously, what you have is in the second iteration, what is the volume that is available
+on the on the flow on the city link, which is equals to 1000. Okay, value of five is being
+changed because now you are talking about a third iteration. So it is one by three. So one minus
+one by three multiplied by this value, which is equals to 1000 plus one by three multiplied by FA
+and the FA for the third iteration is equals to zero. So this factor becomes zero and only
+this whatever the value for the third iteration for city flow is actually coming from this part
+of the equation. This is 667. So one minus one by three will actually give you the factor which
+is point 66 and that needs to be multiplied by 1000. So it will give you 667. Same formula
+need to be applied for the bypass route as well. Previously, the volume that we have is 1000. So
+you put 1000 here one minus one by three, which is equals to point 66. So the same value 667
+plus you have assigned some volume here as well, which is 2000. So 2000 multiplied by one point
+one by three, which is 0.33. And when this 2000 by 23, I think it will also give you around 6667
+something. Okay, so you add both these and then you will end up with this value of the flow at
+bypass. Once you have done this step, again, what you need to do is new costs need to be
+calculated for the next iteration. So 667 need to be put into this equation.
+And then you calculate the cost. Similarly, one triple three will be actually need to put into
+this equation and then you need to calculate cost. And that has came out as 23.3 and 21.7
+respectively for both these routes. So you see now you are reaching at a point where both these
+kind of like link having the similar amount of travel time.
+But still there is some some differences exist. Okay, so you need to repeat on this iterative
+process two more times, and you will see that the delta is very, very low. Okay,
+so this is the kind of threshold that you need to consider. So we have done that particular
+process for you that you can see in this table. Okay. So after the third iteration,
+you can clearly see that in the fourth iteration, you end up with this, and then this,
+these are the numbers that are actually produced by the process. Okay, and the updated cost,
+you can clearly see it is 20 and 22.5. So this has been increased a little, but that has been decreased.
+Okay, and then this becomes your shortest path route. So all traffic is actually assigned here
+in the fifth iteration, and the cost has been increased again. And then in the sixth iteration,
+you end up with this. And if you repeat the process few more times, you can clearly see that
+in the 10th iteration, you have now reached to the point where the two costs are similar to each
+other. That means now you are at user equilibrium, according to order of first principle. And based
+on that, you have the traffic on the network as 600 and 1400. Okay.
+If you want to compare the results that you have obtained from the previous method,
+in which you are just equating the two equations because of the simplicity of this network,
+you are having the same results. Okay, bypass route has 1400 vehicles, city town has 600 vehicles.
+Okay, and the total cost among the two routes is equals to 22 minutes. So
+those are the same results that you have obtained from the incremental assignment,
+and also the method of success I have introduced. Last time when we are actually performing this
+incremental assignment, you have seen that the result would not be equivalent in a way that
+the two costs are not equal to each other. So the way is that you may use different proportions
+that we have actually discussed. And that was some of the limitation of applying the incremental
+assignment. But in method of successive averages, this method always guaranteed that
+you reach user equilibrium. Okay, with some sort of like a threshold value that you need to stop
+your creative process. Okay. So this is about method of successive averages.
+Okay. In the next exercise session, we will do some exercises in relation to incremental
+assignment and also in relation to this method of successive averages. And if you have any confusion,
+we will try to resolve those confusion into those exercises. Okay, so these are the few
+steps that you need to remember. Okay. In this algorithm, the first step is to
+use all or nothing assignment. In the second step, you have to actually apply this equation,
+which is sort of like a weighted function. You are assigning some weight to the previous volume,
+and you are assigning some weight to the new volume that is based on all or nothing.
+Okay. And the way this weight needs to be done for the two type of volume on one link
+is based on this fraction. Okay. And sometimes in the book, it is also recommended you use
+0.5. And if you are using 0.5, this is equivalent to this Frank Wolf algorithm. Okay. So this
+algorithm is same as the Frank Wolf algorithm. But instead of using this one over I,
+you always have the same definition of five, which is equal to 0.5.
+So the five is not changing with respect to the iteration. And if five is changing with respect
+to the iteration, this method is then converted into another algorithm, which is known as method
+of successive averages. That is why it is known as successive averages, because
+we keep on changing the weight and you are averaging in a way that you are taking some
+value of the past iteration and the new value that has been assigned using the all or nothing
+assignment. So I think there was some question. Let me see.
+Is it possible that the cost city and the cost bypass after N iterations will not
+be equal or they always have to be equal after the N iteration? Because we don't know
+that how many iterations a particular problem will actually want. Okay. So therefore, we have
+defined a kind of a threshold value. So if your iterative process, you keep running your iterative
+process and this threshold value of delta is actually reached. For example, it is 0.1 that
+you define or 0.001 or 0.001. It depends how strictly you want your equilibrium condition
+on the network. Usually this delta value is considered 0.001. So if this has been reached,
+we say, okay, a 21 condition has been reached.
+So it is possible that after you perform like 10 iterations, still the costs are not similar to
+each other. You still need to perform more iterations. Okay. But in order to stop your
+iterative process, because you cannot keep running your assignment process to let's
+suppose 100, 200, 300 iterations. If you, for example, if you are solving a very large network,
+one iteration may require like 10 minutes. Okay. So how far you want to actually your system to
+actually run the assignment process? You won't result in one hour. You won't result in two hours,
+three hours, four hours. If your network is keeping increasing,
+it requires more time to actually solve the iteration. And therefore, you need to come
+up with some relaxed definition of delta. It could be 0.1. Okay. So based on how you set the threshold,
+so this is the criteria to actually stop your iterative process.
+Can you explain again, determine volume F in the first step, which is very simple.
+You need to assign traffic based on all or nothing. Okay. And what is all or nothing assignment?
+What is all or nothing assignment? It is the step in which you have to assign traffic,
+which provide you the least cost. Okay. And you can see that in the first step,
+we have assigned all traffic to the city. Why? Because in the first step, both these
+volumes VT and VB is equals to 0. Okay. So these components of the cost function are 0.
+This is also 0. Then you are just comparing 10 with 15, which is the less number. 10, obviously.
+So that is why you have assigned all your traffic to the route, okay, or town center route.
+2000 vehicle will actually pass from this town center route.
+And nobody will actually use this bypass route. So all or nothing assignment is also one type of
+assignment method, in which all traffic needs to be assigned to the shortest path between
+an origin destination. Okay. That is why it is very important to know what is the shortest path.
+And the advantage of all or nothing assignment is that it is kind of a building block for the
+user equilibrium assignment as well. So you need to perform all or nothing assignment in order to
+reach user equilibrium. So the algorithms are actually being devised in a way that you keep
+performing all or nothing assignment again and again with some weighting factor, okay,
+so that you are able to reach an equilibrium condition that also consider the congestion
+effect of the road network. So obviously, if you are just talking about all or nothing assignment,
+it doesn't make any sense in reality because it is always impossible
+to have the capacity of the link in finite, okay. So this is the assumption of the all or nothing
+assignment. But this all or nothing assignment is very important to learn why because it is kind
+of a building block for other algorithms that are actually solving user equilibrium assignment
+for you. So that is why it is important to know what is mean by all or nothing assignment.
+Okay. So while discussing these two methods, there is one more condition that you need to
+remember that for both method that you have seen in this slide, all or nothing assignment
+and user equilibrium assignment. There is one more assumption is that the assumption is that
+all individuals in your network perfectly know the conditions of network conditions or in other
+words, perfectly know the travel times of the network. This is also one another assumption
+that is behind these two methods, all or nothing assignment and user equilibrium.
+And if you want to relax that connection as well, that leads to another sort of like assignment
+methods, which are known as a stochastic assignment method. Okay. In terms of traffic assignment,
+these two methods in which we assume that all individuals know the condition of the network.
+Okay. These are considered as deterministic methods. Okay. So based on that assumption,
+we can say that these two methods are kind of deterministic methods.
+If you want to relax that assumption, which means you're no more talking about individuals that
+know the conditions of the network. Okay. And that leads to a definition of the assignment
+processes, which are known as stochastic or undeterministic kind of methods where you are
+trying to solve a stochastic user equilibrium. And in this particular, you can say course,
+we are not discussing that those type of assignment procedure. Okay. There is another
+result that is also involved, which is based on the time dependency. Okay. So at the moment,
+we are talking about aesthetic assignment procedures. Okay. So you know whatever the
+traffic that needs to be assigned in the next hour. Okay. And you are assigning that traffic
+on to the network. Okay. For example, you have this origin destination
+metrics available for a particular vehicle type, which is let's suppose car for the morning peak
+period or for the evening peak period or for the whole day. And you are assigning, you are
+considering that amount of traffic. And then you're assigning this on the network. However,
+in reality, this is not the case. Okay. The traffic volume is keep increasing and decreasing
+according to the time. So, so maybe it is important that you assign five minute traffic
+on to the network and then enter five minute traffic on to the network and then another five
+minute traffic on to the network. And if you are assigning in this particular way,
+is considered as dynamic traffic assignment. Okay. So this is at the moment, but we are
+considering be considering that this is an aesthetic traffic assignment.
+What is the difference between aesthetic and dynamic in aesthetic traffic assignment?
+You assume that whatever the traffic that you assign for an hour. Okay. For example,
+nine to 10 am, you are considering that once you assign the traffic nine to 10 am,
+all of the traffic will actually reach to your destination within that hour.
+However, in dynamic, it is not the case. You assign one particular hour.
+And you may relax that assumption that some of the vehicles may have reached to the destination,
+but some of the vehicles are still on the network. And then your time
+and the one hour traffic on to the network, considering that few vehicles are there
+in the network already from the previous hour.
+So that is dynamic traffic assignment. And this is the key difference between aesthetic
+and dynamic, but it is also a kind of like an advanced step from the traffic, from the aesthetic
+requirement. So you see, there are various ways in which you define your traffic assignment
+procedure. The first way is to be that all individuals know the traffic conditions
+of the network. And based on this assumption, you are going towards the methods,
+which are known as deterministic method. And within those deterministic methods,
+you have this all-or-nothing assignment procedure and user equilibrium procedure.
+Okay. And then you have, if you want to relax this assumption, then you are moving towards
+another type of assignment procedures, which are known as stochastic user equilibrium. Okay.
+Because the individuals now does not have a perfect idea of the condition of the network.
+So you are introducing some sort of like randomness in your procedures. And that is why
+these procedures are actually known as stochastic methods or non-deterministic method.
+And then you have another category of the traffic assignment procedure, which is defined in terms
+of aesthetic and dynamic. So right now, we are considering aesthetic because we assumed that
+if you assign this one-hour traffic onto the network, within this one hour, they will reach
+to the end node. Okay. And then you assign another one-hour traffic. So every time when
+you are performing this assignment process, you assume that your traffic will actually
+reach the destination within that hour. There is no effect of previous hour traffic on the new hour
+traffic. So when you are assigning the traffic, you consider the network as an empty network.
+This is what we mean by aesthetic and dynamic. That is not the case. Okay. So you also consider
+the previous time period traffic that is remaining on the network and then you assign
+the new traffic as well. That is more complex. Okay.
+So this is an assumption, some methods. Then for dynamic assignment, you may introduce
+more complexity by considering or relaxing that assumption that then it leads to a stochastic
+dynamic traffic assignment procedure. But these are the few methods that we are not
+doing in this particular course. So at the moment, what we are trying to do is we are
+considering aesthetic assignment. We are considering another assumption that all individuals have
+perfect knowledge of the network conditions. And based on these two assumptions,
+we define the methods. And the methods are all nothing. And
+user equilibrium based on what are first useful. And for user equilibrium, you have two
+other algorithms which are actually available. One is known as incremental assignment. Another one
+is known as methodology of averages, which is in some books also known as Frank Walsh algorithm,
+if you need the definition of phi as 0.5. Okay.
+Now we need to discuss one way of the concept that exists in traffic assignment and that is known as
+brace errors. Okay. So consider there are two networks
+and that are based on, so the first thing that you can consider is this particular network.
+Okay. So this is your origin point. This is your destination points. And the traffic can
+actually go from here to here. So there are two routes available in order to go from origin to
+destination. So this is one link. Traffic can flow from on this direction. And the traffic can
+actually flow in this direction. Okay. In this link. So all links are actually one way link at
+this moment that you can consider in the original situation as well. And then you are available
+with the travel cost function for all four links. And this has been defined as
+travel time on this link is defined as 0.00, 0.01 multiplied by V. So whatever the volume
+that is coming on this link, if you multiply it by 0.01, this will give you the travel time.
+Okay. However, for this link, maybe the length or the number of lanes are more,
+maybe seven or maybe nine, maybe 10. And therefore, whatever the amount of traffic that will come to
+this particular link, the travel time remains constant. Okay. It is not changing with respect
+to time. So that is why this is 15. Same thing that you can see on this link as well,
+which is T equals 15. And for this link, it is based on the volume of the traffic that is coming
+on onto this link. Okay. So this is an original situation. And this is a new situation. What is
+the new situation that we wanted to improve the network conditions? Obviously, there were just
+like four links available, and we have added one more link into the network. The intuition
+between adding one more link into the network is that if you provide more routes, the travel
+conditions may be much better compared to previous condition. Travel condition may be more efficient.
+So we will see whether this is the case when we add one link and connect it with A to B.
+Okay. The travel time again, infinite in terms of the capacity. So travel time is constant,
+which is T equals 7.5. And we try to see whether this conditions, whether the new network is more
+efficient compared to the previous network that you have in original situation. So
+we move on to evolving the user equilibrium for the first network. And we will also solve the user
+equilibrium for the second network. For the first network, how many routes are available
+to the traffic which is going from O to D? There is this route going from O to A and then A to D.
+And then the second route is O to B and then B to D.
+And if you, if you can see the way the cost functions are defined,
+it is almost equal to the first route. So the first route, so let's suppose if you try to
+assign 1,000 vehicles that are actually going from O to D, these two routes,
+then how much of traffic that will take this route and how much of the traffic that will take this
+route? Because the way these functions are actually provided, you can clearly see that
+the both functions have actually equal to each other, 15-15 and then 0.01 and 0.01. So it will
+give you a kind of a condition that maybe 1000 out of 1500 will actually travel onto the first
+route and 500 will actually travel onto the second route in the original condition.
+Let's see whether this is the case.
+Okay, so for the original situation, we calculate travel time, origin to destination according
+to what first principle, traffic flow 1,000 vehicles per hour. And why do we call this a paradox?
+So we will try to answer all these questions. Okay, the first thing is to actually solve
+for the original situation, then the next thing is to solve for the new situation
+and then we discuss why we call it the paradox.
+So if you see here, for the first situation, we have solved the
+network according to this user equilibrium principle because it is very simple network.
+So we just equate the two travel times with each other, okay, 0.01 multiplied by a volume of
+O A and 0.01 multiplied by volume of O B plus 15 because there is one more route,
+which is having a cost equals to 15. If you equate both these, you will
+and then you have also one more condition that the volume on O A and O B equals to 1,000.
+So if you solve this thing, the volume on O A and O B will equal to 500 and the
+travel time will be equals to 20 minutes. So this is how
+the user equilibrium is actually providing a result at equal begin condition. So for both
+these routes, 500 will actually travel from this link, 500 will actually travel from this link,
+500 will travel on this link and 500. For this route, total amount of traffic is 500 and for
+this route, total amount of traffic is 500 or 1,000. So that means O A and O B have traffic equals
+to 500 and that means the cost is for both routes is equal to each other. So if you multiply 500
+by 0 or by 100 multiplied by 0.01, you will end up with the value equals 5 or 5 plus 15.
+The cost is 20 minutes. So now you need to remember this cost. So for this network,
+in origin to go from O to B, a traveler is spending around 20 minutes.
+All 1,000 vehicles are actually spending around 20 minutes of the time from O to B.
+Now in the new situation, you have added a link between O and B here,
+which is having a travel time of 0.7.5. So instead of two routes, you are now available
+going from O to A, A to B and then B to D. This new route is now available to you
+and there is also previous routes which are also available going from O to A and A to D,
+going from O to B to B to D. So instead of two routes, now you are talking about three routes.
+So for three routes, you need to solve again the user equilibrium
+procedure to see how much is the volume that is coming on this link, this link, this link,
+this link and this link. Let's see how you can actually solve it.
+So VO plus VOB is equals to 1,000. This is the first equation because total
+amount of traffic is 1,000. Some of this will actually go to this link and some of this will
+actually go to this link because in the third route, this link is also involved. So maybe
+out of the user that are actually using this link, some may actually use this and some may use this
+one. However, in initial point O, few vehicles will actually use this route and few vehicles
+will actually use this route. So out of like 1,000, the combination, if you add volume on this link
+and this link, this should become 1,000. That is our first equation that you can see in this case.
+And then it says that VOA equals to VAD plus VAD. This is also fine because
+if you see this network, whatever volume that you can see on this link, this will actually
+compose into two parts. Few vehicle will go there and few vehicle will go there.
+This VOA, it's equal to VAD and VAD. This is what we mean by this second equation.
+And then VBD is equals to VOB plus VABY. And now we are talking about
+this one, VBB is traffic. And how you can find out this one. The amount of traffic that has been
+used this link, this is VOB and some of the amount of which is actually coming from this
+link and then going towards the VAB. So how much amount of traffic will actually come here
+is a combination of this link and this link. So VBD is equals to VAB plus VOV.
+This is what we have to find here. So this is the third equation that we have.
+And the user equivalent is also giving you one condition and what is that condition that
+for all three routes, the travel time should be equal to each other. So what are the three routes
+going from O to A and then D, which is this one, O to A and then AB.
+And then you have O to A and then go to B and D, which is the new route
+from the previous from O to A, A to B and then D. And then the last route is O to B and then
+B to D. So for both these three routes, for all these three routes, travel time must be
+equal to each other. This is what equilibrium condition is specified.
+So the first, what will be the cost of the first is 0.01 multiplied by VoA plus 15.
+And the cost for the second route, which is the new route that has been added
+from the previous condition or from the original problem, 0.01 multiplied by VoA,
+because this is the first link that people will actually use the same,
+plus 7.5 and then 0.01 multiplied by ABD. Why? Because you have 0.01 of VoA and then
+7.5 and then 0.01 of VPD.
+And for the last route, it is the same as you have seen in the previous case.
+Okay, from the first equation and the second equation.
+So we know that what is the VoA, which is equals to AB plus VAD. So VoA
+is also equals to AB and VAD. So we have just written it like here.
+Okay, and what we're trying to do in the next step is equating these two travel times,
+which is this one, VoAD and VoBD. So after equating these two travel times, what we actually get,
+we can clearly see that the 15 can be subtracted by this 15. Okay, then you have 0.01 VoA,
+which is equals to 0.01 of VBD. And then 0.01 can be actually cancelled out. So you only end up with
+these two things. VoA is equals to VBD. This is the result of this equation. VoA is equals to VBD.
+Okay, so if you take the third equation, which is this one, and you now know that a third equation
+based on the solution of the few other equations that you have in the system,
+you know that the VoA is equals to VBD. So just put the value VoA here.
+So there's 0.01 VoA plus 7.5 plus 0.01 times VBD. VBD is now VoA. So you are now here equals to two times
+0.01 into VoA plus 7.5. This is also equals to this one, because all travel times need to equal to
+each other. So if you try to solve these set of equations, you will find out the VoA value is
+equals to 750. Once you know the VoA, you can have the VoB as well, which is equals to 250.
+So once you know the VoB, then you can actually solve for all these values that you wanted to.
+So in this way, we have solved our problem of user equilibrium by creating the travel time
+and having these three equations. And the result that you have
+is if you put back the travel time formula or the travel cost formula,
+you will get 22.5 minutes. So this is what is the cost from each root, because you have actually
+equated it with all other roots. So TOD, TOABD, TOBD, they all are equivalent to 22.5 minutes.
+And then you also have the values of travel times, the value of the flows for all.
+So what we wanted to achieve is to see why with addition of one more link,
+the system becomes inefficient. Previously, in the original situation,
+all users are actually reaching from origin to destination in 20 minutes in this network.
+However, if you have now added one more link
+with the intuition that adding one more link into the network will increase the efficiency
+of the network in a way that the travel time may reduce. But instead of that, the user equilibrium
+says that it is increasing the inefficiency within the travel time. So now each individual
+is actually need to spend 22.5 minutes to reach to the other point of the network.
+And this situation, you inserted the link with the addition, with the intuition that
+you try to improve the network efficiency, but you end up with a kind of a solution which is
+actually decreasing the efficiency of the network. And this has been practically noticed in various
+real networks as well. In America as well, in the New York City, they have removed one link from
+the network because it is causing inefficiency in the network. In Seoul as well, in Korea,
+they have also shut down a six lane major road trying to reduce this inefficiency in the network.
+And this is why it is called a paradox because we did not expect the travel times to become higher
+by extending the road structure. So it means that adding road does not necessarily help
+improving the road condition. Sometimes it is causing encounter intuitive results as well,
+which you have seen the case of this brace paradox. So I will leave up to you to actually
+know more about this brace paradox, but I will try to just say here that in real neck,
+there is a problem that exists in terms of the brace paradox and the solution, how you can actually
+see whether in a particular network situation, you are not creating a kind of like infrastructure
+that is not efficient in a way that it is causing more inefficiency in the travel network
+because of this brace paradox. So the only way that you can resolve this particular brace
+is to use the computer simulation process. So you have one particular network, you add one link
+onto the network, try to resolve, try to solve and see whether the network conditions improved
+or it is decreased. It is not always necessary that every time when you insert a particular link
+into the infrastructure, it will improve the condition. And because of this brace paradox,
+you need to remember to keep relying on the user equipments and keep relying on the simulation
+procedures. So this brace paradox may be present in your country situation. For example, this may
+be present in hassle, it may be present in the overall flender network. And then the idea is to
+find out what is the link that is causing the inefficiency and then try to remove that particular
+link from the network. Or if you wanted to add one link into the network, try to improve the
+road conditions. It is necessary to see the overall network conditions first and see whether this,
+the additional network will, additional link will actually not cause any sort of like brace
+paradox type of results. Okay, there is one more thing that I wanted to mention here is
+increasing the road capacity. The increasing existing road capacity has an immediate consequence
+at a decrease in travel time.
+Along with the discussion on the brace paradox, this is also one other thing that you need to
+remember. And one more thing that you need, that is, is for example, how you increase the road
+capacity. The increase in the road capacity usually done by increasing the number of links
+in the current, on the current road, the current link. For example, previously,
+the link was just too late. And now you are trying to increase its capacity, you now provide it
+feelings, that particular link. Okay. So what is the immediate consequence of it?
+The, the capacity will increase. And the capacity and the insertion of the capacity,
+if you see the BPR function, which is where we have mentioned, I think, yes.
+Okay, so if you see the BPR type of function, this QA is the capacity here. Okay. So if this
+capacity has been increased, because it is coming in the inverse form, so travel time will actually
+increase that particular link. So this is an immediate consequence of increasing the road
+capacity. However, because that link is now adding a better travel time, more and more traffic will
+actually attract by that particular route where you have increased the capacity.
+Okay. So if the new volume increases, that means the travel time on that particular
+link will again increase. And there is no advantage of increasing the capacity.
+Okay. The result being that the road capacity eventually did not have intended impact
+of decreasing the travel time or removal condition. And this type of effect is actually
+known as the rebound effect. And is the second reason why adding roads or increasing capacity
+will not necessarily help improve road conditions. Okay. So there is a rebound effect and there is
+also better dots, better dots that is there, which is very important to remember while adding new
+infrastructure onto the road network. So you need to see both kind of effect, rebound effect and
+also the better, better, better dots kind of effect, which are, which may be present, which may be
+created because of creating a new infrastructure or even just increasing the road capacity by
+extending the number of lanes. Always try to solve user equilibrium and take a complete picture of
+the road network before or source that particular network before making any decision about
+increasing the road capacity or, or inserting new route into the network.
+So this is all for today. And if you have any question in relation to this,
+please do not forget to subscribe to the channel and share this video with your friends and family.
+About grace paradox and,
+and then craze in the road capacity or rebound effect.
+So the idea is to actually whatever the new infrastructure that you want to place on a
+particular network, you need to see whether it is having a positive effect or negative effect.
+If it is getting a negative effect, that is obviously not the solution that you wanted.
+So try to be stray away from, from those particular solutions.
+And at the moment, this computer simulation is the best way to know
+whether the new or added infrastructure on to the network will, will cause such a thing.
+There is no other way that you can know whether there exists a grace paradox or there exists a
+rebound effect.
+Okay. So for a small network, you can see for yourself, but for large networks,
+obviously you need to,
+you need to consider the traffic simulations. So there are various softwares available. For
+example, Omnitrans, TransCAD, EMM2, and there are some other softwares. They, they actually
+assign traffic on the network and they provide you the results. And then this is the judgment of
+the transport modeler that whether the new conditions, the new scenario will actually improve the
+conditions or not. What if the new infrastructure AP is a two-way road?
+Yeah. So this is just a one, I mean, one special example that is available in the
+literature to actually illustrate the paradox. So if you want that particular link as a two-way
+road, obviously the, the, the situation will change. Now you're no more solving a three
+kind of like the root network. You're solving four because there is a possible movement from,
+from A to B and B to A. Okay. And because there are four routes in the network,
+it could be that the bridge paradox will not be, will not be, will not come out for this particular
+network. Okay. So maybe it is, it is solving the condition that the new link, if it is two-way,
+then there is no bridge paradox, but if it is one way, it is a bridge paradox. Well, I have not solved
+that particular problem. So I cannot tell you right now whether the bridge products
+paradox will still exist if the, if that link will be considered as two-way link.
+Okay. So you try it yourself, solve the network, see that there's the conditions improved. If not,
+that means there is a bridge product that still exists.
+But solving a three-root network and solving a four-root network will be more complex.
+Any other questions?
+Okay. So if, if there are no more questions, I can stop.

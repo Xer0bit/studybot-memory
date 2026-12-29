@@ -1,0 +1,59 @@
+The course Transport Infrastructure is taught during the first semester of the first year
+of the Master of Transportation Sciences by Distance Learning and consists of four ETSC.
+This amounts to a total study load of 108 hours. The course consists of 108 self-study
+hours, including preparation for the written closed book exam. The course is coordinated
+by Prof, Dr. Evelian Polders and co-taught by Prof, Dr. Iyer, Ali Pirdavani, who covers
+topics such as road categorisation, alignment, design and maintenance, and Mr. Brent Peters,
+who focuses on safe infrastructure design, speed management, driving simulator research,
+vulnerable road users and leads the work sessions. This course introduces students to the theoretical
+concepts and key elements of road infrastructure, teaching them to identify road types, understand
+design principles for road sections and intersections, and apply Belgian design manuals. Students
+also learn to design safe infrastructure based on concepts like self-explaining and
+forgiving roads and to consider the needs of vulnerable road users. As part of the infrastructure
+theme within the Transportation Scientist Learning Track of the Master of Transportation
+Sciences, the course provides a foundation for understanding how infrastructure shapes
+transportation, efficiency and safety. It prepares students for related courses on traffic
+safety and builds essential expertise for future careers in transportation sciences.
+This slide presents the learning outcomes for the Transport Infrastructure course. The
+learning outcomes, EC, outlying what a student should know, be able to do, and demonstrate
+by the end of the programme, while partial competence, DC, specifies what must be mastered
+along the way to reach that goal. The Transport Infrastructure course is organised through
+distance learning using recorded lectures and an online Q&A session. At the start of
+the semester, all course materials, including video recordings of the lectures, will be
+made available on Blackboard. Whenever new materials are uploaded, students will receive
+a notification by email or via Blackboard announcements. An online Q&A session will be
+held in the middle to end of November via Blackboard Collaborate. The session will also
+be recorded and made available on Blackboard for students who cannot attend live. The exact
+date, time and deadline for submitting questions can be found in the study manual. For any
+other questions about the course content, students should use the Blackboard Discussion
+Forum, where both the lecturer and fellow students can provide responses. The compulsory
+course material includes the study manual, as well as slides, lecture recordings, and
+additional resources provided via Blackboard. A new grading mechanism for multiple choice
+questions was developed. More information on this follows on the next slides. This course
+is evaluated by means of a written closed book exam, 100%. The exam is a mixed exam
+with multiple choice questions and open-ended questions. For the multiple choice questions,
+a higher cut-off mark is applied. This means that the passing grade of the MCQ part of
+the exam is not 15 slash 30, but a higher grade. This grading approach is a measure
+taken against guessing. For more information, please consult the study manual. The exam
+is taken online via the ANS exam platform. The student must retake the written closed
+book exam with multiple choice questions if they do not achieve the passing school
+based on the higher cut-off mark threshold for this component. A higher cut-off mark
+threshold is applied on the multiple choice questions on the exam. If students do not
+achieve the passing score based on the higher cut-off mark threshold for the written closed
+book exam, they must retake this exam during the second examination period. During the
+written closed book exam, students may only use the simple calculator integrated into
+the online ANS exam platform. Graphic calculators are not allowed. Only the digital scratch
+paper provided within the online ANS exam platform may be used. Any other form of scratch paper
+is not permitted. According to the Education and Examination Regulations, OER, at Hassell
+University, students are entitled to receive feedback on their examination results. After
+publication of the results in your student's file, the student may contact the teaching
+team to receive additional feedback. This is a theoretical course evaluated by means
+of a written closed book exam. The use of AI, including generative AI tools, is strictly
+prohibited during the exam. Students are expected to demonstrate their understanding
+of the course material without external assistance, including AI, and must adhere to the ethical
+standards set forth in the programme. There are some practicalities to take into account
+for this course. If you attend a feedback or Q&A session, we expect you to come prepared.
+This means submitting your specific questions in advance according to the instructions
+outlined in Section 5.2b of the study manual. This table provides an overview of the contact
+hours of the course. Make sure to read the full study manual on Blackboard. The presentation
+only provides a brief overview.

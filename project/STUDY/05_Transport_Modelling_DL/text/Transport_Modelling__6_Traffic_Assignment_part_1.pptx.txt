@@ -1,0 +1,187 @@
+
+--- slide 1 ---
+Transport
+modelling
+Traffic
+assignment
+– part 1
+Prof. Dr. Muhammad Adnan
+
+--- slide 2 ---
+Traffic
+assignment
+– part 1
+4-step Transport model:
+Step 1: Generation: production &amp; attraction
+Step 2: Trip distribution
+Step 3: Transport mode choice (or modal split)
+Step 4: Traffic assignment
+
+--- slide 3 ---
+Traffic
+assignment
+– part 1
+Example:
+
+--- slide 4 ---
+Traffic
+assignment
+– part 1
+Example: Transport model Flanders
+
+--- slide 5 ---
+Traffic
+assignment
+– part 1
+Types of traffic assignment we will see:
+All-or-Nothing
+User equilibrium
+Starting point is finding
+shortest path
+between origin and destination. All assignment types depend on it.
+Next question is: how do we determine the shortest path ?
+B
+C
+D
+E
+A
+F
+3
+2
+3
+5
+3
+2
+Node / Vertex
+Edge
+Graph = nodes / Vertices + edges
+
+--- slide 6 ---
+Traffic
+assignment
+– part 1
+All trips between an origin-destination pair are allocated on the shortest path that connects this origin and destination
+
+--- slide 7 ---
+Traffic
+assignment
+– part 1
+: number of trips from
+i
+to
+j
+via route
+r
+: Volume on link
+a
+(number of trips per unit of time)
+: Capacity of link
+a
+: Travel time on link
+a
+Resistance function
+BPR (Bureau of Public Roads) function:
+with
+and
+(default
+values)
+
+--- slide 8 ---
+Traffic
+assignment
+– part 1
+Assumption: All travelers have
+full knowledge
+of the
+resistances
+in the network and perceive them in the same way
+1
+st
+principle of Wardrop
+(1952): Traffic is automatically distributed among the links in a network in such a way that an equilibrium is achieved where
+no traveler can reduce their travel resistance by selecting a different route
+Result: All routes between origin and destination have the
+same travel resistance
+, and unused routes between origin and destination have a
+higher travel resistance
+
+--- slide 9 ---
+Traffic
+assignment
+– part 1
+Example: Bypass around a city center and route through the town center. Each route has its own cost function.
+
+--- slide 10 ---
+Traffic
+assignment
+– part 1
+Example: Bypass around a city center and route through the town center. Each route has its own cost function.
+and
+
+--- slide 11 ---
+Traffic
+assignment
+– part 1
+Wardrop:
+So:
+, only has meaning for positive volumes, and thus
+Assume
+, then the equilibrium ensures that
+and
+with
+Usually the calculations are not that simple
+ Solution: Algorithms !
+Verify that the solution is stable and converges to Wardrop's equilibrium:
+
+--- slide 12 ---
+Traffic
+assignment
+– part 1
+
+--- slide 13 ---
+Traffic
+assignment
+– part 1
+We will see 2 algoritms for
+equilibrium assignment
+IA = Incremental Assignment
+MSA = Method of successive averages
+
+--- slide 14 ---
+Traffic
+assignment
+– part 1
+Incremental assignment
+:
+Total trip matrix is ​​broken down into
+proportional matrices
+, typical values ​​are (for
+) [0.4, 0.3, 0.2, 0.1]
+;
+An
+all-or-nothing
+assignment is then applied for
+each incremen
+t;
+and
+update link costs
+Disadvantages:
+Will not necessarily converge to Wardrops 1
+st
+equilibrium
+"Incorrect" volumes are not updated (no decrease)
+Advantages:
+Easy to program
+Can be interpreted as the structure of traffic jams during peak hours
+
+--- slide 15 ---
+Traffic
+assignment
+– part 1
+Example: 2000 trips are divided into 4 "increments" according to [0.4, 0.3, 0.2, 0.1], so 800, 600, 400 and 200 trips
+We calculate new costs for every proportion
+No convergence to correct equilibrium
+Smaller increments can lead to a correct solution
+
+--- slide 16 ---
+Questions ?

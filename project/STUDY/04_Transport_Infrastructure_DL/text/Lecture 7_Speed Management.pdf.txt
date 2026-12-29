@@ -1,0 +1,842 @@
+Transport Infrastructure – 4326
+           Speed management
+            Mr. Brent Peters
+
+
+
+
+                                  1
+Content
+1. Introduction
+2. Speed & road safety
+3. Speed management
+4. Traffic calming measures
+5. Case: speed management infrastructure and driving simulator
+   research
+
+
+
+
+                                                             2
+                         Introduction
+                         • Two types of speeding
+                                      • Excessive speed
+                                      • Inappropriate speed
+
+
+
+                         • Indicators
+                                      • Speed limit
+                                      • Average speed of traffic
+                                      • V85
+                                      • Speed dispersion
+
+                                                                                                                                                                                                                                                                                3
+Source: Theofilatos, A., Aigner-Breuss, E., Kaiser, S., Alfonsi, R., Braun, E., Eichhorn, A., et al. (2017). Identification and safety effects of road user related measures (Deliverable 4.2 of the H2020 project SafetyCube). European Road Safety Decision Support System.
+Introduction
+• Share of road crashes attributable to speeding
+• Direct result of excessive or inappropriate speed:
+   • 10-15% of all road crashes
+   • 30% of fatal injury crashes
+
+
+• Speed is contributing factor!
+
+
+
+
+                                                       4
+Speed & road safety
+        Speed & road safety
+
+
+
+               Speed                                                   Higher                     More severe
+             increases                                               crash risk                     injuries
+
+
+
+Source: European Commission (2021) Road safety thematic report – Speeding. European Road Safety
+Observatory. Brussels, European Commission, Directorate General for Transport.                                  6
+                       Speed & crash risk
+                       • Higher speeds: more
+                         crashes
+                       • Possibility to respond
+                         in time is reduced
+                       • More time to process
+                         info, decide and react
+                       • Longer braking
+                         distance
+
+
+                                                                                                                                                                                 7
+Source: European Commission (2021) Road safety thematic report – Speeding. European Road Safety Observatory. Brussels, European Commission, Directorate General for Transport.
+                       Speed & crash risk
+
+
+
+
+                                                                                                                                                                                 8
+Source: European Commission (2021) Road safety thematic report – Speeding. European Road Safety Observatory. Brussels, European Commission, Directorate General for Transport.
+                       Speed & injury severity
+
+
+                                                                                                                                          A very
+                                                                                                        A
+                                                                                                                 A much      A still       large
+                                                                                                   relatively
+                                                       A small                                                    larger     larger      change in
+                                                                                                     large
+                                                      change in                                                 change in   change in   probability
+                                                                                                   change in
+                                                    travel speed                                                  impact     impact       of death
+                                                                                                    stopping
+                                                                                                                   speed     energy     and serious
+                                                                                                    distance
+                                                                                                                                           injury
+
+
+
+
+                                                                                                                                                      9
+Source: Austroads (2021). Guide to Road Safety Part 3: Safe Speed. AGRS03-21, Sydney, Australia.
+                       Speed & injury severity
+
+
+
+
+                                                                                                                                                                                                                                                                                                  10
+Source: Elvik, R., Christensen, P. & Amundsen, A. 2004, Speed and road accidents: An evaluation of the power model, Report 740/2004, Institute of Transport Economics (TØI), Oslo, Norway; Adopted from Austroads (2021). Guide to Road Safety Part 3: Safe Speed. AGRS03-21, Sydney, Australia
+                        Speed & injury severity
+                        • Safe System Speeds:
+                          Relationship between a
+                          motorized vehicle collision
+                          speed and probability of a
+                          fatality in different crash
+                          configurations
+
+
+
+
+                                                                                                                                                                                                                                                                                                    11
+Source: Jurewicz, C., Sobhani, A., Woolley, J., Dutschke, J. & Corben, B. 2015a, Proposed vehicle impact speed- severe injury probability relationships for selected crash types, Paper presented at the Australasian Road Safety Conference, Gold Coast, QLD.; Based on Wramborg, P. 2005, A new
+approach to a safe and sustainable road structure and street design for urban areas, Paper presented at the Proceedings of the Road Safety on Four Continents Conference, Warsaw, Poland.
+                        Speed & injury severity
+                        • Probability of a serious
+                          crash (injury level
+                          MAIS3+)
+
+
+
+
+                                                                                                                                                                                                                                                                12
+Source: Jurewicz, C., Sobhani, A., Woolley, J., Dutschke, J. & Corben, B. 2015a, Proposed vehicle impact speed- severe injury probability relationships for selected crash types, Paper presented at the Australasian Road Safety Conference, Gold Coast, QLD
+                       Speed & environment & travel
+                       time
+                       • Speed also affects the environment:
+                       • The level of exhaust emissions
+                       • The level of traffic noise
+                       • Fuel consumption
+                       • Quality of life for people living or working near the road
+
+
+
+
+                                                                                                                                                                                 13
+Source: European Commission (2021) Road safety thematic report – Speeding. European Road Safety Observatory. Brussels, European Commission, Directorate General for Transport.
+        Speed & environment & travel
+        time
+        • Extra time taken for a 10 km journey when speed is reduced by
+          5 km/h
+                    Original                50km/h               70 km/h              90 km/h     110 km/h   130km/h
+                    speed
+                    Extra time
+                    taken                      1,33                 0,66                 0,39       0,26      0,18
+                    (minutes)
+
+
+
+
+Source: European Commission (2021) Road safety thematic report – Speeding. European Road Safety
+Observatory. Brussels, European Commission, Directorate General for Transport.                                         14
+                       Speed: societal vs individual
+                       outcomes
+                       • Societal level: negative outcomes of high speeds
+                                   • Crashes and injuries
+                                   • Environmental effects
+
+                       • Individual level: advantages of high speeds
+                                   • Reaching traffic lights while still green,
+                                   • (subjectively) shorter journey times,
+                                   • Thrill and enjoyment of speed or speeding
+
+
+
+
+                                                                                                                                                                                 15
+Source: European Commission (2021) Road safety thematic report – Speeding. European Road Safety Observatory. Brussels, European Commission, Directorate General for Transport.
+Speed management
+                       The importance of speed
+                       management
+
+
+
+
+                                                                                                      17
+Reference: Austroads (2021). Guide to Road Safety Part 3: Safe Speed. AGRS03-21, Sydney, Australia.
+                     Four key steps
+
+                                                                                                                                                        Police
+                                                             Setting                                                Information         Road       enforcement to
+                                                           appropriate                                                about the      engineering     control the
+                                                           speed limits                                              speed limit      measures       intentional
+                                                                                                                                                       speeder
+
+
+                                                                         1                                                      2        3              4
+
+
+                                                                                                                                                                    18
+
+
+
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 1: Setting appropriate speed
+                      limits
+                      • In developing a successful speed policy, setting appropriate
+                        speed limits is crucial:
+                                  • Safe
+                                  • Credible
+                                  • Communicated (step 2 of speed management)
+
+
+
+
+                                                                                                                                     19
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                Step 1: Setting appropriate speed
+                limits
+                • Safe speed limits
+                                              Road type/potential conflict                                                           Safe speed
+                                              Roads with potential conflicts between                                                  30 km/h
+                                              cars and unprotected road users
+                                              Intersections with potential side                                                       50 km/h
+                                              impacts between cars
+                                              Roads with potential head-on conflicts                                                  70 km/h
+                                              between cars
+                                              Roads where head-on and side                                                           ≥ 100 km/h
+                                              impacts with other road users are
+                                              impossible
+
+                                                                                                                                                  20
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 1: Setting appropriate speed
+                      limits
+                      • Credible speed limits ≈ functional road categorization
+
+
+
+
+                                                                                 Road
+                                                                                                                                     Speed limit   Road design
+                                                                               category
+
+
+
+
+                                                                                                                                                                 21
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 1: Setting appropriate speed
+                      limits
+                      • Example dynamic speed limits
+                                  • Weather
+                                  • Lower general speed limits for bad weather conditions (rain, snow, fog)
+                                  • Example : motorways: 130 km/h -> 110 km/h
+
+
+                      • Traffic conditions
+                                  • Matrix signs inform drivers about congestion
+                                  • Motorways
+                                  • General message + reduced speed limit
+
+
+                                                                                                                                     22
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 2: Information about the
+                      speed limit
+                      • How to communicate speed limits?
+
+                                                                                                Traffic signs                             Road markings
+
+
+
+
+                                                                                                                             In-vehicle systems
+
+
+                                                                                                                                                          23
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 2: Information about the
+                      speed limit
+                      • Dynamic speed limits
+                                  • Take account of real-time traffic, road and weather conditions
+                                  • Better reflect safe speeds
+                                  • Increase credibility
+
+
+
+
+                                                                                                                                     24
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 2: Information about the
+                      speed limit
+                      • Road markings
+                                  • Support traffic signs
+                                  • Communicate speed limit regime by differential, but consistent
+                                    longitudinal lines
+
+
+                      • In-vehicle information systems
+                                  • Navigation systems -> detailed digital maps linked to speed limit
+                                    database
+                                  • Inform driver about speed limit in force
+                                  • Database: not always up-to date, no info about temporary speed limits
+                                    (work zones)
+
+                                                                                                                                     25
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 3: Road engineering
+                      measures
+                      • Goal: Align road characteristics with road function (→ speed
+                        limit)
+                      • Problems:
+                                  • Legacy of unadjusted road infrastructure
+                                  • Reconstruction is very expensive
+
+                      • Solutions:
+                                  • New road infrastructures according to principles of self-explaining
+                                    roads (± accepted - longer term effect)
+                                  • Short term improvement of problem situations on existing road
+                                    infrastructures
+
+                                                                                                                                     26
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 3: Road engineering
+                      measures
+                      • Points of attention
+                      • Built-up/urban environment no strict traffic engineering interventions
+                      • No standard solutions
+
+                      • The nature and combination of measures must meet expectations of
+                        drivers (suitability for local urban situation, road category, speed
+                        regime, traffic composition, ...)
+
+                      • Look at broader context:
+                                  • Avoid cut-through traffic
+                                  • Traffic calming measures can steer/guide traffic flows
+
+
+                                                                                                                                     27
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 3: Road engineering
+                      measures
+                      • Points of attention
+                      • Public support is very important for success:
+                                  • Consult with residents/road users
+                                  • Role of residents
+                                  • Role of government/designer
+
+
+                      • If possible: test trial
+                                  • Zero measurement
+                                  • Formulate clear and realistic objectives
+                                  • New measurement after stabilization of the situation
+                                  • Evaluate + adapt if necessary
+
+                                                                                                                                     28
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+                      Step 4: Police enforcement
+                      • Speed enforcement: prevent speeding by fines
+                      • Affects violators who get caught and drivers who see or hear
+                        that others get caught
+                      • Essential speed management measure -> no structural solution
+                        by road design/engineering
+
+                      • However:
+                                  • Effects limited in time and place
+
+
+                                                                                                                                     29
+Reference: European Commission, Speed and Speed Management, European Commission, Directorate General for Transport, February 2018.
+Traffic calming measures
+                       Impacts of traffic calming
+                       measures
+
+                                                                    Psychological
+                                                                                                                                                             Physical influence
+                                                                      influence
+
+
+
+                                                          Increase risk estimation                                                                            Horizontal deflection
+                                                         Increase level of attention                                                                           Vertical deflection
+
+
+                       • Note: type of measure is dependent on the road type!
+
+                                                                                                                                                                                      31
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Lane narrowing
+
+
+
+
+                                                                                                                                                             32
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Chicane
+
+
+
+
+                                                                                                                                                             33
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                      Choker
+
+
+
+
+                                                                                                                                                             34
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Roundabout
+
+
+
+
+                                                                                                                                                             35
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Speed hump
+
+
+
+
+                                                                                                                                                             36
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Raised intersection
+
+
+
+
+                                                                                                                                                             37
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Speed cushion
+
+
+
+
+                                                                                                                                                             38
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+                        Successive transverse lines
+
+
+
+
+                                                                                                                                                             39
+Source: ITE (2018) Traffic Calming Fact Sheets, ITE/FHWA, Accessed from: https://www.ite.org/technical-resources/traffic-calming/traffic-calming-measures/
+Case: speed management infrastructure and
+driving simulator research
+Driving simulator
+• Driving simulator simulates real driving circumstances
+
+
+
+
+                                                           41
+Driving simulator components
+• Displays
+  • very small systems with one screen or a Head Mounted Display (HMD)
+  • versions with multiple image channels and a field of view from 120° to
+    270 ° or even up to 360°.
+• Mock-up:
+  • very simple game consoles with steering wheel and pedals
+  • metal framed mock-ups
+  • real cars
+• Fix-based vs. moving-based simulator
+• Large mutual differences both in terms of price as in terms of
+  set-up
+                                                                         42
+Driving simulator fidelity
+• Fidelity
+   • physical fidelity, objective fidelity, perceptual fidelity, behavioral fidelity,
+     functional fidelity, etc.
+
+
+• Fidelity as realism
+
+• Why higher levels of fidelity?
+
+
+
+                                                                                        43
+Desktop – low fidelity
+
+
+
+
+                         44
+Medium fidelity
+
+
+
+
+                  45
+High fidelity: moving base
+
+
+
+
+                             46
+Applicable domains
+• Determinants of risk behavior in traffic
+   1. Road design
+      • Drivers in general
+   2. Socio-neurological factors & experience
+      • Young novice drivers
+   3. Psycho-motoric factors
+      • 65+
+      • MS-patients
+
+
+• Remediation measures & prevention
+   • Ergonomic design & infrastructure
+   • Education & training
+
+                                                47
+Interactions with other road
+users
+
+
+
+
+                               48
+Driving Under Influence (DUI) of
+alcohol
+
+
+
+
+                                   49
+Different climatological
+circumstances
+
+
+
+
+                           50
+Different cross-sectional profiles
+
+
+                     Urban
+
+
+
+
+            Rural            Motorway
+
+
+                                        51
+Intersection design
+
+
+
+
+     Traffic lights   Roundabout
+
+
+
+
+                                   52
+                        Measurements
+
+
+
+
+                                                                                                                                  53
+Reference: Bouchner, P. (2016). Interactive Driving Simulators – History, Design and their Utilization in area of HMI Research.
+    Multi-dimensional analysis of driving
+    behavior
+
+
+
+
+▪   Speed
+                                        ± 60 driving parameters
+▪   Acceleration/deceleration
+▪   Lane position
+▪   Steering (frequency, power, reaction time)
+▪   Braking (frequency, power, reaction time)
+▪   Shifting gears
+▪   Head distance, Time-To-Collision
+▪   Violations (red light running, crossing center & edge lines, speeding, …)
+                                                                                54
+Multi-dimensional analysis of eye &
+head use
+•   Facial expressions
+      • Anxiety
+      • Arousal
+      • …
+•    Head movements
+      • Frequency
+      • Direction                               ± 50 eye- and head-related parameters
+      • Reaction time
+      • …
+•    Eye movements
+      • What are you looking at (for how long &
+          how many times?)
+      • How often & how long do you blink?
+      • Reaction times
+      • …
+
+                                                                                        55
+Multi-dimensional analysis of
+mental & physiological state
+while driving
+
+
+
+
+  Electroencephalogram          Electrocardiogram   Galvanic Skin Response
+          (EEG)                       (ECG)                 (GSR)
+
+
+           -   Stress
+           -   Concentration (decrease)
+           -   Distraction
+           -   Attention
+           -   Fatigue, drowsiness, sleepiness                               56
+Experimental designs
+
+• Sampling
+  • Personal characteristics
+    • Age
+    • Driving experience
+    • Medical condition
+  • Sample size
+    • Statistical analysis: min 30 subjects for each test condition
+      @ IMOB: 40 to 60 participants
+    • Drop-out: simulator sickness, technical problems
+    • F(research design)
+  • Ethical considerations
+
+                                                                      57
+Experimental designs: control
+group
+• Pre-test and post-test design with control group:
+
+                                Hazard
+                               perception
+                                training
+
+
+
+    Test group      Pre-test    Training    Post-test
+
+
+    Control group   Pre-test                Post-test
+
+
+                                                        58
+Experimental design: between
+subject
+
+
+
+
+                               59
+Experimental design:
+within subject
+
+
+
+
+                       60
+Experimental design: repeated
+measures
+
+
+
+
+                                61
+Experimental design: counterbalanced
+measures
+
+
+
+
+                                       62
+Scenario design
+• Length
+   • Timing ~ fatigue, simulator sickness
+   • F(Research questions)
+      • e.g., speed adaptation after prolonged driving in highway
+        environment
+   • Filler pieces
+• Randomization/counterbalancing of test conditions
+
+• Fictive  Geo-specific database modeling
+
+• Scenario language
+   • STISIM: easy scenario definition language
+   • MiniSim: 3D tiles
+
+                                                                    63
+Experimental protocol
+
+• Pilot study
+• Procedure experiment
+  1. Welcome participant
+  2. Questionnaire: personal data
+  3. Introduction in driving simulator
+     • Instruction: “Drive as you normally do in your own car”
+     • Dependent on hypothesis: do not tell participants about the purpose of the
+       experiment
+  4. Practice session: ~ 10 min
+  5. Experimental session: ~ max 60 min
+  6. Questionnaire: in-depth questions about (purpose) experiment
+                                                                                    64
+Selecting the suitable simulator
+type
+
+
+
+
+                                   65
+Advantages of driving
+simulations
+• PROactive vs. REactive
+• Safety
+   • High risk groups (-> ‘pathologies’: ADHD, MS, Alzheimer, etc.)
+   • High risk behaviors (DUI, speeding, etc.)
+   • High risk situations (fatigue, rerouting, etc.)
+• No ‘self-reported’ behavior
+• Relatively easy collection of data
+• Selective manipulation and control
+• Open Interface: other data collection systems can be plugged in &
+  synchronized
+• Efficiency -> low cost
+
+                                                                      66
+Challenges
+
+• Realism
+  • Mock-up: steering wheel, pedals & gears, dashboard, vehicle sounds
+  • Vehicle movements: maneuvers (steering, accelerating &
+    decelerating), roundabouts
+  • Visual quality: HD-projection, glare
+  • Naturalism of road environment: pedestrians, cyclists, static
+   wheels …
+
+• Simulator sickness
+
+                                                                     67
+Challenges
+• Validation
+   • degree of relevance of results obtained in the simulator compared to
+     results for a comparable task on a real road
+• Different types of validation:
+   • Absolute and Relative Validity
+   • Internal and External Validity
+   • Physical validity
+   • Behavioral validity
+• Research indicates that driving behavior in simulators
+  approximates in direction and relative size of the effects (relative
+  validity), but does not exactly replicate on-road driving behavior
+  (absolute validity).
+
+                                                                            68
+Case: information panels and
+speed
+• Research question: Which digital information panels have the
+  biggest effect on the transition from outside the built-up area
+  (“bubeko”) to inside the built-up area (“bibeko”)?
+
+
+
+
+                             Speed
+                             Check
+            Thank                             You drive
+             You                               too fast!
+
+                                                                    69
+Case: information panels and
+speed
+• Results
+
+
+
+
+                               70
+Case: speed reducing measures
+• Research question: What is the effect of speed reducing
+  measures?
+• Transition “outside” to “inside” built-up area with “gate”
+  construction (central island)
+• Curve with Transversal Rumble Strips (TRS)
+
+
+
+
+                                                               71
+Case: speed reducing measures
+• Results: Gate construction                                    Gate absent   Gate present
+
+• 0m: start built-up area
+• [0m-40m]: location of gate
+
+
+                                            Mean speed (km/h)
+• Blue line: mean speed when gate is
+  absent
+• Red line: mean speed when gate is
+  present
+• Gate construction results in:
+• Speed reduction: [-200m, 140m] 1.1 to 4
+  km/h
+• Speed increase: [140m, 240m] 0.8 km/h
+
+                                                                                             72
+Case: speed reducing measures
+• Results: TRS                                                               TRS absent                                                               TRS present
+
+• TRS between 150m and 66m
+  before curve
+
+                                     Mean speed (km/h)
+• Blue line: mean speed when TRS
+  are absent
+• Red line: mean speed when TRS
+  are present
+
+                                                                                                                                                                                            100m after curve
+                                                                                                                                                           End of curve
+                                                                                                                                         Middle of curve
+                                                         500m before curve   166m before curve   50m before curve   Beginning of curve
+                                                                                                                                                                          50m after curve
+• TRS results in speed reduction:
+• 3.5 km/h – 4 km/h
+• At 166m and 50m before the curve
+                                                                                                                                                                                             73
+Case: speed reducing measures
+• After 5 days: lasting speed reduction in direct environment of
+  measure
+• Gate construction: up to 4 km/h -> -23% fatalities
+• TRS: up to 3.5 – 4 km/h -> -16% fatalities
+
+• Only use measures in appropriate circumstances!
+• Gate construction: adjust to the residential function of the roadway
+• TRS: in dangerous curves where speed reduction is necessary
+
+• Combination with extra measures further along the road is advisable
+                                                                         74
+Questions?
+

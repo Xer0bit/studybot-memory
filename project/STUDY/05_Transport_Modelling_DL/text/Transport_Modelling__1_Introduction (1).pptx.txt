@@ -1,0 +1,248 @@
+
+--- slide 1 ---
+4327: Transport
+Modelling_DL
+Lecture
+1:
+Introduction
+
+--- slide 2 ---
+Overview contents
+Introduction: transportation system analysis, and structure of the traditional 4-step model
+Production and attraction (+ linear regression)
+Distribution
+Transport mode choice (+ discrete choice model)
+Traffic assignment
+
+--- slide 3 ---
+Integrated transportation case
+Integrated
+transportation case:
+A series of courses in 1
+st
+semester
+will
+cover 1 big
+integrated
+transportation case
+together
+Concepts
+/tools/
+methods
+learned
+in
+this
+course
+can
+be
+utilised
+for
+the
+Integrated
+transportation case
+
+--- slide 4 ---
+Transportation system analysis
+Reference: Manheim, M.L. (1979)
+Fundamentals of Transportation
+Systems Analysis
+. MIT Press, Cambridge.    (pdf file)
+
+--- slide 5 ---
+Structure of the traditional transport model
+Reference:
+Ortúzar, J. de D., Willumsen, L.G. (2011)
+Modelling Transport
+– 4
+th
+edition. Wiley.
+
+--- slide 6 ---
+Traditional transport model structure
+Input data
+4-step model
+Demand
+Supply
+
+--- slide 7 ---
+Input data
+Study area data: base year + future
+Zoning system (eg. municipalities in Belgium)
+
+--- slide 8 ---
+Input data
+Study area data: base year + future
+Zoning system
+Land-use (population, number of jobs, degree of urbanization, etc.)
+
+--- slide 9 ---
+Input data
+Study area data: base year + future
+Zoning system
+Land-use (population, number of jobs, degree of urbanization, etc.)
+Questions:
+Why do we use zones ?
+How large should a zone be ?
+Are all zones similar in size ?
+
+--- slide 10 ---
+Input data
+Study area data: base year + future
+Zoning system (eg. Hasselt)
+
+--- slide 11 ---
+Input data
+
+--- slide 12 ---
+Input data
+
+--- slide 13 ---
+Input data
+
+--- slide 14 ---
+Input data
+Study area data: base year + future
+Transport networks (car, public transport, etc.)
+Network attributes (max speed, length, capacity, # lanes, etc.)
+Level-Of-Service matrices (travel times, costs, etc.)
+
+--- slide 15 ---
+Input data
+Network and zoning system need to be connected !
+Network
+Zoning system
+
+--- slide 16 ---
+Input data
+Example of connection between network and zones: Hasselt
+
+--- slide 17 ---
+Input data
+Example of study area: Antwerp
+Google maps
+
+--- slide 18 ---
+Input data
+Example of connection between network and zones: Antwerp
+Blue   = zone centroid
+Green = connector to
+network
+
+--- slide 19 ---
+Traditional transport model structure
+
+--- slide 20 ---
+Structure: Trip generation
+Example:
+Red = production, blue = attraction
+
+--- slide 21 ---
+Structure: Trip generation
+
+--- slide 22 ---
+Structure: Trip generation
+Production model
+:
+describes the number of trips that are generated in a zone as a function of personal and environmental characteristics
+This model calculates the total number of trips produced per zone
+(
+independent of the destinations!
+)
+Specification of movements is by time (in rush hour or not
+)
+A zone can
+generate
+trips and also
+attract
+them
+Attraction model
+:
+describes the number of trips attracted by a zone independent of the origin, as a function of a number of characteristics (eg. employment, retail space, etc.)
+Calculated productions and attractions = trip-ends
+
+--- slide 23 ---
+Structure: Trip generation
+For a sufficiently long period, the total number of departures and arrivals must be the same across all zones; the results of both models are adjusted, if necessary, to meet these requirements; this is called
+balancing
+productions and attractions
+
+--- slide 24 ---
+Structure: Trip distribution
+Example:
+
+--- slide 25 ---
+Structure: Trip distribution
+Example transport model Flanders
+All transport modes
+
+--- slide 26 ---
+Structure: Trip distribution
+Distribution model
+:
+Trips with origin in zone i (calculated in production model) are distributed among the possible destinations j and vice versa, i.e. trips that have destination zone j (calculated in the attraction model) are distributed among the possible origins i
+Coupling: determined as a function of the ease (or resistance) with which the distance between i and j can be bridged
+Calculations ⇒
+origin-destination matrices
+,
+one or more depending on whether one distinguishes multiple travel motives or groups of people
+(O = row, D = column)
+
+--- slide 27 ---
+Structure: Trip distribution
+
+--- slide 28 ---
+Structure: Modal split
+Modal split modal
+:
+Which means of transport do travelers use as a result of their personal characteristics and of the possible choices
+Calculated distribution among the different modes of transport is called
+modal split
+Result: a further breakdown of origin-destination matrices by means of transport
+
+--- slide 29 ---
+Structure: Modal split
+Example transport model Flanders
+All transport modes
+
+--- slide 30 ---
+Structure: Modal split
+Example transport model Flanders
+Non-motorised
+
+--- slide 31 ---
+Structure: Traffic assignment
+Example:
+
+--- slide 32 ---
+Structure: Traffic assignment
+Example transport model Flanders
+
+--- slide 33 ---
+Structure: Traffic assignment
+Example of connection between network and zones:
+Blue   = zone centroid
+Green = connector to
+network
+
+--- slide 34 ---
+Structure: Traffic assignment
+Traffic assignment model
+:
+(route choice model) Movements between origin and destination from the OD matrices are assigned to possible routes on the network based on properties of those routes (eg. resistance)
+Often different routes are possible between O and D, even if only 1 means of transport is considered
+Assignment is (typically) done separately for each means of transport
+Result: Transport flows on the links of different networks; those flows imply certain travel times; this is compared with the travel times used in the distribution / modal split model to ensure consistency
+ a number of iterations are needed
+
+--- slide 35 ---
+Software
+for
+transport
+modelling
+Examples:
+TransCAD
+Visum
+OmniTrans
+
+--- slide 36 ---
+Questions ?

@@ -1,0 +1,458 @@
+Therefore, I will now just share my screen.
+Today we will focus on how we can change the urban transport system.
+So last time we illustrated transportation policy with a few case studies from within
+Europe.
+We focused on the case study of Vienna to reduce the car use and also we focused on
+the case study of Stockholm to get in place a congestion charge imposed on car systems.
+So today we will see how we can implement these type of changes and therefore we will
+use a specific methodology which you can then use this methodology also in the case study
+you have to hand in.
+So back again to our initial problem definition.
+So as we discussed before, currently the transportation sector faces a major problem.
+We see that we are currently responsible for nearly 1,425% of the emissions of carbon.
+These are a result of emissions of the transportation sector and these type of things are just going
+to increase due to the emergence of more vehicles on the road in the next two decades.
+So likely this situation is still going to worsen and therefore it's very important that
+we can come up with a structural way of improving upon that situation and therefore we need
+to put in place several types of policies.
+Now in the first two lectures we illustrated this with some case studies of Northern America
+and Europe but a very important thing we have to reflect on is how we can increase and enhance
+this type of changing process.
+So this lecture will be about how to think about change and how we can come up with this
+type of change.
+So which combination of change is really needed?
+And there are several parts of it of this combination of change.
+We have a change in structure, a change in procedure, a change in attitudes.
+So it's actually quite a complex problem that we are facing and the question is how this
+problematic situation can be improved.
+So that's already the first thing we have to reflect on that is to just describe this
+problematic situation.
+We first have to define, okay, why is this problematic?
+So we just have to discuss and define very clearly using several parameters how we can
+come up with a system that will be able to generate the required change.
+So and when we have defined the problem then the next question is how can it be achieved?
+How can it be realized?
+So there we are going to come up with several solutions and as you will see there are several
+solutions for the same problem because the problem is so overly complex of transportation.
+So we have to come up with a cocktail of several measures which will fit together.
+And to do so we have to see which actions we have to take because it can be the right
+decision that you are going to take but if those actions that you are going to take are
+not taken by the right person or not taken into account the right timing there can be
+really a problem and this can really result in a lack of success.
+So very well known examples in the transportation policy literature are failures of the implementing
+of congestion charge.
+In charging from economical point of view it can be fairly well explained why it should
+work because we are increasing the prices so clearly the demand will be lowered so basically
+we will move to into an equilibrium.
+So that's clear and that will be okay.
+However we see that most of those implementations have failed and this is a result that not
+at the right moment the right actions were taken even when there was some partial success
+like in the Stockholm case you see if at a certain moment a wrong action is taken and
+in that case a wrong action was invested in some railway which the inhabitants of Stockholm
+perceived as not the right action because most of the people were not taking or making
+use of that infrastructure.
+So as a consequence support for the project has been faded.
+So therefore it's really really important that there's a nice and a good cocktail of
+making the right definition then defining how it can be achieved making a list of the
+right actions and saying who should implement them in taking into account the right time.
+Now what I have now just described that's what's called system design thinking.
+So instead of just looking at several parts independently system design thinking looks
+at the system as a whole.
+So the transportation system as a whole to see how those things can be fit together.
+This design thinking consists of three major parts.
+So the first part of design thinking is called desirability.
+What do people design that's basically how should the ideal future look like.
+What's the best you really can get.
+What do people desire.
+What do they really want.
+How should the ideal transportation look like.
+That's something like you're making a wish and you try to see what's in the end if there
+was an unlimited amount of money available timing available people available to work
+on those actions that's what you should write down.
+So that's the first thing to very nicely define what would be the ideal world.
+However the second part of design thinking focus on what's called feasibility.
+Although you can wish something but maybe at a certain point in time it's not yet feasible
+because from a technology perspective currently we are not there yet like it could be desirable
+that planes will fly using solar panels.
+However for the moment this is not so easy yet because from a technical perspective only
+very partial initial prototypes have been developed but it is not a stable solution
+yet so although this is clearly it would be desirable because the air industry is one
+of the most pollutant industry in the transportation sector so it would be clearly desirable if
+they would use solar panels instead of fossil fuels.
+However for the moment this is not technically feasible and besides technical feasible it's
+also we have to take into account are the things that we propose feasible from an organizational
+point of view.
+Although it can be technical feasible but it will be very difficult to organize these
+things and knit them nicely together then also this will not be feasible.
+So basically starting from your wish list of desirability you will have to cut down taking
+into account the technical and organizationally feasibility.
+And the third part of system thinking deals with the viability of your system so even
+you really think it's desirable it can be made from a technical and organizational perspective
+but then in the end it also boils down to the economic perspective.
+Is some viable or not so this means is it possible to pay for it?
+Is it possible to come up with a solution which can be implemented or do we have to
+pay for that solution for the upcoming 100 years so and we are going to spend all our
+money to such a system.
+So like you can spend a lot of money on implementing infrastructure, highway and freeway infrastructure
+and of course you need some of them but at a certain point in time your network will
+be more extended and you will have to see using a cost benefit analysis whether it's
+still financially viable to implement an additional highway.
+So these three components desirability, feasibility and viability they together knit the system
+design thinking so you should always take into account those three components of system
+design thinking.
+Why is this design thinking so interesting because it is a way that it starts to look
+at a certain problem from what's called a human point of view.
+So you first start from what humans are thinking what should be the ideal solution.
+So you are not starting to think from okay that's not technology possible for the moment
+or it will be too costly no it's really important first to dream I would say to dream and to
+come up with a solution which is desirable and then you will see how we will try to manage
+to implement this problem but just by already thinking of this desirability you already
+get a broader scope what people are really wanting in the end and that's very important
+because if you have already the support of the people you are not just implementing it
+for a technology proof you are not implementing it because it's okay economically viable no
+you try to start from something that the people really want that I think is very important.
+That human point of view to start that's very important to get the support of the people
+so in that way they are already into the process I would say while otherwise they might object
+to a certain process here because from the start they are into it that's very important
+and also very nice to start a change process now we will discuss this a little further
+and what's at the heart of it it's what's called stakeholder dynamics.
+So stakeholder dynamics are very important because stakeholder and the different stakeholders
+are essential for coming up with in the end a good solution to a certain change process.
+So to start we have to come up with addressing the public needs that's that desirability
+I talked about so what the public really want what's the issue like in the congestion charging
+it was clear people face congestion every morning and every evening so there was a clear need
+to reduce that congestion in the Vienna case for example people wanted more living space
+in their neighborhoods so clearly they wanted to reduce the number of cars on the road so
+it was there not purely a capacity problem a congestion problem no it was a problem of
+livability so you first have to define this this very this very clearly what are the the
+public needs so that you can really get out of the people what they really want what's
+what's the real real problem and if we know that we can look into okay what type of innovations
+we can up to that's that's that's second step that's the feasibility so once we have defined
+that desirability then we have to come up okay how we will be able to implement this
+how it is possible to come up with a solution for this type of problem and then you think
+okay now very nicely defined the public needs and we know how we are going to solve it
+the first step after the kickoff is that typically people want to oppose to something if you want
+to change something there will be always stakeholders who want to oppose because they are better
+with the current situation like in the Vienna case if you want to have more livability you want to
+remove cars from the street of course then the people who are no commuting to the city center of
+Vienna okay they will face a problem because it will be more difficult to them to get to the
+city center because it will be more difficult for them to park their car it will become more
+expensive and so on and so on so from the start you have kind of winners and losers and that poses
+a problem then you have a kind of a conflict because some stakeholders want to change they want to
+come up with those transport innovations other ones they say no I driven my car for 15 years I want
+that it stays that way so in the first step we clearly have to define how we can address
+those opposing stakeholders just already mapping what's the problem is very very important because
+if you neglect those opposing stakeholders during the full life cycle of the transport
+innovation they will oppose to the problem that you are proposing so just let them speak just
+let them address what's their problem and then you can start finding for a solution because the
+worst thing that can happen is that they remain silent if they remain silent from the beginning
+they do not say what's the problem then you really face a problem later on in the process
+then secondly once it's clear for all the problems are of several types of stakeholders it's really
+important that you try to communicate so more and more communication has been become more and more
+important and for major road networks in Belgium there there was also some
+KPI that for each euro that was spent for infrastructure there should be something like
+one euro also for communication so it's really important from the beginning that you expand
+the public knowledge really explain very well to them what is the problem what are the technical
+problem what can be the benefits because most of the stakeholders of course they are not technicians
+because you are in charge it's your field you know very well what's the problem and you also
+know very well what will be possible and what will not be possible but this of course is not the
+case for the regular public so you have to educate them you have to explain it in a language that
+they understand not your language as a technician but in a language as they understand what will
+be in for them what will be the measurable benefits for them so by doing so you expand also your
+political support because in general once there will be support from the public also politicians
+they see okay it's seemingly a kind of solution that several stakeholders agree upon then in this
+way also the political support can be expanded and the final step is putting it all together
+it's called the cooperation you have to engage with a wide range of stakeholders so even if they
+have opposing opinions and when we have to deal with a fairly complex change of behavior there
+will be there will be different types of stakeholders who have opposing opinions but
+it's very important that from the beginning on those wide range of stakeholders can be engaged
+and they can speak to each other so that they can really understand what is and why they have
+these opposing views on the same problem now this type of stakeholder management we can detail
+this a little bit further so the first step we need to identify the stakeholders I said in the
+beginning we have to know who those stakeholders are what are the type of stakeholders what are
+their needs perceptions expectations so we really need to know how many type of stakeholders
+there are this is really crucial during this step that you can really identify very well what are
+the different type of stakeholders because if you forget a type of stakeholder then they feel
+neglected and once they feel neglected they will try to boycott the whole process and whatever you
+will do in the future they will always say it's wrong and the reason is they were neglected from
+the beginning and they think whatever you will do I will just say no to it so therefore from this
+initial step it's important that we are not forgetting any stakeholders then in the second
+step we need to prioritize those stakeholders why this is important because we have to know
+okay we have now three different groups how strong are those groups maybe one group consists of 80
+percent of the population the second group of 15 percent and the third group of 5 percent so we
+really have to understand what they reflect how powerful they are also how close that's the
+proximity they are to the problem of course for the case of the city of Vienna people that are
+living into the city center are clearly a very important stakeholders because they live into
+that city center day in day out so if they would be opposed to the solution that you are opposing
+that would be a problem also we have to deal with the urgency of those stakeholders is are those
+stakeholders important in a short time notice or is it or will they become important in the
+longer haul because sometimes you have so many stakeholders that you really cannot talk to them
+all at the same time because they're just too many so then you need to see okay gradually you will
+talk to several of them and of course you need to know which stakeholders are the most important ones
+then in a third step you try to visualize what the stakeholders are all about why why this is
+important because in this way you have a communication tool to show to the other stakeholders
+what the others different stakeholders think it's very important that when you talk to different
+stakeholders it will be also visual for them for for the other types of stakeholders so that they
+always have a map a graph that they can really understand okay that's their viewpoint on the
+problem it's different from my viewpoint but now I can at least understand why they are taking up
+that different viewpoint and once you have taken these three steps you can come up with meetings
+to engage the stakeholders you can talk to them you can have face-to-face meetings you can have a
+group meeting depending on the number of stakeholders just to inform them to discuss the
+problems and then when you see that there can be conflict your situation between two types of
+stakeholders you can come up with face-to-face meetings to see okay how we could solve this type
+of conflict so it's also I would say not only a technical process but is also a psychological
+process how we can come up with solutions and that you really have to feel into those face-to-face
+meetings
+finally
+in stakeholder manage you you have to monitor your holders by coming up with
+a continuous communication process it's very very important if you have a continuous
+communication process because in that way you keep them in the in the loop I would say if you
+won't keep them in the loop then at a certain moment some stakeholders
+they will be dropped and they will they will have the feeling that they are not taking seriously
+anymore so therefore it's really important to continuously communicate to those stakeholders
+now once we we know this
+the next step would be to come up with the change process we now know very well okay that's that's
+our the views on a certain certain problem okay how we are now going to to change that
+which changes we really want so which changes are desirable
+so from the grouping on it's very important that now gradually we come up with solutions
+so and to do so you really have to make groupings where you can have a reporting structure
+and everyone feels he has a certain responsibility so by giving a certain responsibility to
+everyone in the group they clearly feel okay I'm really part of the process now I'm not neglected
+and everyone is now part of the process and to do so we then will say okay which
+type of processes we want to to change which attitudes of people we want to change who will
+be affected by those those changes so there will be a lot of talking to try to see what
+changes can be implemented how it will work on the processes and how it will work on the
+attitudes of people so coming back to the the Stockholm case you will look into different
+processes of how you will try to implement this congestion charge and once you have implemented
+you you have set on what will be the tolling tariffs on then you need to see okay how will
+people react to that how will people will react to those changes in what they have to pay
+who will pay them how many percentage will still pay for it and come into the city and how many
+will change and maybe use another transportation mode like public transport or maybe they will
+still use the car but they will change their departure time and so on and so on and always
+you have to think the system thinking is this change desirable and secondly is this changed
+feasible so very importantly during this process of the structure you are discussing with all those
+stakeholders you always should look into okay it's that is this still fitting into what we
+really wanted is that that wish list that we had that dream that we had what we are now
+trying to impose that change does this fit in or is it not fitting at all
+and if it is fitting we'll be able to realize it will it be feasible
+once we have implemented and try to come up with this feasibility also we have to see
+that there are some changes in in procedure and and that can be very difficult because the processes
+of reporting the informing the implementation the enforcement it can be very difficult you
+can come up with a very good process and say okay we are going to implement this congestion charge
+and from an economical point of view this is a good decision but suppose you do not have
+a procedure to enforce it and everyone is still entering the city while they are not paying then
+you can have put in place a very nice activity and everything is working out fine and everything
+is agreeing towards it but on the other hand it cannot be enforced so the results will be a failure
+because still too many people are still too people are still
+entering the city while they are not not not paying so therefore you need to come up with
+procedures which clearly can be can be can be honest because otherwise some people will be really
+counteracting they will not just go executing your problem so you should take away
+this counteracting by clearly imposing this type of procedures
+and once this type of procedure are put in in place we have to try to change
+the attitudes of of people and that's the most difficult part because of course in general
+most people they do not want to change and they are really counteracting and they won't just go
+executing your product as I see also in a question in the in the in the chat
+in general people many people will oppose to the the problem
+and therefore we need to see from a psychological point of view how we can change the attitudes
+of people and this is really complex I won't go into the details you will discuss that
+other courses where the change of behavior is the core of these these courses but I will just
+scratch the the surface what changes in attitudes really mean they they really mean that people
+should change their thinking process so because if they are not changing their thinking process
+they will not change their their attitudes and how we can change their thinking process is
+using techniques as I discussed before that other people are also showing why they are thinking
+differently when they look at the same problem so just by giving them access to to other
+opinions this might change their thinking process also we have to manage the expectations so we
+have to perform expectation management we have to show them okay maybe you really want to come up
+with this dream solution however and there's also an economical perspective so we have to
+downgrade a little or maybe we have to phase it out to say okay we will gradually move towards
+that dream goal that you wanted to to realize
+and then we have also to come up with a more gradual evaluation so in general
+when you look at the problem the result will be gray it will not be good or bad white
+and black no there will be some someone in in between and to make up in a very underpinned way
+to make up such an evaluation can be can be very important however those changes will not occur
+overnight they will occur gradually so these changes will be made because gradually changes
+in procedures are made shared experiences people have changed their thinking process so
+the change of attitudes will occur very gradually and therefore we need to come up
+and to manage this process so that at a certain moment more and more people will changing their
+attitudes and then at a certain moment it's like you are at a tipping point and more and more people
+are starting to like it so for example if you want to aim towards a modal shift you want that more
+people are going to use the bike then in the beginning when those policies starting to occur
+many people say oh no bike it is slow and when it's raining and it's unsafe and okay they came up with
+with a lot of objections towards that but then gradually because there were changes in structures
+they improved in Belgium the networks also there came the e-biking so more and more
+they saw so their friends were inclined to use the bike then at a certain moment there's a tipping
+point where basically it becomes hip to take a bike not it was you could not afford a car
+so while before people were taking a bike many people say oh but they were not able to afford
+a car no now it's a positive choice by coming to work by bike
+of course as a caveat it's for very complex processes not so easy to achieve
+exactly what is intended okay you want to have some change in behavior like this modal split
+but to really know for everyone okay what will be the exact percentage and so it's not that easy
+because for a human being to change you have to take into account the context of his family
+maybe someone wants to go to work by bike but first he has to drop off his children to school
+and that's the opposite way of his work and so first by bike to the school and then from
+the school back to work it's it will take too long so still in the end they take up by using the car
+although they prefer to use the bike so you should try gradually to change the attitudes
+but it's very difficult to really pin it down and say exactly how it should be it should be intended
+it should be a gradual process to change this type of behavior
+now regarding the feasibility and the desirability
+at a certain point of view how long you discuss it will all boil down to to costs
+what will be the cost implication how much this change is really likely to cost
+and therefore you have to come up which is called a cost benefit analysis so it's more
+an economical point of view to see okay to monitorize
+also the benefits for example I will change an intersection into a roundabout we know that a
+roundabout will improve the traffic safety it's well known in the literature that less
+excellence will occur on a roundabout than on an intersection we can calculate what we expect
+of the number of accidents that will happen before we implement that change and after we
+have implement that that change but then we have to monitorize those accidents we have to say
+what's the value of avoiding a fatality what's the value of avoiding
+an accident which only has material damage so that are really different and difficult
+things and there's a whole field in the economic literature who deals with that who
+to monitorize those costs and then in the end you can come up with this type of cost benefit
+analysis now once you have this type of cost benefit analysis then in the end it's to the
+politicians to to decide and even if the cost benefit analysis is positive
+it depends on the politicians what they feel whether it will be
+perceived positively or not so also they will discuss and they will look whether
+they can implement it or not like the congestion charge it's a very difficult political decision
+so many congestion charge projects have failed in the past although
+it could be shown that it was desirable in the long term because benefit analysis was possible
+but still the politician feared that some people would react very negatively to it
+and therefore they didn't dare to implement and the only way it works if you really implement it
+and you communicate it very well to the people and there are some some very nice examples of that
+we discussed the stock home case but maybe the most important and well-known case is the
+London case the congestion charge in London at a certain moment the mayor of London himself
+really decided that the pollution for in his city was
+increasing so the air quality was deteriorating so he needed to do something
+so and after a long process he himself decided okay now we should implement
+although even his political party was opposed to it and said it's basically it will kill you
+but you know it is fairly nicely explained to the people why it was important and
+okay they faced some difficulties but overall I think the implementation of the London congestion
+charge was as resulted in the positive outcome and as you have seen now after so many many years
+you see now that London has the benefit of it and more and more London is also now becoming
+a biting city and this could only be realized this transition because this implementation
+of the congestion charge was performed due to that the mayor was courageously taking that decision
+now
+to deal with these systems problems that I explained to you before
+in the literature of systems thinking they came up with a methodology which we also want you
+to follow while working out your case study so that's the catwalk methodology
+um and this is methodology will guide you through the most important problems
+that occur while using this systems approach so it consists of six major components
+so the first component is
+sorry are the customers so we have to define okay who are the beneficiaries of these processes
+so in the end what it will bring to those customers who will be better off in the end
+if we implement this change so
+that we have to define very clearly who will win from it in the end which and it can be one
+type of stakeholders but it can be different type of stakeholders who can be the beneficiaries of
+um this system change now once we have defined them
+the second component that we have to define is we have to define the the actors
+who is involved into the situation which stakeholders um will be
+parts of this system change so it means those are actors but not necessary they are beneficiaries
+but still they are involved into the situation
+then we have to define the um transformation so the transformation is
+what's really now the essential of this policy can you define really in a few sentences what
+really lies at the heart of the system what essential change we want to impose
+that's extremely important because later on you will have to communicate that to different um
+stakeholders so you will you should be able to show them in a few sentences what's this
+transformation and sometimes they say you can do it is by what's called an elevator pitch
+so you you step into an elevator um and then when you get out a minute or two later you
+should be able to explain it to the um other people who were in the elevator so it should be
+very concise and very precise to explain so that the people really understand what you want to change
+now if you have defined this um transformation
+we have to look at the bigger picture
+so what are the um wider impacts of um of the the issue
+because you can um look at this uh change but of course it will have also an influence
+on on maybe other actors which are um in another country for example or in another city
+so um you should be able to explain what's the bigger picture
+then once we know so now we we have put in place the the problem situation we know very well
+who will benefit from it who will be involved what we want to change and how it all fits
+together in our worldview then we need to start our changes so we need to know
+who owns which process who owns a certain role in the process to finally come up to the solution
+so you should be defining the owners because if you are not defining owners
+then it's either no one's problem or everyone's problem so basically everyone thinks okay someone
+else will solve this or otherwise everyone wants uh to have a say in it so and by clearly
+dedicating who is the owner of a certain process or a certain sub-process
+this uh can be um this problem can be overcome
+and finally we have to take into account those environmental uh constraints we need to know
+okay um which constraints exist that will impact the solution um so that are environmental
+constraints which we have to address to um explain what's still be feasible and what what can be
+what can be um can be realized now this is the overall framework which you have to use in your
+in your case study i will give you some specific examples of each of those components
+so the c the the customers that can be the public the public who can benefit that um like in vienna
+we will have more space on the roads so the inhabitants of vienna will be uh beneficiary
+or it can be environmental lobbyists why in the case like the stock home case
+they are the beneficiary because in the end uh also there will be some improvement although as
+i've shown it was rather limited but there will be some improvement of air quality
+so that are two examples of beneficiaries of a certain um transformation
+the actors it can be local government officials um it can be transport companies like um
+a transport company um who has to move into the city and they have to pay a dish excess
+if you know that the margin transportation companies work on it's let's say two or three percent
+um if you then have to pay in addition uh some taxes they won't be that happy so they're clearly
+will be an actor in that process or if you are neglecting them they will um oppose to that
+then we have to um define the the transformation
+and
+for the vienna case we could define this as make individual driving less attractive than public
+transportation or ride check so you clearly try to define here okay what's the the change you
+really want to impose in the end what should be the result so as you see you can make that very
+concise because people should be uh understand this very well what's really what's your really
+goal what's your goal what you really want to um that will be the outcome of the uh process
+then the the world uh wide view um
+that's more complex so you here have to come up with the the system which relations exist in the
+system and and one of the relations that you see here is um the numbers of car on the road
+is directly related to the environmental degradation
+you we want to make individual driving less attractive and why we are wanting to do this
+because we see okay if there are more and more cars on the road environment will
+degrade and as we've seen in uh in london for example there's a lot of smog
+also in in other major cities across the world it's a huge problem so that's a direct relation
+we know that those pollutants occur due to the increased car use so that's something which we
+can incorporate in our world view then um the owner uh here we have to define um for um several
+parts okay who will be the owner and here i i have uh defined um the overall owner
+which can be a national government officials who really are in charge of the project
+who really want um to manage this product overall but then there will be other owners
+for other subtypes of course but here clearly the owner the overall owner of the process
+is the national government official because they have to impose those new regulation
+and then um environmental constraints um what we have to take into account we have to take into
+account um what's available public funding um so um if we don't know what's the public funding
+available of course it will be very difficult to make this public transportation more attractive
+because we will not have um enough money to invest in the public transportation we can make
+the individual driving less attractive but it will be um difficult to come up with an alternative
+we need to take into account uh the lobby of the drivers who will be in the beginning for sure
+be uh opposed to it and we they want to try to make it a failure we need to take into account the
+uh prevailing regulations because those laws exist so it's important that we take that into account
+so okay you can visualize it like uh it's depicted in um on this slide so um you have
+your world that's in that um circle and in that circle you have to see okay which actions you
+really have to take um how to measure them and in the end to come up with a report so you have
+an input to your system from the outside world and then into your circle you really manage
+manage that um process using the methodology that I just um defined and then um the report is what you
+output from your system so to illustrate that uh suppose you have a problem that um there is
+environmental pollution due to those high number of roads on the road as we have said with our
+methodology we want to reduce the number of cars so we can come up with a number of strategies
+we can uh change the regulation we can change infrastructure uh because we want to improve
+public transport we can uh educate people and we can explain then how to take the public transport
+we can come up with apps to uh make it easier for them uh to take the public transport we can come
+up with technological advances like e-bikes for example and all these strategies together we fit
+into a kind of um solution and once we have that we then try to define okay once we have
+that reduction of pollution and we monitor over time what is an indicator of success for example
+we want to reduce the co2 by 30 by 2035 that's a clear um indicator and then we can monitoring
+each year whether um we are nearing this um kpi and see whether we need to change some action so
+we need to uh work on on this so we define the problem we need to define what's the objective
+we come up with the strategies and then we need to define what are type of measures of success
+okay um this now concludes um my um talk then i will answer some of of your questions
+and then at 10 30 Nora will explain you how you can apply this uh system thinking to um to a case
+um i see one um question in the in the chat what they keep counteracting and i think it's it's really
+an issue we also see it in our in our in our western world that uh sometimes it takes
+very long to implement a new solution and um to do so we have learned that it's very important um to
+um take into account the proposals also from other stakeholders from the beginning
+while before we had several um changes in belgium regarding uh the implementation of
+transportation policy in major cities where we tried to change it but we didn't
+take into account the objections made by several stakeholders now from the beginning on all
+stakeholders are involved and then gradually we try to come up with a timeline and this timeline
+gradually we try to implement partial solutions so not try to come up with um a full solution
+but gradually come up with a partial a partial solution and i think in that way um we will be
+able to gradually um improve this solution and to reach the final target which we proposed from the
+beginning
+okay uh i see there are no um further questions then um nora will shortly
+introduce how we expect you to apply this system case uh to the system thinking to your case so
+it's i think very important that you apply this uh catwalk methodology in an adequate way and this
+will explain then uh by nora in um the next lecture which will start at um 10 30 so um
+i wish you all um success with um your implementation of your case and um i will
+see you back then while you're presenting your case
+okay goodbye see you later

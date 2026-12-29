@@ -1,0 +1,675 @@
+Advanced Traveler Information Systems
+          and Smart Cities
+
+
+
+                              1
+Today’s lecture
+
+Part 1: traveler information     Part 2: smart mobility
+
+
+How traffic data become advice   How connected services work
+
+
+How travelers use information    Who makes mobility decisions
+
+
+Why advice changes network       How cities apply these ideas
+conditions
+
+
+
+
+                                                   2
+ Advanced Traveler
+Information Systems
+
+
+
+
+                      3
+ATIS and traffic management
+
+                                        Observed network
+                                           conditions
+
+
+
+
+                                                                        ATMS
+                ATIS
+                                                                   Management of the
+      Information for travelers
+                                                                       network
+
+  Route, mode or departure-                                Signals, incident response
+  time choice                                              and network control
+
+
+
+
+Both can change traffic conditions. Their objectives and effects must be considered
+together.
+
+                                                                                      4
+Traffic data collection
+
+
+ Approach                       What it observes                    Question / limitation
+
+                                                                    How timely is the
+ Helicopter observation Visible traffic conditions
+                                                                    report?
+
+                                Vehicle presence or                 Coverage at fixed
+ Inductive loops
+                                absence                             locations
+
+ Transponders +                 A particular equipped               Requires suitable
+ roadside units                 vehicle                             equipment
+
+ Phones, GPS and                Mobile or aerial                    Coverage and data
+ drones                         observations                        quality
+
+
+
+These observation methods can coexist and complement one another.
+
+
+                                                                              5
+The ATIS supply chain
+
+Infrastructure supports the collection and delivery of data
+
+
+
+                                                                                Add useful
+      Collect data                         Fuse sources
+                                                                                 meaning
+
+
+
+
+ Traveler                             Deliver information                   Market information
+
+
+
+
+Data need interpretation before they become a useful information service.
+
+
+                                                                                6
+Who needs traveler information?
+
+
+Traveler                Typical decisions
+
+
+Car user                Route, departure time and parking
+
+
+Transit passenger       Service, connection and arrival time
+
+Freight / commercial
+                     Route, delivery timing and reliability
+driver
+
+
+Service quality
+Travel time, reliability, cost, comfort, safety and security
+
+
+
+                                                         7
+Static and dynamic information
+
+
+ Static: planned information                        Dynamic: changing conditions
+
+                                                    Traffic conditions and real-time
+                                                    routing
+
+ Routes and network maps                            Real-time transit schedules
+
+ Published schedules                                Incidents, roadworks and
+                                                    weather
+
+                                                    Available parking spaces
+
+
+
+
+Static information helps form a plan. Dynamic information helps respond to change.
+
+
+                                                                                     8
+Information across the trip
+
+
+    Before the trip                       During the trip                      After the trip
+
+
+
+Plan                                 Adapt                                  Review
+At home or work                      In a vehicle or                        How did the trip
+Web, phone or TV                     station                                go?
+                                     Radio, app or                          Compare the
+                                     display                                experience
+
+
+
+
+Personal devices also allow information access away from fixed locations.
+
+
+                                                                                 9
+Information flows in both directions
+
+
+
+                              Advice and alerts
+
+
+     Transport system                                      Traveler
+
+
+                           Reports and observations
+
+
+
+
+Explicit: calls, incident reports        Implicit: location, speed, toll and
+and requests for help                    roadside observations
+
+
+
+
+                                                              10
+The value of information
+
+A traveler who keeps the                               A traveler who tries
+same route                                             alternatives
+May benefit from less                                  May change route, mode or
+uncertainty                                            timing
+
+Can adjust departure time or                           Responds to the available
+expectations                                           options
+
+Does a route change define                             Will the change help the whole
+value?                                                 network?
+
+
+
+
+Value depends on the decision, the quality of the information and the traveler’s
+response.
+
+                                                                                   11
+ATIS adoption and travel duration
+
+The supplied simulation distinguishes equipped and unequipped
+drivers.
+
+
+                               Unequipped drivers
+
+
+                 Travel                             baseline
+                 Time
+                 (min)
+
+
+
+
+                                                                     Equipped drivers
+
+
+
+
+                          0%         20%        40%            60%           80%        100%
+
+                                        % of drivers equipped with ATIS
+
+
+Source: D. Florian, TPP, “Simulation-based Evaluation of Advanced Traveler
+Information Services (ATIS)”
+                                                                                               12
+A route-choice example
+
+
+                                           Route A
+                                     Capacity: 60 vehicles
+                                     Demand: 70 vehicles
+
+
+     Origin               100 vehicles need to travel                                      Destination
+
+
+
+                                           Route B
+                                     Capacity: 40 vehicles
+                                     Demand: 30 vehicles
+
+
+
+Illustrative classroom example. Counts represent vehicles per chosen time interval.
+
+
+                                                                                      13
+When too many drivers switch routes
+
+
+                      Route A       Route B        Excess
+Allocation
+                      Capacity 60   Capacity 40    demand
+
+
+Initial demand        70            30             10 vehicles
+
+
+30 switch to B        40            60             20 vehicles
+
+
+10 switch to B        60            40             0 vehicles
+
+
+Discussion
+How can an information service avoid sending too
+many drivers to the same alternative?
+
+                                                     14
+ATIS: questions of quality and fairness
+
+
+Issue                Question for discussion
+
+Value and price      How do we measure benefit? Who pays?
+
+                     How accurate and timely is it? Who bears the
+Quality and cost
+                     cost?
+                     Who gains an advantage? What data are
+Equity and privacy
+                     collected?
+                     Does it distract drivers? Can advice be
+Safety and trust
+                     misleading?
+Network              Do individual choices improve or worsen
+performance          congestion?
+
+
+
+
+                                                          15
+Smart Mobility
+in Smart Cities
+
+
+
+
+                  16
+What makes a city smart?
+
+Technology and urban models support better services and a
+better understanding of city problems.
+
+
+
+Dimension               Focus
+
+Smart mobility          Movement of people and goods
+
+Smart economy           Economic activity
+
+Smart environment       Environmental conditions
+
+Smart governance        Public decisions and coordination
+
+Smart living            Everyday urban services
+
+
+
+
+                                                    17
+Connected city: systems that coordinate
+
+
+       Information                    Exchange between                         Coordinated
+        collection                        systems                               decisions
+
+
+
+Illustrative example: a flooded street
+
+
+  Weather / incident                      Road closure                     Updated journey
+        data                              information                          advice
+
+
+
+
+“Connected” describes the infrastructure and exchange. “Smart” describes how the
+city uses them.
+
+                                                                                   18
+Peak demand and capacity
+
+Morning and afternoon demand can exceed the available
+capacity.
+
+
+
+
+Source: Hofstra University, New York.
+
+
+                                             19
+Mobility problems and possible responses
+
+
+ Challenge                                  Smart-mobility response
+
+                                            Information, coordination and demand
+ Congestion and long commutes
+                                            management
+                                            Availability information and better
+ Parking and freight access
+                                            allocation
+ Weak transit / active-travel               Integrated planning and useful
+ access                                     connections
+ Safety, energy and                         Monitoring and more sustainable travel
+ environmental impacts                      choices
+ Space, land and maintenance
+                                            More efficient use of existing resources
+ costs
+
+
+
+These responses support wider transport planning. Technology alone does not remove
+every problem.
+
+                                                                                20
+Stakeholders and shared decisions
+
+                           Travelers
+                     Choice, reliability and
+                            comfort  Transport
+              Travelers
+                                     Operator
+  City government                              Transport operators
+  Public value and    Coordination             Capacity and service
+     investment                                      quality
+                Urban                 City
+               planner             Government
+                       Urban planners
+                     Demand models and
+                        infrastructure
+
+
+
+
+                                                      21
+What stakeholders gain from the data
+
+Travelers and operators                               Planners and city
+                                                      government
+Reliable choices and smart                            Observe travel demand and
+ticketing                                             behavior
+
+Sharing resources and avoiding                        Validate models and improve
+crowding                                              future services
+
+Demand forecasts, pricing and                         Better access can support
+feedback                                              investment
+
+
+
+
+Phone, parking and ticketing data require privacy safeguards before planning use.
+
+
+                                                                                    22
+The components work together
+
+                                                               6 Operational technology /
+     7 Smart adaptation
+                                                                          ITS
+ Adjust resources to demand
+                                                               Operations and predictions
+
+ Resource changes
+
+          3 Digital
+       infrastructure                           4 APIs                           5 IT
+         Collect and                          Interfaces                   Manage stored data
+       communicate
+                    Observed mobility
+
+
+                        1 Physical infrastructure + 2 Mobility
+                         Roads, rail, hubs, people and goods
+
+
+IT stores, retrieves and transmits data. APIs provide agreed software interfaces.
+
+
+                                                                                    23
+An API connects data and applications
+
+Request: the app asks for parking availability
+
+
+                                                                  Journey-planning
+   Parking database                              API                     app
+  Occupancy records                        Agreed interface            Parking
+                                                                     information
+
+Response: agreed data return through the API
+
+ Illustrative data returned                               Value
+
+ Car park                                                 Central garage
+ Available spaces                                         12
+
+The API is an interface. It is not the database.
+
+
+                                                                      24
+SFpark: parking information and pricing
+
+
+                                      Compare with availability
+    Measure occupancy
+                                              goals
+
+
+
+
+    Publish information
+                                      Adjust prices periodically
+  Support parking choices
+
+
+
+Apps and routing                Payment and accessibility
+Guide users to parking access   Cards / mobile payment,
+points                          reminders and accessible spaces
+
+
+
+
+                                                   25
+Smart ticketing: Suica and Oyster
+
+
+Suica, Japan                     Oyster, London
+
+
+Prepaid electronic money         Card for Transport for London
+
+Transport payments               Top up or buy travelcards
+
+Shopping payments                Link a user account
+
+                                 Automatic top-up
+
+
+Common idea
+A payment medium can simplify access across journeys
+and services.
+
+                                                       26
+Multimodal journey planning
+
+Illustrative door-to-door trip
+
+
+
+       Walk                          Bus                          Rail                      Walk
+
+
+Origin                      Connection                   Connection                    Destination
+
+
+
+Citymapper and Moovit combine modes and use updated
+transport information.
+
+
+
+
+A useful plan must include the connections and the first / last part of the journey.
+
+
+                                                                                       27
+Shared mobility and ride booking
+
+
+                            Examples from the
+ Service                                                             Role in a journey
+                            course
+
+                                                                     Alternative mode and
+ Bicycle sharing            Bicing, Barclays, Vélib’
+                                                                     last mile
+
+                                                                     Access to a shared
+ Car sharing                Zipcar
+                                                                     vehicle
+
+ Ride / taxi                                                         Request a ride with a
+                            Lyft, Hailo
+ booking                                                             driver
+
+
+
+
+Historical examples. Sharing a vehicle and booking a ride are different service models.
+
+
+                                                                                     28
+Rio de Janeiro: integrated operations
+
+
+    City agencies                      Operations centre
+                                                                              Coordinated city
+  30 in the historical                 Combine real-time
+                                                                                 services
+         case                                data
+
+
+
+
+                                                                       Moovit
+                   Waze
+                                                                 Pedestrian / transit
+            Driver observations
+                                                                    observations
+
+
+
+
+Historical case study: information from several agencies supports city-wide
+coordination.
+
+                                                                                 29
+Santander: a connected urban system
+
+
+
+
+Historical case: about 10,000 sensors observe traffic, parking and environmental
+conditions.
+
+                                                                                   30
+Singapore: information across a journey
+
+
+ Journey need                   System in the historical case
+
+                                Automated MRT services and distance-based
+ Public transport
+                                fares
+
+ Payment                        Contactless e-purse for transport and other uses
+
+ Wayfinding                     Map-based web / mobile transport information
+
+                                Availability information and strategically placed
+ Parking
+                                signs
+
+ Road navigation                TMC traffic messages and dynamic alternatives
+
+
+
+Automated operation applies to specific MRT lines. Historical service names may have
+changed.
+
+                                                                                   31
+Singapore: control and inclusive mobility
+
+Network operation
+
+Video and radar observations
+24/7 tunnel monitoring
+Incident and fibre-optic heat detection
+
+
+
+Priority and accessibility
+
+B-signals reduce public transport waiting.
+Green Man Plus gives eligible pedestrians
+more crossing time after a card tap.
+
+
+
+
+Social-media feedback complements sensor data with traveler experience.
+
+
+                                                                          32
+What should smart mobility achieve?
+
+
+Aim              Meaning
+
+Informative      Useful information for different traveler needs
+
+Interactive      A better traveler experience
+
+Assistive        A safe and secure road environment
+
+Green mobility   Sustainable and environmentally friendly ITS
+
+
+
+Class discussion: where could a benefit for one
+traveler create a cost for the wider city?
+
+
+
+                                                   33
+

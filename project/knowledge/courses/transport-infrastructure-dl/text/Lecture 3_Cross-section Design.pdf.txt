@@ -1,0 +1,1047 @@
+Transport Infrastructure – 4326
+           Cross-section design
+          Prof. Dr. Ir. Ali Pirdavani
+
+
+
+
+                                        1
+Content
+1. Design vehicle dimensions
+2. Cross-section elements
+  • Roadway
+  • Paved strips
+  • Road edges
+  • Embankment
+3. Superelevation
+4. Other cross-section elements
+
+
+                                  2
+Introduction
+The cross-section?
+In each drawn cross-section, there are:
+• the road axis,
+• a plane level,
+• the groundwater level, ditch level(s).
+
+
+
+
+                                           3
+Introduction
+• Width of the carriageway and the clear height above the
+  carriageway -> f(dimensions of the vehicles)
+• Precautions for the vehicle to swerve sideways
+• We call this extra width: “the leeway for movement”
+
+
+
+
+                                                            4
+Design vehicle dimensions
+Dimensions of design vehicle
+The following dimensions are used:
+• width 2.55 m
+• height 4.00 m
+• length of 11.00 m for a vehicle with mono frame; 12.00 m for a
+  vehicle for the transport of more than 8 people; 15.00 m for a
+  tractor with trailer, and 18.00 m for a truck with trailer
+
+
+
+
+                                                                   6
+Profile of the minimum required
+space
+Is obtained by the sum of:
+• the space occupied by the design
+  vehicle due to its dimensions
+• the space required by the design
+  vehicle for horizontal and vertical
+  movements while driving
+
+
+
+
+                                        7
+Horizontal movements
+                                           Minimum space            Minimum space
+                                         stationary vehicles        driving vehicles
+Design speed (km/h)   Design vehicle
+                                       (design vehicle width)   (design vehicle width
+                                                 (m)             + residual width) (m)
+120                   Passenger car             1.9                      2.9
+100                   Passenger car             1.9                      2.9
+                      Passenger car             1.9                      2.9
+90
+                          Truck                2.55                     3.05
+                      Passenger car             1.9                     2.65
+70
+                          Truck                2.55                     3.05
+                      Passenger car             1.9                      2.4
+50
+                          Truck                2.55                      2.8
+
+
+                                                                                     8
+Vertical movements
+                                         Minimum space
+                                                               Minimum space
+Design speed (km/h)   Design vehicle   stationary vehicles
+                                                             driving vehicles (m)
+                                               (m)
+120                   Passenger car
+100                   Passenger car
+                      Passenger car
+90
+                          Truck
+                                               4.0                   4.2
+                      Passenger car
+70
+                          Truck
+                      Passenger car
+50
+                          Truck
+
+
+
+                                                                                    9
+Space for extra movement
+• In case of deviation, the driver will steer the vehicle
+• If the reaction time for this correction is considered constant, the
+  deflection is greater the faster we drive
+• -> The lane width depends on the design vehicle’s dimensions
+  and speed.
+
+
+
+
+                                                                    10
+Free space profile: object
+distances
+                                         Passing maneuver       Overtaking maneuver
+Design speed (km/h)   Design vehicle
+                                       stationary objects (m)    moving objects (m)
+120                   Passenger car             1.5                     1.8
+100                   Passenger car             1.5                     1.8
+                      Passenger car             1.0                     1.5
+90
+                          Truck                 1.0                     1.0
+                      Passenger car             1.0                     1.0
+70
+                          Truck                 1.0                     1.0
+                      Passenger car             0.5                     0.5
+50
+                          Truck                 0.5                     0.5
+
+
+
+
+                                                                                  11
+Free space profile: vertical
+profile
+                   Minimum space
+                                                Vertical profile of free
+Design vehicle   stationary vehicles   Margin
+                                                      space (m)
+                         (m)
+Truck                    5.5            0.2               5.7
+
+
+
+
+                                                                      12
+Free space profile: summary
+
+
+
+
+       Driving      Driving   Driving         Driving        Driving     Driving     Driving       Driving
+                                                                                       Freight traffic
+
+
+
+
+       Driving   Stationary    Driving   Stationary         Driving     Stationary       Driving
+                                                      Freight traffic
+                                                                                                             13
+Cross-section elements
+       Roadway:
+       • Carriage lane
+       • Road marking
+       • (Curve widening)
+       Paved strips:
+       • Buffer strip
+       • Emergency lane
+       Road edges:
+       • Median
+       • Intermediate edge
+       • Outer edge
+       Embankments
+
+
+
+
+           Outer edge
+
+      Emergency lane
+        Edge marking
+
+         Carriage lane
+        Edge marking
+           Buffer strip
+     Intermediate edge
+
+      Emergency lane
+
+         Edge marking
+
+         Carriage lane
+
+
+         Carriage lane
+
+
+         Carriage lane
+         Edge marking
+                             Cross-section elements
+
+           Buffer strip
+              Median
+           Buffer strip
+         Edge marking
+         Carriage lane
+
+
+        Carriage lane
+
+
+        Carriage lane
+        Edge marking
+
+      Emergency lane
+
+           Outer edge
+
+
+
+15
+Cross-section elements
+Roadway
+Carriage lane
+• A roadway: paved section (carriage lane + longitudinal markings
+  + widening of curves)
+• A carriage lane?
+• Function of a carriage lane?
+
+
+
+
+                                                                17
+Lane width
+The lane width is measured:
+• Exclusive edge marking
+• Including half of the lane marking, any approach marking, and
+  rush-hour lane marking                         Design
+Buffer strip     Carriage lane   Carriage lane   Carriage lane    Emergency lane                speed    Lane width (m)
+                                                                                                (km/h)
+                                                                                                120
+Median                                                                             Outer edge   100
+         Edge marking    Lane marking      Lane marking    Lane marking
+                                                                                                90            3.50
+                                                                                                70
+                                                                                                50
+
+                                                                                                                     18
+Lane and longitudinal markings
+A longitudinal marking is a continuous or broken line applied on
+the pavement’s surface.
+There are different types of longitudinal markings on motorways:
+• Edge marking
+• Lane marking
+• Approach marking
+• Parallel continuous and broken marking
+• Rush-hour lane marking
+
+                                                                   19
+Edge marking
+• What?
+• Why?
+• The other side of this line is reserved for standing still and
+  parking (except on motorways).
+
+
+
+
+                                                                   20
+Edge marking
+                                     On non-motorways
+A wide continuous stripe is white,   With carriage lanes
+                                     Surface area = 0.260 m² / m
+and its width is approximately:
+• 0.20 m on ordinary roads without   Without carriage lanes
+
+  lanes;                             Surface area = 0.200 m² / m
+
+
+
+• 0.25 m on ordinary roads with      On motorways
+  lanes;                             Surface area = 0.300 m² / m
+
+• 0.30 m on motorways.
+
+
+
+                                                                   21
+Lane marking
+
+                              Broken line
+
+                              On non-motorways
+Continuous line
+                              Surface area = 0.375 m² / □
+On non-motorways
+Surface area = 0.150 m² / m
+
+
+                              On motorways
+On motorways
+                              Surface area = 0.500 m² / □
+Surface area = 0.200 m² / m
+
+
+
+
+                                                            22
+Approach marking
+       On non-motorways
+       Surface area = 0.150 m² / □
+
+
+
+
+       On motorways
+
+       Lane separation
+       Surface area = 0.200 m² / □
+
+
+
+
+       On- and off-ramp separation
+       Surface area = 0.300 m² / □
+
+
+
+
+                                     23
+Parallel continuous and broken
+marking
+     On non-motorways
+
+
+
+
+     On motorways
+
+
+
+
+                                 24
+Rush-hour lane marking
+• For lanes that are not permanently accessible
+• Dynamic signaling during heavy traffic or rush-hour traffic
+
+                 Rush-hour lane marking on motorways
+
+
+                Surface area = 2.000 m² / □
+
+
+
+
+                                                                25
+Curve widening
+• Can be used for curves with R ≤ 300 m
+• The curve widening takes place gradually in the transition
+  curve.
+
+
+
+
+                                                               26
+Curve widening
+
+
+Curve Radius (m)   Curve Widening b (m)
+                    per Carriage Lane
+80                         0.2
+90                         0.1
+≥ 100                      0.0
+
+
+
+
+                                          27
+Cross-section elements
+Paved strips
+Paved strips
+A paved side strip is a specifically paved part of the cross-section
+adjacent to the roadway:
+• Buffer strip
+• Emergency lane
+
+
+
+
+                                                                   29
+Buffer strip
+• A relatively narrow (semi) paved strip next to the roadway
+• to correct trajectory
+• is at least 75 cm wide for motorways
+
+
+
+
+                                                               30
+Emergency lane
+As a hard shoulder that has the following functions:
+• opportunity for course correction
+• escape and rescue place for stranded vehicles
+• possible room reservation for temporary (maintenance)
+  situations
+• recognition of the motorway as a “type of road”
+
+• Width is at least 3.75 m (excluding edge marking).
+
+                                                          31
+Safety strip
+The safety strip consists of:
+• the buffer strip + the stop lane (strip)
+• the emergency lane + the stop lane
+
+• The stop lane is the unpaved part of the road edge.
+
+
+
+
+                                                        32
+Safety strip
+
+
+Design speed (km/h)   Minimum width (m)
+120                          8.6
+100                          6.0
+90                           4.9
+70                           3.0
+50                           1.5
+
+
+
+
+                                          33
+Rush-hour strip (lane)
+The emergency lane is set up as a rush-hour lane:
+• through dynamic lane signaling
+• the design speed of the rush-hour lane = 120 km/h
+• minimum width = 3.50 m
+            Carriage lane   Carriage lane   Rush-hour lane   Buffer strip
+                                                                               Stop lane
+
+
+
+
+                                                                            Safety strip
+
+
+
+
+                                                                                           34
+Exceptionally drivable course
+(Dutch: BOB)
+• Part of the road reserved for public transport
+• Not part of the general roadway
+• The minimum width is 3.15 m.
+
+
+
+
+                                                   35
+Emergency stopping bay
+• Standing still on a hard shoulder of a motorway is very
+  dangerous.
+• Stopping bays are usually located 2,000 m from each other.
+
+
+
+
+                                                               36
+Emergency stopping bay next to
+Emergency lane
+• The following dimensions apply:
+• width: 2.5 m
+• length: 60 m (10 m wedge-shaped initiation + 40 m parallel to
+  the carriageway + 10 m wedge-shaped extension)
+                                              Emergency lane
+
+
+
+
+                                                                  37
+Emergency stopping bay next to
+rush-hour lane
+• The following dimensions apply:
+• width: 4 m
+• length: 100 m (25 m wedge-shaped initiation + 30 m parallel to
+  the carriageway + 45 m wedge-shaped extension)
+                                               Rush-hour lane
+
+
+
+
+                                                                   38
+Emergency stopping bay next to
+BOB lane
+The following dimensions apply:
+• width: 4 m
+• length: 60 m (10 m wedge-shaped initiation + 40 m parallel to
+  the carriageway + 10 m wedge-shaped extension)
+
+
+
+
+                                                                  39
+Cross-section elements
+Road edges
+Road edge
+There are three types of road edges:
+• Median
+• Intermediate edge
+• Outer edge
+
+
+
+
+                                       41
+Median
+Between two lanes with opposite
+driving directions
+
+A median has the following
+functions:
+                                    Design speed   Advised minimum safety
+• separating main streams           (km/h)              lane width (m)
+• reducing crash risk               120                     29
+• space for objects or shielded     100                     20
+  obstacles (including signal       90                      16
+  bridges, signage, plants, etc.)   70                      10
+                                    50                       5
+                                                                     42
+Intermediate edge
+Between two lanes or roads with the
+same driving direction
+
+An intermediate edge has the
+following functions:
+• separates lanes
+• provides maintenance space
+
+
+
+                                      43
+Outer edge
+Between the boundary of the road and
+outside of the paved section
+
+It has the following functions:
+• realization of the stopping lane
+• space for objects (e.g., signage)
+• gradual transition to road environment
+• rainwater infiltration
+• maintenance space
+
+                                           44
+Outer edge
+    Buffer strip
+                                                                          Possible
+                                                                           ditch
+
+
+                                  Emergency lane
+
+                                                              Stop lane
+
+                                                   Safety strip
+
+
+
+                                                   Minimum safety lane
+                   Design speed (km/h)
+                                                        width (m)
+                   120                                            8.6
+                   100                                            6.0
+                   90                                             4.9
+                   70                                             3.0
+                   50                                             1.5
+                                                                                     45
+Cross-section elements
+Embankment
+Descending embankments (slope
+≤ 12,5%)
+Motorways with a design speed of 120 km/h
+• Emergency lane width: 3.75 m
+• First section of slope: 1 m wide, 5% cross slope
+• Stopping lane width = 8.60 m (safety lane width) - 3.75 m (width
+  emergency lane) = 4.85 m
+
+
+
+                Emergency lane
+
+
+                                            Stop lane
+
+                                 Safety strip                    47
+Descending embankments
+(12,5% < slope < 25%)
+Motorways with a design speed of 120 km/h
+• Emergency lane width: 3.75 m
+• First section of slope: 1 m wide, 5% cross slope
+• Safety lane width = 3.75 m (width emergency lane)+ 1.00 m +
+  2×(4.85-1.00)* = 12.45 m
+
+
+
+                Emergency lane
+
+
+
+                                            Stop lane
+
+                                 Safety strip                   48
+Descending embankments (slope
+≥ 25%)
+• Considered as an obstacle
+• A guardrail is needed!
+                          Operating width
+
+
+
+
+               Emergency lane
+
+
+
+
+                            Safety strip
+
+
+
+
+                                            49
+Ascending embankments
+
+
+     Emergency lane         Stop lane
+
+
+
+               Safety strip
+
+
+
+
+                      Operating width
+
+
+
+
+        Emergency lane
+
+
+                        Safety strip
+
+                                        50
+Superelevation
+Superelevation
+The drainage of rainwater
+• at least 2.5%
+• for the road edges = 5%
+• when a pavement width is greater than 18 m:
+  • a split profile for drainage
+  • along both sides of the roadway
+
+
+
+
+                                                52
+Superelevation
+• What?
+• Where and why?
+  • Curves
+  • Tangents
+• The superelevation is usually referred to as a percentage i in
+  road construction.
+
+
+
+
+                                                                   53
+Superelevation
+Superelevation in a tangent has a slope to both sides.
+
+Superelevation has a threefold function:
+• draining the rainwater
+• absorbing the centrifugal force in the curve
+• improve the visibility of the curve
+
+Positive or negative superelevation
+• roadways
+• roundabouts
+
+                                                         54
+Superelevation in curves
+Standard superelevation always toward the inner side
+
+      Design speed (km/h)   Superelevation needed if curve radius (m) is less than:
+      120                                            4000
+      100                                            2700
+      90                                             2000
+      70                                             800
+      50                                             300
+
+Maximum superelevation on curves:
+• main roads = 2.5%
+• other roads up to 7%
+
+                                                                                      55
+Superelevation transition
+Part of the roadway where the cross slope changes on transition
+curves
+
+The length of the superelevation transition depends on:
+• the superelevation change
+• the width of the lanes
+• the position of the turning axis in the cross-section
+
+
+
+                                                                  56
+Superelevation transition
+       Edge marking 1
+        Turning axis
+       Edge marking 2
+
+
+
+
+                            57
+Superelevation transition
+Maximum length of superelevation transition (from the drainage point
+of view):
+
+
+
+Where:
+• Lv_max: maximum superelevation length (m)
+• ie: slope at the end of the superelevation transition (%)
+• ib: slope at the start of the superelevation transition (%)
+• ΔSmin: lower relative slope limit (%)
+• B: road width between the edge markings (m)
+                                                                       58
+Superelevation transition
+Design speed                     ΔSmin: lower relative slope limit (%)
+(km/h)             1 road lane    2 road lanes         3 road lanes      4 road lanes
+All speed limits      0.5              1.0                  1.8              2.6
+
+
+
+
+                                                                                        59
+Superelevation transition
+Minimum length of superelevation transition (from the road course
+sight point of view):
+
+
+Where:
+• Lv_min: minimum superelevation length (m)
+• ie: slope at the end of the superelevation transition (%)
+• ib: slope at the start of the superelevation transition (%)
+• ΔSmax: upper relative slope limit (%)
+• a: distance between the axis of rotation and the farthest edge stripe
+  (m)
+
+                                                                          60
+Superelevation transition
+
+     Design speed (km/h)   ΔSmax: upper relative slope limit (%)
+     120                                   1.5
+     100                                   1.75
+     90                                    2.0
+     70                                    2.5
+     50                                    3.0
+
+
+
+
+                                                                   61
+Spatial slope
+The spatial slope is the resultant of the longitudinal and transversal slopes
+                          𝑆𝑝𝑎𝑡𝑖𝑎𝑙 𝑆𝑙𝑜𝑝𝑒 =      𝑖1 2 + 𝑖2 2
+Where:
+• i1: cross slope (superelevation or standard cross slope) (%)
+• i2: longitudinal slope (%)
+         Roadway                  Upper limit (%)            Lower limit (%)
+         Major roads                    9.0                        2.5
+         Minor roads                    9.0                        2.5
+
+• spatial slope too small -> water remains on the roadway
+• spatial slope too large -> if the pavement is slippery, vehicles can slide off
+                                                                                   62
+Other cross-section elements
+Guardrails
+Edges of the road
+• embankments if slope is greater than 25%
+• bridges
+
+
+
+
+                                             64
+Guardrails
+Median
+• if the width is narrower than 12 m
+
+
+
+
+                                       65
+Poles
+
+
+
+
+        66
+Bicycle and pedestrian paths
+Types:
+• a separated footpath
+• an adjacent footpath with an intermediate berm
+• an adjacent footpath with raised curbstone
+• a pedestrian zone or pedestrian street
+
+• a separated cycle path
+• an adjacent cycle path with an intermediate berm
+• an adjacent cycle path with raised curbstone
+• a bicycle lane
+• a bicycle suggestion lane
+• a bicycle boulevard
+
+                                                     67
+Separated footpath
+
+
+
+
+                     68
+Adjacent footpath with an
+intermediate berm
+
+
+
+
+                            69
+Adjacent footpath with raised
+curbstone
+
+
+
+
+                                70
+Pedestrian zone or pedestrian
+street
+
+
+
+
+                                71
+Separated cycle path
+
+
+
+
+                       72
+Adjacent cycle path with an
+intermediate berm
+
+
+
+
+                              73
+Adjacent cycle path with raised
+curbstone
+
+
+
+
+                                  74
+Bicycle lane
+• With parallel broken lines
+• Red color or with a distinct road
+
+
+
+
+                                      75
+Suggested bicycle lane
+• Not a real bicycle path!
+• Nothing but a painted section of roadway on which you can
+  drive a car and are allowed to stop or even park!
+
+
+
+
+                                                              76
+Bicycle boulevard
+
+
+
+
+                    77
+Cycle path dimensions
+                     Intensity (expected number of
+Type                                                 Standard width (m)
+                              cyclists/hour)
+                                0 – 250                    ≥ 2.00
+One-way cycle path
+                                > 250                      ≥ 3.00
+                                0 – 250                    ≥ 3.00
+Two-way cycle path
+                                > 250                      ≥ 4.00
+                                0 – 250                    ≥ 4.00
+Bicycle highway
+                                > 250                      ≥ 6.00
+
+
+
+
+                                                                          78
+Dimensions and clearance of
+paths
+Footpaths
+• The width = 0.75 m and the height = 2.00 m.
+• Maneuvering area:
+   • width = 0 and the height = 0.25 m. The height of the free space profile is usually 2.50
+     m.
+
+
+Pedestrian zone
+• At least 2.00 m wide; in shopping streets, the footpath will be 5.00 m wide.
+
+• A unilateral slope of 2.5% for bicycle paths
+• A unilateral slope of 1% for footpaths
+                                                                                           79
+Alignment of pedestrian and
+bicycle paths
+Longitudinal slopes:
+• moving through with muscle power
+• maximum slope for footpaths: 8-12%
+• maximum slope for bicycle paths?
+  • ‘ideal’ slope -> 1/(20xh)
+  • ‘reasonable’ slope -> 1/(10xh)
+  • ‘permissible’ slope -> 1/(5xh)
+
+  • h = the difference in level (m)
+
+                                       80
+Longitudinal slope for bicycle
+paths
+
+
+
+
+                                 81
+Horizontal alignment for paths
+No curve radius limitation for footpaths
+
+Cycle paths
+• high speed: Rmin= 8.00 m and for moped riders Rmin= 30.00 m
+• low speed: for all users Rmin= 4.00 to 5.00 m
+
+
+
+
+                                                                82
+ Pedestrian crossing dimensions
+
+Perpendicular crossing   Slanted crossing
+
+
+
+                                            Slanted ≥ 2,80 m
+
+
+
+
+                                                               83
+Cyclist crossing dimensions
+
+
+                              Slanted ≥ 2,80 m
+
+
+
+
+                                                 84
+Parking
+
+
+
+
+          85
+Parking
+
+
+
+
+          86
+Parking
+
+
+
+
+          87
+Parking
+                Slanted parking     Slanted parking
+
+
+
+
+      0.40m at 60°   4.75m at 60°     4.75m at 60°
+      0.40m at 45°   4.45m at 45°     4.45m at 45°
+      0.30m at 30°   3.90m at 30°     3.90m at 30°
+
+
+
+
+                                                      88
+Lighting
+• Pole height based on road type
+• common heights: 6-8-10 m
+• intermediate distances: 30-40 m
+• higher -> greater spacings
+
+
+
+
+                                    89
+Utility lines
+• Preferably 'easily accessible’: median, parking lane,…
+• Rather wider than 1.50 m
+
+
+
+
+                                                           90
+Questions?
+

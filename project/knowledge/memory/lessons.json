@@ -1,0 +1,677 @@
+[
+  {
+    "text": "When save_note fails for a non-verbatim quote, re-read the file and copy an exact sentence from the returned text instead of guessing a phrase.",
+    "count": 1,
+    "last_run": "1792496890"
+  },
+  {
+    "text": "When download fails from the file preview and 'More options' menu, construct the direct file URL using the content id pattern that worked for a prior chapter.",
+    "count": 1,
+    "last_run": "1792496890"
+  },
+  {
+    "text": "If a document page shows only the table-of-contents panel with no viewer controls, close the TOC or open file preview to reveal the download control.",
+    "count": 1,
+    "last_run": "1792496890"
+  },
+  {
+    "text": "When the course outline and /ultra/courses pages repeatedly load empty with no controls, use the Institution Page Courses link as an alternate entry point.",
+    "count": 1,
+    "last_run": "1792496890"
+  },
+  {
+    "text": "If the target chapter is not under the expected module section, expand the Handbook folder in Course content where chapter files are directly linked.",
+    "count": 1,
+    "last_run": "1792496890"
+  },
+  {
+    "text": "When a file viewer page shows only the table-of-contents panel, close the TOC or open file preview to reveal download controls instead of re-navigating.",
+    "count": 1,
+    "last_run": "1792497401"
+  },
+  {
+    "text": "When direct download and the 'More options' menu both fail, construct the direct file URL using the content id pattern that worked for a prior chapter.",
+    "count": 1,
+    "last_run": "1792497401"
+  },
+  {
+    "text": "If the course outline or /ultra/courses repeatedly loads empty with no controls, use the Institution Page Courses link as an alternate entry point.",
+    "count": 1,
+    "last_run": "1792497401"
+  },
+  {
+    "text": "When you keep re-reading a file to find a verbatim quote and save_note keeps failing, copy an exact string you know appears in the text rather than re-reading from offset 0 again.",
+    "count": 1,
+    "last_run": "1792497401"
+  },
+  {
+    "text": "If the target chapter isn't under the expected module section, expand the Handbook folder in Course content where chapter files are directly linked.",
+    "count": 1,
+    "last_run": "1792497401"
+  },
+  {
+    "text": "When a 'Next' button leads to an unloaded file viewer with no text, return to the course outline rather than clicking Next to advance items.",
+    "count": 1,
+    "last_run": "1792497449"
+  },
+  {
+    "text": "When save_note keeps failing on a quote, stop re-reading from offset 0 repeatedly; instead paste a short phrase you already know appears in the chapter text.",
+    "count": 1,
+    "last_run": "1792497449"
+  },
+  {
+    "text": "When the course outline and /ultra/courses both load empty repeatedly, use the Institution Page Courses link (control 5) as the alternate entry point.",
+    "count": 1,
+    "last_run": "1792497449"
+  },
+  {
+    "text": "When a target chapter isn't under the expected module, expand the Handbook folder in Course content where chapters are directly linked.",
+    "count": 1,
+    "last_run": "1792497449"
+  },
+  {
+    "text": "When download via the viewer and 'More options' menu both fail, construct the direct file URL using the content id pattern from a prior successful chapter.",
+    "count": 1,
+    "last_run": "1792497449"
+  },
+  {
+    "text": "Course pages can load empty; reloading the same address after a short wait is the first fix.",
+    "count": 10,
+    "last_run": "1792498281"
+  },
+  {
+    "text": "When repeated download and 'More options' attempts fail on a file viewer, stop retrying and construct the direct file URL from the content id pattern instead of re-opening the same viewer.",
+    "count": 1,
+    "last_run": "1792498825"
+  },
+  {
+    "text": "When the course outline page keeps loading empty, verify content via the Courses list and 'Course content' expander rather than repeated goto/reload loops.",
+    "count": 1,
+    "last_run": "1792498825"
+  },
+  {
+    "text": "When lecture video and file items share a broken file id and return empty viewers, abandon that course's material and pivot to untouched courses instead of re-exploring the same items.",
+    "count": 1,
+    "last_run": "1792498825"
+  },
+  {
+    "text": "When a file viewer shows only the table-of-contents panel, close the TOC or open the file preview to reveal the download control before attempting download.",
+    "count": 1,
+    "last_run": "1792498825"
+  },
+  {
+    "text": "When course cards render as '.courseUnavailable' with no usable links, switch to a different entry point such as the Institution Page Courses link instead of clicking catalogue 'More info' repeatedly.",
+    "count": 1,
+    "last_run": "1792498825"
+  },
+  {
+    "text": "When a file viewer shows only the table-of-contents panel, click the close TOC control to reveal the download control before retrying download.",
+    "count": 1,
+    "last_run": "1792499007"
+  },
+  {
+    "text": "When you get 'Page Not Found' after a goto, use the nav Courses link to re-enter the course list instead of repeating the same goto URL.",
+    "count": 1,
+    "last_run": "1792499007"
+  },
+  {
+    "text": "Stop re-opening the same broken course outline repeatedly; after two empty loads of the same outline, pivot to a different course or use the Courses list entry point.",
+    "count": 1,
+    "last_run": "1792499007"
+  },
+  {
+    "text": "When course cards show as '.courseUnavailable', click the course card itself from the visible list rather than the 'More info' catalogue buttons to reach the outline.",
+    "count": 1,
+    "last_run": "1792499007"
+  },
+  {
+    "text": "When a file link downloads nothing and the file viewer stays empty, abandon that file/course rather than cycling download, goto, and reload for many steps.",
+    "count": 1,
+    "last_run": "1792499007"
+  },
+  {
+    "text": "Repeating `click` on the same target does not change the page. Pick a different control or a different action.",
+    "count": 1,
+    "last_run": "1792499151"
+  },
+  {
+    "text": "Repeating `read_file` on the same target does not change the page. Pick a different control or a different action.",
+    "count": 49,
+    "last_run": "1792578806"
+  },
+  {
+    "text": "When read_file keeps returning null for a saved text file, stop re-reading the same target; instead navigate to the source page and use read_page to get visible text for a quote.",
+    "count": 1,
+    "last_run": "1792499834"
+  },
+  {
+    "text": "When save_note fails for lack of a verbatim quote, read the source page directly with read_page rather than repeatedly attempting read_file on the saved text file.",
+    "count": 1,
+    "last_run": "1792499834"
+  },
+  {
+    "text": "After three failed read_file attempts on one file, pivot to another accessible material or page instead of retrying with different offsets.",
+    "count": 1,
+    "last_run": "1792499834"
+  },
+  {
+    "text": "If a saved pptx has no extracted text, open the course Content item and read the rendered page rather than trying read_file on the pptx binary.",
+    "count": 1,
+    "last_run": "1792499834"
+  },
+  {
+    "text": "When read_file keeps returning null for a saved text file despite the file being listed in saved_files/texts_ready, stop retrying it with new offsets; instead navigate to the source page and use read_page to capture visible text for a verbatim quote.",
+    "count": 1,
+    "last_run": "1792500397"
+  },
+  {
+    "text": "When save_note keeps failing for lack of a verbatim quote, switch sources rather than re-reading the same file repeatedly; open the original course page and quote from the text read_page returns.",
+    "count": 1,
+    "last_run": "1792500397"
+  },
+  {
+    "text": "If repeated read_file calls on one target return null more than twice, treat that target as broken and pivot to a different file or course instead of cycling offsets and course names.",
+    "count": 1,
+    "last_run": "1792500397"
+  },
+  {
+    "text": "When a saved file's relative path and filename are ambiguous (course prefix vs. filename), resolve the exact name from saved_files once and read_page the source page instead of guessing names across courses.",
+    "count": 1,
+    "last_run": "1792500397"
+  },
+  {
+    "text": "If the run ends with the browser still open and a 'close Firefox/stop geckodriver' stop reason, close the browser session at the start of the next run before navigating.",
+    "count": 1,
+    "last_run": "1792500397"
+  },
+  {
+    "text": "When a save_note fails for lack of a verbatim quote, use read_page on the currently visible page to grab an exact visible sentence instead of re-reading the saved text file that keeps returning null.",
+    "count": 1,
+    "last_run": "1792500773"
+  },
+  {
+    "text": "When read_file on a saved page text returns null while the matching course outline is open, call read_page to capture the visible page text rather than retrying read_file with offset variations.",
+    "count": 1,
+    "last_run": "1792500773"
+  },
+  {
+    "text": "Do not save unsentences like 'No more content items to load' as note quotes; if read_page returned no course material, reload the outline first so real content is visible before writing the note.",
+    "count": 1,
+    "last_run": "1792500773"
+  },
+  {
+    "text": "When read_file keeps failing for a saved text file across many steps, stop the read_file loop after two failures and switch to read_page on the source page as the alternative extraction method.",
+    "count": 1,
+    "last_run": "1792500773"
+  },
+  {
+    "text": "Confirm the active course context matches the saved file's course before calling read_file on a saved page text; reading a file under the wrong course name returns 'No extracted text' or null.",
+    "count": 1,
+    "last_run": "1792500773"
+  },
+  {
+    "text": "When read_file returns null repeatedly on a saved page text, stop retrying and switch to read_page on the live page to capture visible text instead.",
+    "count": 1,
+    "last_run": "1792502169"
+  },
+  {
+    "text": "When a saved text file returns 'No extracted text ... in <course>' errors, verify the course context matches the file's course before reading it again.",
+    "count": 1,
+    "last_run": "1792502169"
+  },
+  {
+    "text": "When save_note fails on a quote, do not quote navigation chrome like 'No more content items to load'; copy a substantive sentence from the visible page body.",
+    "count": 1,
+    "last_run": "1792502169"
+  },
+  {
+    "text": "When read_page returns null on a course outline, expand the Content area first to load page text rather than repeating read_page on the same view.",
+    "count": 1,
+    "last_run": "1792502169"
+  },
+  {
+    "text": "When a file viewer shows only the table-of-contents panel with no download control, close the TOC or open the file preview to reveal download.",
+    "count": 1,
+    "last_run": "1792502169"
+  },
+  {
+    "text": "When read_file on a saved page keeps returning null despite the file being in saved_files, use read_page on the live course page and quote a visible sentence instead of retrying read_file.",
+    "count": 1,
+    "last_run": "1792502176"
+  },
+  {
+    "text": "When write/save_note fails because no verbatim quote is available, use read_page to capture the current page text and copy an exact sentence from it rather than guessing a phrase.",
+    "count": 1,
+    "last_run": "1792502176"
+  },
+  {
+    "text": "Before writing a note, check course_context notes; if the course already has a note, stop targeting it and pivot to the course genuinely missing notes.",
+    "count": 1,
+    "last_run": "1792502176"
+  },
+  {
+    "text": "When a saved page text belongs to a different course than the current context, navigate to that course first so reads resolve against the correct course.",
+    "count": 1,
+    "last_run": "1792502176"
+  },
+  {
+    "text": "After two failed attempts at the same file or page, stop repeating the action and switch to an alternate control (e.g., read_page or opening content) to get citable text.",
+    "count": 1,
+    "last_run": "1792502176"
+  },
+  {
+    "text": "When read_file keeps returning null and read_page also returns none, close the stale browser window/stop geckodriver and restart the agent instead of cycling read/goto.",
+    "count": 1,
+    "last_run": "1792502436"
+  },
+  {
+    "text": "When save_note fails on a blank page, stop using filler page strings like 'No more content items to load' as quotes; navigate to a page with real body text first.",
+    "count": 1,
+    "last_run": "1792502436"
+  },
+  {
+    "text": "Open a course's content/pptx file in the correct course context to extract text; reading a saved page file under the wrong course returns no extracted text.",
+    "count": 1,
+    "last_run": "1792502436"
+  },
+  {
+    "text": "After an outline loads but its content items aren't open, click the Content control to expand items rather than re-reading the same outline page.",
+    "count": 1,
+    "last_run": "1792502436"
+  },
+  {
+    "text": "When the only remaining gap is a single course and repeated read_file on its saved text returns null, switch to read_page on that course's live page to get a verbatim quote.",
+    "count": 1,
+    "last_run": "1792502436"
+  },
+  {
+    "text": "When save_note fails on a guessed quote, use read_page on the current page to capture exact visible text instead of inventing a sentence like 'No more content items to load'.",
+    "count": 1,
+    "last_run": "1792502451"
+  },
+  {
+    "text": "When read_file keeps returning null for a saved page text, stop retrying offsets and switch to read_page on the live page to get a verbatim quote.",
+    "count": 1,
+    "last_run": "1792502451"
+  },
+  {
+    "text": "When a saved file's read_file fails with 'No extracted text for X in <wrong course>', navigate into the correct course context before reading or quoting it.",
+    "count": 1,
+    "last_run": "1792502451"
+  },
+  {
+    "text": "When save_note keeps failing for a gap course, quote a substantive sentence from the page body rather than boilerplate UI text such as 'No more content items to load'.",
+    "count": 1,
+    "last_run": "1792502451"
+  },
+  {
+    "text": "After a note is saved and feedback confirms it, stop re-reading that course's text and move to the remaining gap course immediately.",
+    "count": 1,
+    "last_run": "1792502451"
+  },
+  {
+    "text": "Repeating `video` on the same target does not change the page. Pick a different control or a different action.",
+    "count": 25,
+    "last_run": "1792642699"
+  },
+  {
+    "text": "When read_file returns null repeatedly on the saved course texts, stop retrying it; instead capture a verbatim quote via read_page on the visible course page.",
+    "count": 1,
+    "last_run": "1792503640"
+  },
+  {
+    "text": "When video attempts on a specific mp4 link keep returning null, stop re-attempting the same link after two failures and pivot to a different source or course.",
+    "count": 1,
+    "last_run": "1792503640"
+  },
+  {
+    "text": "After two consecutive null results from the same action on the same target, switch to a different action (read_page, scroll, or a different course) rather than reformulating the same attempt.",
+    "count": 1,
+    "last_run": "1792503640"
+  },
+  {
+    "text": "When read_file and video both fail repeatedly across many steps, abandon the blocked course and work an untouched course whose material is known readable.",
+    "count": 1,
+    "last_run": "1792503640"
+  },
+  {
+    "text": "If the run is looping between read_file, read_page, and video with all returning null, recognize the site is failing for these sources and stop the loop instead of cycling actions.",
+    "count": 1,
+    "last_run": "1792503640"
+  },
+  {
+    "text": "When read_file, video, and read_page all return null repeatedly on the same target, stop retrying; acknowledge the page/tab is likely broken and surface the blocker (e.g. stale browser session) rather than cycling actions.",
+    "count": 1,
+    "last_run": "1792503697"
+  },
+  {
+    "text": "When a tool (read_file) returns null across many different targets, treat it as a global tool failure and stop issuing it — switch to a different tool class or report the failure instead of trying one more target per step.",
+    "count": 1,
+    "last_run": "1792503697"
+  },
+  {
+    "text": "When several consecutive tool calls all return null on different controls (read_file, video, read_page, scroll), stop and check whether the browser session is stale before continuing the study plan.",
+    "count": 1,
+    "last_run": "1792503697"
+  },
+  {
+    "text": "Do not interleave the same failing action (read_file/video) with small variations across dozens of steps; cap retries at ~2 per target and then pivot the whole approach.",
+    "count": 1,
+    "last_run": "1792503697"
+  },
+  {
+    "text": "When stop reason indicates a prior browser session is still open, close the stale Firefox/geckodriver session first rather than starting new navigation on top of it.",
+    "count": 1,
+    "last_run": "1792503697"
+  },
+  {
+    "text": "A note quote must be copied word for word from text the agent has read; paraphrases get rejected.",
+    "count": 30,
+    "last_run": "1792577473"
+  },
+  {
+    "text": "When read_file returns null repeatedly across many steps, stop retrying it and instead copy a verbatim quote from text already returned in prior feedback to write the note.",
+    "count": 1,
+    "last_run": "1792503724"
+  },
+  {
+    "text": "When a file viewer shows only the table-of-contents panel, click the close/open TOC control to reveal download and content controls instead of re-reading files.",
+    "count": 1,
+    "last_run": "1792503724"
+  },
+  {
+    "text": "Do not alternate between read_file and save_note with the same target; if save_note keeps rejecting quotes, use a known exact sentence already shown in feedback rather than re-reading.",
+    "count": 1,
+    "last_run": "1792503724"
+  },
+  {
+    "text": "When read_file and video both return null on the same course, pivot to a different saved text or course rather than cycling the same broken controls.",
+    "count": 1,
+    "last_run": "1792503724"
+  },
+  {
+    "text": "When the IST course outline shows a lecture video link (control 24), click it to get a transcript source instead of looping on null read_file calls.",
+    "count": 1,
+    "last_run": "1792503724"
+  },
+  {
+    "text": "Repeating `save_note` on the same target does not change the page. Pick a different control or a different action.",
+    "count": 42,
+    "last_run": "1792579927"
+  },
+  {
+    "text": "When a save_note action fails with a blocking error, do not repeat the same save_note/target; switch to a different action or target instead of retrying with quote_id 14 many times.",
+    "count": 1,
+    "last_run": "1792506833"
+  },
+  {
+    "text": "When the video action on a document-viewer URL repeatedly returns no lecture video, stop re-issuing video on that same target and move to a different stage or course.",
+    "count": 1,
+    "last_run": "1792506833"
+  },
+  {
+    "text": "Do not alternate between two repeatedly blocked actions (video on the mp4 document and save_note with quote_id 14) for many steps; after one block each, change task.",
+    "count": 1,
+    "last_run": "1792506833"
+  },
+  {
+    "text": "When the IST notes stage is overdue with 0 notes after 4 read texts, try save_note once with a fresh quote_id drawn from the current citable_sentences list, then abandon if blocked rather than looping.",
+    "count": 1,
+    "last_run": "1792506833"
+  },
+  {
+    "text": "When citable_sentences appears empty at one step but populated later, do not re-read the same file from the start; check feedback for the current list before choosing a quote.",
+    "count": 1,
+    "last_run": "1792506833"
+  },
+  {
+    "text": "When `save_note` is blocked for repeating on the same target, stop retrying the same quote_id and change the quote, target, or note structure instead.",
+    "count": 1,
+    "last_run": "1792506850"
+  },
+  {
+    "text": "When `video` fails with no lecture video found on a document URL, stop re-issuing `video` on the same URL and move to a different stage.",
+    "count": 1,
+    "last_run": "1792506850"
+  },
+  {
+    "text": "Alternate between unrelated stages (video vs save_note) instead of committing to one; the repeated context-switching wasted many steps without progress.",
+    "count": 1,
+    "last_run": "1792506850"
+  },
+  {
+    "text": "When `citable_sentences` is empty, re-read the source file once from offset 0 to regenerate verbatim quotes rather than guessing.",
+    "count": 1,
+    "last_run": "1792506850"
+  },
+  {
+    "text": "When a course stage is marked failed, do not keep attempting the same recovery action on the same item; confirm the stage status and pivot to remaining stages.",
+    "count": 1,
+    "last_run": "1792506850"
+  },
+  {
+    "text": "When save_note returns 'blocked for repeating on the same target', stop retrying the same note; switch to a different target or action (e.g. move to another stage) instead of re-submitting identical content.",
+    "count": 1,
+    "last_run": "1792506860"
+  },
+  {
+    "text": "When the video action repeatedly fails on a document URL hosting an mp4, abandon that approach; do not re-issue the same video action on the same page address.",
+    "count": 1,
+    "last_run": "1792506860"
+  },
+  {
+    "text": "When citable_sentences is provided in feedback, use a quote_id from that list for save_note rather than re-reading files from offset 0 to hunt for verbatim text.",
+    "count": 1,
+    "last_run": "1792506860"
+  },
+  {
+    "text": "When a course video is already open in the document viewer, treating the document URL as the video's page address kept failing; stop re-deriving and switch to productive stages instead of looping on video.",
+    "count": 1,
+    "last_run": "1792506860"
+  },
+  {
+    "text": "Do not alternate endlessly between two blocked actions (video and save_note); after two failures on the same control, pivot decisively to a different course, stage, or control.",
+    "count": 1,
+    "last_run": "1792506860"
+  },
+  {
+    "text": "When `save_note` is blocked as a repeated action on the same target, stop rewriting the note and switch to a different stage instead of retrying with another quote_id.",
+    "count": 1,
+    "last_run": "1792506865"
+  },
+  {
+    "text": "If `video` keeps failing on a document-viewer URL, stop passing that URL; the document page is not a valid video page address, so move on to another task.",
+    "count": 1,
+    "last_run": "1792506865"
+  },
+  {
+    "text": "Do not trust the plan's 'failed' stage label as a reason to re-attempt an action that already failed repeatedly; after two identical failures, abandon that item and work a different stage.",
+    "count": 1,
+    "last_run": "1792506865"
+  },
+  {
+    "text": "When the same `save_note` call is repeatedly rejected, the problem is the repeated-target control, not the quote; change target or action rather than rephrasing the note body.",
+    "count": 1,
+    "last_run": "1792506865"
+  },
+  {
+    "text": "Track your last action type and target before each step; if the previous several steps alternate between two blocked actions (save_note/video), force a pivot to an untouched stage or course.",
+    "count": 1,
+    "last_run": "1792506865"
+  },
+  {
+    "text": "When save_note keeps failing because the page's citable_sentences belong to a different course than the one you need notes for, navigate to the target course's own document first instead of re-reading saved files from that other course.",
+    "count": 1,
+    "last_run": "1792506893"
+  },
+  {
+    "text": "Repeating read_file on the same saved file across many steps does not yield a new verbatim quote; once it's blocked, open the target course's presentation page in the browser so its citable_sentences are in scope.",
+    "count": 1,
+    "last_run": "1792506893"
+  },
+  {
+    "text": "When the current page's citable_sentences are for Transport Infrastructure but IST notes are needed, use goto to an IST presentation page (e.g. the Traffic Detectors deck) rather than groping through the IST outline expander.",
+    "count": 1,
+    "last_run": "1792506893"
+  },
+  {
+    "text": "Clicking a 'Course content' expander repeatedly does not produce notes; use it only to reach document pages, then act on the document itself.",
+    "count": 1,
+    "last_run": "1792506893"
+  },
+  {
+    "text": "If the video action fails on a document URL but a More options menu exposes Download, click Download on the mp4 so the system transcribes it instead of re-trying video.",
+    "count": 1,
+    "last_run": "1792506893"
+  },
+  {
+    "text": "When blocked from re-reading a file or repeating save_note, switch to a different saved file or topic instead of retrying the same target repeatedly.",
+    "count": 1,
+    "last_run": "1792577182"
+  },
+  {
+    "text": "Quote IDs are tied to the specific file they were read from; don't use an STP transcript quote id in an IST note—read the correct course's text first.",
+    "count": 1,
+    "last_run": "1792577182"
+  },
+  {
+    "text": "If the course outline and /ultra/courses pages keep loading empty, use the Institution Page Courses link as an alternate entry point rather than looping reloads.",
+    "count": 1,
+    "last_run": "1792577182"
+  },
+  {
+    "text": "When a video attempt fails and feedback repeats, pivot to the notes stage using an already-read transcript's citable sentence ids instead of retrying videos.",
+    "count": 1,
+    "last_run": "1792577182"
+  },
+  {
+    "text": "When a file viewer shows only the table-of-contents panel, close the TOC or open file preview to reveal the download control before retrying download.",
+    "count": 1,
+    "last_run": "1792577182"
+  },
+  {
+    "text": "Repeated save_note calls on the same radar/sensor note target were blocked; vary the note target or stop retrying the same save.",
+    "count": 1,
+    "last_run": "1792577335"
+  },
+  {
+    "text": "After several save_note blocks with citable sentences already available, stop re-issuing save_note and switch to a different browser action.",
+    "count": 1,
+    "last_run": "1792577335"
+  },
+  {
+    "text": "When notes stage lags (6 texts read, only 2 notes), read a saved text once to get fresh quote ids, then immediately write the note instead of looping re-reads.",
+    "count": 1,
+    "last_run": "1792577335"
+  },
+  {
+    "text": "Do not keep re-reading the same IST text from offset 0 when a repeat block appears; pick a different saved text or a different offset.",
+    "count": 1,
+    "last_run": "1792577335"
+  },
+  {
+    "text": "When the feedback requires a browser action but the open todo is a notes stage, choose one concrete goto to the relevant course outline rather than alternating disallowed file reads and blocked saves.",
+    "count": 1,
+    "last_run": "1792577335"
+  },
+  {
+    "text": "When save_note keeps failing on quote mismatch, stop reusing quote ids from an unrelated course's transcript; read a saved text of the current course first to get verified citable sentences for that course.",
+    "count": 1,
+    "last_run": "1792579851"
+  },
+  {
+    "text": "Repeating save_note on the same quote_id across many steps does not advance the stage; if a save fails twice, change action (browser step) instead of retrying the same note.",
+    "count": 1,
+    "last_run": "1792579851"
+  },
+  {
+    "text": "When the current course is X, do not write notes using citable sentences that belong to course Y; the mismatch wastes steps and leaves the real stage open.",
+    "count": 1,
+    "last_run": "1792579851"
+  },
+  {
+    "text": "After two empty loads or failed clicks on the same course-content expander, switch to another entry point (Courses list or Institution Page) rather than clicking it again.",
+    "count": 1,
+    "last_run": "1792579851"
+  },
+  {
+    "text": "Track which note topics already exist (e.g. functional areas, detectors, case studies) so save_note targets a genuinely new topic rather than re-attempting an already-saved one.",
+    "count": 1,
+    "last_run": "1792579851"
+  },
+  {
+    "text": "When save_note keeps failing on IST, stop re-reading the saved file from offset 0 and instead pick a fresh quote_id from the citable_sentences already in feedback for the current course.",
+    "count": 1,
+    "last_run": "1792579538"
+  },
+  {
+    "text": "Do not save a note for one course using quote_ids that belong to a different course's transcript; match the quote to the current course's text.",
+    "count": 1,
+    "last_run": "1792579538"
+  },
+  {
+    "text": "When notes stage stalls for one course, verify the quote's source course before calling save_note rather than cycling read_file and save_note on the wrong text.",
+    "count": 1,
+    "last_run": "1792579538"
+  },
+  {
+    "text": "If a video stage is marked failed but notes remain open, focus only on notes with verified quotes instead of alternating click on the course content expander and read_file without progress.",
+    "count": 1,
+    "last_run": "1792579538"
+  },
+  {
+    "text": "When repeated save_note calls on the same stage fail, change the quote_id and note topic once; if it still fails, abandon that stage and advance a different stage or course.",
+    "count": 1,
+    "last_run": "1792579538"
+  },
+  {
+    "text": "When `save_note` returns null repeatedly with quote-mismatch feedback for a course, stop retrying with ids from the wrong course's text; only cite sentences returned from that course's own `read_file` output.",
+    "count": 1,
+    "last_run": "1792581710"
+  },
+  {
+    "text": "When a `video` action fails several times on different lectures in the same Kaltura gallery, stop cycling through gallery items and pivot to a different open stage instead of trying more lectures.",
+    "count": 1,
+    "last_run": "1792581710"
+  },
+  {
+    "text": "When `read_file` keeps returning the same citable-sentence list across retries, change strategy rather than re-reading from offset 0 or reusing the same quote_id.",
+    "count": 1,
+    "last_run": "1792581710"
+  },
+  {
+    "text": "Before saving a note, confirm the citable sentence's source document matches the target course; using a quote from another course's transcript gets rejected as off-topic.",
+    "count": 1,
+    "last_run": "1792581710"
+  },
+  {
+    "text": "When a course's videos stage is blocked and its notes stage needs a quote, use `read_file` on that course's saved text once to obtain fresh citable sentences, then immediately save the note instead of repeating browser attempts.",
+    "count": 1,
+    "last_run": "1792581710"
+  },
+  {
+    "text": "When a `video` action fails repeatedly on the same Kaltura lecture, switch to a different untried lecture rather than retrying the same target.",
+    "count": 1,
+    "last_run": "1792589870"
+  },
+  {
+    "text": "After two empty loads of the same course outline, pivot to a different course or the Courses list instead of re-opening the same URL.",
+    "count": 1,
+    "last_run": "1792589870"
+  },
+  {
+    "text": "When readings saved for a course have no citable sentences, read that course's own saved text to obtain a verbatim quote instead of borrowing quotes from another course's material.",
+    "count": 1,
+    "last_run": "1792589870"
+  },
+  {
+    "text": "After `wait` shows an item still not ticked, stop waiting and move to a different control rather than repeating wait on the same page.",
+    "count": 1,
+    "last_run": "1792589870"
+  },
+  {
+    "text": "Stop re-reading a saved text from offset 0 repeatedly; fetch a fresh verbatim quote once and immediately use it in `save_note`.",
+    "count": 1,
+    "last_run": "1792589870"
+  }
+]

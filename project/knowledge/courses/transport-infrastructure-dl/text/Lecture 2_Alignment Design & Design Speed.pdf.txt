@@ -1,0 +1,833 @@
+Transport Infrastructure – 4326
+       Design Speed, Sight & Alignment
+           Prof. Dr. Ir. Ali Pirdavani
+
+
+
+
+                                         1
+Content
+1. Introduction
+2. Design speed
+3. Sight
+4. Horizontal alignment
+5. Vertical alignment
+6. Examples
+7. Combination of horizontal and vertical curves
+
+
+                                                   2
+Introduction
+• Social function of road -> smooth and safe mobility of people
+• The calculations are done based on the design speed.
+• Additional requirements: driving technical requirements, optical
+  requirements, and safety requirements
+• The axis of the road is a spatial curve
+  • split into a horizontal and a vertical plane (horizontal and vertical
+    alignment)
+
+
+
+
+                                                                            3
+Design speed
+Design speed
+• Design speed is the speed at which a road is designed, i.e., a
+  car can drive comfortably and safely at that speed everywhere
+  (including curves).
+• Design speeds by road type
+  • Urban or rural
+  • Main roads, regional roads, interlocal roads, local roads
+• Not to be confused:
+  • Speed limit
+  • Design speed
+  • Operational speed
+  • 85 percentile point speed
+
+                                                                   5
+Design speed: definitions
+The 85th percentile speed
+• the actual speed driven by 85% of drivers
+
+The design speed
+• a reflection of the speed most drivers choose
+
+Speed limit
+• speed limit is the highest speed allowed on a road section.
+• < design speed
+
+                                                                6
+Design speed: application
+• Main roads (motorways): 120 km/h
+                                                 Design speed
+     Road type
+                                Parallel roads            Short parallel roads
+
+     Non-motorway roads along
+                                 120/100/90                     100/90
+     the motorway
+
+
+• Direct connecting lanes: 90 km/h
+• Semi-direct connecting lanes: 70 km/h
+• Indirect connecting lanes: 50 km/h
+
+                                                                                 7
+Sight
+Sight
+Drivers must have a proper view of the course of the road: safety
+and comfort
+• Safety: timely identification of unexpected events
+• Comfort: to be able to perform the necessary maneuvers in time
+  and comfortably
+
+Sight length (=sight distance) is the distance between the
+observation and the viewpoints.
+• An observation point is where the driver's eye is located.
+• A viewpoint is the point that the driver is looking at.
+                                                                9
+Sight
+Observation point in horizontal curves
+• inner lane of the curve
+• eye height of a car driver is 1.20 m, and a lane width is 3.50 m
+• the observation point:
+   • At a left turn: 1.25 m from the edge marking on the left
+   • At a right-hand bend: 2.25 m from the edge marking on the right
+
+
+
+
+                                                                       10
+Sight
+Sight criteria
+• View of the road elements or anticipation sight that is
+  informative for the performance of the driving task
+• Continuous view of the course of the road or road course sight
+• Downstream stopped traffic or stopping sight
+• Visibility length must always meet road course sight and
+  stopping sight requirements. Good road design also meets the
+  requirements for anticipation sight.
+
+
+                                                               11
+     Anticipation sight
+     • Perceive elements, process and react
+               Recognition                           Operational
+                                        Prt                          Normative sight length (m) for
+Design speed     length                                 task
+                                                                      anticipation sight (rounded
+(km/h)         Time    Length   Time      Length    Time    Length               values)
+               (sec)    (m)     (sec)      (m)      (sec)    (m)
+120            10.00    333     N/A           N/A   N/A      N/A                  335
+100            9.50     264     N/A           N/A   N/A      N/A                  265
+90             9.20     230     N/A           N/A   N/A      N/A                  230
+70             8.60     167     N/A           N/A   N/A      N/A                  165
+50             8.00     111     N/A           N/A   N/A      N/A                  110
+
+
+
+                                                                                               12
+     Road course sight
+     • View of the road to carry out driving tasks safely and
+       comfortably
+               Recognition                          Operational
+                                        Prt                         Normative sight length (m) for
+Design speed     length                                task
+                                                                     road course sight (rounded
+(km/h)         Time    Length   Time      Length   Time    Length             values)
+               (sec)    (m)     (sec)      (m)     (sec)    (m)
+120            3.00     100     2.00          67   N/A      N/A                  165
+100            3.00     83      1.85          51   N/A      N/A                  135
+90             3.00     75      1.75          44   N/A      N/A                  120
+70             2.50     49      1.50          29   N/A      N/A                  80
+50             2.00     28      1.00          14   N/A      N/A                  40
+
+
+                                                                                              13
+Stopping sight
+
+
+
+
+                 14
+Stopping sight
+                                             𝑉0        𝑉0 2       1
+• Stopping sight length (distance) =   𝑝𝑟𝑡 ×       +        ×         𝑝
+                                             3.6       3.6    2𝑔 𝑓𝑖 +100
+With:
+• prt: perception-reaction time(s)
+• V0: design speed (km/h)
+• g: gravitational acceleration (9.8 m/s2)
+• fi: mean coefficient of friction in the longitudinal direction
+• p: percentage of the longitudinal slope (negative on descent, positive
+  on ascent)
+
+                                                                           15
+ Stopping sight
+ • Minimum sight length at a 0% slope
+
+         Recognition                              Operational
+                                  Prt
+           length                                    task                        Normative sight
+Design
+                                                                   Friction       length (m) for
+speed
+         Time    Length   Time          Length   Time    Length   coefficient     stopping sight
+(km/h)
+         (sec)    (m)     (sec)          (m)     (sec)    (m)                   (rounded values)
+
+120      N/A      N/A     2.50           83      11.00    177        0.32             260
+100      N/A      N/A     2.25           63      8.00     109        0.36             170
+90       N/A      N/A     2.00           50      7.00     84         0.38             135
+70       N/A      N/A     1.75           34      5.00     44         0.44             80
+50       N/A      N/A     1.50           21      3.00     20         0.48             40
+
+                                                                                             16
+     Stopping sight
+
+
+Design                               Percentage longitudinal slope
+speed
+(km/h)   -7   -6   -5    -4    -3     -2    -1    0     1     2      3     4     5     6     7
+
+120                293   286   279    272   266   260   255   250    245   241   236
+100                189   185   182    178   175   172   169   166    163   161   158
+90                 147   144   141    138   136   134   132   130    128   126   124
+70            85   83    82    81     80    79    78    77    76     75    74    73    73
+50       45   44   44    43    43     42    42    41    41    40     40    40    39    39    39
+
+
+
+
+                                                                                            17
+  Stopping sight on horizontal
+  (tight) curves
+  Design speed
+                        Recognition length           Prt            Operational task
+     (km/h)                                                                            Sight length (m) (rounded
+  Before    After the    Time      Length    Time          Length   Time      Length            values)
+the curve    curve       (sec)      (m)      (sec)          (m)     (sec)      (m)
+  120         100         3.0       100      2.0            67       2.8        84               250
+  120          90         3.0       100      2.0            67       4.1       121               285
+  120          70         3.0       100      2.0            67       6.9       182               350
+  120          50         3.0       100      2.0            67       9.7       228               395
+  100          90         3.0       83       1.5            42       1.4        36               160
+  100          70         3.0       83       1.5            42       4.1        98               225
+  100          50         3.0       83       1.5            42       6.9       144               270
+   90          70         3.0       75       1.0            25       2.8        61               160
+   90          50         3.0       75       1.0            25       5.5       107               205
+   70          50         2.5       49       1.0            19       2.8        46               115        18
+Sight length & curve radius
+                                      𝐿𝑧 2
+• Minimum Curve Radius =                            2
+                            2×    𝑑𝑧 +𝑑𝑤 + 𝑑𝑧 +𝑑𝑐
+With:
+• Lz: stopping sight length (m)
+• dz: distance between inside edge marking and object obstructing
+  the view (m)
+• dw: distance between inside edge marking and driver's
+  observation point (m)
+• dc: distance between inside edge marking and control object (m)
+
+                                                                         Radius (m)
+         Distance          dz (m)      dw (m)       dc (m)      120    100    90     70      50
+                                                               km/h   km/h   km/h   km/h    km/h
+
+     Stopping sight (0%
+                           1.05         1.25            2.30   3050   1300   850      290   80
+     longitudinal slope)                                                                           19
+Sight distance for merging or
+weaving traffic
+     Design speed (km/h)                      Sight distance
+ Main stream    On-ramp stream   Time (sec)    Length a (m)    Length b (m)
+    120               90            3.0            100             75
+    100               90            3.0            85              75
+     90               70            3.0            75              60
+     70               50            3.0            60              40
+
+
+
+
+                                                                              20
+     Sight distance for a lane
+     termination
+
+               Recognition                          Operational
+                                        Prt                         Normative sight length (m) for
+Design speed     length                                task
+                                                                     lane termination (rounded
+(km/h)         Time    Length   Time      Length   Time    Length             values)
+               (sec)    (m)     (sec)      (m)     (sec)    (m)
+120            3.0      100     2.0           67   11.0     177                  345
+100            3.0      83      2.0           56   8.0      109                  250
+90             3.0      75      2.0           50   7.0      84                   210
+70             3.0      58      2.0           39   5.0      45                   140
+50             3.0      42      2.0           28   2.0      21                   90
+
+
+
+                                                                                              21
+Horizontal alignment
+Design elements of horizontal
+alignment
+
+• Consists of straight sections,
+  circular curves for the
+  changes of direction, and
+  possibly transition curves
+
+
+
+
+                                   23
+Straight sections (tangents)
+• Connect two horizontal curves
+• Long straights are monotonous and exhausting
+  • tangents are replaced by wide curves with radii > 40,000 m
+• 2 or 4 × design speed < length straight < 20 × design speed
+                              Minimum length (m)
+       Design speed      Between two        Between two        Maximum length
+       (km/h)           same-direction   different-direction        (m)
+                            curves             curves
+       120                   480                240                 2400
+       100                   400                200                 2000
+       90                    360                180                 1800
+       70                    280                140                 1400
+                                                                                24
+       50                    200                100                 1000
+Circular curve length
+Design parameters:
+• Curve length
+• Curve radius
+Minimum curve length:
+           Design speed (km/h)   Minimum curve length (m)
+                  120                      100
+                  100                      85
+                   90                      75
+                   70                      60
+                   50                      40
+
+                                                            25
+Curve radius
+• Minimum curve radius on motorways:
+                                                                          Minimum curve radius (m)
+  Straight sections
+  To be used to replace tangents                                                   40000
+  Curved route sections
+  With counter superelevation                                                      4000
+  Standard superelevation (2.5%)                                                   1500
+  At interchanges
+  To be used to replace tangents                                                   40000
+  At a left-turning curve for the benefit of clarity and use of mirrors
+                                                                                   4000
+  and to prevent deception
+  At a right-turning curve for the benefit of clarity and use of
+                                                                                   3000
+  mirrors and to prevent deception                                                                   26
+Curve radius
+• Minimum curve radius on non-motorways:
+
+           𝑣2
+• 𝑅𝑚𝑖𝑛 =
+         𝑔× 𝑓𝑠 +𝑖
+
+
+
+
+With:
+• Rmin: the minimum horizontal radius of the curve (m)
+• v: design speed (m/s)
+• g: gravitational acceleration (m/s2)
+• fs: radial friction
+• i: superelevation
+
+                                                         27
+Curve radius
+• Minimum curve radius on non-motorways:
+
+                 𝑉0 2               V0 (km/h)         120      100      90       70             50
+• 𝑅𝑚𝑖𝑛 =                𝑖
+           127× 𝑛×𝑓𝑑 +100           fd                0.10     0.12     0.13     0.16      0.18
+With:
+• Rmin: the minimum horizontal radius of the curve (m)
+• V0: design speed (km/h)
+• fd: cross-friction coefficient (radial friction)
+• n: reduction factor
+   • from 0.50 (at counter superelevation and at the standard cross slope up to 2.5%) to
+     1.00 (at 5 % superelevation and above).
+• i: superelevation in %
+                                                                                           28
+Curve radius
+• Minimum curve radius on non-motorways:
+                                Minimum Curve Radius on non-motorways (m)
+Superelevation (%)
+                     120 km/h     100 km/h      90 km/h       70 km/h       50 km/h
+-2.5                  4000         2700          2000           800          300
+2.5                   1500          960           700           350          N/A
+3.0                   1350          870           630           315          N/A
+3.5                   1200          770           560           N/A          N/A
+4.0                   1050          680           490           N/A          N/A
+4.5                    900          580           420           N/A          N/A
+5.0                    750          480           350           180           85
+5.5                                 460           340           175           85
+6.0                                 440           330           170           85
+6.5                                                             165           80
+                                                                                      29
+7.0                                                             160           80
+Composition of same-direction
+curves
+
+• Permissible radii at
+  successive similar-direction
+  horizontal curves on non-
+  motorways (direction of
+  travel from R1 to R2)
+
+
+
+
+                                 30
+Connecting horizontal curves
+with tangents
+• Sequence of horizontal curves and tangents
+• Permissible speed difference between the curve and tangent
+  may not be too great!
+  • 1-0.8: safe
+  • 0.8-0.6: rather safe
+  • 0.6-0.4: dangerous
+
+
+
+
+                                                               31
+Transition curves
+• A gradual transition
+  between a horizontal
+  tangent and a horizontal
+  curve or between two
+  horizontal curves.
+
+
+
+
+                             32
+Transition curves
+The purpose of transition curves is fourfold:
+• A smooth progression of the increase or decrease of the
+  centrifugal acceleration
+• The change of the superelevation can be made in the transition
+  curve.
+• An even change of curvature -> a good optical and aesthetic
+  line formation
+• Gradual application of the required lane widening
+
+
+                                                               33
+Transition curves
+
+
+
+
+                    34
+Transition curves
+Parabolic curves                   Clothoid curves
+• 𝑦 = 𝑎𝑥 2 + 𝑏𝑥 + 𝑐                • 𝑅 × 𝐿 = 𝐴2
+    𝐺2 −𝐺1
+•𝑎=
+      2𝐿
+                      𝐺2 −𝐺1 𝑥 2
+• 𝑦 = 𝑒𝑃𝑉𝐶 + 𝐺1 𝑥 +
+                          2𝐿
+
+
+
+
+                                                     35
+Clothoid curves
+• Sight criteria: A ≥ 1/3 R1
+• Upper limit: A ≤ R1
+• Comfort criteria:
+  Design speed
+                 Amin
+  (km/h)
+  120            270
+                               • Apply clothoid curve if:
+  100            205             Design speed (km/h)   Needed if:
+  90             175             120                   R1,2 < 4000
+  70             95              100                   R1,2 < 2700
+  50             60              90                    R1,2 < 2000
+                                 70                    R1,2 < 800
+                                 50                    R1,2 < 300    36
+Horizontal alignment
+Sequence of:
+• Tangents
+• Transition curves
+• Circular curves
+
+Criteria:
+• Road safety
+• Traffic flow
+• Driving comfort
+• Vehicle dimensions
+
+Main parameter:
+• Design speed
+
+
+                       37
+Horizontal alignment
+Dimensioning:
+• Radius in the function of design speed
+   • driving comfort
+   • centrifugal force
+• Length of the curve
+• What comes before and after
+
+• Criteria
+   • curve recognition
+   • sight around the curve
+   • drivability
+
+                                           38
+Horizontal alignment
+• Curve recognition
+• Mistakes to avoid for curve
+  design:
+  • long transition curves
+    followed by a tight curve
+  • visibility-limiting element just
+    at the curve (e.g., tunnel)
+
+
+
+
+                                       39
+Horizontal alignment
+• Sight around the curve
+• Course of the outer strip is important
+• Improve visibility in the curve:
+   • removing deceptive elements
+   • clarifying curves with vertical elements
+   • rumble strip or beacon with reflectors
+
+
+
+
+                                                40
+Horizontal alignment
+• Drivability
+• Dimensioning the curve radius:
+  relationship between design speed,
+  friction, and superelevation
+           𝑣2
+• 𝑅𝑚𝑖𝑛 =
+         𝑔× 𝑓𝑠 +𝑖
+
+
+
+
+                                       41
+Vertical alignment
+Longitudinal profile
+• Indicates the structure and the dimensions in the longitudinal
+  direction
+
+• Important to determine whether crest curves, sag curves, and
+  longitudinal slopes meet the standards
+
+
+
+
+                                                                   43
+Longitudinal profile
+
+
+
+
+                       44
+Longitudinal profile
+The elevation of the road depends on:
+• the hilliness of the terrain;
+• the bridges, tunnels, viaducts, etc. present on the road;
+• the traffic class of the road;
+• the elevation of the groundwater.
+
+
+
+
+                                                              45
+Design elements of vertical
+alignment
+Tangents and circular curves
+• Rounding with very large radii (vertical curves)
+• Good optical line formation and sufficient visibility
+• The transition from a bottom rounding to a top rounding and
+  vice versa
+
+
+
+
+                                                                46
+Vertical alignment
+• ΔH: height difference
+• P: slope percentage (ΔH
+  / L * 100)
+• α: angle of inclination
+• Rv: radius of sag curve
+• Rt: radius of crest curve
+• T: 1/2 tangent length in
+  the curve
+• L: slope length
+                              47
+Tangent
+• The tangent -> constant slope
+• Longitudinal slope is limited
+• At-grade intersections -> the slopes of the oncoming roads are
+  limited to 4%
+• No superelevation -> a minimum longitudinal slope of 1%
+
+
+
+
+                                                                   48
+Tangent
+
+                                            For Large Bridge and Tunnel
+                    Standard Measures
+                                                    Structures
+ Design Speed
+ (km/h)          Maximum                     Maximum
+                               Maximum                      Maximum
+                longitudinal                longitudinal
+                               length (m)                   length (m)
+                 slope (%)                   slope (%)
+
+ 120
+ 100                 3           1300            5             500
+ 90
+ 70                                              6             350
+                     4            700
+ 50                                              7             250
+
+                                                                          49
+Slopes
+Determined based on:
+• the nature of the landscape
+• the type of traffic
+• the most common weather conditions
+
+The most common slope for major roads is about 3%.
+Steeper slopes of up to 4-5% can be used, but not too long
+
+
+                                                             50
+Crest and sag curves
+Circular curves
+• Crest and sag curves: he curves whose center point is
+  above/below the road surface are called sag curves/crest
+  curves.
+• The radii for sag curves -> not too small
+• The radii for crest curves -> not too small
+• No changes in the horizontal trajectory with a crest curve
+
+The minimum radius of these curves depends on the design
+speed and the required visibility (at night) and stopping sight.
+                                                                   51
+Crest and sag curves
+
+
+
+
+                       52
+Crest and sag curves
+Crest curves                                 Sag curves
+Design         Minimum        Sight length   Design         Radius for sag curves (m)
+speed (km/h)   radius for     (m)            speed (km/h)   Desired       Minimum
+               crest curves
+               (m)                           120            22800         5700
+120            11400          165            100            15200         3800
+100            7600           135            90             12000         3000
+90             6000           120            70             5400          1350
+70             2700           80             50             1400          350
+50             700            40
+
+
+
+
+                                                                                        53
+Linking slopes and curves
+• Note: sag and crest curves can follow each other directly.
+
+
+
+
+                                                               54
+Minimum curve length
+• Crest curves
+
+
+
+
+                       55
+Minimum curve length
+• Sag curves
+
+
+
+
+                       56
+Minimum curve length
+• Sag curves under bridges or in tunnels
+
+
+
+
+                                           57
+Minimum curve length
+Extra criteria:
+• Min length based on “Appearance criterion” (for both sag and
+  crest curves)
+  • If design speed < 60 km/h or A<2% -> Lmin= 60 m
+  • If design speed ≥ 60 km/h and A≥2% -> Lmin= 2×V
+• Min length based on “Comfort criterion” (for sag curves only)
+
+
+
+
+                                                                  58
+Examples
+Example 1
+Determine the minimum length of a vertical curve between a
+slope of +0.5% and a slope of -1.0% for a road with a design
+speed of 100 km/h. This curve must provide 190 m of sight
+distance and meet all additional criteria.
+
+Extra information:
+• The height of the object is 0.15 m.
+• Eye height is 1.07 m.
+
+
+                                                               60
+Example 1
+                                            Crest Curve
+
+
+• 𝐴 = 0.5 − (−1.0) = 1.5
+• 𝑆 = 190 𝑚
+• 𝑉 = 100 𝑘𝑚/ℎ
+• ℎ1 = 1.07 𝑚
+• ℎ2 = 0.15 𝑚
+
+
+                 𝐴𝑆 2                    1.5×1902
+• 𝐿𝑚𝑖𝑛 =                   2   =                      2   = 134 𝑚
+           200   ℎ1 + ℎ2           200   1.07+ 0.15
+
+• 𝑆 ≤ 𝐿 → 𝑁𝑜!
+
+                                    2                                        2
+                 200    ℎ1 + ℎ2                           200   1.07+ 0.15
+• 𝐿𝑚𝑖𝑛 = 2𝑆 −                           = 2 × 190 −                              = 110.5
+                         𝐴                                       1.5
+
+• 𝑆 > 𝐿 → 𝑌𝑒𝑠!
+
+                                                                                           61
+Example 1
+Appearance criterion
+• If design speed < 60 km/h or A<2% -> Lmin= 60 m
+• If design speed ≥ 60 km/h and A≥2% -> Lmin= 2×V
+
+• Design speed = 100 km/h so ≥ 60 km/h
+• A = 1.5 so <2%
+
+     Lmin = 60 m according to the appearance criterion
+
+Crest curve, so the comfort criterion does not apply!
+    We choose the largest value, so Lmin = 110.5 m
+
+                                                         62
+Example 2
+Determine the minimum length of a curve between a slope of -
+0.7% and a slope of +0.5% for a road with a design speed of 110
+km/h. This curve must provide a visibility distance of 220 m and
+meet all additional criteria.
+
+Extra information:
+• The height of the object is 0.15 m.
+• Eye height is 1.07 m.
+
+
+                                                               63
+Example 2
+                                 Sag Curve
+
+
+• 𝐴 = −0.7 − (0.5) = 1.2
+• 𝑆 = 220 𝑚
+• 𝑉 = 110 𝑘𝑚/ℎ
+
+             𝐴𝑆 2       1.2×2202
+•   𝐿𝑚𝑖𝑛 = 120+3.5𝑆 = 120+3.5×220 = 65.3 𝑚
+• 𝑆 ≤ 𝐿 → 𝑁𝑜!
+
+                120+3.5𝑆             120+3.5×220
+• 𝐿𝑚𝑖𝑛 = 2𝑆 −            = 2 × 220 −             = −301.7 𝑚
+                   𝐴                     1.2
+• 𝑆 > 𝐿 → 𝑌𝑒𝑠!
+• Lmin is negative, so no curve is needed     Lmin = 0 m
+                                                              64
+Example 2
+Appearance criterion
+• If design speed < 60 km/h or A<2% -> Lmin= 60 m
+• If design speed ≥ 60 km/h and A≥2% -> Lmin= 2×V
+
+• Design speed = 110 km/h so ≥ 60 km/h
+• A = 1.5 so <2%
+
+    Lmin = 60 m according to the appearance criterion
+
+                                   𝐴𝑉 2   1.2×1102
+Comfort criterion:          𝐿𝑚𝑖𝑛 =      =          = 36.8 𝑚
+                                   395       395
+
+
+   We choose the largest value, so Lmin = 60 m
+                                                              65
+Combination of horizontal and vertical
+curves
+Combination of horizontal and
+vertical curves
+
+
+
+
+                                67
+Combination of horizontal and
+vertical curves
+                                                  Applicability
+                 Horizontal    Horizontal    Horizontal    Horizontal     Horizontal     Horizontal
+Situation         tangent       tangent       tangent        curve          curve          curve
+                  Vertical                                  Vertical
+                              Crest curve    Sag curve                   Crest curve     Sag curve
+                  tangent                                   tangent
+                              Usable (exc.    Avoided
+Stretched road                                             Usable with
+                  Avoided         lane         (unless                     Usable         Usable
+segments                                                  large curves
+                                closure)     underpass)
+                              Usable (exc.    Avoided
+Curvy road
+                  Avoided         lane         (unless      Usable         Usable         Usable
+segments
+                                closure)     underpass)
+Main roads at                                                             Usable with    Usable with
+                  Avoided       Avoided       Avoided       Usable
+interchanges                                                             large curves   large curves
+
+On- and off-                                                                             Usable with
+                  Usable        Usable        Usable        Avoided        Usable
+ramps                                                                                   large curves
+                                                                                                  68
+Questions?
+

@@ -1,0 +1,195 @@
+
+--- slide 1 ---
+Transport modelling
+Trip distribution – part 2: Exercises
+Prof. Dr. Muhammad Adnan &amp;
+Dr. Wisal Khattak
+
+--- slide 2 ---
+Trip distribution – part 2: Exercises
+Exercise: Trip length frequency distribution
+Given:
+Consider a transport network with four zones. The distances (in km) between the zones are given in the skim matrix below. Also a measured origin-destination matrix is provided
+2
+
+--- slide 3 ---
+Trip distribution – part 2: Exercises
+Determine:
+Compute and sketch the trip length frequency distribution using trip length intervals of 5 km. Also draw a chart.
+Solution:
+0 – 5 km:
+5 – 10 km:
+10 – 15 km:
+15 – 20 km:
+3
+
+--- slide 4 ---
+Trip distribution – part 2: Exercises
+Determine:
+Compute and sketch the trip length frequency distribution using trip length intervals of 5 km. Also draw a chart.
+Solution:
+0 – 5 km:	22 + 17 + 12 + 32 + 23 + 17 = 123
+5 – 10 km:
+10 – 15 km:
+15 – 20 km:
+4
+
+--- slide 5 ---
+Trip distribution – part 2: Exercises
+Determine:
+Compute and sketch the trip length frequency distribution using trip length intervals of 5 km. Also draw a chart.
+Solution:
+0 – 5 km:	22 + 17 + 12 + 32 + 23 + 17 = 123
+5 – 10 km: 	14 + 19 + 9 + 14 = 56
+10 – 15 km: 	28 + 14 = 42
+15 – 20 km: 	8 + 19 + 12 + 3 = 42
+5
+
+--- slide 6 ---
+Trip distribution – part 2: Exercises
+Determine:
+Compute and sketch the trip length frequency distribution using trip length intervals of 5 km. Also draw a chart.
+Solution:
+6
+
+--- slide 7 ---
+Trip distribution – part 2: Exercises
+Exercise: Gravity distribution model
+Given:
+4 zones: 1, 2, 3, 4
+P
+1
+= 100
+A
+2
+= 20
+A
+3
+= 80
+P
+4
+= 50
+Distance between zones through a road network:
+d
+12
+= 4 km
+d
+13
+= 2 km
+d
+42
+= 2 km
+d
+43
+= 4 km
+Deterrence function:
+Determine:
+Use a gravity model (doubly constrained &amp; max.
+difference of 5%) to determine the trip distribution
+between all zones
+7
+
+--- slide 8 ---
+Trip distribution – part 2: Exercises
+8
+P
+1
+P
+4
+A
+3
+A
+2
+100
+80
+50
+20
+4 km
+2 km
+4 km
+2 km
+Given:
+
+--- slide 9 ---
+Trip distribution – part 2: Exercises
+9
+100
+120
+50
+30
+P
+1
+P
+4
+A
+3
+A
+2
+Solution:
+
+--- slide 10 ---
+Trip distribution – part 2: Exercises
+10
+Applying
+deterrence function
+on skim matrix:
+This is our
+starting point
+for determining the
+base matrix
+!
+Base matrix is determined by applying a
+uniform growth factor model
+
+--- slide 11 ---
+Trip distribution – part 2: Exercises
+11
+Now we have our
+base matrix
+!
+Now we can take the
+productions
+and
+attractions
+into account
+Apply
+doubly constrained updating technique
+!
+
+--- slide 12 ---
+Trip distribution – part 2: Exercises
+12
+Iteration 1: production
+Iteration 1: attraction
+&gt; 5%
+
+--- slide 13 ---
+Trip distribution – part 2: Exercises
+13
+Iteration 2: production
+Iteration 2: attraction
+&lt; 5%
+Trip distribution
+
+--- slide 14 ---
+Trip distribution – part 2: Exercises
+14
+100
+120
+50
+30
+12
+88
+31
+17
+P
+1
+P
+4
+A
+3
+A
+2
+
+--- slide 15 ---
+Questions ?

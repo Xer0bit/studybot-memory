@@ -1,0 +1,83 @@
+
+--- slide 1 ---
+Traffic detector
+work session
+90 minutes
+7 groups
+Your decision
+Which detector fits your site?
+Prof. Dr. Ansar Yasar
+
+--- slide 2 ---
+The 90-minute session
+Each group works on one site card
+Seven road settings
+1   Signal approach
+2   Motorway lane
+3   Freight screening
+4   Classification
+5   Bus corridor
+6   Covered access
+7   Temporary survey
+At minute 75, each group gives a two-minute report.
+
+--- slide 3 ---
+Three measurements
+Practice examples from the workbook
+Flow
+50
+vehicles in 5 minutes
+600 veh/h
+Same rate over one hour
+Spot speeds
+Mean = 60 km/h
+Occupancy
+35%
+42 of 120 seconds
+Your card uses 15 minutes, 10 m spacing and four timed vehicles.
+
+--- slide 4 ---
+The detector must pass every requirement
+A correct total can hide missed vehicles and extra detections
+100 counted
+90% recall and precision
+Required functions
+Installation constraints
+Recall and precision ≥ 95%
+Five-year budget
+Cost = equipment + installation
++ 5 × yearly running cost
+Lowest cost among
+all qualifying packages
+
+--- slide 5 ---
+One completed row per group
+One lane per site. Shared results table on page 14
+G
+Flow
+veh/h
+Mean
+km/h
+Occ.
+%
+Selected
+sensor
+Recall
+%
+Prec.
+%
+5-year
+cost €
+Main risk
+1
+2
+3
+4
+5
+6
+7
+Calculations + audit
+100–150 words
+(verbal)
+2-minute report
+Your explanation includes the sensor principle, one risk and one proposed field test.

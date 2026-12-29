@@ -1,0 +1,424 @@
+Group 1 Signal approach
+Task 1 Traffic measurements
+                                               180 × 3600
+                                       q=                    = 720 veh/h/lane
+                                                   900
+ Timed vehicle                          1                    2                      3                     4
+
+ Travel time Δt (s)                     0.72                 0.90                   1.20                  0.80
+
+ Speed 3.6 × 10 / Δt (km/h)             50.0                 40.0                   30.0                  45.0
+
+                                                   50 + 40 + 30 + 45
+                                 Mean speed =                                   = 41.3 km/h
+                                                              4
+                                                           198 × 100
+                                       Occupancy =                          = 22.0%
+                                                             900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                    Count
+                              Recall   Precision                    Five year
+ ID      FN     Reported                            error                         Result
+                              %        %                            cost €
+                                                    %
+
+ A       2      100           98.0     98.0         +0.0            5,250         Pass
+
+ B       1      100           99.0     99.0         +0.0            2,750         Required function missing
+
+ C       3      99            97.0     98.0         -1.0            5,500         Pass
+
+A C5 = 1,800 + 2,200 + (5 × 250) = €5,250
+B C5 = 1,200 + 800 + (5 × 150) = €2,750
+C C5 = 3,500 + 1,000 + (5 × 200) = €5,500
+Selected option A: FN = 100 - 98 = 2; reported = 98 + 2 = 100. Recall = (98/100) × 100 = 98.0%; precision =
+(98/100) × 100 = 98.0%; count error = [(100 - 100)/100] × 100 = +0.0%.
+
+Task 4 Recommendation and discussion answer
+Option A, the inductive loop, is selected at €5,250. Conductive vehicles change the loop inductance, allowing
+the package to detect both passage and a vehicle waiting at the stop line. Its recall and precision are both
+98.0%, and road cutting is permitted. Option B is cheapest, but basic CW Doppler radar responds to
+movement and cannot provide the required continuous stopped presence. Excellent passage counting
+therefore does not establish stop line suitability. Option C also passes but costs €250 more. Pavement works
+could damage the loop and cause missed controller calls. A proposed field test is ten stationary vehicle trials,
+each lasting 60 seconds. The proposed pass criterion is a continuous presence call throughout every trial,
+with no dropped calls.
+
+
+
+
+                                                                                                                    1
+Group 2 Motorway lane
+Task 1 Traffic measurements
+                                               300 × 3600
+                                       q=                     = 1200 veh/h/lane
+                                                   900
+ Timed vehicle                          1                     2                      3                       4
+
+ Travel time Δt (s)                     0.36                  0.40                   0.45                    0.48
+
+ Speed 3.6 × 10 / Δt (km/h)             100.0                 90.0                   80.0                    75.0
+
+                                                   100 + 90 + 80 + 75
+                                Mean speed =                                     = 86.3 km/h
+                                                               4
+                                                            144 × 100
+                                       Occupancy =                           = 16.0%
+                                                              900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                     Count
+                              Recall   Precision                     Five year
+ ID      FN     Reported                             error                         Result
+                              %        %                             cost €
+                                                     %
+
+ A       3      99            97.0     98.0          -1.0            6,500         Pass
+
+ B       10     91            90.0     98.9          -9.0            5,000         Recall below 95%
+
+ C       1      99            99.0     100.0         -1.0            6,650         Road cutting prohibited
+
+A C5 = 4,000 + 1,000 + (5 × 300) = €6,500
+B C5 = 2,200 + 800 + (5 × 400) = €5,000
+C C5 = 1,600 + 3,800 + (5 × 250) = €6,650
+Selected option A: FN = 100 - 97 = 3; reported = 97 + 2 = 99. Recall = (97/100) × 100 = 97.0%; precision = (97/99) ×
+100 = 98.0%; count error = [(99 - 100)/100] × 100 = -1.0%.
+
+Task 4 Recommendation and discussion answer
+Option A, FMCW radar, is selected at €6,500. It transmits a modulated microwave signal and analyses the
+return to measure traffic and support stationary presence detection. The package meets the required
+functions, reaches 97.0% recall and 98.0% precision, and needs no pavement cuts. Option B is cheaper but
+fails the recall limit under spray and poor visibility. Option C has the highest recall, yet its required road
+cutting makes it infeasible. Strong measurement performance cannot remove an installation constraint.
+Occlusion and incorrect lane assignment remain risks. A proposed field test combines adjacent trucks with a
+stopped target in twenty trials under spray. The proposed pass criterion is correct lane assignment and an
+uninterrupted stopped presence indication in all twenty trials.
+
+
+
+
+                                                                                                                    2
+Group 3 Freight screening
+Task 1 Traffic measurements
+                                               120 × 3600
+                                       q=                    = 480 veh/h/lane
+                                                   900
+ Timed vehicle                          1                    2                      3                     4
+
+ Travel time Δt (s)                     1.20                 1.50                   1.80                  1.00
+
+ Speed 3.6 × 10 / Δt (km/h)             30.0                 24.0                   20.0                  36.0
+
+                                                   30 + 24 + 20 + 36
+                                 Mean speed =                                   = 27.5 km/h
+                                                              4
+                                                           270 × 100
+                                       Occupancy =                           = 30.0%
+                                                             900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                    Count
+                              Recall   Precision                    Five year
+ ID      FN     Reported                            error                         Result
+                              %        %                            cost €
+                                                    %
+
+ A       4      99            96.0     97.0         -1.0            13,000        Pass
+
+ B       2      99            98.0     99.0         -1.0            15,500        Pass
+
+ C       1      100           99.0     99.0         +0.0            5,000         Required function missing
+
+A C5 = 6,000 + 4,000 + (5 × 600) = €13,000
+B C5 = 8,500 + 4,500 + (5 × 500) = €15,500
+C C5 = 2,000 + 2,000 + (5 × 200) = €5,000
+Selected option A: FN = 100 - 96 = 4; reported = 96 + 3 = 99. Recall = (96/100) × 100 = 96.0%; precision = (96/99) ×
+100 = 97.0%; count error = [(99 - 100)/100] × 100 = -1.0%.
+
+Task 4 Recommendation and discussion answer
+Option A, the piezoelectric WIM package, is selected at €13,000. Axle loads deform its sensing material and
+generate electrical signals that the calibrated package converts into load estimates. It meets the count
+quality limits, allows the required axle load screening and fits the €16,000 budget. Option B also passes but
+costs €2,500 more. Option C is cheapest, but paired loops cannot provide the required axle weights. Accurate
+vehicle counting cannot establish accurate load measurement because the two outputs require different
+reference checks. Calibration and pavement condition could bias the weight estimates. A proposed test
+compares ten trucks against calibrated reference axle loads at three speeds. The proposed pass criterion is at
+least 90% of axle estimates within ±10% of the reference load.
+
+
+
+
+                                                                                                                    3
+Group 4 Vehicle classification
+Task 1 Traffic measurements
+                                               210 × 3600
+                                       q=                    = 840 veh/h/lane
+                                                   900
+ Timed vehicle                          1                    2                      3                     4
+
+ Travel time Δt (s)                     0.60                 0.72                   0.80                  0.90
+
+ Speed 3.6 × 10 / Δt (km/h)             60.0                 50.0                   45.0                  40.0
+
+                                                   60 + 50 + 45 + 40
+                                 Mean speed =                                   = 48.8 km/h
+                                                              4
+                                                           180 × 100
+                                       Occupancy =                          = 20.0%
+                                                             900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                    Count
+                              Recall   Precision                    Five year
+ ID      FN     Reported                            error                         Result
+                              %        %                            cost €
+                                                    %
+
+ A       2      99            98.0     99.0         -1.0            7,500         Pass
+
+ B       5      99            95.0     96.0         -1.0            6,000         Pass
+
+ C       3      98            97.0     99.0         -2.0            2,450         Required function missing
+
+A C5 = 5,000 + 1,000 + (5 × 300) = €7,500
+B C5 = 2,500 + 1,000 + (5 × 500) = €6,000
+C C5 = 1,000 + 700 + (5 × 150) = €2,450
+Selected option B: FN = 100 - 95 = 5; reported = 95 + 4 = 99. Recall = (95/100) × 100 = 95.0%; precision = (95/99) ×
+100 = 96.0%; count error = [(99 - 100)/100] × 100 = -1.0%.
+
+Task 4 Recommendation and discussion answer
+Option B, the video processor, is selected at €6,000. Its software interprets calibrated images and vehicle
+geometry to assign the required car, van and heavy vehicle classes. It reaches 95.0% recall and 96.0%
+precision, meets the no cutting constraint and costs less than the qualifying laser scanner. Option C is
+cheapest but lacks the required geometric classification capability. Detecting thermal radiation can indicate a
+vehicle without measuring the shape needed to distinguish these classes. Changes in lighting and partial
+occlusion remain risks. A proposed field test uses 200 manually labelled vehicles, including at least 50
+examples of each required class, in daylight and darkness. The proposed pass criterion is at least 95% correct
+classification within each class and lighting condition.
+
+
+
+
+                                                                                                                    4
+Group 5 Sheltered bus corridor
+Task 1 Traffic measurements
+                                               240 × 3600
+                                       q=                    = 960 veh/h/lane
+                                                   900
+ Timed vehicle                          1                    2                      3                4
+
+ Travel time Δt (s)                     0.90                 1.20                   1.44             1.80
+
+ Speed 3.6 × 10 / Δt (km/h)             40.0                 30.0                   25.0             20.0
+
+                                                   40 + 30 + 25 + 20
+                                 Mean speed =                                   = 28.8 km/h
+                                                              4
+                                                           360 × 100
+                                       Occupancy =                          = 40.0%
+                                                             900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                    Count
+                              Recall   Precision                    Five year
+ ID      FN     Reported                            error                         Result
+                              %        %                            cost €
+                                                    %
+
+ A       8      95            92.0     96.8         -5.0            4,250         Recall below 95%
+
+ B       2      100           98.0     98.0         +0.0            5,750         Pass
+
+ C       4      98            96.0     98.0         -2.0            4,200         Pass
+
+A C5 = 2,000 + 1,000 + (5 × 250) = €4,250
+B C5 = 3,500 + 1,000 + (5 × 250) = €5,750
+C C5 = 2,000 + 1,200 + (5 × 200) = €4,200
+Selected option C: FN = 100 - 96 = 4; reported = 96 + 2 = 98. Recall = (96/100) × 100 = 96.0%; precision = (96/98) ×
+100 = 98.0%; count error = [(98 - 100)/100] × 100 = -2.0%.
+
+Task 4 Recommendation and discussion answer
+Option C, the pulsed ultrasonic package, is selected at €4,200. It emits sound pulses and uses the returning
+echoes to measure distance. A change from the road background identifies a vehicle, including one that is
+stopped. The sheltered mounting and temperature compensation suit this slow corridor. Its recall is 96.0%
+and precision is 98.0%. It costs less than FMCW radar. The video package costs slightly more and fails recall
+under glare. A sheltered slow lane is favourable because wind and insufficient pulse sampling are less
+problematic than at an exposed high speed site. Temperature errors and dropped presence indications
+remain risks. A proposed test uses twenty 60 second stationary trials. The proposed pass criterion is
+continuous presence in every trial without a false clearance.
+
+
+
+
+                                                                                                                    5
+Group 6 Quiet covered access
+Task 1 Traffic measurements
+                                               90 × 3600
+                                        q=                    = 360 veh/h/lane
+                                                   900
+ Timed vehicle                          1                     2                      3                       4
+
+ Travel time Δt (s)                     1.80                  2.40                   3.60                    1.50
+
+ Speed 3.6 × 10 / Δt (km/h)             20.0                  15.0                   10.0                    24.0
+
+                                                   20 + 15 + 10 + 24
+                                 Mean speed =                                    = 17.3 km/h
+                                                               4
+                                                            225 × 100
+                                       Occupancy =                           = 25.0%
+                                                              900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                    Count
+                              Recall   Precision                     Five year
+ ID      FN     Reported                            error                          Result
+                              %        %                             cost €
+                                                    %
+
+ A       15     87            85.0     97.7         -13.0            2,250         Recall below 95%
+
+ B       3      98            97.0     99.0         -2.0             3,500         Pass
+
+ C       2      99            98.0     99.0         -1.0             3,300         Road cutting prohibited
+
+A C5 = 1,000 + 500 + (5 × 150) = €2,250
+B C5 = 1,500 + 1,000 + (5 × 200) = €3,500
+C C5 = 900 + 1,800 + (5 × 120) = €3,300
+Selected option B: FN = 100 - 97 = 3; reported = 97 + 1 = 98. Recall = (97/100) × 100 = 97.0%; precision = (97/98) ×
+100 = 99.0%; count error = [(98 - 100)/100] × 100 = -2.0%.
+
+Task 4 Recommendation and discussion answer
+Option B, the pulsed ultrasonic package, is selected at €3,500. It counts vehicles by detecting changes in
+reflected sound pulse distance and does not depend on engine or tyre noise. Its recall is 97.0%, precision is
+99.0%, and it requires no pavement cuts. The acoustic package is cheapest but misses too many quiet, slow
+electric vehicles. The search coil package also costs less, but needs prohibited road cutting. A search coil
+responds to changing magnetic flux during vehicle movement, whereas some magnetometers can maintain a
+stopped presence indication. Reflections from nearby surfaces could create errors at the detection zone
+edges. A proposed test uses 100 slow electric vehicle passages across the zone width. Proposed pass criteria
+are recall and precision of at least 95.0%.
+
+
+
+
+                                                                                                                    6
+Group 7 Repeated temporary survey
+Task 1 Traffic measurements
+                                               150 × 3600
+                                       q=                     = 600 veh/h/lane
+                                                   900
+ Timed vehicle                          1                     2                      3                     4
+
+ Travel time Δt (s)                     0.80                  0.90                   1.00                  1.20
+
+ Speed 3.6 × 10 / Δt (km/h)             45.0                  40.0                   36.0                  30.0
+
+                                                   45 + 40 + 36 + 30
+                                 Mean speed =                                    = 37.8 km/h
+                                                               4
+                                                            135 × 100
+                                       Occupancy =                           = 15.0%
+                                                              900
+Sample limitation: Four spot speeds may miss slower, faster or less common vehicles and cannot establish the mean
+speed of the full traffic stream.
+
+Tasks 2 and 3 Candidate audit and cost
+                                                    Count
+                              Recall   Precision                     Five year
+ ID      FN     Reported                            error                          Result
+                              %        %                             cost €
+                                                    %
+
+ A       3      99            97.0     98.0         -1.0             2,200         Pass
+
+ B       1      100           99.0     99.0         +0.0             4,750         Road cutting prohibited; Over budget
+
+                                                                                   Required function missing; Recall below 95%;
+ C       45     60            55.0     91.7         -40.0            1,400
+                                                                                   Precision below 95%
+
+A C5 = 500 + 200 + (5 × 300) = €2,200
+B C5 = 1,800 + 2,200 + (5 × 150) = €4,750
+C C5 = 700 + 200 + (5 × 100) = €1,400
+Selected option A: FN = 100 - 97 = 3; reported = 97 + 2 = 99. Recall = (97/100) × 100 = 97.0%; precision = (97/99) ×
+100 = 98.0%; count error = [(99 - 100)/100] × 100 = -1.0%.
+
+Task 4 Recommendation and discussion answer
+Option A, the paired pneumatic tube package, is selected at €2,200. Crossing axles compress the tubes and
+create pressure pulses. The known spacing and matched pulse times provide spot speed, while the supplied
+processing groups axle events into vehicles. The removable package meets the quality limits and needs no
+road cutting. Embedded piezoelectric sensing requires prohibited cuts and exceeds the budget. Bluetooth is
+cheaper but observes a sample of devices, rather than a complete vehicle population. Several axles or
+several devices may belong to one vehicle, so neither raw total directly represents vehicles. Tube wear and
+axle grouping errors remain risks. A proposed test compares 100 mixed vehicle passages with manual
+records. Proposed pass criteria are recall and precision of at least 95.0%.
+
+
+
+
+                                                                                                                                  7
+Completed class results
+                        Mean
+          q                          O                                         Recall   Precision   Five year
+ Group                  speed                Selected option and sensor                                         Main site risk
+          veh/h/lane                 %                                         %        %           cost €
+                        km/h
+
+                                                                                                                Pavement
+ 1        720           41.3         22.0    A Inductive loop                  98.0     98.0        5,250       damage or loop
+                                                                                                                failure
+
+                                                                                                                Occlusion or
+ 2        1200          86.3         16.0    A FMCW radar                      97.0     98.0        6,500       wrong lane
+                                                                                                                assignment
+
+                                                                                                                WIM calibration
+ 3        480           27.5         30.0    A Piezoelectric WIM package       96.0     97.0        13,000      or pavement
+                                                                                                                bias
+
+                                                                                                                Lighting
+ 4        840           48.8         20.0    B Video processor                 95.0     96.0        6,000       changes or
+                                                                                                                occlusion
+
+                                                                                                                Temperature or
+ 5        960           28.8         40.0    C Pulsed ultrasonic package       96.0     98.0        4,200       pulse timing
+                                                                                                                error
+
+                                                                                                                Reflections near
+ 6        360           17.3         25.0    B Pulsed ultrasonic package       97.0     99.0        3,500
+                                                                                                                the zone edges
+
+                                                                                                                Tube wear or
+ 7        600           37.8         15.0    A Paired pneumatic tube package   97.0     98.0        2,200       axle grouping
+                                                                                                                errors
+
+
+Class discussion answers
+Cheapest packages that fail: Group 1 B cannot detect stopped presence; Group 2 B fails recall; Group 3 C cannot measure axle loads; Group 4
+C lacks geometric classification; Group 6 A fails recall; Group 7 C lacks the required vehicle measurements and fails both quality limits. Group 5 C
+is the cheapest package and passes every rule.
+Moving passage versus stopped presence: Groups 1, 2 and 5 require stationary presence. Basic CW Doppler is unsuitable at the Group 1 stop
+line. The Group 6 search coil needs movement, although that site requires passage counting only; its rejection follows the road cutting constraint.
+Priority field checks: Group 1 continuous stopped vehicle calls; Group 2 lane assignment and stopped targets under spray; Group 3 axle load
+accuracy against calibrated weighing; Group 4 classification by class and lighting; Group 5 uninterrupted stationary presence; Group 6 slow EV
+detection across the zone width; Group 7 axle grouping for mixed vehicle types.
+
+
+
+
+                                                                                                                                                   8
+

@@ -1,0 +1,2317 @@
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+               10
+               Assignment
+
+               10.1      Basic Concepts
+               10.1.1    Introduction
+               The last six chapters have dealt in detail with the key models currently in use to represent the demand
+               for travel in a study area. This chapter will deal with the assignment of vehicles and people to road and
+               public transport networks following a rather intuitive approach in order to introduce some of the basic
+               relevant ideas. The next chapter will adopt a more formal approach concentrating on equilibrium both at
+               the network and system levels. The network system, and in the case of public transport the characteristics
+               of the services offered such as frequency and capacity, represent the main elements of the supply side in
+               transport. These are more or less fixed in the short run. Over a longer period, transport authorities and
+               operators will change fares, frequencies and vehicle types; road network managers will improve existing
+               (and build new) roads, constrain parking, and introduce tolls and congestion charges. Although these are
+               real representations of supply changes to increased demand, we do not have good models to forecast this
+               type of longer term changes in supply. Our network models fall short of that: they are only cost-models:
+               how transport costs will change with different levels of demand. The task of specifying a better longer
+               term supply system falls to decision makers, planners and analysts.
+                  In conventional economic thinking the actual exchanges of goods and services take place as a result
+               of combining their demand with their supply. The equilibrium point resulting from this combination
+               defines the price at which the goods will be exchanged and their respective flows (quantities exchanged)
+               in the market. The equilibrium point is found when the marginal cost of producing and selling the goods
+               equals the marginal revenue obtained from selling them. Economic theory admits that this equilibrium
+               may never actually happen in practice as the system of prices and production levels is under permanent
+               adjustment to cope with changes in purchasing power, tastes, technology and production techniques.
+               However, the concept of equilibrium is still valuable in understanding the movement of the economy
+               and to forecast its future states.
+                  It is useful to consider the transport system within that context. The (short term) supply side, or more
+               correctly the cost model, is made up of a transport network S(L, C) represented by links L (and their
+               associated nodes) and their costs C. The costs are a function of a number of attributes associated with the
+               links, e.g. distance, free-flow speed, capacity and a speed–flow relationship, and, in the case of public
+               transport, on route and service attributes like fares, frequencies and running times. The demand side
+               is made up of an indication of the number of trips by O–D pair and mode that would be made for a
+               given level of service, i.e. that assumed in their estimation. One of the main elements defining levels of
+
+
+               Modelling Transport, Fourth Edition. Juan de Dios Ortúzar and Luis G. Willumsen.
+               © 2011 John Wiley & Sons, Ltd. Published 2011 by John Wiley & Sons, Ltd.
+
+
+
+
+                                                                     349
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar     February 24, 2011   11:22    Printer Name: Yet to Come
+
+
+
+
+              350                                                                                       Modelling Transport
+
+
+              service is, in this context, travel time, but often monetary costs (fares, fuel) and features like comfort
+              for the public may be relevant too. If the actual level of service offered by the transport network turns
+              out to be lower than estimated, then a reduction in the demand and perhaps a shift to other destinations,
+              modes and/or times of day would be expected. The speed–flow (or generalised cost–flow) relationship
+              is important as it relates the use of the network to the level of service it can offer.
+                 The public-transport network must be defined in similar terms to the private network. However,
+              it should contain additional specification of the services offered in terms of their routes, capacities,
+              frequency, fares and ideally, though seldom in practice, their quality, reliability and regularity.
+                 In the case of a transport system one can see equilibrium taking place at several levels. The simplest
+              one is equilibrium in the road network where travellers from a fixed trip matrix seek routes to minimise
+              their travel costs (times). This results in their trying alternative routes, exploring new ones and perhaps
+              settling into a relatively stable pattern after much trial and error. This allocation of trips to routes yields a
+              pattern of path and link flows which could be said to be in equilibrium when travellers can no longer find
+              better routes to their destinations: they are already travelling on the best routes available. This is the road
+              network equilibrium. A similar, but perhaps less dramatic, phenomenon takes place in public-transport
+              networks where passengers may seek routes (i.e. combinations of services) to reduce their generalised
+              journey costs as affected by overcrowding, waiting and walking times, and in-vehicle times.
+                 There are, however, other (higher) levels of interaction. As car congestion increases, buses operating
+              on the same roads will have their journey times increased as well. This may induce some public-transport
+              users (and bus operators) to change their routes to avoid these delays. These choices interact with those
+              of car drivers as the new arrangements may provide additional capacity in some links and therefore new
+              equilibrium points. These are multimode network equilibrium problems and are discussed in Chapter 11.
+                 At an even higher level, the resulting flow pattern may affect choices of mode, destination and time
+              of day for travel. Each of these shifts in demand will induce in turn changes in the corresponding
+              equilibrium points. In modelling terms, the new flow pattern produces levels of service for routes and
+              modes which may or may not be consistent with those assumed in estimating the (presumed) fixed trip
+              matrix. This requires re-estimating the matrix and therefore feeding back the new levels of service into
+              the estimation process to obtain a new one. The process may need to be repeated in a systematic way
+              until the trip matrices (and therefore trip time, destination and mode) are obtained with values for travel
+              costs which are consistent with the flows estimated for each network. This higher level we shall call
+              system equilibrium as opposed to network equilibrium.
+                 The rest of the chapter is organised as follows. We consider first the problem of assigning a fixed trip
+              matrix to a road network. In order to treat this problem we consider typical characteristics of speed– or
+              cost–flow curves. The assignment problem is split into a route choice model and the loading of the trip
+              matrix onto the identified routes. Different conditions require different loading methods. Stochastic meth-
+              ods allow for variability in drivers’ perception of route costs; these methods are discussed in section 10.4.
+              The most interesting deterministic assignment methods try to include consistently the effect of conges-
+              tion on route choice. This chapter considers only pragmatic methods under the general title of congested
+              assignment in section 10.5; we leave a more rigorous treatment of equilibrium assignment for Chapter
+              11. Section 10.6 considers the problems and approaches required to model public-transport assignment.
+
+
+              10.1.2    Definitions and Notation
+              Some further notation will be introduced as required but the basic elements used in this chapter are:
+
+                     Tijr is the number of trips between i and j via route r,
+                     Va is the flow on link a in vehicles per hour (vph), or passenger car units (pcu) per hour,
+                     where typically a bus is equivalent to between 2 and 3 pcu and trucks between 3 and 4 pcu,
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar    February 24, 2011       11:22    Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                   351
+
+
+                      C(Va ) is the cost-flow relationship for link a,
+                      c(Va ) is the actual cost for a particular level of flow Va ; the cost when Va = 0 is referred to
+                      as free-flow cost,
+                      cijr is the cost of travelling from i to j via route r,
+                                                   
+                                                       1 if link a is on path (or route) r from i to j
+                                          δijr
+                                           a
+                                               =
+                                                       0 otherwise
+
+
+                  A superscript n will be used to indicate a particular iteration in iterative methods. A superscript ∗ will
+               be used to indicate an optimum value, e.g. cij∗ is the minimum cost of travelling between i and j.
+                  In many cases it is important to recognise that there are different road users and they may display
+               different behaviour on the same link. Therefore, we further introduce an additional index (usually u)
+               for user class. It is possible to have different user classes for each vehicle type (car, bus, truck) and for
+               different types of drivers as a function of their journey purpose, willingness to pay (income) tolls and
+               parking, and other personal characteristics relevant to the study.
+
+
+
+               10.1.3    Speed–Flow and Cost–Flow Curves
+               A familiar relationship in traffic engineering is that relating the speed on a link to its flow. This concept
+               was originally developed for long links in motorways, tunnels or trunk roads. A speed–flow relationship
+               is usually presented as in Figure 10.1; as flow increases, speed tends to decrease after an initial period of
+               little change; when flow approaches capacity the rate of reduction in speed increases. Maximum flow is
+               obtained at capacity and when attempts are made to force traffic volumes beyond this value an unstable
+               region with low flows and low speeds is reached.
+                   For practical reasons, in traffic assignment this type of relationship is handled in terms of travel time
+               per unit distance versus flow, or more generally, as a cost–flow relationship, as also shown in Figure
+               10.1. Traffic assignment methods taking into account congestion effects need a set of suitable functions
+               relating link attributes (capacity, free flow speed) and flow on the network with the resulting speeds or
+               costs. This can be written in general terms as:
+
+                                                                    C a = C a ({V})                                       (10.1)
+
+
+
+
+                                  Figure 10.1        Typical speed–flow and cost–flow relationship for a long link
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar     February 24, 2011     11:22    Printer Name: Yet to Come
+
+
+
+
+              352                                                                                       Modelling Transport
+
+
+              that is the cost on a link a is a function of all the flows V in the network, i.e. not just the flow on the
+              link itself. This general formulation is relevant in urban areas where there is a good deal of interaction
+              between flows on different links and their corresponding delays, for example at priority junctions or
+              roundabouts. However, this can be simplified if one considers long links, that is, links where most of the
+              travel time takes place on the link rather than at the end junctions. In this case the function is said to be
+              separable and we can write:
+                                                                  Ca = C a (Va )                                        (10.2)
+              that is, the cost on the link depends just on its flow and the link characteristics. This assumption simplifies
+              the estimation of these functions and the development and use of suitable trip assignment techniques.
+              It must be recognised, however, that it becomes much less realistic as one works with denser and more
+              congested urban areas.
+                 A number of general functional forms have been proposed to embody the general relationship in
+              equation (10.2). The fact that our main concern in this section is traffic assignment permits us to
+              concentrate on a smaller set of these functions, in particular those with good mathematical properties.
+              The following are desirable properties from the point of view of traffic assignment:
+
+              r Realism; the modelled travel times should be realistic enough.
+              r The function should be non-decreasing and monotone; increasing flow should not reduce travel time.
+                This is not only reasonable but also desirable, as we shall see below.
+              r The function should be continuous and differentiable.
+              r The function should allow the existence of an overload region, i.e. it should not generate infinite travel
+                time, even when flow is equal or greater than capacity. This may happen as part of an iterative process
+                when more traffic is assigned to a link than its capacity; a high positive value for travel time should be
+                produced but infinity will generate overflow in computer programs, an undesirable occurrence. More-
+                over, short-term overload can certainly happen in practice without generating anything approaching
+                infinite delay! The dotted line in the cost–flow curve in Figure 10.1 simulates this.
+              r For practical reasons the cost–flow relationship should be easy to transfer from one context to another;
+                the use of engineering parameters like free-flow speed, capacity, and number of junctions per kilometre
+                is therefore desirable.
+
+                 One would expect the cost–flow relationship to be an increasing function with flow, except perhaps at
+              very low flow levels when travel times may remain constant despite small increases in traffic volume. The
+              total operating cost on a link will then be given by Va Ca (Va ); it is interesting to consider the corresponding
+              marginal cost, that is, the contribution to total cost made by the marginal addition of one vehicle to
+              the stream:
+                                                        ∂ [Va Ca (Va )]                  ∂ Ca (Va )
+                                             Cma =                      = C a (Va ) + Va                                (10.3)
+                                                             ∂ Va                          ∂ Va
+                 On the right-hand side we have two terms, the first one corresponding to the average cost on the link
+              and the second to the contribution to delay to other traffic made by the marginal vehicle. This is an
+              external effect and corresponds to the additional costs incurred by other users of the link when a new car
+              is added to it. As the cost–flow curve is an increasing one this contribution is always greater than zero. It
+              is also clear that in economic terms the average and marginal costs will only be the same in the flat part
+              of the cost–flow curve, if any.
+                 A number of authors have suggested functional forms for cost–flow relationships. These usually
+              rely on the assumption that one is trying to model steady-state conditions and some kind of average
+              behaviour. Branston (1976) has produced a good review of the practical problems encountered when
+              trying to calibrate these cost–flow functions:
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011       11:22   Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                           353
+
+
+                r There are problems with the length of the observation period in particular in congested areas and
+                  where an upstream junction acts as bottleneck; the exact location of flow and delay measuring areas
+                  plays a critical role in determining the quality of the results obtained.
+                r The assumption that delays depend only on flow on the link itself is unrealistic in most dense urban
+                  networks and this is particularly critical in trying to estimate cost–flow functions.
+
+                  Branston (1976) also reviews cost–flow curves proposed by other authors. Some of the most used are
+               the following:
+
+               1. Smock (1962) for the Detroit Study:
+                                                                    t = t0 exp (V /Q s )                         (10.4)
+                  where t is travel time per unit distance (min/km), t0 is travel time per unit distance under free flow
+                  conditions, and Qs is the steady-state capacity of the link.
+               2. Overgaard (1967) generalised (10.4) as follows:
+                                                                      t = t0 α β(V /Q)                           (10.5)
+                  where Q is the capacity of the link, and α and β are parameters for calibration.
+               3. The Bureau of Public Roads (1964) in the USA proposed what is probably the most commonly used
+                  function of this type:
+                                                                             
+                                                         t = t0 1 + α (V /Q)β                            (10.6)
+               4. The Department of Transport in the UK has produced a large number of cost–flow curves for a variety
+                  of link types in urban, sub-urban and inter-urban roads. Some have a general form which considers
+                  first the speed–flow s(V) curve:
+                                             ⎧
+                                             ⎪
+                                             ⎪ S                             V < F1                          (10.7a)
+                                             ⎨ 0     S0 − S1
+                                     s(V ) = S0 −            (V − F1 )       F1 ≤ V ≤ F2                     (10.7b)
+                                             ⎪
+                                             ⎪       F − F1
+                                             ⎩ S /[1 +2 (S /8d)(V /F − 1)] V > F                             (10.7c)
+                                                    1           1             2             2
+
+                   where
+                     S0 is the free flow speed,
+                     S1 is the speed at capacity flow F 2 (or Q),
+                     F 1 is the maximum flow at which free-flow conditions prevail, and
+                     d is the distance or length of the link.
+                   Then the time-flow T(V) relationship becomes:
+                                            ⎧
+                                            ⎪ d/S0                               V < F1                         (10.8a)
+                                            ⎪
+                                            ⎪
+                                            ⎨
+                                   T (V ) = d/S(V ) =                d
+                                            ⎪                                    F1 ≤ V ≤ F2                    (10.8b)
+                                            ⎪
+                                            ⎪              S0 + SS01 F1 − SS01 V
+                                            ⎩
+                                              d/S1 + (V /F2 − 1)/8               V > F2                         (10.8c)
+                   with SS01 given by:
+                                                                              S0 − S1
+                                                                    SS01 =                                       (10.9)
+                                                                              F1 − F2
+                   Typical values for these coefficients (Department of Transport 1985) are given in Table 10.1. In some
+                   cases a cut-off point in speed reductions is assumed; for example the speed may be assumed to remain
+                   at F 2 for V > F 2 .
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar   February 24, 2011    11:22     Printer Name: Yet to Come
+
+
+
+
+              354                                                                                          Modelling Transport
+
+
+                                  Table 10.1   Typical speed–flow curve coefficients in the UK
+
+                                                                       S0   S1     F1         F2
+                                  Type                                km/h km/h pcu/h/lane pcu/h/lane
+
+                                  Single 2 lane, rural                 63      55        400        1400
+                                  Dual 2 lane, rural                   79      70       1600        2400
+                                  Single 2 lane, urban, outer area     45      25        500        1000
+
+
+
+              5. Akçelik function. All the functions mentioned above tend to underestimate delays at junctions as
+                 they concentrate on the links characteristics. Moreover, they also tend to underestimate delays when
+                 demand is close or above the capacity of the link. They are less appropriate in urban conditions where
+                 junctions play a more important role in determining travel times than the speed mid-link. Akçelik
+                 (1991) has suggested a better curve, based on earlier work by Davidson, which tackles these problems
+                 much better. When considering conditions close or above saturation the length of the modelling period
+                 matters considerably as it influences the length of the ‘overflow’ curve which in turn drives delay.
+                 Akçelik’s function applies to v/c ratios above and below 1:
+
+                                                                                               8J A
+                                          t = t0 + {0.25T } (x − 1) +            (x − 1)2 +         x                  (10.10)
+                                                                                               QjT
+
+                 where:
+                   T is the flow modelling period (typically one hour),
+                   Qj is the capacity at the junction; if the saturation flow is Qs then Qj = Qs g/cy,
+                   g is the length of the green period at the junction and cy is the cycle length in the same units,
+                   x is the degree of saturation = V/Qj ,
+                   JA is a delay parameter.
+
+              In principle there is no upper limit on the value of x that could be input above since this equation
+              is designed to approximate the delays due to queuing when demand exceeds capacity. The equation
+              explicitly takes into account the delays caused by queuing and can be applied to any facility type. The
+              assumptions are that there is no queue at the start of the analysis period, and there is no peaking of
+              demand within the analysis period (T).
+                 The delay parameter JA is a function of the number of delay-causing elements in the section of road
+              and the variability of the demand. Akçelik suggests lower values of JA for freeways and coordinated
+              signal systems. Higher values would apply to secondary roads and isolated intersections.
+                 The value of JA can be computed if the difference in the rate of travel (hours per km) between capacity
+              and free flow conditions on the facility is known. Substituting x = 1 in the above equation and solving
+              for JA yields:
+                                                                     2Q j
+                                                           JA =           (tc − t0 )2                                  (10.11)
+                                                                      T
+              where tc is the rate of travel at capacity (hours per km).
+                  All the above speed or cost–flow curves produce information about travel time on a link. However,
+              it is recognised that most users might wish to minimise a combination of link attributes including time
+              and distance. Conventional practice recommends the use of a simplified version of the generalised cost
+              concept, namely a linear weighted combination of time and distance:
+
+                                               Ca = α(travel time)a + β(link distance)a                                (10.12)
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                              355
+
+
+                  This cost could be measured in generalised time or generalised money units. It is also possible to
+               include an out-of-pocket expenditure element, for example a toll to be applied on a given link.
+                  The calibration of cost–flow relationships is time consuming and requires a good deal of high-quality
+               data: observations of travel times on links under different flow levels. For this reason, this is rarely
+               attempted and many countries have developed their own functions. See also the limitations of link-based
+               cost–flow functions in urban areas as discussed in section 11.3.
+                  Suh et al. (1990) have put forward an innovative approach to estimate cost–flow curves based on
+               traffic counts; they use a bi-level optimisation method that, in essence, seeks to establish the parameters
+               for the cost–flow curves minimising a measure of difference between assigned and observed flows. The
+               value of this approach is limited by the errors in the assignment process as discussed, again, in section
+               11.3: e.g. errors in the network, trip matrix, in the assumption of perfect information and that all users
+               perceive link costs in the same way. Thus the estimated cost–flow curves incorporate these errors and
+               are, therefore, difficult to transfer to other areas or even schemes.
+
+
+
+               10.2      Traffic Assignment Methods
+               10.2.1    Introduction
+               During the classic traffic assignment stage a set of rules or principles is used to load a fixed trip matrix
+               onto the network and thus produce a set of links flows. This is not, however, the only relevant output
+               from the assignment stage; this has several objectives which are useful to consider in detail. Not all of
+               them receive the same emphasis in all situations nor can all be achieved with the same level of accuracy.
+               The main objectives are:
+
+
+               1. Primary:
+                  r to obtain good aggregate network measures, e.g. total motorway flows, total revenue by bus service;
+                  r to estimate zone-to-zone travel costs (times) for a given level of demand;
+                  r to obtain reasonable link flows and to identify heavily congested links.
+               2. Secondary:
+                  r to estimate the routes used between each O–D pair;
+                  r to analyse which O–D pairs use a particular link or route;
+                  r to obtain turning movements for the design of future junctions.
+
+                 In general terms we shall attain the primary objectives more accurately than the secondary ones. Even
+               within objectives we are likely to be more accurate with those earlier in the list. This is essentially
+               because our models are more likely to estimate aggregate than disaggregate values correctly.
+                 The basic inputs required for assignment models are:
+
+                r A trip matrix expressing estimated demand. This will normally be a peak-hour matrix in urban
+                  congested areas, and perhaps other matrices for other peak and off-peak periods. A 24-hour matrix
+                  is sometimes used for assignment of uncongested networks. The conversion of 24-hour matrices into
+                  single hours is seldom satisfactory in terms of congestion, as these matrices are symmetric and single-
+                  hour trips seldom are. The matrices themselves may be available in terms of person trips; therefore,
+                  they should be converted into vehicle trips as capacity and speed–flow relationships are described in
+                  these terms.
+                r A network, namely links and their properties, including speed–flow curves.
+                r Principles or route selection rules thought to be relevant to the problem in question.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              356                                                                                    Modelling Transport
+
+
+              The traffic assignment methods involve a set of rules on how to identify desirable routes (fastest, lowest
+              generalised cost) to connect origin to destination and then a systematic way of allocating O-D trips
+              to these routes so that certain features of reality are achieved. In the next sections we will discuss
+              these methods from a practical viewpoint identifying its strengths and weaknesses. In Chapter 11 we
+              will adopt a more rigorous approach setting up the assignment task as an optimisation problem and
+              discussing solution algorithms in a more systematic way.
+
+
+              10.2.2    Route Choice
+              The basic premise in assignment is the assumption of a rational traveller, i.e. one choosing the route
+              which offers the least perceived (and anticipated) individual costs. A number of factors are thought to
+              influence the choice of route when driving between two points; these include journey time, distance,
+              monetary cost (fuel and others), congestion and queues, type of manoeuvres required, type of road
+              (motorway, trunk road, secondary road), scenery, signposting, road works, reliability of travel time and
+              habit. The production of a generalised cost expression incorporating all these elements is a difficult task.
+              Furthermore, it is not practical to try to model all of them in a traffic assignment model, and therefore
+              approximations are inevitable.
+                 The most common approximation is to consider only two factors in route choice: time and monetary
+              cost; further, monetary cost is often deemed proportional to travel distance. The majority of traffic assign-
+              ment programs allow the user to allocate weights to travel time and distance in order to represent drivers’
+              perceptions of these two factors. The weighted sum of these two values then becomes a generalised cost
+              used to estimate route choice. There is evidence to suggest that, at least for urban car traffic, time is the
+              dominant factor in route choice. Outram and Thompson (1978) compared drivers’ stated objectives with
+              their actual performance in route choice. They found that the proportion of drivers being successful in
+              achieving their objectives was relatively low. They also found that the combination of time and distance
+              gave the best explanation of route choice. However, even if we allow the combination of time and distance
+              in a generalised cost function, we can only explain something of the order of 60 to 80% of the routes
+              actually observed in practice. As the marginal contribution of other factors in untangling route choice is
+              very small, the unexplained part must be attributed to factors like differences in perception, imperfect
+              information on route costs or simply errors.
+                 The fact that different drivers often choose different routes when travelling between the same two
+              points may be ascribed to three different types of reasons:
+
+              1. Differences in individual perceptions of what constitutes the ‘best route’; some may wish to minimise
+                 time, others fuel consumption and many a combination of both and this introduces a variety in
+                 route choices.
+              2. The level of knowledge of alternative routes varies and this introduces apparent irrationality (from
+                 the point of view of the observer) in the choices.
+              3. Congestion effects affecting shorter routes first and making their generalised costs comparable to
+                 initially less attractive routes.
+
+              We normally handle the first issue through multiple user classes, the second through ‘stochastic effects’
+              and the third one via congested assignment and equilibrium.
+
+              Example 10.1 Consider an idealised town with a low-capacity through route (1000 vehicles per hour)
+              and a high-capacity bypass, as in Figure 10.2. The bypass is a longer but faster route with a capacity
+              of 3000 vph. Assume that during the morning peak 3500 drivers approach the town and that everyone
+              would like to use the shortest route, i.e. via the town centre. It is clear that it would not be possible
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar      February 24, 2011     11:22    Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                        357
+
+
+
+
+                                           Figure 10.2    Town served by a bypass and a town centre route
+
+
+
+               for all of them to do so as the route would become too congested even before its ultimate capacity is
+               reached. Many would opt then for second choice to avoid long queues and delays. Presumably drivers
+               would experiment with the two routes until they find a more or less stable arrangement when none can
+               improve their time by switching to the other route. This is a typical case of Wardrop’s equilibrium, which
+               is discussed in greater detail below. Diversion across routes in this case is due to capacity restraint.
+
+                  However, not all 3500 drivers will think alike; some would always prefer the bypass because of its
+               uninterrupted flow conditions or its scenery, where as others would value other features of the town-centre
+               route. These differences in objectives can be modelled using multiple user classes. The differences in
+               perceptions and knowledge would also lead to a spread of routes and such effect is customarily referred
+               to as the stochastic element in route choice.
+                  Particular types of models are more suited to representing one or more of the above influences. A
+               possible classification of traffic assignment methods is given in Table 10.2. The details and characteristics
+               of each method are discussed below.
+                  Each assignment method has several steps which must be treated in turn. Their basic functions are:
+
+                r To identify a set of routes which might be considered attractive to drivers; these routes are stored in a
+                  particular data structure called a tree and therefore this task is often called the tree-building stage.
+                r To assign suitable proportions of the trip matrix to these routes or trees; this results in flows on the
+                  links in the network.
+                r To search for convergence; many techniques follow an iterative pattern of successive approximations
+                  to an ideal solution, e.g. Wardrop’s equilibrium; convergence to this solution must be monitored to
+                  decide when to stop the iterative process.
+
+
+               Table 10.2   Classification scheme for traffic assignment
+
+                                                                                      Stochastic effects included?
+                                                                   No                             Yes
+
+               Single user class        No capacity restraint      All-or-nothing                 Pure stochastic: Dial’s, Burrell’s
+                                        With capacity restraint    Wardrop’s equilibrium          Stochastic user equilibrium SUE
+
+               Multiple user classes    No capacity restraint      All-or-nothing with multiple   Multiple user classes stochastic:
+                                                                     user classes                   Dial’s, Burrell’s
+                                        With capacity restraint    Wardrop’s equilibrium with     Stochastic user equilibrium with
+                                                                     multiple user classes          multiple user classes
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              358                                                                                    Modelling Transport
+
+
+              10.2.3    Tree Building
+              Tree building is an important stage in any assignment method for two related reasons. First, it is performed
+              many times in most algorithms, at least once per iteration. Second, a good tree-building algorithm can
+              save a great deal of computer time and costs. By a good algorithm we mean an efficient one which is
+              also well programmed in a suitable language. Van Vliet (1978) has produced a good discussion of the
+              most widely used algorithms for tree building and this section is based on his paper.
+                 There are two basic algorithms in general use for finding the shortest (cheapest) paths in road networks,
+              one due to Moore (1957) and one due to Dijkstra (1959). The two will be discussed using a more
+              convenient node-oriented notation: the length (cost) of a link between A and B in the network is denoted
+              by dA, B . The path or route is defined by a series of connected nodes, A-C-D-H, etc., whilst the length of
+              the path is the arithmetic sum of the corresponding link lengths in the path. Let d A denote the minimum
+              distance from the origin of the tree S to the node or centroid A; PA is the predecessor or backnode of A
+              so that the link (PA , A) is part of the shortest path from S to A.
+                 The procedure for building a minimum path tree from S to all other nodes may be described
+              as follows:
+
+              Initialisation Set all dA = ∞ (a suitable large number depending on computer and compiler) except
+              dS which is set equal to 0; set up a loose-end table L to contain nodes already reached by the algorithm
+              but not fully explored as predecessors for further nodes. They are the tip of the tree as branches grow to
+              reach all nodes. Initialise all entries Li in L to zero, and all PA to a suitable default value.
+
+              Procedure Starting with the origin S as the ‘current’ node = A:
+
+              1. Examine each link (A, B) from the current node A in turn and, if dA + dA,B < dB then set a new value
+                 for d B = d A + d A, B , make PB = A and add B to L;
+              2. Remove A from L, if the loose-end table is empty, stop; otherwise,
+              3. Select another node from the loose-end table and return to step 1 with it as the current node.
+
+                 Three comments should be made at this stage. First, routes are in general not allowed to use centroids;
+              therefore in step 1, B would not be added to L if it was a centroid. Second, the essential difference
+              between Moore’s and Dijkstra’s algorithms lies in the procedure for selecting a node from L. Moore
+              selects the top entry, that is the oldest entry in the table; Dijkstra selects the node nearest to the origin,
+              i.e. the node Li such that dLi is a minimum. This requires some additional calculations (including sorting
+              of nodes) but ensures that each link is examined once and only once. It is well known that Dijkstra’s
+              algorithm is superior to Moore’s, in particular for larger networks; it is however, more difficult to program.
+              Finally, trees are often stored in the computer in one of two forms: as a set of ordered backnodes in
+              which A is the backnode of B if link (A, B) forms part of the tree; or as a set of backlinks with a
+              similar definition.
+                 Van Vliet (1977) also identified a lesser known algorithm which performs very well even in large
+              networks: D’Esopo’s algorithm, as described and tested by Pape (1974). D’Esopo’s uses a ‘two-ended’
+              loose-end table so that node B is entered at one or other end depending on its ‘status’. If B had not
+              been previously reached by the tree then it is entered at the bottom of L; if it is currently on the table
+              no entry is made; but, if it has already been entered to L, examined and removed from the table then it
+              is entered at the top. A simple array can be used to record the status with three potential values (+1, 0
+              or −1) representing each case for each node. As shown by Van Vliet (1977), D’Esopo’s algorithm can
+              reduce CPU times by 50% relative to Moore’s. Furthermore, its performance is very close and often
+              better compared with that of the best implementations of Dijkstra’s; it has the added advantage of being
+              much simpler to program.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22    Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                               359
+
+
+                  Trees have two important additional uses in transport planning. They are often employed to extract
+               cost information in a network. For example, the total travel time between two zones can be obtained by
+               following the sequence of links in the tree connecting them and accumulating their travel times. This
+               operation is often referred to as ‘skimming’ a tree. Trees built for, say, travel time can be skimmed for
+               other attributes, for example generalised cost, distance, number of nodes, etc. Trees can also be used to
+               produce information on which O–D pairs are likely to use a particular link. This facility, often called a
+               ‘selected link analysis’, permits the identification of who is likely to be affected by a network change.
+               Moreover, it can also be used to cordon a trip matrix for a smaller study area; in this case the selected
+               links are used to identify entry and exit points to the small study area and the trees to combine the original
+               zones into single external ones for the new sub-area.
+
+
+               10.3      All-or-nothing Assignment
+               The simplest route choice and assignment method is ‘all-or-nothing’ assignment. This method assumes
+               that there are no congestion effects, that all drivers consider the same attributes for route choice and
+               that they perceive and weigh them in the same way. The absence of congestion effects means that link
+               costs are fixed; the assumption that all drivers perceive the same costs means that every driver from i to
+               j must choose the same route. Therefore, all drivers are assigned to one route between i and j and no
+               driver is assigned to other, less attractive, routes. These assumptions are probably reasonable in sparse
+               and uncongested networks where there are few alternative routes and they are very different in cost.
+                  The assignment algorithm itself is the procedure that loads the matrix T to the shortest path trees and
+               produces the flows V A,B on links (between nodes A and B). All load algorithms start with an initialisation
+               stage, in this case making all V A,B = 0 and then apply one of two basic variations: pair-by-pair methods
+               and once-through approaches.
+
+               Pair-by-pair This is probably the simplest but not necessarily the most efficient method. In this case
+               we start from an origin and take each destination in turn. First, we initialise all V A,B = 0. Then for each
+               pair (i, j):
+
+               1. Set B to the destination j;
+               2. If (A, B) is the backlink of B then increment V A,B by Tij , i.e. make V A,B = V A,B + Tij ;
+               3. Set B to A;
+               4. If A = i terminate (i.e. process the next (i, j) pair), otherwise return to step 2.
+
+               Once-through This is sometimes called a ‘cascade’ method as it loads accumulated flow from nodes
+               to links following the minimum cost trees from an origin i. Let V A be the cumulative flow at node A:
+
+               1. Set all V A = 0 except for the destinations j for which Vj = Tij .
+               2. Set B equal to the most distant node from i.
+               3. Increment V A by V B where A is the backnode of B, i.e. make V A = V A + V B .
+               4. Increment V A,B by V B , i.e. make V A,B = V A,B + V B .
+               5. Set B equal to the next most distant node; if B = i then the origin has been reached, begin processing
+                  the next origin, otherwise proceed with step 3.
+
+                  In this form V B represents the total number of trips from i passing through node B en route to
+               destinations further away from i. By selecting nodes in reverse order of distance, each node is processed
+               once only. This algorithm requires the trees to be stored in terms of backnodes ordered by distance from
+               the origin.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar      February 24, 2011   11:22     Printer Name: Yet to Come
+
+
+
+
+              360                                                                                          Modelling Transport
+
+
+              Example 10.2 Consider the simple network in Figure 10.3 and its associated trip matrix: A-C = 400,
+              A-D = 200, B-C = 300 and B-D = 100. Section (a) shows the travel costs (times) on each link; section
+              (b) the corresponding trees based on these costs together with the contributions to the total flow after
+              assignment; these are shown in section (c).
+
+
+
+
+                                  Figure 10.3   A simple network, its trees and flows from loading a trip matrix
+
+
+                All-or-nothing assignment is generally of limited interest to the planner; it may be used to represent
+              some sort of ‘desire line’, i.e. what drivers would like to do in the absence of congestion. However, its
+              main usefulness is as a basic building block for other types of assignment techniques, e.g. equilibrium
+              and stochastic methods.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22      Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                              361
+
+
+               10.4      Stochastic Methods
+               Stochastic methods of traffic assignment emphasise the variability in drivers’ perceptions of costs and the
+               composite measure they seek to minimise (distance, travel time, generalised costs). Stochastic methods
+               need to consider second-best routes (in terms of engineering or modelled costs); this generates additional
+               problems as the number of alternative second-best routes between each O–D pair may be extremely large.
+               Several methods have been proposed to incorporate these aspects but only two have relatively widespread
+               acceptance: simulation-based and proportion-based methods. The first uses ideas from stochastic (Monte
+               Carlo) simulation to introduce variability in perceived costs. The proportion-based methods, on the other
+               hand, allocate flows to alternative routes from proportions calculated using logit-like expressions.
+
+
+               10.4.1    Simulation-Based Methods
+               A number of techniques use Monte Carlo simulation to represent the variability in drivers’ perceptions
+               of link costs; in particular, the method developed by Burrell (1968) has been widely used for many years.
+               These techniques usually rely on the following assumptions:
+
+                r For each link in a network one should distinguish objective or engineering costs as measured/estimated
+                  by an observer (modeller) and subjective costs as perceived by each driver. It is further assumed that
+                  there is a distribution of perceived costs for each link with the engineering costs as the mean, as shown
+                  in Figure 10.4.
+
+
+
+
+                                            Figure 10.4     Distribution of perceived costs on a link
+
+
+
+                  The various implementations of these ideas differ in their assumptions about the shape of these distri-
+               butions: while Burrell’s assumes a uniform distribution, other models hypothesise a Normal distribution.
+               In either case one also needs to assume or calibrate a standard deviation or range for the distribution of
+               perceived costs.
+
+                r The distributions of perceived costs are assumed to be independent.
+                r Drivers are assumed to choose the route that minimises their perceived route costs, which are obtained
+                  as the sum of the individual link costs.
+
+                 A general description of these algorithms would be as follows. First, select a distribution (and spread
+               parameter, σ ) for the perceived costs on each link; then, split the population travelling along each O–D
+               pair into N segments, each assumed to perceive the same costs.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              362                                                                                   Modelling Transport
+
+
+              1. Make n = 0.
+              2. Make n = n + 1.
+              3. For each i − j pair:
+                  r Compute perceived costs for each link by sampling from the corresponding distributions of costs
+                    by means of random numbers.
+                  r Build the minimum perceived cost path from i to j and assign Tij /N trips to it accumulating the
+                    resulting flows on the network.
+              4. If n = N stop, otherwise go to step 2.
+
+                In practice many short-cuts are taken to reduce computation times, for example:
+
+              r Generate new sets of random costs per origin and not per O–D pair.
+              r Use N equal to just 3 or 5 and generate one set of random costs for each matrix and not for each O–D
+                pair or origin.
+              r Use small values for N, even 1 in some circumstances.
+
+                 This type of approach uses simulation in order to reduce the number of second-best routes to be
+              considered. If a wider range of routes is thought necessary, one can increase the value of N and/or the
+              spread parameter in the distribution of link costs. Burrell’s approach has the advantage of generating
+              cheap routes more often than more expensive ones: if a route is expensive it is much less likely to appear
+              as the cheapest as a result of the stochastic variations in link costs. Although the uniform distribution is
+              efficient in computer time, it is not very realistic. A better function, but more expensive in terms of CPU
+              time, is the Normal distribution with variance proportional to the mean engineering costs.
+                 As in all Monte Carlo methods, the final results are dependent on the series of random numbers used
+              in the simulation. Increasing the value of N reduces this problem. There are, however, more serious
+              difficulties with this approach:
+
+              r The link perceived costs are not independent, as drivers usually have preferences, for example, for
+                motorway links or to avoid priority junctions or minor roads. The assumption of independence in
+                perceived costs may lead to unrealistic switching between parallel routes connected by minor roads.
+              r No explicit allowance is made for congestion effects.
+
+                In compensation, these methods often produce a reasonable spread of trips, are relatively simple to
+              program and do not require the choice or estimation of speed–flow relationships (which may turn out to
+              be a problem in some cases).
+
+
+              10.4.2    Proportional Stochastic Methods
+              Virtually all these methods are based on a loading algorithm which splits trips arriving at a node between
+              all possible exit nodes, as opposed to the all-or-nothing method which assigns all trips to a single exit
+              node. Very often the implementation of these methods reverses the problem so that the division of trips
+              at a node is actually based upon where the trips are coming from rather than where they are going to.
+              Consider node B in Figure 10.5; there are a number of possible entry points denoted by A1 , A2 , A3 , A4
+              and A5 for trips from I to J.
+                 The ‘splitting factors’ fi are defined by:
+
+                                                       fi = 0      if dAi ≥ dB
+                                                       0 < f i ≤ 1 if dAi < dBi
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011        11:22      Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                             363
+
+
+
+
+                                            Figure 10.5          A node (B) and links feeding trips into it
+
+
+               where dAi represents the minimum cost of travel from the origin i to node Ai . The first condition requires
+               that fi should be zero if an entry node Ai is further from the origin than B, therefore ensuring that trips
+               are allocated to routes which take them efficiently away from the origin. The trips T B that pass through
+               B are divided according to the equation:
+                                                                                  TB f i
+                                                                   F(Ai , B) =                                    (10.13)
+                                                                                      fi
+                                                                                   i
+
+                 The assignment procedure is now equivalent to the cascade method for all-or-nothing assignment.
+               Implementations of these ideas differ mainly in the way in which they define the splitting function fi .
+               The single-path method due to Dial (1971) requires that:
+                                                                    fi = exp(−δdi )                              (10.14)
+               where δdi is the extra cost incurred in travelling from the origin to node B via node Ai rather than via
+               the minimum cost route. In this way, if Ai is in the minimum-cost route, δdi is equal to zero and fi =
+               1. Nodes that lie on more expensive routes have δdi > 0 and their fi values are less than 1. In this way
+               shorter routes are favoured over more expensive ones.
+                  Dial originally described a double-pass algorithm which effectively uses a logit-type formulation to
+               split trips from i to j among alternative routes r:
+                                                                          Tij exp(−Cijr )
+                                                                 Tijr =                                           (10.15)
+                                                                              exp(−Cijr )
+                                                                          r
+
+                  The parameter  can be used to control the spread of trips among routes.
+                  The algorithm involves a forward and a backward pass:
+
+               1. The forward pass: take each node A in ascending order of dA and define a weight for each exit link
+                  (A, B) such that:
+
+                      w(A, B) = WA exp (−  δd(A, B) ) if dA < dB or zero otherwise; W A is the accumulated weight at
+                      A defined as:
+                                        WA =             w(A ,A) and WI = 1 [A is a predecessor of A]
+                                                    A
+
+
+               2. The backward pass: identical to the single-pass algorithm with the exception that the weights w(A, B)
+                  are used to work out the split of trips rather than the splitting factors fi .
+
+               Example 10.3 A practical problem with Dial’s assignment is that it assumes that all routes are equally
+               likely candidates and for this reason it is biased against trunk routes as opposed to secondary links.
+               Consider the problem of a town served by a bypass and a town-centre route with three small variations
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011       11:22    Printer Name: Yet to Come
+
+
+
+
+              364                                                                                             Modelling Transport
+
+
+              as illustrated in Figure 10.6. Assume also that there are 4000 trips from A to B and that all routes have
+              approximately the same cost.
+
+
+
+
+                                    Figure 10.6        Town served by a bypass and three city-centre routes
+
+
+                 In this case Dial’s algorithm would split the 4000 trips as follows: 1000 via the bypass and 1000
+              via each of the town-centre routes. However, most users would regard this problem as one with only
+              two alternatives: bypass or town centre. Recall the discussion about the independence of irrelevant
+              alternatives property of the logit model in Chapter 5. Dial’s runs into trouble when it considers every
+              possible route even if some permutations or combinations of links may differ just in a few percentage
+              points of their total cost. In behavioural terms Dial ignores the correlation between similar routes. In
+              practice, Dial tends to allocate more traffic to dense sections of the network with short links, compared
+              with sparser parts of the network with relatively longer links. In fact, coding strategies for networks can
+              affect the allocation of flows.
+
+
+
+              10.4.3    Emerging Approaches
+              Research is still active seeking to integrate stochastic assignment methods closer with developments in
+              discrete choice. The problem is generally split into three components: (a) how to identify a feasible,
+              efficient and distinct set of routes that would be considered by drivers when making their choices, (b)
+              how to estimate the parameters of route choice models, and (c) how to integrate more efficiently the
+              choice mechanism into an equilibrium assignment framework.
+                 An excellent paper by Prato (2009) reviews current approaches to accomplish these three tasks. The
+              methods discussed remain mostly in the research realm but take advantage of the advances in discrete
+              choice discussed in Chapters 7 to 9. One of the key problems is the difficulty associated with collecting
+              good data, in particular for revealed preferences/choices. The provision of GPS units in an experimental
+              setting may help to alleviate this constraint.
+                 Let us assume that trip makers limit their choices among a certain number (K) of minimum cost paths
+              avoiding extremely costly alternatives. For both estimation and prediction purposes, we need to caution
+              against the possibility of generating routes that are either too circuitous or very similar, as both types
+              would be unattractive to drivers or not really perceived as different. A number of techniques have been
+              developed to avoid these problems and generate acyclic and heterogeneous paths, but they still have to
+              face two further problems. First, all drivers travelling between the same O-D pair will share the same
+              generated choice set (and one would expect differences among them resulting from personal constraints
+              and preferences). Second, the measures of route attractiveness are basically subjective relying on the
+              experience of the researcher that controls their inclusion.
+                 An alternative choice set generation approach is based on doing repeated shortest path searches in the
+              network using random extraction of link generalised costs and individual preferences from probability
+              distributions. The various methods here (all of a heuristic nature) produce solutions that are stochastic
+              and where O-D pairs are processed simultaneously (Prato 2009). Moreover, stochastic path generation
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22     Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                               365
+
+
+               is generally a case of importance sampling because the selection probability of a route depends on the
+               properties of the route itself, such as length or travel time.
+                  The original version of this approach is Burrell’s method which we discussed earlier. Generalisations
+               include the use of different probability distribution functions to sample from and different sequences
+               for that sampling. A more interesting enhancement, the double stochastic approach, allows travellers to
+               perceive path costs with error recognising that different drivers have different preferences. Accordingly,
+               the generation function has a random term for the generalised cost function and a random term for the
+               traveller taste heterogeneity. Bovy and Fiorenzo-Catalano (2007) propose a trip utility function as the ba-
+               sis for a doubly stochastic generation function. Relevant routes are created through optimal path searches
+               in the network by stochastically varying network attributes and attribute preferences. Variation in link
+               impedances reflects differences in the knowledge and perception of link attributes among travellers.
+               Variation in the parameter values reflects differences among travellers in their utility function.
+                  Constrained enumeration methods rely on the behavioural assumption that drivers choose routes
+               according to rules other than the minimum cost path. Prato and Bekhor (2006) propose a branch and
+               bound algorithm where the branching rule requires the definition of thresholds. A directional threshold
+               excludes from consideration links that take the driver significantly away from the destination and closer
+               to the origin of the trip. A temporal threshold rejects paths that travellers would consider unrealistic
+               because of excessive travel time. Other thresholds discard routes that include large detours or have
+               overlapping paths that travellers would not consider as separate alternatives.
+                  The application of an assignment technique to these identified routes presents another problem. The
+               sets of alternative routes generated with the described path generation techniques are usually quite large
+               since all relevant routes are possibly included and some irrelevant routes are probably created. Intuitively,
+               the number of alternatives in the choice set plays a role in the estimation of discrete choice models within
+               the route choice context.
+                  Accordingly, route choice models should exhibit robustness in utility parameter estimates with respect
+               to choice set size. For estimation purposes, this model requirement would allow the definition of choice
+               sets with a reasonable number of attractive alternatives in order to obtain reliable model estimates. Dense
+               urban networks with many (say a 100) alternatives show a high degree of similarity among alternative
+               routes. For this reason, most of the literature focuses on the correlation between alternatives, which alters
+               choice probabilities of overlapping routes. This problem has been discussed at length in Chapters 7 and
+               8; we only present here some of the relevant implications for assignment.
+                  Cascetta et al. (1996) propose a modification of the MNL model, in which a commonality factor
+               measures the degree of similarity of each route with other routes in the choice set C. The expression
+               of the probability Pk of choosing route k within the choice set C reflects the simple logit structure of
+               the model:
+
+                                                                exp(Vk + βC F CF k )
+                                                       Pk =                                                         (10.16)
+                                                                  exp(Vl + βCF CFl )
+                                                              l∈C
+
+
+               where Vk and Vl are the utility functions of routes k and l, respectively, CFk and CFl are the commonality
+               factors, and β CF is a parameter to be estimated.
+                  Ben-Akiva and Bierlaire (1999) propose the Path-Size Logit (PSL) model for an application of discrete
+               choice theory for aggregate alternatives, already used in other transport contexts such as destination
+               choice. In the PSL model, the expression of the probability of choosing route k within the alternative
+               paths is:
+
+                                                                exp(Vk + β P S P Sk )
+                                                       Pk =                                                         (10.17)
+                                                                  exp(Vl + β P S Psl )
+                                                               l∈C
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011    11:22     Printer Name: Yet to Come
+
+
+
+
+              366                                                                                    Modelling Transport
+
+
+                 Despite its similarity with (10.16) the interpretation is different and there are different expressions
+              proposed for the path size. The CF factor reduces the attractiveness of a path because it shares elements
+              of others, where the PS index identifies what proportion of a path is unique.
+                 Generalised Extreme Value (GEV) models allow similarities within the stochastic part of the utility
+              function and relate the network topology to the specific coefficients that characterise their tree structure.
+              A small number of models using this approach have been suggested to handle probabilistic assignment;
+              for example a Cross Nested Logit (Prashker and Bekhor 2000) or a Generalised Nested Logit (Bekhor
+              and Prashker 2001). However, they have significant computational demands and use complex nested
+              structures making them more difficult to implement.
+                 One of the most attractive treatments of this problem uses the Mixed Logit (ML) model discussed
+              in Chapter 7. Here the unobserved factors can be decomposed into a part that contains correlation
+              and heteroscedasticity, and another part that is IID extreme value. The most straightforward derivation
+              assumes that the probability for an individual n of choosing route k has the same form of the standard
+              MNL, but it is conditional on the distribution of the coefficients β n where f(β) is the mixing distribution
+              of β over the population. The unconditional probability is computed by simulation:
+
+                                                                   D
+                                                                1          exp(βd X n k )
+                                                       Pnk =                                                       (10.18)
+                                                                D d=1        exp(βd X nl )
+                                                                          l∈Cd
+
+
+
+              where β d indicates a draw d from the distribution of β and D is the number of draws.
+                 Another adaptation to route choice of the ML model assumes that the covariance of path utilities is
+              proportional to the length by which paths overlap (Bekhor et al. 2002). Extending from the derivation
+              of the ML model with factor analytic approach, the probability of choosing route k given a vector δ of
+              standard Normal variables is given by:
+
+
+                                                                       exp(μ(β X k + Fk T δ))
+                                               Pk = (k |δ ) =                                                     (10.19)
+                                                                         exp(μ(β X l + Fl T δ))
+                                                                  l∈C n
+
+
+
+              where β(1×B) is the column vector of parameters, Xk is the k-th row of the matrix of explanatory variables
+              X(J×B), Fk is the k-th row of the factor loadings matrix F(J×M) (J paths and M network elements), T(M×M)
+              is a diagonal matrix of covariance parameters σ m , δ (M×1) is a vector of standard Normal variables. Bekhor
+              et al. (2002) assume that the link-specific factors are IID Normal and that the variance is proportional to
+              the link length; the F matrix corresponds to the link-path incidence matrix and the T matrix corresponds
+              to the link-factor variance matrix. Accordingly, the covariance parameter σ shared by each link is
+              estimated. Other variations on this theme have been proposed but they are computationally demanding
+              and there are difficulties in obtaining significant estimates for the parameters.
+                 In summary, currently emerging route choice models offer advantages and disadvantages. From a
+              computational perspective MNL modifications, such as PSL (10.17), are not challenging, but GEV
+              models are more demanding because of the estimation of structural coefficients within complex model
+              structures. ML models introduce additional complexity because of the need to simulate choice proba-
+              bilities and the absence of an equivalent mathematical formulation of the Stochastic User Equilibrium
+              problem. From a behavioural perspective GEV and ML models depend on theoretical formulations of
+              the correlation structure among alternative routes. GEV models seem preferable because of the supe-
+              rior theoretical foundation with respect to the MNL-modifications and relatively lighter computational
+              demands compared to ML models.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22     Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                              367
+
+
+               10.5      Congested Assignment
+               10.5.1    Wardrop’s equilibrium
+               If one ignores stochastic effects and concentrates on capacity restraint as a generator of a spread of trips
+               on a network, one should consider a different set of models. For a start, capacity restraint models have to
+               make use of functions relating flow to the cost (time) of travel on a link. These models usually attempt,
+               with different degrees of success, to approximate to the equilibrium conditions as formally enunciated
+               by Wardrop (1952) as a ‘criterion’:
+
+                   The journey times on all routes actually used are equal, and less than those which would be
+                   experienced by a single vehicle on any unused route.
+
+               This was later on expressed more formally as:
+
+                   Under equilibrium conditions traffic arranges itself in congested networks in such a way that no
+                   individual trip maker can reduce his path costs by switching routes.
+
+               If all trip makers perceive costs in the same way and seek the same objective (single user class, no
+               stochastic effects):
+
+                   Under equilibrium conditions traffic arranges itself in congested networks such that all used
+                   routes between an O–D pair have equal and minimum costs while all unused routes have greater
+                   or equal costs.
+
+                 This is usually referred to as Wardrop’s first principle, or simply Wardrop’s equilibrium. It is easy to
+               see that if these conditions did not hold, at least some drivers would be able to reduce their costs by
+               switching to other routes.
+
+               Example 10.4 Consider again the case of a bypass and a single town-centre route of Figure 10.2. Assume
+               now that the absolute capacity restriction for each route is replaced with two corresponding time–flow
+               relationships as illustrated in Figure 10.7.
+
+
+
+
+                                            Figure 10.7     Time–flow relationships for Figure 10.2
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar     February 24, 2011   11:22       Printer Name: Yet to Come
+
+
+
+
+              368                                                                                       Modelling Transport
+
+
+                 The flows on the two routes will satisfy Wardrop’s equilibrium when the corresponding ‘costs’ are
+              identical. In this case it is relatively simple to write two equations for travel time versus flow and equate
+              them to find the equilibrium solution, for example:
+                                                            tb = 15 + 0.005Vb                                        (10.20a)
+                                                                tt = 10 + 0.02Vt                                     (10.20b)
+              where tb and tt are travel ‘costs’ (time in minutes) via the bypass and the town-centre routes respectively,
+              and V b and V t are their corresponding flows.
+                 By equating tb to tt it is possible to find, in this simple case, the direct solution to Wardrop’s equilibrium
+              as a function of the total flow V b + V t = V:
+                                                   15 + 0.005Vb = 10 + 0.02 (V − Vb )
+              that is:
+                                                            Vb = 0.8 V − 200                                           (10.21)
+                 Expression (10.21) has meaning only for non-negative flows, i.e. for V greater than or equal to
+              200/0.8 = 250. For V < 250, Ct < Cb , V b = 0 and V t = V, i.e. all traffic chooses the town-centre route.
+              For situations where V > 250 the two routes will be used; for example, the reader can verify that for
+              V = 2000 the equilibrium flows are V b = 1400 and V t = 600 and the ‘costs’ by each route are 22 min.
+                 The same idea would apply to flows on networks where the costs of travel by each of the routes
+              used between two points are the same under Wardrop’s equilibrium. The problem is, of course, that in
+              anything but the simplest cases it is not possible to solve the equilibrium flows algebraically; rather an
+              algorithmic solution method is required.
+                 Several techniques have been proposed as reasonable approximations to Wardrop’s equilibrium:
+              some of them are simple heuristic approaches and the most interesting ones follow a more rigorous
+              mathematical programming framework. In order to compare these algorithms against each other the
+              following properties are of interest:
+
+              r Is the solution stable?
+              r Does it converge to the correct solution (Wardrop’s equilibrium)?
+              r Is it efficient in terms of computational requirements?
+
+               The indicator δ, defined in the following equation, is often used to measure how close a solution is to
+              Wardrop’s equilibrium:
+                                                                        Tijr (Cijr − Cij∗ )
+                                                                  ijr
+                                                          δ=                                                           (10.22)
+                                                                               Tij C ij∗
+                                                                          ij
+
+              where Cijr − Cij∗ is the excess cost of travel over a particular route relative to the minimum cost of travel
+              for that (i, j) pair. These costs are calculated after the last iteration has been performed and total flows
+              obtained for each link. Therefore δ is a measure of the total cost of excess travel via less than optimal
+              routes, with denominator introduced so that the measure is recorded in relative rather than absolute terms.
+                 Wardrop (1952) proposed an alternative way of assigning traffic onto a network and this is usually
+              referred to as his second principle:
+
+                 Under social equilibrium conditions traffic should be arranged in congested networks in such a
+                 way that the average (or total) travel cost is minimised.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22    Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                369
+
+
+                  This is a design principle, in contrast with his first principle which endeavours to model the behaviour
+               of individual drivers trying to minimise their own trip costs. The second principle is oriented towards
+               transport planners and engineers trying to manage traffic to minimise travel costs and therefore achieve
+               an optimum social equilibrium. In general the flows resulting from the two principles are not the same
+               but one can only expect, in practice, traffic to arrange it following an approximation to Wardrop’s first
+               principle, i.e. selfish or users’ equilibrium. It is interesting to note that the basic objective of congestion
+               charging and road pricing is to get closer to Wardrop’s second principle. Indeed, most methodologies for
+               pricing congestion start by assessing what tolls should be charged on each link to achieve this equilibrium.
+
+
+               10.5.2    Hard and Soft Speed-Change Methods
+               Some of the first heuristic methods still maintained the idea of assigning all trips per O–D pair to a single
+               route (all-or-nothing assignment), but acknowledged the fact that speeds, and therefore travel times,
+               responded to flow levels. The simplest of these methods involves just recalculating link travel times after
+               an all-or-nothing assignment so that they are consistent with the current flow levels. A new all-or-nothing
+               assignment is then performed with the new costs and trees. It is easy to see that in general this is a poor
+               approach as the chosen routes will oscillate and the flow pattern will, in general, never converge. In the
+               case of the town-centre bypass problem of Example 10.4 with, say, V > 250, the flows would oscillate
+               between all via the town centre in one iteration and all via the bypass in the next one. This phenomenon
+               will be repeated in larger networks although in some cases it may be more difficult to identify.
+                  In an attempt to dampen such route and flow oscillations it has been proposed to use an average
+               speed of two or more all-or-nothing assignments to perform the next iteration. This if often called a
+               soft speed change as opposed to the hard speed change of the original method. However, this may only
+               provide an apparent improvement as the main weakness of these two approaches is that they still assign
+               all traffic to a single route for each O–D pair, therefore contradicting Wardrop’s principle. Taking again
+               the case of Example 10.4, it can easily be seen that the soft speed-change method will still load all
+               traffic alternatively via one route and then the other in the next iteration. Both methods produce unstable
+               solutions, are inherently non-convergent and the use of soft speed changes will only attempt to disguise
+               this fact in larger networks.
+
+
+               10.5.3    Incremental Assignment
+               This is a more interesting and realistic approach. In this case the modeller divides the total trip matrix
+               T into a number of fractional matrices by applying a set of proportional factors pn such that n pn = 1.
+               The fractional matrices are then loaded, incrementally, onto successive trees, each calculated using link
+               costs from the last accumulated flows. Typical values for pn are: 0.4, 0.3, 0.2 and 0.1. The algorithm can
+               be written as follows:
+
+               1. Select an initial set of current link costs, usually free-flow travel times. Initialise all flows V a = 0;
+                  select a set of fractions pn of the trip matrix T such that n pn = 1; make n = 0.
+               2. Build the set of minimum cost trees (one for each origin) using the current costs; make n = n + 1.
+               3. Load Tn = pn T all-or-nothing to these trees, obtaining a set of auxiliary flows F a ; accumulate flows
+                  on each link:
+
+                                                               Van = Van−1 + Fa
+
+               4. Calculate a new set of current link costs based on the flows Van ; if not all fractions of T have been
+                  assigned proceed to step 2; otherwise stop.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011    11:22   Printer Name: Yet to Come
+
+
+
+
+              370                                                                                    Modelling Transport
+
+
+                 This algorithm does not necessarily converge to Wardrop’s equilibrium solution even if the number of
+              fractions p is large and the size of the increments (pn T) is small. Incremental loading techniques suffer
+              from the limitation that once a flow has been assigned to a link it is not removed and loaded onto another
+              one; therefore, if one of the initial iterations assigns too much flow on a link for Wardrop’s equilibrium
+              conditions to be met (for example, because the link is short but has very low capacity), then the algorithm
+              will not converge to the correct solution.
+                 However, incremental loading has two advantages:
+
+              r it is very easy to program;
+              r its results may be interpreted as the build-up of congestion for the peak period.
+
+              Example 10.5 Consider again the problem of the two routes, town centre and bypass, of Example 10.4.
+              We split the demand of 2000 trips into four increments of 0.4, 0.3, 0.2 and 0.1 of this demand, i.e. 800,
+              600, 400 and 200 trips. At each increment we calculate the new travel costs using equations (10.16). The
+              following table summarises the results of this algorithm:
+
+
+                           N      Increment        Flow town     Cost town        Flow bypass     Cost bypass
+
+                           0          0                 0             10                0              15
+                           1         800               800            26                0              15
+                           2         600               800            26               600             18
+                           3         400               800            26              1000             20
+                           4         200               800            26              1200             21
+
+
+              It can be seen that the algorithm does not converge, in this case, to the correct equilibrium solution. This
+              is because once the wrong flow (800) has been loaded onto the town-centre route, this method cannot
+              reduce it; therefore the flow and cost via the town centre remain overestimated. As a matter of interest,
+              the value of the δ indicator for the solution above is:
+
+                                    δ = [800 (26 − 21) + 1200 (21 − 21)] /(2000 × 21) = 0.095
+
+                The reader can verify that using smaller increments would produce closer solutions to true equilibrium.
+              Note that if one starts with an increment of 0.3 times the total demand, the solution is true equilibrium;
+              however, this is just a chance occurrence in this case.
+
+
+
+              10.5.4    Method of Successive Averages
+              Iterative algorithms were developed, at least partially, to overcome the problem of allocating too much
+              traffic to low-capacity links. In an iterative assignment algorithm the ‘current’ flow on a link is calculated
+              as a linear combination of the current flow on the previous iteration and an auxiliary flow resulting
+              from an all-or-nothing assignment in the present iteration. The algorithm can be described by the
+              following steps:
+
+              1. Select a suitable initial set of current link costs, usually free-flow travel times. Initialise all flows
+                 V a = 0; make n = 0.
+              2. Build the set of minimum cost trees with the current costs; make n = n + 1.
+              3. Load the whole of the matrix T all-or-nothing to these trees obtaining a set of auxiliary flows F a .
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar    February 24, 2011    11:22     Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                  371
+
+
+               4. Calculate the current flows as:
+                                                              Van = (1 − φ)Van−1 + φ Fa
+                                                                     with 0 ≤ φ ≤ 1                                     (10.23)
+               5. Calculate a new set of current link costs based on the flows Van . If the flows (or current link costs)
+                  have not changed significantly in two consecutive iterations, stop; otherwise proceed to step 2.
+                  Alternatively, the indicator δ in (10.22) could be used to decide whether to stop or not. Another, less
+                  good but quite common, criterion for stopping is simply to fix the maximum number of iterations; δ
+                  should be calculated in this case as well to know how close the solution is to Wardrop’s equilibrium.
+
+                  Iterative assignment algorithms differ in the method used to give a value to φ. A simple rule is to make
+               it constant, for example φ = 0.5. A much better approach due to Smock (1962), is to make φ = 1/n.
+               The reader may verify that equal weight is given to each auxiliary flow Fa in this case; for this reason,
+               the algorithm is also known as the method of successive averages (MSA). It has been shown (see, for
+               example, Sheffi 1985) that making φ = 1/n produces a solution convergent to Wardrop’s equilibrium,
+               albeit not a very efficient one. As we shall see in Chapter 11, the Frank–Wolfe algorithm estimates
+               optimal values for φ in order to guarantee and speed up convergence.
+
+               Example 10.6 Consider the same bypass versus town-centre problem of Example 10.5 and use φ = 1/n.
+               The following table summarises the steps in the MSA algorithm.
+
+
+                          Iteration              φ      Flow town         Cost town         Flow bypass   Cost bypass
+
+                          1             F                     2000                               0
+                                        Vn       1            2000            50                 0            15
+                          2             F                      0                               2000
+                                        Vn      1/2           1000            30               1000           20
+                          3             F                      0                               2000
+                                        Vn      1/3           667            23.3              1333          21.7
+                          4             F                       0                              2000
+                                        Vn      1/4           500             20               1500          22.5
+                          5             F                     2000                               0
+                                        Vn      1/5           800             26               1200           21
+                          6             F                      0                               2000
+                                        Vn      1/6           667            23.3              1333          21.7
+                          7             F                       0                              2000
+                                        Vn      1/7           572            21.4              1428          22.1
+                          8             F                     2000                               0
+                                        Vn      1/8           750             25               1250          21.25
+                          9             F                       0                              2000
+                                        Vn      1/9           667            23.3              1333          21.7
+                          10            F                       0                              2000
+                                        Vn      0.1           600             22               1400           22
+
+
+               It can be seen that it takes a number of iterations to approximate to the right solution. Of course, the
+               value of δ after iteration 10 is zero in this case. However, the reader will note that the algorithm was
+               close to the correct equilibrium solutions in iterations 3, 6 and 9 but only reached it in iteration 10. This
+               is due to the rigid nature of the rule to calculate φ. For more realistic networks the number of iterations
+               needed to reach satisfactory convergence may be very high.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011        11:22    Printer Name: Yet to Come
+
+
+
+
+              372                                                                                            Modelling Transport
+
+
+                 Another lesson from this simple example is that fixing the maximum number of iterations is not a good
+              approach from the point of view of evaluation. Link and total costs can vary considerably in successive
+              iterations and this may affect the feasibility of a scheme.
+
+
+              10.5.5    Braess’s Paradox
+              The basic ideas about Wardrop’s first and second principles are often illustrated using Braess’s Paradox;
+              although strictly speaking not a paradox it is nearly as famous as the ‘blue bus/red bus’ conundrum. The
+              paradox was first proposed by Dietrich Braess in 1968 but it is mostly known through its translation into
+              English in Braess et al. (2005). It demonstrates that under certain conditions adding capacity to a road
+              network when drivers seek to minimise their own costs can actually make everybody worse off.
+                 Consider the simple network depicted in Figure 10.8.
+
+                                                       F
+
+
+                                                                         C
+
+                                            2+0.02V                                25+0.002V
+
+
+
+                                            A                                                      B
+                                                                          1+0.001V
+
+
+
+                                                25+0.002V
+                                                                                   2+0.02V
+                                                                         D
+                                       Figure 10.8         A simple network to illustrate Braess’s Paradox
+
+                 The linear relationship associated with each link represents the travel time-flow formulation in minutes.
+              Solid arrows indicate existing links and the dotted arrow a planned link. Assume first that there are 1000
+              cars wishing to travel between A and B and none from F. The logical route choice under these conditions
+              is for 500 cars to use the ACB route and the other 500 the ADB route. Both costs are the same:
+              2 + 10 + 25 + 1 = 38 min. Consider now what happens when a new, high capacity link, is built between
+              C and D. Under these conditions all drivers would choose to start on the AC path as under the most
+              loaded conditions it would cost 2 + 20 + 1 + 1 = 24 min to reach D when it takes at least 25 min if
+              the AD route is used. At C, and for the same reasons, every rational driver would take the CD route as
+              it would take at most 1 + 1 + 2 + 20 = 24 min to reach B, one minute less than the most optimistic
+              conditions for the CB route.
+                 The total cost from A to B for each driver would then be 2 + 20 + 1 + 1 + 2 + 20 = 46 min. In effect, 8
+              min longer than before the link CD was built. If all drivers could agree not to use the CD link they would
+              all be better off. However, if starting from the original position (500 on each route) one driver chooses
+              to use link CD he would be better off as from C it would only take 1 + 0.001 + 2 + 10.02 = 13.021
+              to reach B, much less than the 25 + 1 that the CB route offers.
+                 So, the ACDB path represents a selfish equilibrium condition (Wardrop’s First Principle) but this is
+              such that everybody is worse off than before the new link was built. If, by any chance, there are 1000
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                               373
+
+
+               vehicles travelling from F to D the travel time on that link would be at least 2 min. Now the choices
+               open to our original drivers are a bit less clear. Starting from A and assuming the worst conditions (all
+               drivers choose the ACD route) the cost of reaching D is practically the same via the new link or the old
+               AD route (25 min). This would suggest that the original equilibrium could be restored and everybody
+               benefit from 38 min journeys. However, if one driver at C chooses the new link he would benefit again
+               with 2 + 0.001 + 2 + 10.02 = 24.021 min to reach B instead of the expected 25 + 1 for the direct
+               route. This suggest that either drivers will find each day quite different conditions on their routes due
+               to uncoordinated experimentation, with some days resulting in very poor choices, or that the new stable
+               conditions will revert to all drivers using the centre route and spending now 47 min each day to reach B, a
+               new equilibrium condition. Introducing a toll on link CD could make things better. What is the minimum
+               toll that will produce the best selfish and social (Wardrop’s Second Principle) equilibrium conditions?
+               Of course, to avoid charging drivers from F unnecessarily, the toll should be imposed only to vehicles
+               taking the ACD turning at the top.
+                  If the conditions that lead to Braess’s paradox happen in practice as well as in textbooks, it would be
+               interesting to identify the perverse links (perhaps built because it was feasible rather than desirable) and
+               to either toll them or close them to vehicular traffic. Steinberg and Zangwill (1983) developed necessary
+               and sufficient conditions for Braess’ paradox to occur when a new route or link is added. They concluded
+               that these conditions were not unusual and that they were likely to occur in practice. Youn et al. (2008)
+               studied the cities of New York, Boston and London, established routes where these conditions were
+               likely to be present and pointed out roads that could be closed to traffic to reduce travel times.
+
+
+
+               10.6       Public-Transport Assignment
+               10.6.1     Introduction
+               In this section the problems associated with route choice and assignment for passengers using public-
+               transport networks will be discussed. These problems are, in many ways, more difficult than those
+               encountered by private-transport assignment; computer requirements tend to be heavier and even
+               the best methods require important simplifying assumptions. Recent years have seen significant im-
+               provements in transit assignment techniques leading to better public-transport service provision and
+               operational efficiency.
+                  We shall discuss first the issues that make public-transport assignment different from private vehicle
+               route choice; then, we will outline some of the approaches that have been implemented to tackle them
+               in practice.
+
+
+
+               10.6.2     Issues in Public-Transport Assignment
+               10.6.2.1   Supply
+               The network of public-transport services is different from that of private cars. It includes, as links,
+               sections of the bus or rail services running between two stops or stations. The concept of link capacity
+               is now related to the capacity of each unit (bus, train) and its corresponding frequency. The travel time
+               has an in-vehicle component as well as components for waiting at stops and walking to and from them.
+               Many of the public-transport sections will use road links, e.g. most buses and some light rail-transit
+               (LRT) services with street running. There will be other public-transport sections or services which will
+               use completely different links, e.g. busways, segregated rail track, etc. The nature of these links generally
+               produces a more complex network, an example of which is given in Figure 10.9.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar   February 24, 2011    11:22   Printer Name: Yet to Come
+
+
+
+
+              374                                                                                  Modelling Transport
+
+
+
+
+                                         Figure 10.9    An example of a public-transport network
+
+              10.6.2.2   Passengers
+              In public-transport route choice we are dealing with the movement of passengers and not of vehicles.
+              Passengers can walk to a stop, interchange between two services and even drive part of the way to
+              board a public-transport service later. This calls for the need to provide and specify walk and transfer
+              links between different services, different public-transport modes (bus, rail) and between public-and
+              private-transport facilities (e.g. ‘Park & Ride’).
+
+              10.6.2.3   Monetary Costs
+              In private car networks it is usually assumed that the monetary cost is directly associated to fuel
+              consumption, which in turn is directly proportional to travel distance. These are both approximations but
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011    11:22      Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                375
+
+
+               they are usually accepted as drivers do not perceive these costs in such a direct way as a passenger buying
+               a ticket when starting a bus journey. Modern payment systems based on smart cards or mobile phones
+               allow more complex fare structures and these have been introduced in many public-transport operations:
+               fares variable with distance, flat fares (independent of distance travelled), zonal fares (for one or more
+               specific geographic zones), combination and transfer tickets (valid for two or more services), time limit
+               fares (e.g. valid for any number of boardings in an hour), daily, weekly and other season tickets for a fixed
+               service or covering one or more zones and modes. This wide range of fares places difficult requirements
+               on route choice and assignment models, as monetary costs do not depend directly on distance but in
+               general on the location of the origin and destination, and on the route chosen.
+
+
+               10.6.2.4   The Definition of Generalised Costs
+               In the case of public-transport assignment the generalised cost of travelling may be defined as follows:
+
+                                             Cij = a1 tijv + a2 tijw + a3 tijt + a4 tijn + a1 δ n + a5 Fij            (10.24)
+
+               where
+                  tijv is in-vehicle travel time between i and j,
+                  tijw is walking time to and from stops (stations),
+                  tijt is waiting time at stops,
+                  tijn is interchange time,
+                  δ n is an intrinsic ‘penalty’ or resistance to interchange, measured in time units (typically around 5
+                  generalised min),
+                  Fij is fare charged to travel between i and j, and
+                  a1 to a5 are coefficients associated to the elements of generalised cost above.
+
+               Usually either a1 or a5 is equal to 1.0 in order to measure generalised costs in time or monetary units
+               respectively. Again, it is usual to find that a2 , a3 and a4 are taken to be two to three times the value of a1
+               as passengers dislike a minute spent walking or waiting more than if spent travelling in-vehicle.
+                  In modelling terms, the software should be able to handle these variables and produce good estimates
+               of each of the component times (in-vehicle, walking, waiting, transfer) if they are not provided externally.
+               In-vehicle travel time depends on the speed attainable and the number and duration of stops en route;
+               walking time, which depends on proximity to the best stop, is in some cases approximated by an average
+               value for a whole zone; interchange time depends on station/stop configuration and separation; waiting
+               time depends essentially on the frequency of the service and its reliability. A general formulation for
+               waiting time is:
+
+                                                                        (h 2 + σ 2 )
+                                                                 tw =                                                 (10.25)
+                                                                             2h
+               where h is the expected headway of the service and σ its standard deviation (the less regular a service,
+               the greater the expected waiting time). This formulation assumes that passengers arrive at random at the
+               stop and that no passenger fails to board the next bus because of lack of space in it. This ‘bus congestion’
+               problem is difficult to solve but algorithms incapable of handling it will tend to produce unrealistic
+               loadings in terms of actual service capacity, see De Cea and Fernández (1989). If the service is perfectly
+               regular, i.e. σ = 0, then the expected waiting time is half of the headway. It is known, however, that if the
+               frequency of the service is low, passengers will try to arrive just a few minutes before the next departure,
+               thus setting an upper limit to the expected waiting time of perhaps 5 to 10 minutes; how close to the
+               timetabled departure are passengers aiming to come will depend, of course, on the reliability of the service.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              376                                                                                    Modelling Transport
+
+
+              10.6.2.5   The Common Lines Problem
+              This is probably one of the most difficult and typical problems of public-transport assignment. The
+              problem arises when for at least some O–D pairs there are sections in a path which have more than one
+              parallel service offered and passengers can choose the one suiting them better. This choice is often not
+              trivial for passengers (‘I wish I had known that an express service was going to come three minutes
+              after the slow one I have taken!’), nor simple from a modelling point of view. We are used to the idea
+              that a driver chooses a single path from a choice set of all possible paths. In the case of public-transport
+              passengers, they may choose a set of paths and let the vehicle that arrives first determine which of the
+              paths they will actually use. The choice is therefore more complex and calls for a more detailed treatment.
+                 A full review of the most suitable algorithms for public-transport assignment is outside the scope
+              of this book. Instead, we shall discuss the main approaches to modelling route choice first and then
+              assignment; not surprisingly, these different approaches result from the treatment they give to some of
+              the issues above, in particular to the parallel or common lines problem, and to the choice of all-or-nothing,
+              stochastic or capacity restraint-assignment methods.
+
+
+              10.6.2.6   Frequency or Schedule Based Route Choice
+              When the frequency of a public transport service is reasonably high, say every 10 min for an urban
+              context and 15 or 20 min for the inter-urban case, travellers will, in general, not use or memorise a
+              timetable (if it exists) but just turn up at the stop for a short waiting time. In these cases, it may be
+              quite appropriate to use the frequency of the services as sufficient descriptor to estimate waiting times.
+              However, this approach would be less appropriate for larger headways where trip makers are more likely
+              to plan their access to arrive just a few minutes before the bus/train is due, according to their schedule
+              (timetable). This can be taken into account by capping the waiting time to a maximum of, say, 10 min
+              depending on context. However, this also fails to take full account of two situations. The first one is the
+              provision in practice of irregular frequencies, for example a timetabled service at 5, 15, 20, 35, 45 and
+              50 minutes past the hour. The second one is the opportunity to provide well coordinated services even
+              under low frequency schedules; for example, timing a half-hourly bus service to a rail station to arrive
+              there 5 min before the train departs for a main destination.
+
+
+              10.6.3     Modelling Public-Transport Route Choice
+              It is worthwhile defining some terms such as route, line and section in a bit more detail before embarking
+              on a discussion of the route choice problem in the presence of common lines.
+                  A public-transport (or transit) line, or simply a line, is a fleet of vehicles that run between two
+              points (terminals) on a network. They generally have the same characteristics of size, capacity, speed,
+              etc. Vehicles stop at each node in their path to allow passengers to alight and board. Therefore, each
+              transit line is defined by the vehicle characteristics, the sequence of nodes it serves and its frequency
+              (or timetable).
+                  A line section is any portion of a public-transport line between two, not necessarily consecutive, nodes.
+                  A public-transport route is any path a user can follow on the transit network in order to travel between
+              two nodes. The portion of a route between two consecutive transfer nodes is called a route section, and
+              each route section has associated a set of attractive or common lines.
+                  Consider now the simple case of an origin A and destination J connected by three transit services:
+              lines 1, 2 and 3 as in Figure 10.10; they follow different routes and offer travel times of 20, 17 and 18
+              minutes to reach the desired destination. The frequency of each line is six services/hour; this means an
+              expected waiting time of 5 min assuming perfectly regular services and random arrival of travellers. A
+              traveller will then face three alternative segments in his journey (either from origin to destination or as
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011       11:22   Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                              377
+
+
+                                                                          20 mins
+
+
+                                       Line 1
+
+
+                                                                          17 mins
+                                       Line 2
+
+
+
+
+                                       Line 3                             18 mins
+
+
+
+
+                                                    A                                                  J
+
+                                Figure 10.10    A basic section of public transport services showing travel times
+
+
+               a stage of a trip with one or more transfers): Line 1 with an expected travel time of 25 min (20 plus 5),
+               Lines 2 and 3 with 22 and 23 min respectively.
+                  A naive ‘all-or-nothing’ route choice will assign all travellers to Line 2 to minimise travel time. On
+               the other hand, a more realistic approach would be to allocate the probability of boarding proportional
+               to its frequency given that travellers are faced with actually 18 useful services per hour. Now the average
+               waiting time is 3 min and 20 seconds (18/60) and the average travel time is 18 min and 20 seconds.
+               The total expected travel time is 21 min 40 seconds. This approach produces a smaller expected travel
+               time than the naive one if the travel times are similar (as they are when the lines follow the same sequence
+               of nodes) but a large difference in travel times will result in a larger expected value: check with travel
+               times of 17, 20 and 30 min.
+                  Note that one can also build the network recognising that waiting (and walking) times are valued as
+               about twice in-vehicle times (IVT) producing slightly different results above in terms of generalised
+               times. In a longer route over a transit network we would also add transfer penalties and additional
+               waiting times for some routes; moreover, in many cases additional fares would be charged with each
+               transfer and this can also be added to the computation of generalised cost per link. Boarding penalties
+               are often used to represent these effects.
+                  Transit assignment methods can then be divided into:
+
+                r Naive all-or-nothing approaches that would only be acceptable for sparse and long distance
+                  travel networks.
+                r Multi-path approaches, for example the allocation of trips to paths proportional to the perceived service
+                  frequencies as outlined above.
+                r Equilibrium assignment methods with or without a stochastic element in them; these focus on conges-
+                  tion effects on public transport systems.
+
+                  The all-or-nothing approach, despite its simplicity, may be very useful in refining a transit net-
+               work, often a more subtle task than debugging a road network, a task that benefits from many
+               good databases.
+                  There are many versions of multipath approaches implemented in current software, some better than
+               others at handling the issues discussed above. An interesting approach is one that allows travellers to
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011    11:22    Printer Name: Yet to Come
+
+
+
+
+              378                                                                                         Modelling Transport
+
+
+              adopt, as they do in many cases, a flexible strategy to reach their final destination. A strategy is a set of
+              rules that allows the traveller to reach his destination.
+
+              Example 10.7 Consider the public-transport network of Figure 10.11; a simple strategy could be:
+
+
+
+
+                                      Figure 10.11     A simple public-transport network with transfers
+
+
+              r Take line 2 to stop H; transfer to line 3 and then exit at stop J;
+                    A more complex one may take the form:
+              r Wait up to 3 min for a line 5 vehicle or up to 4 min for a line 2 vehicle; otherwise take line 1; if line
+                5 is taken and you see a line 4 vehicle at stop F then board it and alight at J; if no line 4 vehicle at F
+                continue to J; if line 2 vehicle was taken then transfer at H to line 4 if about to depart, otherwise wait
+                for line 3 to reach J; etc.
+
+                 In general terms a good flexible strategy will produce shorter expected travel times than the choice
+              of the single path that minimises travel time; the choice of this single minimum path has been for many
+              years the conventional approach to the problem.
+                 In contrast, a more realistic flexible strategy allows the passenger to take advantage of the variability of
+              waiting times and the opportunistic choice of a good, but low-frequency, service. This is well illustrated
+              in Spiess and Florian (1989).
+                 One can then define, for each node, the set of attractive lines that would be part of a good strat-
+              egy to reach a given destination j. Given a strategy, an actual trip is then carried out according to a
+              mechanism like:
+
+              1. Set i to origin node;
+              2. Board the first arriving vehicle from the set of attractive lines at i;
+              3. Alight at a predetermined node;
+              4. If not yet at destination, set i to the current node and return to step 2; otherwise the trip is completed.
+
+                 Note that although this mechanism has a well-defined destination node, the origin is not part of the
+              strategy. A strategy is the set of rules that enables travellers to reach their destination starting from any
+              node in the network. This treatment is helped by the following additional notation:
+
+                 Sjk = set of line sections connecting directly nodes j and k;
+                 L +j = set of outgoing (ingoing if − instead of + is used) line sections from node j;
+                  vs = flow on line section s;
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011   11:22      Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                379
+
+
+                   ts = in-vehicle travel time on line section s;
+                   fs = frequency associated to line section s;
+                   gj = number of trips going to destination node j;
+                  Vjk = total flow on route section jk.
+
+                  We can now identify the set of attractive routes emanating from node j using the dummy variable Xs
+               which takes the value 1 if the line section s, belonging to the set of sections from j to k, is attractive, and
+               zero otherwise. Then, for a given pair of nodes jk the associated values Xs (s ∈ Sjk ) define the optimum
+               or attractive set of lines towards k.
+                  The total waiting time for users travelling from j to k can be written as:
+                                                                                   Vjk
+                                                               wjk =                                                  (10.26)
+                                                                                     fs X s
+                                                                             s∈S j k
+
+                 The problem of finding an optimum strategy for travelling from all origins to a destination can now
+               be written as:
+                                                       Minimise                 v s ts +             wjk              (10.27)
+                                                                         s                     jk
+
+               subject to:
+
+                                                                    vs + g j =                      Vs                (10.28)
+                                                            s∈L +
+                                                                j                        s∈L −
+                                                                                             j
+
+
+
+                                                                    X s f s Vjk
+                                                       vs =                       = X s f s wjk                       (10.29)
+                                                                           fs X s
+                                                                s∈Si j
+
+                  The first term of the objective function (10.27) represents the in-vehicle travel time while the second
+               is the total waiting time. This objective function is linear in the variables vs and wjk and the main
+               problem seems to be generated by the non-linear constraints (10.29). Spiess (1983) has shown that these
+               constraints can be relaxed as follows:
+
+                                                                     vs ≤ f s wjk                                     (10.30)
+
+                  We can further introduce constraints (10.29) into the objective function:
+                                                                                       
+                                                                Vjk      ts X s f s + 1
+                                                                      s
+                                                Minimise                                                              (10.31)
+                                                            jk
+                                                                             fs X s
+                                                                                       s∈Sij
+
+               subject to (10.28). This is a (0,1) hyperbolic programming problem.
+                  Two different approaches can be followed here. The one proposed by Spiess and Florian (1989) is
+               based on the linear programming version of this problem, whilst that proposed by De Cea and Fernández
+               (1989) uses the hyperbolic programming (non-linear) formulation. If there are no congestion or capacity
+               problems, the tasks above can be simplified as the set of optimal strategies will not depend on the
+               actual flows. The Florian–Spiess algorithm has been implemented in EMME/2 (Babin et al. 1982) and
+               the De Cea–Fernández algorithm in ESTRAUS (De Cea et al. 2005). Some tests show that the De
+               Cea–Fernández approach is about 2.5 times faster than the Florian–Spiess method and nearly 50 times
+               faster than the best conventional approach. This improvement in performance, which is crucial to model
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              380                                                                                    Modelling Transport
+
+
+              realistic size problems, is achieved at the cost of additional memory requirements, not a significant
+              requirement today.
+
+
+
+              10.6.4    Assignment of Transit Trips
+              Once the best set of line segments to join origin and destination have been identified, one needs to consider
+              the assignment of trips to them. Most programs seek to obtain a reasonable and realistic spread of trips
+              among feasible routes. Conventional approaches, not dealing with the common lines problem explicitly,
+              adopted a number of measures to generate this wider spread of trips. For example: to distinguish explicitly
+              the different access points (bus stops, stations) for each zone and to build trees from each of them (and
+              not just from the centroids) to all destinations. In this way several alternative routes are identified, one
+              via each different access point. Passengers can then be assigned to these routes using a multinomial logit
+              function of the costs of joining origin and destination via each path.
+                 Spiess and Florian (1989) perform the assignment stage following the identified optimal strategies.
+              This is achieved by assigning to each link the proportion of the volume accumulated to the upstream
+              node that corresponds to the frequency served by the link. De Cea and Fernández (1989) follow a similar
+              approach but in two stages:
+
+
+              1. First, once the set of common lines for all (i, j) pairs have been identified a new network is built on
+                 the basis of nodes and route sections. Note that route sections contain only the lines that minimise the
+                 total expected travel time for the section; they have an associated travel time (tr ) and a frequency (fr )
+                 corresponding to the sum of the attractive frequencies (those in the common lines). With these two
+                 elements it is possible to obtain a composite cost of travelling along this route section and therefore
+                 an efficient private-transport tree-building algorithm can be used to find the best paths. Loading onto
+                 these trees results in a set of route section flows vr .
+              2. Second, we can decompose the route section flows into their line section components:
+
+                                                                        f s vr
+                                                                 vs =                                               (10.32)
+                                                                          fr
+
+                 The treatment so far has not discussed the problems associated with special fare systems. If the fare
+              system is proportional to the distance travelled, this is not a major problem as it is normally possible to
+              convert it to time units and add them to the travel time on each link. However, this type of fare structure
+              is hardly common. A flat fare system could also be accommodated but the treatment of more complex
+              schemes (from a modelling point of view) may pose additional problems for algorithm design.
+                 In most practical cases it will not be possible to model the whole complexity of fare systems and some
+              approximate shortcuts will have to be taken in accordance with the most common type of ticket used.
+              For example, in the case of a zonal fare system assignment may be performed on the basis of time alone
+              and the fare cost added at the end. This may still ignore the importance of special pass holders but is
+              probably good enough for places like London.
+                 Finally, we must stress that public-transport assignment suffers, in general, from similar weaknesses
+              to those identified for road networks. Furthermore, it is fair to say that congested assignment is less well
+              developed for transit networks. There are two effects in play here: first, the limited capacity of the units
+              (buses, trains) may prevent some travellers from implementing their optimal strategies, thus increasing
+              their travel times; second, there is interaction between public transport and private cars sharing the same
+              road network–increased traffic on one mode will affect travel times on the other as well. We will consider
+              some approaches to deal with these issues in the next chapter.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar    February 24, 2011   11:22    Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                   381
+
+
+               10.7      Limitations of the Classic Methods
+               In previous sections we have described the most important classic methods for traffic assignment. Before
+               considering more detailed and to some extent advanced methods, it is worthwhile reviewing what are
+               seen as the main limitations of these approaches. These deficiencies may come from different sources.
+
+
+
+               10.7.1    Limitations in the Node-link Model of the Road Network
+               These include the fact that not all real road links are considered in the network (incomplete networks),
+               ‘end effects’ due to the aggregation of trip ends into zones represented by single centroids, banned and
+               penalised turning movements not specified in the network, and the fact that intra-zonal trips are not
+               fully treated.
+                  The main problem with incomplete networks arises in heavily congested areas where some of the
+               medium- and long-distance trips will use minor roads as ‘rat runs’; a new road scheme may relieve
+               congestion and attract some of these rat-run trips, which will seem to be ‘generated journeys’ when
+               they are not. Even when great care is taken in connecting the network to zone centroids, end effects are
+               inevitable. These will make estimated link volumes less reliable in the vicinity of centroid connectors,
+               probably overestimating the flows.
+                  It is possible to expand simple nodes to represent all turning movements at a junction and then penalise
+               or remove those links representing banned manoeuvres. An example of a fully expanded junction is given
+               in Figure 10.12; any particularly difficult manoeuvre, e.g. an opposed turn, can then be penalised by
+               associating a longer delay to it. Good software provides efficient ways of automatically expanding
+               junction representations and banning or penalising movements; alternatively, this must be done by hand
+               in the network-building stage itself. In either case, it is likely that some turning movements will not be
+               properly treated.
+
+
+
+
+                Figure 10.12    Representation of a junction as a simple node (a) and expanded showing all turning movements (b)
+
+
+                  The treatment of intra-zonal movements is also a source of problems: some of them could make use
+               of main links in the road network but they will not appear in the network model. It is difficult to devise
+               a good method to account for them in assignment.
+                  All of these problems are more difficult to handle when the zones are large and the network represen-
+               tation sparse. As usual, greater resolution in network and zonal definition will increase realism but at the
+               cost of data collection, processing and interpretation.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22    Printer Name: Yet to Come
+
+
+
+
+              382                                                                                     Modelling Transport
+
+
+              10.7.2    Errors in Defining Average Perceived Costs
+              We do not have enough evidence about how these are likely to change with time, journey purpose, length
+              of journey, income, predictability and the environment. Moreover, when we wish to forecast components
+              of cost, for example fuel consumption, we rely on simplifying assumptions which may give rise to
+              additional errors.
+
+
+              10.7.3    Not all Trip Makers Perceive Costs in the Same Way
+              Our stochastic methods are an approximation to this phenomenon but even they must limit the number of
+              randomisations for reasons of economy. Another possibility is to consider several different user classes,
+              each with its own set of perceived costs.
+                 It is possible to express the deterministic equilibrium assignment problem with multiple user classes,
+              each with its own set of parameters defining perceived link costs; see for example the work of Leurent
+              (1998). Convergence to a unique solution is achieved under analogous conditions to those required for
+              the single-user problem. Moreover, the problem and the solution can also be extended to elastic demand
+              modelling (combined mode choice and assignment, for example). Most modern software packages offer
+              this type of facility.
+                 The modelling of multiple user classes (each with different willingness to pay for a better service) is
+              often quite critical in demand studies for private sector facilities and services like high-speed rail links or
+              toll roads. In the context of toll roads, some users may have high willingness to pay for services because
+              their costs are covered by their employers; others may be very price-sensitive because of personal income
+              or cash constraints. These different user classes can be well represented in these cases, although good
+              stated preference/revealed preference studies will be required to determine the correct parameters for
+              each model.
+
+
+              10.7.4    The Assumption of Perfect Information about Costs in all Parts of the Network
+              Although this is common to all models it is essentially overoptimistic, at least until the widespread use
+              of road transport informatics makes more realistic modelling a possibility. Drivers have only partial
+              information about traffic conditions on the same route last time they used it and on problems in other
+              parts of the network depending on their own experience, disposition to explore new routes and the use
+              of traffic information services. Moreover, there is evidence that many drivers are heavily influenced by
+              road signs in their choice of route and that sometimes signed routes are not the cheapest (Wootton et al.
+              1981). Current methods ignore these effects. The future influence of variable message signs and more
+              advanced route guidance technology over part of the vehicle fleet, is likely to place new requirements
+              for traffic assignment methods (see several articles in this field in Papageorgiou, 1991).
+
+
+              10.7.5    Day-to-day Variations in Demand
+              These probably prevent true equilibrium ever being reached in practice. In that sense Wardrop’s equilib-
+              rium represents ‘average’ behaviour if all travellers think alike and have perfect information. Its solution,
+              however, has enough desirable properties of stability and interpretation to warrant its use in practice;
+              however, it is still only an approximation to the traffic conditions on any one day.
+                 In the same vein, there are time variations in demand and flow within each day. This makes 24-hour
+              models very poor in terms of traffic assignment, and therefore travel times and costs. The use of peak
+              and off-peak periods for modelling and assignment is essential in congested urban areas but even then
+              we know that the build-up of congestion produces important changes in travel time in very short time
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar                     February 24, 2011    11:22     Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                          383
+
+
+               frames. Moreover, a 10-minute delay in departure for the same journey may produce a much greater delay
+               on arrival at the destination because of increased congestion in the network. The costs on links change
+               dynamically in response to traffic: some drivers understand this well and plan their journeys accordingly;
+               others lack the necessary experience. In reality, the route choice problem has strong time-dependent
+               elements but practical dynamic assignment techniques are as yet in their first steps.
+
+
+               10.7.6                      Imperfect Estimation of Changes in Travel Time with Changes
+                                           in the Estimated Flow on Links
+               This is partly due to the nature of the cost–flow relationships used. As stated in section 10.1.3, it is
+               normally assumed that the travel time on a link depends only on the flow on the link itself. At least in
+               urban areas, the delay on a link depends in general on flow on other links too, for example at a priority
+               junction, thus creating interaction effects. This assumption will be discussed later as it requires better
+               delay models than those assumed in conventional cost–flow relationships.
+
+
+               10.7.7                      The Dynamic Nature of Traffic
+               Most classic assignment methods assume the existence of a trip matrix that is valid over a modelling
+               period, say one hour in the peak. Traffic is then assigned to the network under the assumption of steady
+               state conditions over that period. In practice, however, traffic behaviour is dynamic and ‘steady state’ is
+               only a useful simplification. Consider, for example, a road that provide access to a town centre and that
+               most drivers will like to reach it around 9:00 AM. Figure 10.13 represents an idealised diagram of traffic
+               along this road starting from a place 60 minutes away from the town centre.
+
+                                                              Traﬃc volume on a link to town centre at diﬀerent mes
+                                  5000
+
+
+                                  4500
+
+
+
+
+                Volume, cars/hr
+                                  4000
+                                                                                                                                 8:00 AM
+                                  3500                                                                                           8:30 AM
+                                                                                                                                 9:00 AM
+                                  3000
+
+
+                                  2500
+                                         60 58 56 54 52 50 48 46 44 42 40 38 36 34 32 30 28 26 24 22 20 18 16 14 12 10 8 6 4 2
+                                                                      Distance in minutes to the town centre
+
+                                                                Figure 10.13     Simplified traffic volumes on a link
+
+                  As can be seen, traffic at each time is different from the average conditions assumed in any classic
+               assignment model. In a real network, with more entry and exit points, real traffic is more like a series
+               of ‘surges’ or ‘waves’ that interact at junctions and at bottlenecks generating a different set of optimal
+               routes depending on the time of the day and how far ahead the user is able to estimate delays on
+               alternative routes.
+                  Figure 10.13 is somewhat of an oversimplification for illustration purposes. In reality the waves
+               will be fatter and as more traffic joins the main road to a town centre the volumes will increase
+               faster than suggested in the figure. The same phenomenon takes place in public transport systems. The
+P1: TIX/XYZ                  P2: ABC
+JWST054-10                  JWST054-Ortuzar           February 24, 2011     11:22      Printer Name: Yet to Come
+
+
+
+
+               384                                                                                                           Modelling Transport
+
+
+               most congested section in an underground will be closer to the most desirable destination. One of the
+               consequences of this is that great care must be taken when allocating trips to a particular time interval
+               (say 8 to 9 AM peak): a different result will be achieved in assignment if trips are allocated according to
+               the time they start, the time they arrive to a destination or an average of the two. When public transport
+               congestion is an issue it is advisable to allocate trips according to the time of arrival to their destination
+               as this is where the most severe congestion usually takes place.
+                  Moreover, a different set of conditions will be generated if there is a bottleneck limiting capacity
+               to some 4000 cars/hour at a distance of 30 min from the town centre. In this case the time-profile
+               of traffic will look more like that in Figure 10.14. In this case, not all traffic will be able to get
+               through the bottleneck in one go; queues will build up that will be cleared once demand falls below the
+               4000 cars/hour limit.
+
+
+                                                    Traffic volume on a link to town centre with capacity constraint
+                                5000
+
+                                4500
+
+
+
+
+              Volume, cars/hr
+                                4000
+                                                                                                                                     8:00 AM
+                                3500                                                                                                 8:30 AM restricted
+                                                                                                                                     9:00 AM
+                                                                                                                                     8:30 AM no rest
+                                3000
+
+                                2500
+                                       60 58 56 54 52 50 48 46 44 42 40 38 36 34 32 30 28 26 24 22 20 18 16 14 12 10 8 6 4 2 0
+                                                                  Distance in minutes to the town centre
+
+                                                 Figure 10.14      Simplified Traffic volumes on a link with a capacity bottleneck
+
+
+
+                 The assumption, prevalent in most classic assignment models, that the whole matrix will clear the
+               network in the time interval modelled is likely to underestimate delays, even with very good volume-
+               delay formulations. Ideally, a good traffic assignment model should be able to handle these dynamic
+               queues and pass on demand to the next time interval with a better estimation of total delay.
+
+
+
+               10.7.8                     Input Errors
+               The accuracy of an assignment model depends also on the accuracy of other elements in the transport
+               model, in particular that of the trip matrix to be loaded. This matrix will inevitably contain many errors
+               and discrepancies, whether this is a synthetic one obtained from a gravity model or a carefully observed
+               one using extensive surveys. Errors in the conversions from passengers to vehicle trip matrices also limit
+               the accuracy of traffic assignment. This conversion is usually assumed to be a uniform (and constant
+               over time) occupancy rate for each type of vehicle and perhaps journey purpose. Simple observations
+               will show that this is only an average with significant variations over regions.
+                  To some extent most of these difficulties can be overcome, at least partially, with appropriate tools but
+               at a cost in data collection, analysis and running time; however, in some cases it may be more difficult
+               to interpret results. Moreover, sometimes these improvements may not provide the reassurance that we
+               have finally reached true equilibrium conditions so that results do not depend on some arbitrary decision
+               on the number of iterations or a similar measure. We will discuss a more rigorous approach in the
+               next chapter.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar                                         February 24, 2011      11:22       Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                                                          385
+
+
+               10.8                            Practical Considerations
+               The assignment sub-model is critical in the implementation of the whole transport modelling package.
+               However, in contrast with the other three sub-models there is no standard calibration procedure to make
+               sure the assignment stage reproduces observations as closely as possible. The most likely candidate for
+               external validation of the model is the use of traffic or cordon counts. The following procedure seems
+               applicable to all kind of assignment packages, including public-transport and equilibrium methods as
+               discussed in the next chapter.
+
+               Goodness of fit for assignment Assignment is critical in that is relatively simple to cast doubts about
+               the quality of a model because it does not reproduce a particular observation, perhaps flows on a link
+               well known to the decision maker. There are a number of ways to present the quality of an assignment
+               run for a particular time period. Most of them are based on comparing modelled with observed flows,
+               either at link level or on one or more screen-lines. It is good practice to start by plotting observed versus
+               modelled link flows and fitting the best straight line to them (Figure 10.15).
+
+
+                                                                                    Calibration of assigned volumes. Revised base case.
+                                                                                               Light vehicles. AM peak period
+                                                                  6,000
+
+
+
+                                                                  5,000
+
+
+
+
+                        Modelled volumes per hour per direction
+                                                                  4,000
+                                                                                          y = 0.9703x
+                                                                                           R2 = 0. 795
+
+                                                                  3,000
+
+
+
+                                                                  2,000
+
+
+
+                                                                  1,000
+
+
+
+                                                                     0
+                                                                          0         1,000     2,000    3,000       4,000        5,000                      6,000
+                                                                                        Observed volumes per hour per direction
+
+                                                                          Figure 10.15    Observed versus modelled link flows and best fit straight line
+
+
+
+               One would also show the corresponding R2 (the closer to 1 the better) and the slope and intercept. The
+               closer the slope to 1 the better (here it is good at 0.97) and the closer the intercept to zero the better. The
+               cloud of points and the parameters above will help identify any bias in the results.
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar     February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              386                                                                                      Modelling Transport
+
+
+                 Transport authorities in different countries adopt different indicators and thresholds to judge the overall
+              fitness of an assignment model. These often take the form of measures of differences between observed
+              and modelled flows; for example the Root Mean Squared Error (RMSE) in absolute or percentage terms.
+              A difficult issue is always how to account for variations in flows in a network when some of them are very
+              large (say on a motorway) and some offer lower flows, for example on local links. The GEH ‘statistic’
+              gets its name from Geoffrey E. Havers (who proposed it in the 1970s while working as a transport planner
+              in London); it has been suggested to overcome this difficulty. Although its mathematical form is similar
+              to a chi-squared test, is not a true statistical test. Rather, it is an empirical formula that has proven useful
+              for a variety of traffic analysis purposes.
+                 The GEH measure is defined as:
+
+                                                                     (Oi − E i )2
+                                                        GEH =                                                         (10.33)
+                                                                   0.5 · (Oi + E i )
+
+              where Oi are observed values and Ei modelled or estimated values for one variable i.
+                 This may be seen as the square root of the product of the absolute difference (O-E) and the relative
+              difference (O−E)/0.5 (O+E). The reason for using this statistic is the inability of both the absolute
+              difference and the relative difference to cope with a wide range of flows. For example, an absolute dif-
+              ference of 100 pcu/hour may be considered a big difference if the flows are of the order of 100 pcu/hour
+              but completely unimportant for flows of the order of several thousand vehicles an hour. Equally, a 10%
+              error in 100 pcu/hour may not be important whereas a 10% error in, say, 6000 pcu/hour might mean the
+              difference between building an extra lane or not.
+                 Generally speaking the GEH statistic will be less sensitive to these problems as a modeller would
+              probably feel that an error of 20 in 100 would be roughly as bad as an error of 90 in 2000, and both
+              would have a GEH of around 2.
+                 Note that this indicator is not a-dimensional. This means that the recommendation below applies only
+              to hourly traffic flows. If peak period (often 3 hours) or daily flows are used we will exaggerate the
+              acceptability of the results. Equally, the pass criteria below should not be used for other purposes like,
+              for example, total screen-line or cordon flows, for the same reason.
+                 For traffic modelling work in the ‘baseline’ scenario, a GEH of less than 5.0 is considered a good
+              match between the modelled and observed hourly volumes (flows of longer or shorter durations should
+              be converted to hourly equivalents to use these thresholds). Guidance on what is required for a good
+              model validation varies among countries. In general terms between 60% and 85% of the volumes in a
+              traffic model should have a GEH less than 5.0. GEH in the range of 5.0 to 10.0 may warrant investigation.
+              If the GEH is greater than 10.0, there is a high probability that there is a problem with the travel demand
+              model, the data or both. In the case of screen-lines GEH values greater than 4.0 would indicate poor fit.
+                 However, if the range of flows one is interested in is, say below 500 (an hour/day or whatever), these
+              thresholds would be too generous and a more demanding one should be sought. Figure 10.16 illustrates
+              how the GEH value changes for different variations in flows (5, 10, 20 and 30%) and at different flow
+              levels (50 to 4000 vehicles/hour).
+                 Another indicator that must be checked is the model ability to reproduce the travel times observed
+              during the travel time surveys. The best way of presenting these are to plot observed and modelled
+              cumulative times along the routes travelled during the survey.
+
+              Check and Double-check the Network This is the most important source of error in traffic assignment.
+              There are numerous potential errors in coding a network: the omission of links and nodes previously
+              thought irrelevant, miscoding of distances, use of wrong directions, missing turning-movement penalties,
+              specification of incorrect capacities and time-flow curves, etc. Good software packages will flag many
+              of these errors on input; the use of graphic displays of the network and even better, graphic editing of
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar             February 24, 2011   11:22     Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                                            387
+
+
+                                                          GEH values for % variaons in ﬂow
+                                  20.00
+
+                                  18.00
+
+                                  16.00
+
+                                  14.00
+
+                                  12.00
+
+
+                      GEH Value
+                                  10.00                                                                                  GEH @ 5%
+                                                                                                                         GEH @ 10%
+                                  8.00
+                                                                                                                         GEH @ 20%
+                                  6.00                                                                                   GEH @ 30%
+                                  4.00
+
+                                  2.00
+
+                                  0.00  50
+                                       200
+                                       400
+                                       600
+                                       800
+                                      1000
+                                      1200
+                                      1400
+                                      1600
+                                      1800
+                                      2000
+                                      2200
+                                      2400
+                                      2600
+                                      2800
+                                      3000
+                                      3200
+                                      3400
+                                      3600
+                                      3800
+                                      4000
+                                                                      Esmated ﬂow
+
+                                     Figure 10.16     GEH indicator values for different flow levels and percentage variations
+
+
+
+               networks is very important. It is easy to underestimate the time taken to input and check a network for a
+               particular study. Any facility likely to speed up and increase the accuracy of the process is worth many
+               professional days.
+                  An additional method for checking a network consists in loading a unit trip matrix (i.e. with a single
+               trip per cell) and then checking modelled flows. This will facilitate the identification of unused links
+               (perhaps because they were coded with too slow speeds, or too long distances) and also heavily used
+               ones; these serve as pointers for coding errors. The printing, or even better plotting, of minimum path
+               trees is also a useful aid for network checking. Odd shortest routes and unreachable nodes will also help
+               to identify sources of problems.
+                  Improve the connection of centroids to the network if some routes look too strange. Keep in mind,
+               however, that under congested conditions other routes will become attractive and be used. In the case
+               of detailed (microsimulation) assignment models there will be additional sources of problems as more
+               local data are needed. The same applies to public-transport assignment where the connection to bus stops
+               or stations is critical for good route choice representations; the same is true of interchange facilities,
+               frequencies and speeds. The basic rule is: before going to the next step in model fitting make sure all
+               the observable (measurable) data are correctly represented in the network. Check connectivity first, then
+               link attributes and then detailed data like saturation flows, signal timings, and so on.
+
+               Fit the Generalised Cost Function Assign weights to time, distance and any other variables included
+               in it (link status, scenic quality, etc.). Use the GEH measure to assess goodness of fit. This can be applied
+               to cordon counts or to groups of traffic counts on parts of the network thought to be most critical, say
+               primary and secondary roads. The value of the statistic for the whole network also provides an indication
+               of overall fit.
+                  Usually a good starting point is to assume that time alone explains route choice: use this assumption,
+               run a complete assignment and then calculate the statistics above. Then begin increasing the weight
+               attached to distance (or other factors) and recalculate the statistics so that the choice of parameters that
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar    February 24, 2011   11:22   Printer Name: Yet to Come
+
+
+
+
+              388                                                                                    Modelling Transport
+
+
+              produces the best fit can be made. One must resist the temptation of improving the fit at one step by
+              trivial alteration of link speeds or turning penalties at this stage, as this reduces the value of the model
+              for forecasting purposes. True errors discovered at this stage must, of course, be corrected; the model
+              should then be re-run for other generalised cost coefficients as well.
+                  Note that the statistic proposed above gives greater weight to a given absolute difference at low
+              flow levels that at high ones. If this is undesirable, collect it for different flow ranges. The percentage
+              of over and under-estimations of flows can give some indication of bias which, if present, should be
+              investigated more thoroughly. Note too, that if the link capacities were well identified and coded and there
+              is considerable congestion, then equilibrium assignment will tend to produce a good fit with observed
+              flows, even to the extent of masking a few errors in other sub-models.
+                  There may be evidence suggesting that different weights should be applied to different user classes,
+              for example, that heavy lorries are more sensitive to distance and gradient than cars. In that case, the
+              classes should be assigned separately onto the network using their best coefficients in each case.
+                  In the case of public-transport assignment the relative weights of walking, waiting and in-vehicle time
+              are part of this calibration process. Interchange penalties play a similar role and provide an additional
+              element for making the model more realistic. Passenger counts at interchanges and stops should be
+              considered separately for the calibration of these weights. An approach similar to that of Suh et al.
+              (1990) may well prove advantageous in fitting generalised cost functions once all other errors have been
+              reduced to a minimum. Alvarez (1995) has studied analytical optimisation methods to achieve the best
+              fit with good results.
+              Fine-tune the Assignment Model This involves finding the best dispersion parameters for stochastic
+              assignment models. Particular care should be exercised at this stage, as depending on the implementation
+              these parameters may have different interpretation and even dimensions. The documentation of the
+              programs should be examined in detail to guide us in this task.
+                  Detailed urban assignment models like those described in the next chapter offer additional opportunities
+              for fine-tuning. These make them powerful but may also inadvertently hide more fundamental errors in
+              coding. Examples of this type are the fine-tuning of gap acceptance parameters at some junctions, the
+              representation of opposed turning movements at traffic signals, and so on. Particular care should be taken
+              to make sure these modifications correspond to actual traffic engineering conditions on the ground and
+              not to fudge factors included simply to improve the fit of the model.
+                  It must be recognised that no assignment model will ever reproduce the observations exactly. There
+              will be always variability in the traffic counts themselves, errors in the trip matrices used and a proportion
+              of the actual route choice behaviour which will remain unexplained. What matters, however, is that the
+              resulting costs are as accurate as possible and that the model rests on a sound basis to compare alternative
+              tactical or strategic schemes as required.
+
+              Exercises
+              10.1 The road network represented in Figure 10.17 links two residential areas A and B with two major
+                   shopping centres L and M. Travel times between nodes are depicted in minutes and all links are
+                   two-way. Assume first that the costs on these links do not depend on traffic levels.
+                   (a) Use a systematic procedure to find the quickest routes between origins A and B and destinations
+                       L and M; calculate the corresponding travel times.
+                   (b) During a Saturday morning peak hour the numbers of vehicle movements from A and B to L
+                       and M are as follows:
+                                                        A − L = 600         A − M = 400
+                                                        B − L = 300         B − M = 400
+
+                        Estimate the traffic flow on each link during this period.
+P1: TIX/XYZ    P2: ABC
+JWST054-10    JWST054-Ortuzar   February 24, 2011    11:22     Printer Name: Yet to Come
+
+
+
+
+               Assignment                                                                                            389
+
+
+
+
+                                                Figure 10.17    Simple network for Exercise 10.1
+
+
+                    (c) Consider now that travel time on each link increases by 0.02 of a minute for each vehicle/hour
+                        of flow. Use an incremental loading technique to obtain a capacity-restrained set of flows.
+                        Calculate final travel times for each O–D pair.
+                    (d) Use an iterative loading procedure to obtain flows and costs under the conditions (c) above.
+               10.2 A study area contains two residential zones A and B and three workplace zones J, K and L. The
+                    zones are connected by a road network as shown in Figure 10.18, which also depicts travel costs in
+                    either direction; these are independent of the traffic flows.
+
+
+
+
+                                                Figure 10.18    Simple network for Exercise 10.2
+
+
+
+                     (a) Use a systematic procedure to find the cheapest routes from nodes A and B to destinations J, K
+                         and L and obtain the matrix of travel costs C.
+                     (b) The total number of trips originating and terminating in each zone during the morning peak are
+                         given by:
+
+
+                                            Origin           Trips        Destination        Trips
+
+                                            A                1000               J              700
+                                            B                2000               K             1000
+                                                                                L             1300
+
+
+                         Run an origin-constrained gravity model in which the deterrence function is proportional to
+                         exp (−0.1 Cij ) and obtain a trip matrix. Use this matrix to calculate flows on all the links of
+                         the network.
+                     (c) Run a doubly constrained gravity model with the same type of deterrence function and obtain
+                         a new trip matrix and link flows. Compare your results of (b) and (c).
+P1: TIX/XYZ      P2: ABC
+JWST054-10      JWST054-Ortuzar   February 24, 2011   11:22      Printer Name: Yet to Come
+
+
+
+
+              390                                                                                Modelling Transport
+
+
+              10.3 Consider the simple network in Figure 10.19 where there are 100 vehicles per hour travelling from
+                   A to X and 500 from B to X. The travel time versus flow relationships are depicted in the figure in
+                   minutes and the flow q in vehicles per hour.
+
+
+
+
+                                             Figure 10.19     Simple network for Exercise 10.3
+
+                    (a) Use an incremental loading technique with fractions 40, 30, 20 and 10% of the total demand
+                        to obtain an approximation to equilibrium assignment.
+                    (b) Use an iterative loading procedure to achieve the same objective. How many iterations do you
+                        need to achieve a good degree of convergence.
+

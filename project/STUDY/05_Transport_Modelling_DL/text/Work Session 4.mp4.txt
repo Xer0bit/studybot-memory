@@ -1,0 +1,274 @@
+The first thing you need to do is convert your scheme matrix application of these formulas
+into cost function value.
+Here is the next step.
+You need to compute the base matrix first and how you will do that in this case.
+Obviously what we have done in the previous example, once you obtain the cost function
+values you have taking the sum and you also along with that sum you also have the productions
+which is the target and also the attraction which is the target and then you divided total
+number of trips with the total value of the cost function matrix in order to find out
+how much number of trips is per unit cost function value.
+In this case what you will do, I am not sure I have
+got you what you have said and you say a bit larger, what will be the first step?
+We are not discussing that utility based models here, this is simultaneous distribution and
+model split, it is not sequential.
+That model will be part of the sequential base exercise, this is simultaneous you need
+to do distribution and also the model split.
+What you need to do now is to calculate the zone A what will be the total cost value,
+zone B what will be the total cost value which is the combination of car and bike.
+Similarly zone B to A what will be the total cost and for zone B to B what will be the
+total cost based on these numbers.
+You end up with a smaller matrix that does not distinguish between car and bike so the
+car and bike cost function values will be combined together and it will be then a similar
+problem that you have solved in the previous example.
+The cost function for each mode is now aggregated with each other and you see car and bike are
+combined to give you a value of 1.26, similarly zone B these two values are combined to give
+you a value of 0.6 and same is the case for these two values and these two values.
+Once you have done that you are no more working with the modes, it is the same problem that
+you have solved previously, so you are now having the cost function values in terms of
+matrix and you apply the same trick that you have done previously by adding all those numbers
+end up with the value which is 3.9044, so all these summing all these values that you
+see here.
+Then you also place the target production and attraction and then divide 150 which is
+the total production and total attraction because in this case it is balanced, so 150
+needs to be divided by 3.9 to give you the per unit cost function value what are the
+number of trips and then it needs to be multiplied with this 1.2 to obtain the first base matrix.
+It is the same calculation that you have done previously, so now you see your base matrix
+how it has been obtained, I am repeating it again, this 150 divided by 3.90441 this ratio
+and if you have calculated this ratio you need to then multiply it by this cost value,
+so it will give you the trip for zone A to A, zone A to B, zone B to A and zone B to
+B.
+Then you need to do a sum in terms of knowing what are the production and attraction for
+this matrix and if they are equal to target you do not need to do any iteration, if they
+are not you need to do this doubly constrained iterative process to come up with the final
+matrix.
+That is the idea behind this particular exercise, however once you have reached the final matrix
+then you also need to know what is the mode shears, how many trips are actually going
+from car and how many trips are actually going from bike.
+You know the total number of trips that are actually going from zone A to zone B and zone
+A to zone A as well, so here these iterative process are actually explained and once you
+have your final OD matrix that you see on top of this slide, this one and that is according
+to the difference condition that you have seen that is provided in the one point of
+the problem that you have the differences between the target values and these values
+that you see is less than 1% that has been taken care in the previous step, the differences
+are less than 1%.
+This is your final OD matrix that you obtain after doing how many iterations that have
+been done, two iterations.
+I think in the exam I will give you a kind of a problem that will not go beyond three
+iterations.
+You should expect that you are reaching to your threshold value within the three iterations.
+Once you have this final matrix, how we can convert it into our model split and trip distribution
+matrix which is you know that for zone A to A we have total 71.05 trips.
+This needs to be multiplied with the cost function values that you have actually calculated
+this matrix which is the first step of the problem.
+You calculate the total trips with this, you calculate the total trips between A to A and
+then you multiply it with this cost function value divided by the total value which is
+this 1.26 divided by the total of this 0.81, 873 plus 0.449.
+In this way you will actually obtain that how many trips that are actually going from
+zone A to A that are based on car and if you multiply it with 0.44 this sum will actually
+remain constant and you will actually have trips that are actually traveling through
+bike.
+Then you have you see the OD matrix which is for car and OD matrix which is for bike.
+This is how you can actually obtain simultaneous application of both distribution and model
+split.
+So once you know how this is simply constrained technique works you are actually able to solve
+all these problems that we have seen in the case of north vector model, in the case of
+gravity model and also in the case of this simultaneous distribution and model split.
+That is the key here doubly constrained updating technique.
+This is the last exercise for today which is about utility equation now this is for sequential
+distribution model split.
+Is it better or more active to work with two base matrices for each one?
+If you are available with the two base matrices for each mode then it is fine.
+But here in the case of the gravity model you are not available with the base matrices.
+You are available with the skim matrices double time function.
+You are saying that instead of applying this updating technique because the production
+and the traction that are provided as a target you are not able to distinguish what will
+be the production for the car and what is the production for the bike.
+This is the total value that has been provided to you.
+But trip generation stage you don't know so that is why it is a necessary step to equally
+combine because if you see this target value this is for all modes and this is basically
+a comparison of first you need to develop your distribution matrix and then you need
+to desegregate further to have your distribution and what model split matrix you are for point.
+How you can calculate cost function values?
+You mean how you have ended up with these functions?
+At the moment what you are seeing is basically an application of the model that has already
+been developed.
+For example in the last class in the last work session I have given you an idea of how
+you can actually estimate the regression model using the excel worksheet and you basically
+estimated the regression model based on a particular technique that is provided in the
+excel as an option and you estimate the model parameters which is betas.
+You have some data set and you estimated the model.
+Similarly for gravity model in order to estimate these functions you have to have your base
+matrix available first and based on this base matrix what is the distribution of the trips
+and also what is the scheme matrices available to you, you estimate these functions and these
+functions then actually will guide you how you can actually apply the model in different
+circumstances.
+This is the same idea that in the exercise related to trip production you first use already
+estimated model and try to understand how this model is actually work in future scenarios.
+Similarly in the case of the gravity model the estimation required which is the estimation
+of these cost functions.
+How many parameters that you are estimating?
+If it is just a one cost function and you selected an exponential function and you just
+need to find out what will be the true value of the beta based on available base matrix
+and based on available scheme matrix.
+Once you find out what is this beta value then you can actually apply the model in different
+circumstances.
+This is what we are doing so we are not estimating a gravity model but we are applying a gravity
+model given that we are provided with certain data.
+This application is also difficult okay it is not very trivial sort of like application
+you have an equation you just put the parameters and you end up with the values.
+In application you also need to do some iterations in order to come up with the right matrix
+that is matching the production and attraction.
+And for gravity model if you want to estimate this cost functions is more complicated.
+You have to have certain optimization algorithm available which you can actually solve such
+a problem of estimation.
+That is not part of this course.
+So we are not estimating gravity model we are applying a gravity model based on some
+certain functions that are already estimated.
+You need to ask a question again.
+For example if we do the pipeline on the grid to find problems for example if there are
+certain number of users by estimating we have to find the number of people.
+So this is a decent scale of estimating the number of people by estimating so that we
+can construct some of them.
+This is one method but there are other methods available which you can actually find out
+how many trips between A and B that are being considered the mode which is actually byte.
+This is one method which is the simultaneous estimation of the distribution and model split
+but the latest when we are actually discussing the sequential model that is another method
+in which we are trying to see based on an individual characteristics based on the trip
+characteristics and based on the mode characteristics type of alternative that we have.
+We develop a utility equation and then this utility equation which one is the maximum
+the individual will actually choose that matrix.
+So usually we find out the probabilities once we know what are the probabilities of particular
+mode then we apply those probabilities to the total distribution matrix to estimate
+the total number of trips that are from byte or that are from some other modes.
+I am not sure I have answered your question but having a difficulty in understanding your
+question as well.
+Maybe you can write it and then it would be much more easier to see what you are actually
+asking.
+Sequential distribution model split and we already seen the theory of it that it is based
+on the split choice modeling approach which is actually using a random maximization utility
+theory and if you are considering your error term as distributed Gumbel then you end up
+with an expression to obtain the probability based on the utilities which look like probability
+of a particular alternative is equal to this kind of a mathematical function.
+Exponential of utility of car divided by exponential of utility of car plus XA plus bus.
+You need to keep remembering that the denominator is always constant here it contains the exponential
+of utilities of all the alternatives that you have.
+You need to separately estimate these things.
+What is the exponential of utility of car and then you add up with the exponential of utility
+of taxi then you can calculate the exponential of utility of bus or any other.
+This problem you are given with utility specification of your problem which is the first thing that
+has been provided in the utility of car is the alternative specific constant that is
+also denoted by alpha car here and you have alternative specific constant for taxi then
+you see that it has been the variable that has been used here is parking and travel time
+based on car.
+And in the next utility specification you have travel time based on taxi that is multiplied
+by the beta that has been estimated similarly parking has been multiplied with the beta
+that has been estimated as well.
+So you see how many coefficients that you need to estimate if you are assuming this
+particular utility specification you need to estimate the value of alpha car, alpha taxi
+which are alternative specific constant.
+You also need to estimate what are the values of beta, car, parking, beta, taxi, travel
+time, similarly beta, car, travel time.
+These 1, 2, 3, 4, 5, 6, 5 parameters, 5 parameters you need to estimate obviously you need to
+provide some data first and based on the data the data you also have a kind of a dependent
+variable which reflect what the individual have actually chosen and based on a particular
+estimation program you can estimate the values of these beta and alpha.
+That has already been done and we are just trying to see how this has been applied.
+In the research design process which is I think in the next semester in one particular
+part of this course we have actually explained how you can actually obtain betas or estimate
+betas and alphas by using a Python script and the Python library program which is known
+as BioGene.
+So that is a very specialized software that has been introduced as a library in Python
+language and you can use that program by writing the particular script in a particular way
+to end up with estimation of this alpha, car, beta, car, this beta, car, this alpha, and this beta.
+Along with some goodness of fit statistics which is in the same way as you have seen in
+the case of regression analysis which is R square and R adjusted R square and the p-values,
+know what table, whatever you have seen similar sort of like statistics are also provided
+for this estimation as well and then you see which one is the better utility specification
+then you select a particular model.
+So that we will actually discuss in the research design course
+and what is considered right now is just an application.
+So you are available with the finalized utility specification and you are also available with
+the values of these alphas and betas you see in this equation.
+So the alpha for car is one, alpha for x is equals to two, beta for car parking is equals to two
+and the beta for car travel time is minus 0.11. Remember the minus sign that we have seen in
+the case of regression analysis, what is the importance of sign? So if the travel time increases
+the utility of selecting a particular alternative which is car to decrease and is also
+additional as well. Similarly the travel time for taxi increases it will reduce the utility
+of selecting a taxi. However here you can see parking, if parking is available the parking
+is kind of a dummy variable here which is in the form of one zero. So if you are going to a
+particular destination the parking is available that means it is one and if the parking is not
+available this variable is equals to zero. So that is why you see a positive sign. If parking is
+available that means people tend to choose car to actually reach to that particular destination.
+So that is why you see a positive sign here and which is according to intuition as well.
+So if parking is available people will try to select utility of car is actually more
+which actually means that there is a tendency of people to select car compared to taxi or bus.
+So you also need to have a feeling about these utility specifications as well.
+What each variable is actually means here and the estimated values that are provided here
+are also making sense. Okay so we move on to what has been actually asked
+in this particular exercise the question. Variables parking is zero if not available
+fun if it is available and TT is the travel time in minutes okay.
+So the first point that has been mentioned here is considered a person that would like
+to perform a trip to a city center. Here's three options this car a taxi and the bus because the
+utility are for three alternatives that are actually provided to you. If we assume the travel
+time by car and taxi to be both 15 minutes okay. The travel time for car and taxi is same.
+However you know that if you are traveling using a taxi you also need to wait a little bit
+in order for the taxi to arrive at your origin because if you have ordered the taxi it may
+take some time as well. So there is some sort of like a cost that is actually associated
+with taxi compared to car. So car is already available to you you go and you drive and then
+you reach your destination. In taxi you also need to pay some amount of money and you also
+need to do an effort to actually book a taxi that will reach at your origin. So this effort is
+not mentioned here and in this particular utility specification.
+Just only travel time and and based on this alternative specific constant because what
+was the interpretation of this constant terms in the regression analysis.
+Lumpsome effect of all variables that are not part of the equation okay. This is what it is
+representing here and this is why it is different in the car. So it is usually in discrete choice
+modeling it is known as alternative specific constant associated to a particular alternative.
+Okay so the travel time is available at 15 minutes for both car and taxi
+and then the person can park his car nearby the city center.
+That the parking is actually available so you can actually park nearby city center that means
+the parking is available so you will consider this parking variables equals to one.
+What are the chances that he will consider a taxi or the bus?
+Okay you need to calculate probabilities here and you know the formula of calculating the
+probabilities. Once you know what are the utilities you can use these formulas to
+calculate probabilities. It is very simple because all the variables information that is
+actually required is available. Travel time for car is 15, travel time for taxi is 15 and the parking
+is available that is why you see one here. So 1 plus 2 into 1 minus 0.1 times 15 will
+give you the value which is equals to 1.5 and for taxi similarly you have calculated the utility
+which is minus 2.5 for bus it is 0. Okay you put these utilities in this particular expression
+calculate the exponential of all those utilities and the answer into this expression to obtain
+probability of car probability of taxi and if you want the probability of bus what you can do is
+you can subtract the probability of car and taxi from 1. Okay this is one way to actually obtain
+the probability of bus so you don't need to calculate this expression again. So 1 minus
+probability of car and minus probability of taxi will also give you the same number as you
+calculate from this expression because some of the probabilities need to be equal. Okay this
+particular probability of alternative is actually forming a probability distribution
+and the sum needs to be equals to 1. So this is the beauty of this particular
+expression as well is
+okay so in the problem you have been asked that
+what are the chances okay they have asked you what are the chances of choosing a car
+taxi or bus and chances in other words are actually known as probability whichever which
+alternative is higher in terms of the probability 0.715.
+And you can also see when I'm telling you some kind of an idea about the about the next exercise
+that we will do in the next work session that in this utility specification there are no individual
+characteristics used okay so if there are no individual characteristics used that means
+this gives you a freedom that if you have a trip distribution matrix for a study area
+and you are available with the discrete choice model or the MNL model which is the form
+this particular form is actually known as the MNL model for a particular area.
+So if you wanted to know how many trips that are actually being
+carried out by car by taxi or by bus to simply apply this probability value
+and multiply with the number of trips for each zone okay so in a way let's suppose there are
+100 trips so out of those 100 71.5 will be in the car 12.4 will be based on
+taxi and 15.9 will be based on bus okay the trip distribution matrix with the multiplication
+of these probabilities will give you three different metrics to each mode.
+We will talk about this in the next exercise session.
+This is the first part of the question you have another question as well let's now
+consider the same scenario but the only difference is that there is no parking lot available in the
+city center determine the new probabilities of these alternatives. So you will do the same
+calculation instead of one now you will put zero in the parking calculate the utility of car
+use the same expression the because the utility has changed these probability will actually change
+as well because there is no parking now you can clearly see the car chances have decreased
+and the taxi chances have been actually increased and also the highest one is now with the bus.
+So in this way you can actually test various scenarios as well for example a new facility
+has actually introduced a new road has been actually introduced and that reduces the travel time
+to go to the city center so this 15 will be actually lesser okay this may increase
+the the chances of selection of car compared to taxi or bus okay.

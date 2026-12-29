@@ -1,0 +1,714 @@
+Transport Infrastructure – 4326
+         Safe infrastructure design
+             Mr. Brent Peters
+
+
+
+
+                                      1
+Content
+1. Introduction
+2. Self-explaining roads
+3. Forgiving roads
+4. Restraint systems for danger zones
+
+
+
+
+                                        2
+                        Introduction
+
+
+
+
+                                                                                                                                                                  3
+Reference: Sabey, B. E. (1980). The known risks we run: The highway. In R. C. Schwing & W. A. Albers Jr. (Eds.), Societal risk assessment (pp. 43–70). Springer
+Introduction: road safety
+elements
+
+
+
+
+                            4
+Introduction: road safety
+approaches
+
+
+
+
+                            5
+Introduction: systematic
+approach to Sustainable Safety
+
+
+
+
+                                 6
+Introduction: crash contributing
+factors: infrastructure
+                    before the crash               during the crash         after the crash
+                    Geometry                       Recovery area            Crash warning
+                    • vertical alignment, cross-   • shoulders, emergency   Cleaning up the road
+                      section horizontal             lane
+                      alignment                    • central refuge
+                    Surface characteristics        Roadside conditions
+                    • skid resistance, roughness Critical zone
+                    • debris, contamination        • transition zone
+ road environment
+                    Surroundings                   • work zones, unusual
+                    • urban, rural                   surroundings defect
+                    • advertising, shops           • maintenance
+                    • traffic volumes              • obstacle on roadway
+                    • main users
+                    Equipment
+                    • signs, markings, etc.
+
+
+                                                                                                   7
+Self-explaining roads
+Infrastructure adaption to human
+capacity
+
+
+
+
+                                   9
+Infrastructure adaption to human
+capacity
+
+
+
+
+                               10
+                       Self-explaining road
+                       • A traffic environment which elicits safe
+                         behavior simply by it’s design
+                       • Advocates the use of set categories of
+                         roads to ensure drivers are not confused
+                         by different types of road with varying
+                         speed limit
+                                    • Appropriate speeding or driving behavior
+                                    • Less speed limits or warning signs
+                       • Safe infrastructure = road-user-adapted
+                         design
+                          -> Prevent user errors
+                                                                                                                       NOT a self-explaining road…
+                                                                                                                                                     11
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                        Self-explaining road
+                        • Road design
+                                     • Take road user processing capabilities into account
+                                     • Build these into road and vehicle environment
+
+
+                        • Self-explaining roads
+                                     • In line with expectations of road users -> predictability
+
+
+                        • Road user should perceive road environment as designed
+
+
+                                                                                                                                                                                                                    12
+Reference: Theeuwes, J. (2012). Self-explaining roads and the traffic system. In J. Theeuwes, R. van der Horst, & M. Kuiken (Eds.), Designing safe road systems: A human factors perspective (pp. 7–26). Ashgate.
+Self-explaining road
+• Self-explaining road through landscaping…
+
+
+
+
+                                              13
+                      Predictability principle
+                      • Prevent road user errors and crashes
+                                   • Recognizable road design
+                                   • Predictable alignment
+
+
+                      • Recognition -> mental categorization
+
+                      • Categorization and recognition
+                                   • Easier if roads in same category look the same
+                                   • Large differences between categories
+
+                                                                                                               14
+Reference: SWOV. (2012). Predictability by Recognizable Road Design. SWOV fact sheet, 2012. SWOV, The Hague.
+                      Predictability principle
+
+
+
+
+                                                                                                               15
+Reference: SWOV. (2012). Predictability by Recognizable Road Design. SWOV fact sheet, 2012. SWOV, The Hague.
+                        Road environment categorization
+                        by road users
+
+
+
+
+                                                                                                                                                                                                                    16
+Reference: Theeuwes, J. (2012). Self-explaining roads and the traffic system. In J. Theeuwes, R. van der Horst, & M. Kuiken (Eds.), Designing safe road systems: A human factors perspective (pp. 7–26). Ashgate.
+                        Road environment categorization
+                        by road users
+
+
+
+
+                                                                                                                                                                                                                    17
+Reference: Theeuwes, J. (2012). Self-explaining roads and the traffic system. In J. Theeuwes, R. van der Horst, & M. Kuiken (Eds.), Designing safe road systems: A human factors perspective (pp. 7–26). Ashgate.
+                        Road environment categorization
+                        by road users
+                        • Clearly recognizable roads
+                        • Road users categorize them as same type of roads
+                                     • Homogenous expectations
+                                     • Homogenous behavior
+
+
+                        • Expectations are met -> feedback to road user to reinforce
+                          categorizations + associated expectations
+
+                        • Roads are heterogeneous in design
+                                     • No consistent categorization
+                                     • Inconsistent and erroneous road user behavior
+
+                                                                                                                                                                                                                    18
+Reference: Theeuwes, J. (2012). Self-explaining roads and the traffic system. In J. Theeuwes, R. van der Horst, & M. Kuiken (Eds.), Designing safe road systems: A human factors perspective (pp. 7–26). Ashgate.
+Self-explaining road: principles
+
+
+
+
+                                   19
+                      Recognizability
+                      • The following characteristics can contribute to recognizability
+                                   • type of road surface;
+                                   • design of the driving direction separation (axis markings or physical
+                                     separation);
+                                   • edge marking;
+                                   • salient color and shape of curb marker posts;
+                                   • urban road characteristics such as buildings, parking spaces, and exit
+                                     roads;
+                                   • (red) recommended cycle lanes on the carriageway.
+
+
+
+                                                                                                               20
+Reference: SWOV. (2012). Predictability by Recognizable Road Design. SWOV fact sheet, 2012. SWOV, The Hague.
+Psychological sight distance
+For a SER, psychological sight distance is important.
+= Depth of the driving space, of which the driver supposes to
+have it completely registered
+• Consists of adequate road and road environment field of view
+  as well as information exposed forward, for which driver feels
+  comfortable…
+  • in avoiding abrupt maneuvers as well as speed variations
+  • to perceive the road environment (orientation sight distance)
+
+
+
+                                                                    21
+Psychological sight distance
+• Speed impact on psychological sight distance (and peripheral
+  vision):
+
+
+
+
+                                                                 22
+Psychological sight distance
+• Speed impact on psychological sight distance (and peripheral
+  vision):
+
+
+
+
+                                                                 23
+Psychological sight
+distance
+Perception impact on psychological sight distance
+6-Seconds Axiom:
+• Road must give enough reaction time
+• Shock reaction: 4-6 sec -> 100 – 300 m
+
+Field of view Axiom:
+• Road must offer a safe field vision
+• Roadsides set behavior
+
+Logic Axiom:
+• Road must follow driver‘s perception logic
+• The stair stumbling effect works
+
+                                                    24
+Psychological sight distance
+• Adapting Time:
+
+
+
+
+                               25
+Psychological sight distance
+• Improving psychological sight distance:
+
+
+
+
+                                            26
+Psychological sight distance
+Crossing in 150m is not visible   Concealed vision in 50m
+
+
+
+
+                                                            27
+                        Good practice: New Zealand
+                        Self-explaining roads’ treatment for local and collector roads to
+                        reduce driving speeds
+                        • Local roads
+                        • Collector roads
+
+
+
+
+                                                                                                                                                                                                                    28
+Reference: Theeuwes, J. (2012). Self-explaining roads and the traffic system. In J. Theeuwes, R. van der Horst, & M. Kuiken (Eds.), Designing safe road systems: A human factors perspective (pp. 7–26). Ashgate.
+                        Good practice: Netherlands
+                        • Flow road
+
+
+
+
+                        • Distributor road
+
+
+
+
+                        • Access road
+
+                                                                                                                                                                                                                    29
+Reference: Theeuwes, J. (2012). Self-explaining roads and the traffic system. In J. Theeuwes, R. van der Horst, & M. Kuiken (Eds.), Designing safe road systems: A human factors perspective (pp. 7–26). Ashgate.
+                       Good practice: Sweden
+                       • Gateway
+
+
+
+
+                       • Road narrowing
+
+
+
+
+                       • Chicane
+
+                                                                                                                          30
+European Transport Safety Council. (2024). Reducing road deaths on rural roads (PIN Flash 46). ETSC. Brussels, Belgium.
+                       Effects of self-explaining roads
+                       • Effect in case of
+                                    • Dramatic redesign, including landscaping
+
+
+                       • Changes in
+                                    • Road categorization
+                                    • Traffic behavior
+
+
+                       • No effect
+                                    • Minor changes in road environment
+
+                                                                                                                          31
+European Transport Safety Council. (2024). Reducing road deaths on rural roads (PIN Flash 46). ETSC. Brussels, Belgium.
+Forgiving roads
+                        Forgiving roads: definition
+                        • Forgiving road environment
+                                     • Prevent crashes with fixed roadside objects
+                                     • And/or reduce injury severity
+
+
+                        • Road design
+                                     • Avoid or mitigate negative consequences of driving errors
+                                     • Allow the driver to regain control
+                                     • Stop or return to the travel lane without injury or damage
+
+
+                        1. First priority: reduce the consequences of crashes
+                        2. Second priority: reduce the severity of the crash
+                                                                                                                                                                                                                          33
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                       Types of roadside hazards
+                       • Single fixed obstacles
+                                    • Trees and other vegetation
+                                    • Utility poles
+                                    • Sign and lighting posts and supports
+                                    • Abutments and tunnel entrances
+                                    • Safety barrier terminals and transitions
+                                    • Rocks and boulders
+                                    • Drainage features
+
+                       • Continuous hazards
+                                    • Embankments and slopes
+                                    • Ditches
+                                    • Road restraint systems
+                                    • Curbs
+                                    • Permanent water bodies
+
+                                                                                                                       34
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                       Types of single/point roadside
+                       hazards
+
+
+
+
+                                                                                                                       Utility poles   Sign and lighting
+                                                  Trees
+                                                                                                                                            posts
+
+
+
+
+                                                                                                                                                           35
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                       Types of single/point roadside
+                       hazards
+
+
+
+
+                                                       Abutments, overpasses,                                          Safety barrier terminals and
+                                                        bridge piers, walls of                                                 transitions
+                                                            underpasses
+
+
+
+                                                                                                                                                      36
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                       Types of single/point roadside
+                       hazards
+
+
+
+
+                                                             Rocks and boulders                                        Drainage features
+
+
+
+
+                                                                                                                                           37
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                       Types of continuous roadside
+                       hazards
+
+
+
+
+                                                                Embankments and                                        Ditches
+                                                                    slopes
+
+
+
+
+                                                                                                                                 38
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                       Types of continuous roadside
+                       hazards
+
+
+
+
+                                                                                                                       Road restraint systems
+
+
+
+                                                                                                                                                39
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                       Types of continuous roadside
+                       hazards
+                       Curbs
+                       • Concrete, asphalt, or a line of curbstones
+                       • No redirection upon impact
+                       • Curb height
+                       • Second collision
+
+
+                       Permanent water bodies
+                       • Risk of drowning
+
+                                                                                                                       40
+Reference: Conference of European Directors of Roads. (2013). Forgiving roadsides design guide. CEDR. Paris, France.
+                        Creation of forgiving roads
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          41
+                        Creation of forgiving roads
+                                                        Existing roads                                                                                                           Designed roads
+                                                        Eliminating unnecessary obstacles                                                                                        Designing roads without any dangerous
+                                                                                                                                                                                 street furniture problems
+
+
+                                                        Moving obstacles further away from the                                                                                   Designing a clear zone at the side of the
+                                                        roadside                                                                                                                 road
+
+                                                        Modifying the structure of the obstacles                                                                                 Designing street furniture to be more
+                                                                                                                                                                                 forgiving
+
+                                                        Isolating certain obstacles with new and                                                                                 Protecting street furniture with a barrier to
+                                                        improved types of safety devices                                                                                         absorb some of the energy of impact
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                                 42
+                        Standard road safety measures
+                        for forgiving roads
+                        Roadside clear zones
+                                     • Width of zone increases with the
+                                       design speed
+
+
+
+                        Minimum width
+                        • 3.5 meters for single-lane regional
+                          highways
+                        • 7 meters for single-lane federal
+                          highways
+                        • 10 meters for motorways
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          43
+                        Standard road safety measures
+                        for forgiving roads
+                        • Safe drainage structures
+                                     • Permeable drainage systems (left picture)
+                                     • Increasing distance between drain and road -> ideal distance = 1,5
+                                       meters
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          44
+                        Standard road safety measures
+                        for forgiving roads
+                        • Safe barrier systems
+                                     • Barrier ends
+                                     • Run-off-road crashes
+                                     • Absorb the shock of impact and prevent bouncing back
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          45
+                        Standard road safety measures
+                        for forgiving roads
+                        • Safe median barriers
+                                     • avoid frontal collision
+                                     • use safer areas to cross the road
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          46
+                        Standard road safety measures
+                        for forgiving roads
+                        • Rumble strips
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          47
+                        Standard road safety measures
+                        for forgiving roads
+                        • Frangible poles
+                                     • Effective in reducing the severity of pole-related crashes
+                                     • Specifically designed to collapse or break away on impact and reduce
+                                       the severity of potential injuries
+
+
+                        • Two types
+                                     • Slip-base type poles
+                                     • Deformable poles
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          48
+                        Standard road safety measures
+                        for forgiving roads
+                        • Deformable poles
+                                     • Effective at lower impact speeds (up
+                                       to 80 km/h)
+                                     • Impact -> pole remains attached to
+                                       base structure
+                                     • Designed weakening of the pole
+                                       stem over the lower 4m to 5m length
+
+
+
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          49
+                        Standard road safety measures
+                        for forgiving roads
+                        • Slip-base tire poles
+                                     • Widely used on freeways and other high speed roads
+                                     • Normal pole stem of 15 m high
+
+
+                        • Base
+                                     • Two plates and three equally spaced bolts
+                                     • Released during impact
+
+
+                        • Decision to use them
+                                     • Available space
+                                     • Absence of VRUs
+
+Reference: Burlacu, F.-A., Tarita-Cimpeanu, O., & Dicu, M. (2014). The need for safer and forgiving roads. In Proceedings of the 3rd International Conference on Road and Rail Infrastructure (CETRA 2014) (pp. 28–30).
+                                                                                                                                                                                                                          50
+Forgiving roads
+Case: Restraint systems for danger zones
+Restraint systems for danger
+zones
+• Possible measures, in order of priority:
+   • Removing or relocating the objects by placing them outside danger zone to
+     create obstacle free zone
+   • Replacing the support of the obstacle with a collision-friendly support giving
+     them a breakable or slide construction,
+   • Protecting danger zones with safety barriers
+
+• Related to type of road. Rule of thumb:
+   • High speed roads: barriers possible
+      • High severity
+      • Available space
+   • Low speed roads: no barriers
+      • Other guidelines
+      • No available space
+
+
+                                                                                      52
+Restraint systems for danger
+zones
+• EN 1317
+
+
+
+
+                               53
+Restraint systems for danger
+zones
+• Durable and flexible safety barriers
+
+
+
+
+                                         54
+Restraint systems for danger
+zones
+• Sufficient transition length at ending areas
+
+
+
+
+                                                 55
+Restraint systems for danger
+zones
+• No gaps between small lengths of adjacent barriers
+
+
+
+
+                                                       56
+Restraint systems for danger
+zones
+• Lower rail (= safe barriers for motorcyclists)
+
+
+
+
+                                                   57
+Restraint systems for danger
+zones
+
+
+
+
+                               58
+Restraint systems for danger
+zones
+• Horizontal clearance
+
+
+
+
+                               59
+Restraint systems for danger
+zones
+• Containment level requirements for permanent deformable and
+  rigid safety barriers:
+• Speed limit ≥80km/h
+  • Normal Containment Level (N2)
+  • Higher Containment Level (H1 or H2)
+  • Very High Containment Level (H4a)
+
+
+• Speed limit <80km/h
+  • Normal Containment Level (N1)
+
+
+                                                                60
+Restraint systems for danger
+zones
+• Containment level requirements for different post spacing
+  values:
+
+
+
+
+                                                              61
+Restraint systems for danger
+zones
+• Median barriers, freeways – Divided highways
+
+
+
+
+                                                 62
+Restraint systems for danger
+zones
+• Dimensions of single and double sided “New Jersey” concrete
+  median barrier types
+
+
+
+
+                                                                63
+Restraint systems for danger
+zones
+• Containment levels for
+  different European
+  motorways
+
+
+
+
+                               64
+Energy absorption of obstacles
+• Test speed characteristics:
+
+
+
+
+                                 65
+Energy absorption of obstacles
+• A crash into a rigid pole…
+
+
+
+
+                                 66
+Questions?
+

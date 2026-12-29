@@ -1,0 +1,108 @@
+Welcome to Intelligent Solutions in Transportation.
+In this opening course introduction,
+we will briefly explain what the course is about, who is involved,
+how the learning activities are organized,
+and what is expected from you during the semester.
+The main idea of the course is to look at transportation,
+not only as roads, vehicles and infrastructure,
+but as an intelligent system supported by data,
+digital technologies, automation and human decision making.
+You will be encouraged to think internationally,
+compare different contexts,
+and connect technical solutions with real transport problems.
+Let us start with the teaching team.
+The course is coordinated by Professor N. Saayase.
+The teaching team also includes Dr. Yusuf Elhansli
+and doctoral researcher Satria Pigeswikaksono.
+Together, we will guide the course content,
+support your questions, coordinate lectures,
+and help you connect the different topics
+into a coherent understanding of intelligent transportation systems.
+Throughout the course,
+please see the teaching team not only as lectures,
+but also as discussion partners,
+who can help you shape your ideas, case studies,
+and final presentation topics.
+The first message is simple, do not be scared.
+This course is designed to be practical, applied, and interactive.
+The intention is not to overload you with long theoretical lectures,
+heavy textbooks, or unnecessary material.
+The slides will be the main reference point,
+and the sessions will focus on discussion, examples,
+and real-world cases.
+We will use an international perspective
+and expect you to participate actively.
+The more you connect the topics to examples
+from different countries, cities, and transport systems,
+the more valuable the course will become.
+The course covers a broad range of intelligent transportation topics.
+These include traveler information and advisory systems,
+traffic flow control, electronic payment,
+pre-clearance systems, managed facilities,
+smart parking, connected mobility, autonomous vehicles,
+big data, cloud computing, remote sensing,
+surveillance, and sustainable mobility solutions.
+These topics should not be seen as isolated technologies.
+In practice, they are connected parts of a larger mobility ecosystem.
+The goal is to understand how such technologies
+can improve safety, efficiency, accessibility, sustainability,
+and the overall user experience in transport systems.
+The detailed course structure is available
+in the official study guide.
+Please use the study guide as your primary reference
+for formal course information,
+including learning objectives, assessment rules,
+planning, and any administrative details.
+During the semester, we will combine lectures,
+examples, guest inputs, discussions, and student work.
+The study guide gives you the formal framework,
+while the class sessions will help you understand
+how the concepts are applied in real transport and mobility contexts.
+Please check the study guide carefully
+at the start of the course and revisit it when needed.
+For the course task,
+the main expectation is that you mix and integrate ideas
+to create an international view on intelligent transportation.
+Regular students may work in groups of two to four students,
+while distance learning students should work individually.
+Regular students may also work individually
+if this is approved.
+You may choose a topic from the course list,
+or you may propose a creative topic
+related to intelligent transportation.
+Please register your topic by email no later than 19th October.
+Your presentation should be submitted by 26th October.
+Distance learning students may submit a presentation
+with voiceover,
+while regular students can present live in class.
+For group work,
+make sure the contribution of each member is clearly highlighted.
+A few practical points are important.
+We expect two guest speakers during the course,
+one with an industry perspective,
+and one with an academic perspective.
+These sessions are intended to connect the course content
+with real-world practice and current research.
+If you need to contact the professor or the assistant,
+please do so by email.
+For in-person meetings,
+make an appointment in advance.
+For general questions,
+you may also send an email,
+and we will aim to answer within two to three working days.
+You can also contact the assistant,
+Satria Bagiswik Iksono,
+for practical course related support.
+This concludes the short introduction to the course.
+The contact details of Professor Ansar Yasser
+are shown on this slide.
+Please use them when you need to ask a question,
+arrange a meeting,
+or discuss your course topic.
+We look forward to an active and engaging semester.
+The field of intelligent transportation is changing quickly,
+and this course is an opportunity
+to explore how technology, data, policy,
+and human behavior can come together
+to shape safer, smarter,
+and more sustainable mobility systems.

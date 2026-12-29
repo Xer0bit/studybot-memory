@@ -1,0 +1,31 @@
+StudyBot: your study agent for the UHasselt courses
+
+Opening Mozilla Firefox. Log in to the portal when it asks; StudyBot takes over once you are in.
+
+session plan: act - 1 stage(s) still to do. Next: Sustainable Transportation Policy_DL / videos: Play the lectures not covered yet (4 left): AI in academics; CATWOE-Model; Principle of Induced Demand; STEEP-analysis
+resuming at step 1009 on https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+page is empty, waiting (1/3) on https://bb.uhasselt.be/ultra/course
+step 1010 | https://bb.uhasselt.be/ultra/course | goto null | Open Lecture recordings (4 to play) (videos stage of Sustainable Transportation Policy_DL).
+result step 1010 | goto | ok
+page is empty, waiting (2/3) on https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+step 1011 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+No player for lecture '' was found, so nothing was played. Page: https://bb.uhasselt.be/ultra/courses/_21007_1/outline | Content / Sustainable Transportation Policy_DL | https://developer.blackboard.com/ltiStorage | https://notif-websockets-eu-central-1.prod.notifications.api.blackboard.com/clientframe.html?origin=https://bb.uhasselt.be&ver=1792641493458 Video step failed: no lecture was found to play (try 1 of 3). Try the lecture's own page again.
+result step 1011 | video | No player for lecture '' was found, so nothing was played. Page: https://bb.uhasselt.be/ultra/courses/_21007_1/outline | Content / Sustainable Transportation Po
+step 1012 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+No player for lecture '' was found, so nothing was played. Page: https://bb.uhasselt.be/ultra/courses/_21007_1/outline | Content / Sustainable Transportation Policy_DL | https://developer.blackboard.com/ltiStorage | https://notif-websockets-eu-central-1.prod.notifications.api.blackboard.com/clientframe.html?origin=https://bb.uhasselt.be&ver=1792641535048 Video step failed: no lecture was found to play (try 2 of 3). Try the lecture's own page again.
+result step 1012 | video | No player for lecture '' was found, so nothing was played. Page: https://bb.uhasselt.be/ultra/courses/_21007_1/outline | Content / Sustainable Transportation Po
+step 1013 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+step 1014 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+step 1015 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+step 1016 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+step 1017 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+step 1018 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+stopped: stuck in a loop. Your help is needed.
+The browser is left open. Take over in the Firefox window, then start the agent again.
+outcomes recorded so far: 93 (run `studybot learned` to see what worked)

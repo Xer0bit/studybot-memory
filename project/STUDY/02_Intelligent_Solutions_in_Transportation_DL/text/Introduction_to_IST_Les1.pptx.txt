@@ -1,0 +1,82 @@
+--- slide 1
+INTELLIGENT SOLUTIONS IN TRANSPORTATION Introduction to the course Prof. dr. ir. Ansar Yasar
+--- slide 2
+COURSE INTRODUCTION Teaching team 02 Prof. dr. ir. Ansar Yasar Prof. dr. ir. Youssef El Hansali Drs. Satria Bagus Wicaksono Academic and industry perspectives
+--- slide 3
+COURSE INTRODUCTION How we will learn 03 Concise teaching No long, text-heavy slides Slide-based material No textbook: the slides are the core lecture material International perspective Case studies from different transport contexts Active participation Questions, discussion and interaction
+--- slide 4
+COURSE INTRODUCTION Course topics 04 Traveller and network services Vehicles and enabling technologies Traveller information and advisory systems Connected mobility Traffic flow control measures Autonomous vehicles Automatic electronic payment solutions Big data and cloud computing Pre-clearance systems Remote sensing and surveillance Technologies for managed facilities Sustainable mobility solutions Smart parking solutions Other relevant topics are welcome A broad topic range, with international applications
+--- slide 5
+COURSE INTRODUCTION Course structure 05 See the study guide Foundations Problems, objectives and ITS concepts Applications Five functional areas and their uses Cases International examples and evidence Your work Topic selection and presentation Use the current study guide for the formal schedule and assessment
+--- slide 6
+COURSE INTRODUCTION Assignment workflow 06 Form a team Regular students: 2–4 Individual work by approval Choose a topic Use the topic list or propose a creative idea Register Email the topic by 19 October Submit Send your presentation on 26 October Distance learning Work individually. A presentation with voice-over is possible. Group presentations Present live in class and identify each member’s contribution. International view Mix and integrate perspectives across countries or contexts. Deadline year: confirm in the current study guide.
+--- slide 7
+COURSE INTRODUCTION Practical information 07 Guest speakers Two speakers expected from industry and academia Professor ansar.yasar@uhasselt.be Assistant Drs. Satria Bagus Wicaksono: satriabaguswicaksono@uhasselt.be Questions and appointments Ask by email or arrange an in-person meeting. Allow 2–3 working days.
+--- slide 8
+FOUNDATIONS Part 1: Introduction to IST 08 What makes a transport solution intelligent? Problem A transport need or constraint Information Data about users and conditions Action A decision, service or control Outcome Safer, coordinated and informed travel Let’s go further
+--- slide 9
+FOUNDATIONS Intelligent transport: the core idea 09 Innovative services for transport users and traffic management Information Better-informed users Coordination Safer and smarter use Across transport modes and their interfaces “Intelligent” does not require human-like intelligence.
+--- slide 10
+FOUNDATIONS Problems caused by traffic 10 Congestion Traffic delay Queues and unreliable journeys User costs More travel time and expense Environmental burden Air pollution and higher energy use Safety: assess accident risk alongside time, cost and pollution
+--- slide 11
+FOUNDATIONS Three strategic options 11 Option How it works Constraint or opportunity 1. Construct new roads Add physical capacity Geometric design; limited scope for large-scale expansion 2. Reduce traffic Travel demand management and alternative modes Depends on viable travel choices 3. Use existing infrastructure better Intelligent transport solutions and operational control Improve effective capacity and reliability Infrastructure, demand management and ITS can work together
+--- slide 12
+INFRASTRUCTURE Construction can be part of the solution 12 Physical capacity New links, lanes or redesigned infrastructure Consider delivery time, cost and disruption.
+--- slide 13
+INFRASTRUCTURE Highway construction costs: historical examples 13 Project Total cost Lane-miles Cost per lane-mile Route 3, North Boston $395.0 million 42 $9.4 million I-4, Tampa to Orlando $403.0 million 73 $5.5 million I-5, Oregon $30.0 million 5.16 $5.8 million US 26, Sunset Highway, Oregon $10.6 million 2.24 $4.8 million US 12, near Walla Walla River $36.4 million 25 $1.5 million US 101, Olympic Peninsula $1.8 million 0.8 $2.2 million Original conclusion: roughly $1–10 million per lane-mile
+--- slide 14
+INFRASTRUCTURE San Francisco’s Embarcadero Freeway 14 Freeway removed in 1991 Discussion: how can removing infrastructure change access and urban space?
+--- slide 15
+DEMAND AND MODE Alternative transport 15 Public transport Offer an alternative to individual car travel Capacity investment Rail expansion can face similar hurdles to new highways Compare investment needs, capacity and passenger access
+--- slide 16
+DEMAND AND MODE SkyTran: a personal maglev concept 16 Personal MagLev Transporter Concept Individual automated pods Questions Capacity, safety and access Integration Stations and other modes Original concept illustration
+--- slide 17
+OPERATIONS Better use of existing infrastructure 17 An alternative to expensive new construction Monitor Traffic and infrastructure conditions Manage Apply operational strategies Use capacity Reduce avoidable disruption Evaluate Time, congestion, safety and emissions ITS aims to reduce travel time and delay, improve safety and lower pollutant emissions. Improved operations can increase effective use of the network
+--- slide 18
+CAPACITY SEQUENCE How much capacity is available? 18 Full capacity Capacity losses: conceptual, not proportional Full capacity A reference condition for this conceptual example Highway capacity Usable capacity varies with conditions Physical capacity and effective capacity are different concepts
+--- slide 19
+CAPACITY SEQUENCE Capacity loss: incidents 19 Remaining effective capacity Incidents Capacity losses: conceptual, not proportional Incident disruption The original example states that incidents can cause more delay than recurrent peak congestion. Historical figures Up to 50% of peak-period congestion; 1 minute of clearance delay linked to 4–5 minutes of backup. Original claims, context unspecified; not universal relationships.
+--- slide 20
+CAPACITY SEQUENCE Capacity loss: work zones 20 Remaining effective capacity Incidents Work zones Capacity losses: conceptual, not proportional Work-zone delay A major cost falls on travellers through additional delay. Historical example Caltrans: 20% of highways under construction, as cited in the original deck. Historical claim: reporting period and source not specified.
+--- slide 21
+CAPACITY SEQUENCE Capacity loss: weather 21 Remaining effective capacity Incidents Work zones Weather Capacity losses: conceptual, not proportional Weather conditions Snow, fog and rain can restrict capacity. Combined disruption Weather adds to incident and work-zone effects. Capacity losses interact; the bands are schematic, not fixed percentages
+--- slide 22
+CAPACITY SEQUENCE Capacity loss: events and disasters 22 Remaining effective capacity Incidents Work zones Weather Special events and disasters Periodic events Capacity losses: conceptual, not proportional Special events and disasters Can further restrict effective capacity. Periodic events Repeated events can also create additional constraints. Events can change both travel demand and the available capacity
+--- slide 23
+CAPACITY SEQUENCE Remaining effective capacity 23 Remaining effective capacity Incidents Work zones Weather Special events and disasters Capacity losses: conceptual, not proportional Cumulative constraints Incidents, work zones, weather, special events and disasters Operational challenge Keep the available network working under changing conditions Recurring demand and temporary disruption can occur together
+--- slide 24
+CAPACITY SEQUENCE How ITS can recover effective capacity 24 Remaining effective capacity Incidents Work zones Weather Special events and disasters Capacity losses: conceptual, not proportional Detect Recognise disruption Coordinate Select a response Act Control or inform Review Measure recovery ITS supports detection, response and recovery
+--- slide 25
+ITS APPLICATIONS Five primary functional areas 25 Acronym Functional area Focus ATMS Advanced Traffic Management Systems Network operations ATIS Advanced Traveller Information Systems Traveller decisions CVO Commercial Vehicle Operations Freight and compliance APTS Advanced Public Transportation Systems Transit operations AVCS Advanced Vehicle Control Systems Vehicle assistance and control A traditional teaching taxonomy: applications often span several areas
+--- slide 26
+ITS APPLICATIONS ATMS: traffic management centres 26 Observe Combine road and traffic data Decide Operators assess conditions Respond Manage the network Original photograph: Human–Computer Interaction Lab, University of Maryland
+--- slide 27
+ITS APPLICATIONS ATMS: Snoqualmie Pass 27 Roadside weather sensing Variable messages Adverse conditions
+--- slide 28
+ITS APPLICATIONS ATIS: traveller information 28 Conditions Current network state Information Travel advice and warnings Better-informed travellers can adjust a route, departure time or travel mode. The original interface combines a map, camera feed and traffic conditions
+--- slide 29
+ITS APPLICATIONS CVO: digital services and screening 29 Apply and pay Electronic permits, registration and licences Share Common trucking data across agencies Screen Roadside safety and regulatory checks Roadside exchange Send information electronically to enforcement personnel. Cross-border coordination Share data across state lines and with federal information systems. Digital administration connects operators, agencies and roadside checks
+--- slide 30
+ITS APPLICATIONS CVO: weigh-in-motion systems 30 Measure Estimate loads while a truck moves Screen Compare measurements with rules Inspect Select vehicles for further checks Historical system interface
+--- slide 31
+ITS APPLICATIONS APTS: connected public transport 31 Locate Track vehicles and service progress Inform Support passenger information Manage Coordinate fleet and operations Vehicle, passenger and operator information work together
+--- slide 32
+ITS APPLICATIONS APTS: bus signal priority 32 A bus requests priority at the intersection The controller can adjust timing when conditions permit. Detect bus Position or transponder Request Eligibility and arrival Adjust signal Early or extended green Review Bus and other-user delay
+--- slide 33
+ITS APPLICATIONS AVCS: intelligent cruise control 33 Sense Distance to the vehicle ahead Compare Measured and selected gap Control Speed and following distance Supervise Driver monitors limitations ICC in the original example; commonly called adaptive cruise control (ACC).
+--- slide 34
+PROJECT INSPIRATION Report ideas: video inspiration 34 Watch and identify Problem What needs to improve? System What data and action? Evidence How would you test it?
+--- slide 35
+PROJECT INSPIRATION A connected transport environment 35 Which systems interact? Road users Vehicles, cyclists and pedestrians Infrastructure Signals, roads and roadside devices Communications Information shared across the system
+--- slide 36
+CLASS INTERACTION Discussion: your town or city 36 What should your transport system achieve? Objectives What needs to improve? ITS application How could ITS help? Implementation What information and action? Evaluation How would you judge success? Use your own city to connect the ideas to a real transport problem. Next: detailed international case studies
+--- slide 37
+INTERNATIONAL CASES London: Oyster card 37 Service Stored value and season tickets for bus, metro and light rail; introduced in 2003 Contactless technology A radio transmitter in the card enables reader-based validation. User benefits Discounts compared with cash and quicker bus boarding Historical snapshot Original figure Setup, added to magnetic system €300 million Cards / trips per day 2.9 million / 2.2 million Share: Underground / bus trips 27% / 18% Historical figures; measurement year not specified.
+--- slide 38
+INTERNATIONAL CASES Aalborg: parking guidance 38 System Reported scale EU programme THERMIE Car parks / spaces 9 / 3,000 Variable message signs 39 Service Real-time occupancy information and car-park guidance Historical reported outcome Figure Time saved 7,750 hours/year Visitors not finding a space first time 9% Car-driving visitors coming more often 3% Emissions and energy reduction 0.1% Good user acceptance reported. Evaluation date and primary source not supplied.
+--- slide 39
+INTERNATIONAL CASES Aalborg: system layout 39 Occupancy Car parks report available spaces Information Roadside signs communicate availability Guidance Drivers select a car park Original historical system map
+--- slide 40
+INTERNATIONAL CASES Rome: access control 40 Historical operating arrangement Central Rome: weekday daytime and Saturday afternoons 23 entry points; €2 for those without a permit Reported: 10–15% less traffic; 6% more public transport use Identify TV camera and infrared illumination Communicate Microwave transponder Validate In-vehicle unit and smart card Control access Free pass or stored value Historical Telepass-based example. Figures and rules are not current guidance.
+--- slide 41
+Questions and discussion Prof. dr. ir. Ansar Yasar ansar.yasar@uhasselt.be

@@ -1,0 +1,380 @@
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+Assessment of ITS interventions
+Intelligent Solutions in Transportation • Group exercise • 7 October 2026
+ Class time                 Activity
+
+ 0–10 minutes               Introduction and allocation of the two city cases
+
+ 10–30 minutes              Task 1: Incident detection and clearance (pages 2–3)
+
+ 30–50 minutes              Task 2: Bus headways and passenger waiting (pages 4–5)
+
+ 50–70 minutes              Task 3: Signal priority and recommendation (pages 6–7)
+
+ 70–85 minutes              Comparison between groups and class discussion
+
+ 85–90 minutes              Concluding discussion and submission
+
+
+
+Purpose of the exercise
+In this session, you will examine how ITS can improve the operation of a road network and a bus
+service. You will assess three interventions: faster incident detection and clearance, bus dispatch
+based on vehicle location, and priority for buses at traffic signals. For each intervention, the
+calculation should help you explain what changes in practice and who benefits.
+I would like each group to work through the calculations and then recommend one intervention for
+an initial field trial. A satisfactory recommendation needs more than a favourable number: you
+should explain the operational action, the assumptions behind your result and the evidence you
+would collect before wider implementation.
+
+Case allocation
+ Case                Context for the group
+
+ Hasselt             A route serving a university area experiences disruption from occasional road
+                     incidents and uneven bus intervals. The operator is considering better dispatch and
+                     priority at a junction.
+
+ Dubai               A route serving an employment area experiences substantial incident queues and
+                     uneven bus intervals. At the junction considered here, cross-street traffic may limit the
+                     benefit of bus priority.
+
+
+These are fictional teaching cases. The figures, route descriptions and intervention effects do not
+represent measured conditions or existing systems in either city. Both cities have complete datasets;
+use your assigned city throughout.
+Group ______ Assigned city __________ Names ______________________________
+Work in your existing group of 2–4. Agree who will calculate, check and record each answer, and
+exchange these roles between tasks. You may use a calculator or spreadsheet. All required
+information is provided. Submit pages 3, 5, 6 and 7 with any additional working.
+Keep units in your calculations. Round final answers to two decimal places where necessary,
+retaining unrounded values in intermediate steps. Use the questions at the end of each task to connect
+the result to the ITS application.
+
+
+
+
+                                                                                             Student workbook | 1
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+
+Task 1 Incident detection and clearance
+Use pages 2–3 for this task. An incident temporarily reduces the number of vehicles that can pass a
+road section. Vehicles arrive faster than they can leave, so a queue forms. The purpose of the
+proposed ITS intervention is to restore normal capacity sooner.
+
+ITS intervention and expected effect
+A roadside detector or camera identifies a possible incident. A control-room operator verifies the
+alert and sends the appropriate response team. Earlier detection and dispatch shorten the period of
+reduced capacity. The intervention changes the incident duration in the table; it does not increase
+normal road capacity.
+ Quantity                   Meaning and unit                                    Hasselt      Dubai
+
+ Arrival flow               Vehicles reaching the road section each hour;       1,200        1,800
+                            vehicles/hour
+
+ Incident capacity          Vehicles that can pass each hour while the          900          1,200
+                            incident remains; vehicles/hour
+
+ Normal capacity            Vehicles that can pass each hour after clearance;   1,800        2,400
+                            vehicles/hour
+
+ Current duration           Time from incident start until normal capacity      20           30
+                            returns; minutes
+
+ Duration with ITS          The assumed duration after better detection and     10           15
+                            response; minutes
+
+
+
+Assumptions for both city cases
+There is no queue when the incident begins. Arrival flow is constant. Incident capacity is below
+arrival flow, and normal capacity is above it. The incident and normal capacities remain constant
+within their respective periods. When the incident ends, normal capacity returns immediately.
+Vehicles do not divert and the queue does not block an upstream junction. No second incident occurs
+before the queue clears. The queue therefore grows steadily during the incident and shrinks steadily
+afterwards. These assumptions allow us to represent its shape as a triangle.
+
+How to calculate the queue and its delay
+Queue growth per minute = (arrival flow − incident capacity) ÷ 60
+Largest queue = queue growth per minute × incident duration
+Queue reduction per minute = (normal capacity − arrival flow) ÷ 60
+Recovery time = largest queue ÷ queue reduction per minute
+Dividing an hourly rate by 60 gives vehicles per minute. The largest queue is a number of vehicles.
+Recovery time is the additional time after normal capacity returns until the queue disappears; it is not
+the incident duration.
+Total delay = largest queue × (incident duration + recovery time) ÷ 2
+The last formula is the area of the queue triangle. Its height is vehicles and its base is minutes, so
+total delay is in vehicle-minutes. One vehicle waiting ten minutes contributes ten vehicle-minutes;
+ten vehicles waiting one minute each contribute the same amount.
+
+
+                                                                                          Student workbook | 2
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+
+Task 1 Working and interpretation
+Illustration of the method
+Consider a separate example with a queue growth of 5 vehicles/minute and an incident lasting 8
+minutes. The largest queue is 5 × 8 = 40 vehicles. If the queue then shrinks at 10 vehicles/minute,
+recovery takes 40 ÷ 10 = 4 minutes. The queue exists for 8 + 4 = 12 minutes. Its total delay is 40 ×
+12 ÷ 2 = 240 vehicle-minutes.
+
+Calculations for your assigned city
+1. Using page 2, calculate the growth and reduction rates. These rates are unchanged by the
+intervention because only the incident duration changes.
+Growth rate: __________________________ = ______ vehicles/minute.
+Reduction rate: ________________________ = ______ vehicles/minute.
+2. Complete both columns below. First use the current incident duration; then repeat the calculation
+with the duration assumed for the ITS intervention.
+ Result                                                         Current conditions   With ITS
+
+ Largest queue (vehicles)
+
+ Recovery after clearance (minutes)
+
+ Incident duration + recovery (minutes)
+
+ Total delay (vehicle-minutes)
+
+
+Delay avoided = current total delay − total delay with ITS
+Percentage reduction = delay avoided ÷ current total delay × 100
+Delay avoided: __________________ = ______ vehicle-minutes per incident.
+Percentage reduction: __________________ = ______ %.
+
+Interpretation
+3. Sketch the current and improved queue triangles on additional paper. Label the incident duration,
+largest queue and the time at which the queue disappears. Explain why halving the incident duration
+produces a larger percentage reduction in total delay.
+________________________________________________________________________
+________________________________________________________________________
+4. Identify one item of information that the control room needs and one action that must follow the
+alert. Which part of the process would you measure to verify that the intervention really shortened
+incident duration?
+________________________________________________________________________
+________________________________________________________________________
+5. Suppose normal capacity were equal to arrival flow. Would the queue disappear under these
+assumptions? Explain before attempting to use the recovery formula.
+________________________________________________________________________
+________________________________________________________________________
+
+                                                                                            Student workbook | 3
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+
+Task 2 Bus headways and passenger waiting
+Use pages 4–5 for this task. Passengers can experience long waits even when the average number of
+buses per hour is satisfactory. You will examine whether more regular intervals between buses can
+reduce waiting without adding departures.
+
+ITS intervention and expected effect
+Automatic Vehicle Location (AVL) records each bus’s position and time. Dispatch software uses
+these records to monitor the gap between successive buses. A dispatcher adjusts departures from the
+terminal to keep these gaps more even. The proposed intervention produces four successive intervals
+of 10 minutes each.
+A headway is the time between two successive buses passing the same stop. A headway of 14
+minutes means that passengers wait through a 14-minute gap between buses. It does not mean that
+every passenger waits 14 minutes.
+ Quantity                    Meaning and unit                         Hasselt           Dubai
+
+ Current headways            Four consecutive gaps between buses at   6, 14, 8, 12      4, 16, 6, 14
+                             the same stop; minutes
+
+ Headways with ITS           Assumed gaps after terminal dispatch     10, 10, 10, 10    10, 10, 10, 10
+                             control; minutes
+
+ Daily passenger             Passengers joining this service at the   1,000             1,600
+ boardings                   modelled stop over one weekday;
+                             people/day
+
+
+
+Assumptions for both city cases
+The four headways repeat throughout the modelled service period. Passengers arrive at a constant
+rate, independently of the timetable, and everyone can board the next bus. There is no overcrowding
+that prevents boarding. Passenger demand is unchanged by the intervention.
+The intervention changes the spacing of buses, not the number of departures. In this exercise,
+dispatch adjustments take place at the terminal and add no delay to passengers already aboard.
+Holding a bus with passengers on board would require a further calculation of their delay.
+
+Formula and explanation
+Mean headway = sum of the four headways ÷ 4
+Average wait = sum of squared headways ÷ (2 × sum of headways)
+To square a headway, multiply it by itself: 6 squared is 6 × 6 = 36 minutes squared. Add all four
+squares for the numerator. For the denominator, add the four original headways and multiply that
+sum by 2. The resulting average wait is in minutes per passenger.
+Long gaps matter more because more passengers arrive during them. A random passenger is
+therefore more likely to encounter a long gap than a short one. Within a gap of a given length,
+average waiting is half that length. Weighting each gap by its duration gives the formula above.
+For perfectly regular headways, average wait equals half the headway. This shortcut is valid for the
+four equal 10-minute gaps, but not for the uneven current pattern.
+
+
+
+
+                                                                                       Student workbook | 4
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+
+Task 2 Working and interpretation
+Illustration of the method
+Consider a separate repeating pattern of 4 and 8 minutes. The sum of headways is 12 minutes and the
+sum of squares is 16 + 64 = 80 minutes squared. Average wait is 80 ÷ (2 × 12) = 3.33 minutes.
+Simply halving the mean headway of 6 minutes would give 3 minutes and miss the effect of uneven
+service.
+
+Calculations for your assigned city
+1. Write out the four current headways and their squares. Use the four values belonging to your city
+on page 4.
+ Headway                       First                    Second              Third         Fourth
+
+ Minutes
+
+ Squared value
+
+
+Sum of current headways = ______ minutes. Sum of squares = ______ minutes squared.
+2. Complete the comparison. Use the full average-wait formula for the current service. For the
+regular service, you may use 10 ÷ 2.
+ Result                                                         Current service     With ITS
+
+ Mean headway (minutes)
+
+ Average passenger wait (minutes)
+
+
+Saving per boarding passenger = current average wait − new average wait
+Daily waiting time saved = saving per passenger × daily boardings
+The first result is minutes per passenger. Multiplying by people per day gives person-minutes per
+day. For example, 100 people each saving 2 minutes gives 200 person-minutes. Use the boardings
+supplied for your city, not the number of buses.
+Saving per passenger: __________________ = ______ minutes.
+Daily waiting time saved: __________________ = ______ person-minutes/day.
+
+Interpretation
+3. Explain why waiting time changes although the mean headway does not. Identify the AVL
+information needed and the dispatch decision that uses it.
+________________________________________________________________________
+________________________________________________________________________
+4. How might your estimate change if passengers timed their arrival to the timetable, or if a full bus
+prevented them from boarding? Identify one observation you would collect during a real trial.
+________________________________________________________________________
+________________________________________________________________________
+The result concerns waiting at the modelled stop. It does not include passengers’ time aboard the bus,
+operating costs or the effect of connecting services.
+
+                                                                                           Student workbook | 5
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+
+Task 3 Bus priority at a traffic signal
+Use the first 10 minutes of the 50–70 minute period for this calculation, and the remaining 10
+minutes for the recommendation on page 7. A bus approaching a junction can request an extension of
+green time. This may save bus passengers time while delaying cross-street traffic.
+The ITS system combines the bus location and estimated arrival time with information from the
+signal controller. The controller decides whether to grant priority within permitted signal timings.
+Your task is to assess the balance of person-time for one request, not to design the signal timings.
+ Input                       Meaning and unit                                Hasselt     Dubai
+
+ Bus passengers              People aboard the requesting bus; people        45          30
+
+ Bus time saved              Time each person on the bus saves; seconds      30          25
+
+ Affected vehicles           Cross-street vehicles delayed by the request;   20          50
+                             vehicles
+
+ Vehicle occupancy           Average people in each affected cross-street    1.2         1.4
+                             vehicle; people/vehicle
+
+ Added vehicle               Extra delay for each affected vehicle;          20          20
+ delay                       seconds
+
+
+
+Assumptions for both city cases
+Assess one bus-priority event. Every bus passenger receives the stated saving, and each affected
+vehicle receives the stated extra delay. Figures include the subsequent recovery of the signal
+operation. No other priority event overlaps. The numerical model includes no additional affected
+users; a real assessment must check this assumption. Pedestrian clearance and safe signal transitions
+remain mandatory.
+Bus time benefit = bus passengers × bus time saved
+Cross-street time loss = affected vehicles × occupancy × added delay
+Net benefit = (bus time benefit − cross-street time loss) ÷ 60
+The first two results are person-seconds. Dividing their difference by 60 gives person-minutes per
+event. A positive value means a net saving; a negative value means a net increase in delay. For
+illustration, saving 600 person-seconds while imposing 360 gives (600 − 360) ÷ 60 = 4 person-
+minutes saved.
+Bus benefit: __________________________ = ______ person-seconds.
+Cross-street loss: ______________________ = ______ person-seconds.
+Net benefit: __________________________ = ______ person-minutes per event.
+Should the controller grant priority under these conditions? Explain your answer. Then suggest one
+condition, such as bus load or lateness, which could form part of a selective priority rule.
+________________________________________________________________________
+________________________________________________________________________
+Signal priority modifies normal operation within defined limits. It differs from emergency pre-
+emption, which interrupts the normal sequence for an exceptional request. A positive time benefit
+alone does not establish that an operation is safe.
+
+
+                                                                                       Student workbook | 6
+Hasselt University | IMOB | Intelligent Solutions in Transportation
+
+
+
+Group recommendation
+Use your results to recommend one intervention for an initial field trial in your assigned case:
+incident detection and response, AVL-based headway control, or selective bus priority. There is no
+cost optimisation in this exercise. I am interested in the connection between the transport problem,
+the calculation and the proposed operating change.
+Group ______ City __________ Proposed intervention ________________________
+
+Summary of your results
+ Indicator                                                             Your city’s result
+
+ Incident delay avoided per incident (vehicle-minutes)
+
+ Reduction in incident delay (%)
+
+ Waiting time saved per boarding passenger (minutes)
+
+ Daily waiting time saved (person-minutes/day)
+
+ Net signal-priority benefit (person-minutes/event)
+
+
+These measures have different units and time bases. Do not add them together or rank the three
+interventions solely by the size of their numbers. To compare them on a common basis, further data
+would be required, including incident frequency, vehicle occupancy, the number of priority events
+and costs.
+
+Recommendation and supporting argument
+1. Which problem would you address first, and why? Refer to at least two of your calculated results,
+retaining their units.
+________________________________________________________________________
+________________________________________________________________________
+________________________________________________________________________
+2. Explain the ITS arrangement: what information is collected, how it reaches the person or system
+responsible, and what action follows. A labelled sketch on additional paper is acceptable.
+________________________________________________________________________
+________________________________________________________________________
+3. Choose one assumption that could materially change your recommendation. What measurement
+would you collect, and under which comparable conditions, to test it?
+________________________________________________________________________
+________________________________________________________________________
+4. Identify a practical concern that the calculation does not resolve. This may concern safety,
+staffing, data quality, privacy or accessibility. Suggest how the trial should address it.
+________________________________________________________________________
+________________________________________________________________________
+For the group comparison, prepare a two-minute explanation. Be ready to discuss why the same ITS
+application may perform differently in the other city case.
+
+
+                                                                                      Student workbook | 7
+

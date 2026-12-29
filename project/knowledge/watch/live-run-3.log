@@ -1,0 +1,139 @@
+StudyBot: your study agent for the UHasselt courses
+
+Opening Mozilla Firefox. Log in to the portal when it asks; StudyBot takes over once you are in.
+
+session plan: act - 1 stage(s) still to do. Next: Sustainable Transportation Policy_DL / videos: Play the lectures not covered yet (4 left): AI in academics; CATWOE-Model; Principle of Induced Demand; STEEP-analysis
+resuming at step 1018 on https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+page is empty, waiting (1/3) on https://bb.uhasselt.be/ultra/course
+step 1019 | https://bb.uhasselt.be/ultra/course | goto null | Open Lecture recordings (4 to play) (videos stage of Sustainable Transportation Policy_DL).
+result step 1019 | goto | ok
+page is empty, waiting (2/3) on https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+step 1020 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+WARNING: Your yt-dlp version (2026.03.17) is older than 90 days!
+         It is strongly recommended to always use the latest version.
+         As yt-dlp has been installed via apt, you should use that to update.  If you're on a stable release, also check backports..
+         To suppress this warning, add --no-update to your command/config.
+[generic] Extracting URL: https://2764431-2.kaf.kaltura.com/media/t/1_jnhwa5ze/419979393
+[generic] 419979393: Downloading webpage
+WARNING: [generic] Falling back on generic information extractor
+[generic] 419979393: Extracting information
+[Kaltura] Extracting URL: kaltura:2764431:1_jnhwa5ze
+[Kaltura] 1_jnhwa5ze: Downloading video info JSON (Kaltura html5 player)
+[Kaltura] 1_jnhwa5ze: Checking mp4-620 URL
+playing 1_jnhwa5ze: 2 s of 207 s
+playing 1_jnhwa5ze: 62 s of 207 s
+playing 1_jnhwa5ze: 122 s of 207 s
+playing 1_jnhwa5ze: 0 s of 0 s
+[Kaltura] 1_jnhwa5ze: Downloading m3u8 information
+[info] 1_jnhwa5ze: Downloading 1 format(s): mp4-620
+[download] Destination: knowledge/courses/sustainable-transportation-policy-dl/audio/Principle of Induced Demand.mp4
+[download]   0.0% of   15.32MiB at  Unknown B/s ETA Unknown[download]   0.0% of   15.32MiB at  Unknown B/s ETA Unknown[download]   0.0% of   15.32MiB at  Unknown B/s ETA Unknown[download]   0.1% of   15.32MiB at  310.04KiB/s ETA 00:50  [download]   0.2% of   15.32MiB at  253.83KiB/s ETA 01:01[download]   0.4% of   15.32MiB at  314.30KiB/s ETA 00:49[download]   0.8% of   15.32MiB at  391.56KiB/s ETA 00:39[download]   1.6% of   15.32MiB at  577.54KiB/s ETA 00:26[download]   3.3% of   15.32MiB at  868.13KiB/s ETA 00:17[download]   6.5% of   15.32MiB at    1.40MiB/s ETA 00:10[download]  13.0% of   15.32MiB at    1.93MiB/s ETA 00:06[download]  26.1% of   15.32MiB at    2.39MiB/s ETA 00:04playing 1_jnhwa5ze: 0 s of 0 s
+[download]  46.5% of   15.32MiB at    2.82MiB/s ETA 00:02[download]  70.4% of   15.32MiB at    3.54MiB/s ETA 00:01[download]  96.5% of   15.32MiB at    3.55MiB/s ETA 00:00[download] 100.0% of   15.32MiB at    3.65MiB/s ETA 00:00[download] 100% of   15.32MiB in 00:00:05 at 2.91MiB/s   
+[ExtractAudio] Destination: knowledge/courses/sustainable-transportation-policy-dl/audio/Principle of Induced Demand.wav
+Deleting original file knowledge/courses/sustainable-transportation-policy-dl/audio/Principle of Induced Demand.mp4 (pass -k to keep)
+playing 1_jnhwa5ze: 0 s of 0 s
+Detecting language using up to the first 30 seconds. Use `--language` to specify the language
+Detected language: English
+playing 1_jnhwa5ze: 0 s of 0 s
+[00:00.000 --> 00:04.600]  So, the principle of induced demand.
+[00:04.600 --> 00:10.520]  Maybe, yeah, this is, you heard about it, probably, it's something where we start with
+[00:10.520 --> 00:19.320]  traffic congestion, vehicles per road area, which we have already defined as a problem.
+[00:19.320 --> 00:26.840]  So we could now actually propose a solution, which would be road building, because traffic
+[00:26.840 --> 00:34.000]  congestion actually increases the road travel costs for all participants, for all road users.
+[00:34.000 --> 00:43.640]  So we could actually build new roads, then, of course, also increase the road area.
+[00:43.640 --> 00:51.440]  But this, of course, would at the end, if we have increased road area, reduce temporarily
+playing 1_jnhwa5ze: 0 s of 0 s
+[00:51.440 --> 00:55.360]  the traffic congestion, which might be interesting.
+[00:55.360 --> 01:03.040]  But at the same time, it would also increase the attractiveness of road travel.
+[01:03.040 --> 01:08.160]  Because you have more road area, you have reduced traffic congestion.
+[01:08.160 --> 01:13.000]  So at the end, it would be more attractive, actually, to use the roads and to use your
+[01:13.000 --> 01:18.560]  own car, which then, again, will increase road travel demand.
+[01:18.720 --> 01:24.440]  More people will actually use their vehicles and also travel for longer distances, because
+[01:24.440 --> 01:25.440]  it's more efficient.
+[01:25.440 --> 01:30.920]  So imagine, for example, if you provided new roads, which are with a direct link, so it's
+[01:30.920 --> 01:38.760]  now actually faster to go from A to B, then people will also start to use their cars more
+[01:38.760 --> 01:43.760]  often and do more trips, actually, with their cars, which then, at the end, automatically
+[01:43.760 --> 01:46.480]  will induce traffic.
+[01:46.480 --> 01:54.200]  So we will end up again with traffic congestion, which then increases, again, the road travel
+[01:54.200 --> 01:55.200]  costs.
+[01:55.200 --> 02:00.840]  And, of course, if there's more congestion, this is also very unattractive than for road
+[02:00.840 --> 02:07.200]  users, because if you see, if it takes too much time, actually, in congestion, this also,
+[02:07.200 --> 02:12.720]  of course, reduces the attractiveness of road travel.
+[02:12.720 --> 02:16.240]  So this is something very interesting.
+playing 1_jnhwa5ze: 0 s of 0 s
+[02:16.240 --> 02:23.200]  We have to take in mind, especially when we, for example, propose building new roads or
+[02:23.200 --> 02:31.360]  to extend something or to build something somewhere else, that it is a temporary solution,
+[02:31.360 --> 02:39.080]  because indeed, it will increase the space and temporarily reduce traffic congestion,
+[02:39.080 --> 02:48.040]  but on the long term, it will induce new demand, because those new links, those better roads
+[02:48.040 --> 02:52.840]  eventually will increase also the attractiveness of it.
+[02:52.840 --> 02:59.400]  So here, indeed, we have to find a good balance and also how to make use of it than maybe
+[02:59.400 --> 03:04.640]  for public transportation, because indeed, maybe you can also translate it for increasing
+[03:04.640 --> 03:13.320]  only certain roads for public transportation, which might then also increase the attractiveness
+[03:13.320 --> 03:14.960]  of it.
+[03:14.960 --> 03:20.440]  So this is a model, the principle of induced demand, which might be interesting for you
+[03:20.440 --> 03:27.040]  to think about it and to take it into account for your case study analysis.
+playing 1_jnhwa5ze: 0 s of 0 s
+transcribed: knowledge/courses/sustainable-transportation-policy-dl/text/Principle of Induced Demand.wav.txt
+playing 1_jnhwa5ze: 0 s of 0 s
+playing 1_jnhwa5ze: 0 s of 0 s
+playing 1_jnhwa5ze: 0 s of 0 s
+playing 1_jnhwa5ze: 0 s of 0 s
+playing 1_jnhwa5ze: 0 s of 0 s
+Playback of lecture 1_jnhwa5ze stalled at 0 s of 0 s. Saved to the course folder: Principle of Induced Demand.wav.
+First part of Principle of Induced Demand.wav (total 2559 characters):
+So, the principle of induced demand.
+Maybe, yeah, this is, you heard about it, probably, it's something where we start with
+traffic congestion, vehicles per road area, which we have already defined as a problem.
+So we could now actually propose a solution, which would be road building, because traffic
+congestion actually increases the road travel costs for all participants, for all road users.
+So we could actually build new roads, then, of course, also increase the road area.
+But this, of course, would at the end, if we have increased road area, reduce temporarily
+the traffic congestion, which might be interesting.
+But at the same time, it would also increase the attractiveness of road travel.
+Because you have more road area, you have reduced traffic congestion.
+So at the end, it would be more attractive, actually, to use the roads and to use your
+own car, which then, again, will increase road travel demand.
+More people will actually use their vehicles and also travel for longer distances, because
+it's more efficient.
+So imagine, for example, if you provided new roads, which are with a direct link, so it's
+now actually faster to go from A to B, then people will also start to use their cars more
+often and do more trips, actually, with their cars, which then, at the end, automatically
+will induce traffic.
+So we will end up again with traffic congestion, which then increases, again, the road travel
+costs.
+And, of course, if there's more congestion, this is also very unattractive than for road
+users, because if you see, if it takes too much time, actually, in congestion, this also,
+of course, reduces the attractiveness of road travel.
+So this is something very interesting.
+We have to take in mind, especially when we, for example, propose building new roads or
+to extend something or to build something somewhere else, that it is a temporary solution,
+because indeed, it will increase the space and temporarily reduce traffic congestion,
+but on the long term, it will induce new demand, because those new links, those better roads
+eventually will increase also the attractiveness of it.
+So here, indeed, we have to find a good balance and also how to make use of it than maybe
+for public transportation, because indeed, maybe you can also translate it for increasing
+only certain roads for public transportation, which might then also increase the attractiveness
+of it.
+So this is a model, the principle of induced demand, which might be interesting for you
+to think about it and to take it into account for your case study analysis.
+
+That is the whole file.
+result step 1020 | video | Playback of lecture 1_jnhwa5ze stalled at 0 s of 0 s. Saved to the course folder: Principle of Induced Demand.wav. First part of Principle of Induced Demand.wav
+entered embedded frame 2 (39 controls)
+saved note: knowledge/courses/sustainable-transportation-policy-dl/notes/induced-demand-why-new-roads-only-relieve-congestion-temporarily.md
+notes from Principle of Induced Demand.wav: 1 written (Sustainable Transportation Policy_DL)
+discord: note sent (200)
+page is empty, waiting (1/3) on https://bb.uhasselt.be/ultra/course
+step 1023 | https://bb.uhasselt.be/ultra/course | goto null | Open Lecture recordings (4 to play) (videos stage of Sustainable Transportation Policy_DL).
+result step 1023 | goto | ok
+page is empty, waiting (2/3) on https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+step 1024 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Already covered (played): it is not played again. Choose a lecture that is not covered yet. Covered: 1_0plss8tg, 1_56yr6s38, 1_64f4864j, 1_ptfvjlif, https://bb.uhasselt.be/ultra/courses/_21354_1/document/_679874_1, 1_l19jr3c9, 1_us9hmv63, 1_437yh0lj, 1_lqzp9ero, 1_uuj2nffw, https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+result step 1024 | video | Already covered (played): it is not played again. Choose a lecture that is not covered yet. Covered: 1_0plss8tg, 1_56yr6s38, 1_64f4864j, 1_ptfvjlif, https://bb.
+step 1025 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+Already covered (played): it is not played again. Choose a lecture that is not covered yet. Covered: 1_0plss8tg, 1_56yr6s38, 1_64f4864j, 1_ptfvjlif, https://bb.uhasselt.be/ultra/courses/_21354_1/document/_679874_1, 1_l19jr3c9, 1_us9hmv63, 1_437yh0lj, 1_lqzp9ero, 1_uuj2nffw, https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+result step 1025 | video | Already covered (played): it is not played again. Choose a lecture that is not covered yet. Covered: 1_0plss8tg, 1_56yr6s38, 1_64f4864j, 1_ptfvjlif, https://bb.
+step 1026 | https://bb.uhasselt.be/ultra/courses/_21007_1/outline | video null | Watch the lecture Lecture recordings (4 to play).
+closed videos for Sustainable Transportation Policy_DL: the same video step repeated with no player
+Blocked: you repeated `video` on the same target 3 times and nothing changed. Do something different now: the next file in saved_files that is not finished, a note from text you already read, or the next course on the courses page.
+step failed (attempt 1 of 5): http://127.0.0.1:4444/session/2784e68c-2226-4ebf-931a-307838187498/execute/sync: Connection Failed: Connect error: Connection refused (os error 111). Retrying from the saved position.

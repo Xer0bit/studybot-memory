@@ -1,0 +1,936 @@
+Welcome to the last work session of strategic project analysis.
+The content for today, we're going to discuss two things, both evaluation and reflection,
+which have a lot of things in similar, but there are also quite a few important differences.
+Basically, I'm going to present a little bit of theory. I'm going to reduce it to an absolute
+minimum because I would like to discuss in total four evaluation tools and two reflection tools.
+The last tool I will be presenting will also be the interactive part of this session. So we will
+create an evaluation wheel and if there is sufficient time left that normally there will be,
+we will also do debate these statements. So the phase of the project, as you know,
+we went through five different phases, starting at the initiation phase. Right now we have arrived
+at the last phase of the project, which is the closure or the conclusion phase. Basically,
+every project should have this kind of phase. When I talk to people and I ask them to describe
+what do you consider to be the last phase of a project, these three elements come up quite
+regularly. So they say, well, there are of course the deliverables and meaning that if you create
+a software program, you hand it over and you hand the keys and the codes to the person or the
+organization that is paying you. You finalize a new archive documentation. Of course, there is also
+in the end making the final payments. However, while I was preparing this session,
+one year ago, for the students who took this class in previous year, I found this image.
+I think it's interesting because the source, as you can see at the bottom of the slide, is
+Magik Wang. He has a lot of things similar to do because he also has a background in engineering
+and transportation. He also is a certified project manager and he said, well, quite often
+there are quite a few elements that protect managers or protect members in general that they
+forget. And he identifies in total three different elements and three different categories to a
+project closure. So it's not always that simple. The three elements we just saw have the documentation
+and the deliverables and the final payments are all integrated in here, but there are quite a few
+others as well. And as you can see, he says, well, deliverables is actually more of a category
+and there is, of course, verifying all remaining work. And one of the things that he specifically
+mentions is sponge lists. Anyone can idea what a sponge list is? It's specifically used in the
+field of construction and also transportation projects. Basically, it's when you execute a
+project for, let's say, a city or any government, at the very end, what happens is that a government
+official comes to the actual site that the bridge or the road or the traffic lights were built
+and he has this list with him and he indicates whether all the deliverables are successfully
+implemented. So you basically walk down the site and he tells you whether he is or she is satisfied
+but he says also there is the validation of the documents, the scope, which we talked about quite
+a lot in the second lecture. There is a review, formal acceptance, all those are parts of the
+deliverables and then also there is close to opens, which I find quite an appropriate name.
+And the second one of this one had capture and document project lessons learned,
+that is what I want to focus on during this work session. Basically, that's the innovation and
+the reflection of that the project team is going to conduct. And of course, at the very end,
+he says there are another three elements, all part of shut down the project itself.
+And he says one of the things that a lot of project managers sometimes forget is actually
+celebrate success if you achieve successful implementation. I don't know if you already
+have an idea on how to deal with that. I don't know, do you pop a bottle of champagne or
+welcome.
+He says there's also quite an important element of any
+project is that have a positive note at the very end. And of course,
+slide, you saw the mentioning of making the final payments, what are those final payments.
+He makes this very specific. He says that it's releasing and returning
+non-labor resources and all unspent monies. And finally, of course, there is also release
+and or transfer project team members. Release, of course, if there is just a temporary project
+team, that's quite often you work for a large organization, meaning that once your project
+ends, probably you being a specific expert in the field that you are moved to another project.
+Very quickly, just to summarize this entire group session, do not make the mistake of
+reflection and elevation above the same thing. They have mainly the focus is quite different.
+The reflection is focusing on experiences and making changes based on mistakes and keep doing
+what is successful and building on knowledge. So it's looking back, learning lessons for moving
+forward. But the main focus is behavior, knowledge, skills that you gained and the growth that you
+personally had. On the other hand, the elevation had the focus of this is the project performance.
+You're not looking inward and you're looking at what you actually achieved. And to do this
+successfully, you need, of course, to look at the original objectives that you
+listed in the very beginning and see whether or not you successfully implemented this.
+One of the main ways of understanding what the actual difference is is that in a reflection,
+you do this for yourself. It's not that you are evaluated. It's not like you are given a score.
+On the other hand, an evaluation is an actual assessment. You judge what worked, what didn't
+work. However, both have also same similarities. Both require you to look back and make
+less mistakes in the future and see how you function in a team.
+The second one, I'm not going to completely explain how it's a bit self-explicitory. However,
+I do like the first challenge of organizing elevations and reflections because, as you can
+imagine, as CEOs, large heads of companies, they often have a quite busy agenda. And if you
+arrive as a project manager or a project team member at a scene and you want to invite the CEO
+or the executive or the leader to a reflection meeting or an elevation meeting, there might be
+a risk that he rolls his eyes and thinks, well, that's not really relevant. Why would I waste my
+time doing such a reflection or an evaluation? However, and like Shakespeare said quite a long
+time ago, what's in the name? If you change the name and if you call it instead a strategy review
+or a performance enhancement meeting, the tone of that meeting and the tone of that activity
+might be completely different. However, you do ask the same questions and you do try to answer the
+same questions about how did we do, what do we need to do to move forward, what works, what doesn't
+work. And I figured that might be a nice suggestion today with you after this session.
+Then let's get started with evaluation. The theory I'm going to explain, I'm quickly going
+through it, comes from this book. I put the PDF file of this book online, 100 percent sure
+you're going to find this an interesting read. Not only because it has a lot to do with your
+field and sustainable development goals are also integrated in this book, but at the same time
+there are a lot of similarities between this book and this entire course. For example,
+elements as systems thinking and theory of change are also mentioned and elaborated,
+explained in a different way and explained during this course. You will see a lot of elements that
+you already know. Quite often if you already have a basic, it's much easier to expand your knowledge
+and if you after taking this course, you do have the MSP multistakeholder partnership guide
+and tool guides. If you feel or think, well, I mastered the content I want to expand,
+specifically if you are going to manage it in the future, it might be an interesting read to
+professionalize even more. Not really content that you have to study for the exam, but I really
+liked this course. It's from 2015. They wrote a book, Contemporary Trends in Evolvation Research.
+I'll look it up at the moment. If you look for this book on vol.com, you would pay 777 euros
+just to buy it, which I think is quite a lot for one book. Now, to be honest, it's divided
+into four sub-books and four chapters. Anyways, the code goes, evolvation is an essential
+characteristic of human condition and perhaps the single most important and sophisticated
+process in the repertoire of human reasoning and logic, which is actually true. The thing that
+they try to emphasize is that animals don't evaluate the actions that they took. They don't
+tend to learn from mistakes. They do have instincts, of course, and of course, if an animal does
+something that causes impact, that causes it to die, it is removed from the chain of evolution,
+and of course, in that way, a species can learn by instinct. Humans are one of the only ones that
+can actually learn from their own mistakes. To do this, something that makes us very special,
+is because we have tendency. We can imagine the past. We can imagine the future, and we can
+link those two together. For those of you who are interested in history, and there was one
+point in time that the human population was almost extinct. I'm talking about way, way back,
+that most of the population still lived in Africa. Before the large, I moved out from
+first continents. During that time, the population was this small that we can now
+establish that almost all people living right now are descendants from one, what we call,
+birth mother. Yeah, the birth mother. If you go far enough back, we see that we all have all
+humans and come from one and the same. There are a few exceptions. It was during that time
+that humans were almost extinct, that we needed to evolve, that we needed to improve ourselves,
+and that's the time when the tendency came about. One of the examples, one of the very
+concrete examples of this, is that we learned to bury water inside, not in the desert,
+because we knew we could learn from the states that all was dying from drought, from thirst,
+and we knew as well one day we might pass this same location again. So if we have water now,
+because it's drained, and we bury it now, next time we go by this place, we know, well,
+there was water in the ground preserved in this casing, in the nuts or whatever,
+and that's how we managed to survive. Two different definitions of evaluation. One is
+quite a few years old, written by Michael Scriven in 1991. Evaluation is a process of determining
+the merit, worth, and value of things, and evaluation are the product of that process.
+Evaluée is the French word for evaluation, and literally the word value is in there,
+so that's where the word comes from. It's to give value to your experiences. Now,
+you don't have to learn this definition. The thing that I wanted to point out is that this
+same person Scriven had to be distinguished between two different types of evaluation.
+There's formative and there's summative. That's not only through the project,
+even during your education, you're all so confronted with both formative and summative
+evaluation. But that's exactly the same for a project, as you can see here. Formative
+is the evaluation that happens during the entire project. The way I remember this is when the
+project is still forming, you're also evaluating. One example very specifically is that if you
+divide your project into five steps, and you divide into more or less, but you can basically
+do an evaluation after each phase. That is what we call formative evaluation.
+Summative evaluation, on the other hand, happens only once, and it happens at the end.
+In your case, for students, your summative evaluation is the example. Even as you are
+moving throughout your academic years, your professors and even older students and even
+your peers, they give you advice and give you tips and they help you study, help you learn,
+help you acquire skills. That is formative. On the other hand, at the end of the semester,
+there is just one example. Really small detail is that he is missing something,
+and that something has already said, namely, the idea of any evaluation is that you grow,
+is that moving forward, you become better at executing projects, at collaborating, at communicating,
+and of all the skills that you require to do a project successfully. So, Kahan and Kudstad in
+2005 said, well, that part should also be in the definition of evaluation. So, they said,
+the set of research questions and method geared to reviewing process activities strategies for
+the purpose, and that is the important part, for the purpose of improving them in order to achieve
+better results in the future. So, that is something that we should not forget.
+Later on, during this work session, we are going to do an exercise, and I
+I guess, again, not a theory that you have to know. So, this is more to give you some
+ideas on what can you actually evaluate. And I got this information from the OECD,
+the Organization for Economic Cooperation and Developments. In 2016, they had one committee,
+Development Assistance Committee, hence the DAC, and they said, well, quite often when projects
+are evaluated, either internally or externally, they forget a lot of elements which can or should
+be evaluated, and they listed six large themes. So, you can evaluate the relevance of the project,
+and in this case, on this slide, projects can be compared to the word intervention,
+it's more or less the same. Is the project doing the right things? Is the project achieving
+its objectives? What difference does the intervention make? How well does the project
+or intervention fit? There are more, better or more specific examples later on. How efficient
+is the project? Are the resources, and resources can die, but also having the right people,
+the financial resources, are they being used, and are they being used well? And finally,
+sustainability, a word that you're no doubt familiar with, will the benefits last?
+I have already put the slides on Blackboards, so I'm not going to go through all of the example
+questions, but it might help you be a bit more specific about those six elements that you can
+evaluate in the framework of an evaluation. That's long-term goals, and anticipated positive
+or negative consequences are an example of that. To give you that, because sustainability is quite
+important for us, there was one link I can make, there was one of the groups for the assignment,
+they worked on rural roads, somewhere in Africa, I believe. Of course, it was a very
+good project idea, but the rural road access was specifically meant for farmers, for people who
+want to bring their goods to the market. Now, what type of vehicles do they drive? They are quite
+often not bicycles or powered... Good morning. No, they drive small trucks and cars overloaded
+with whatever they produce on the market. I can imagine, I presume, that you have not asked
+yourself the question yet. If we increase the number of rural roads, that will take us
+20, 30 years, by the time you put the last stretch of roads, that's quite possible. The first stretch
+that you put 20 or 30 years ago is already so big, that the rural access is gone again,
+so that's what is meant by sustainability, effectiveness and efficiency are two more examples.
+And then right before we get to the four tools, which I'm going to present,
+the main idea of giving you the four tools, because you might think it's a lot, but the idea is that
+depending on the situation and depending on the evaluation methods, you want to have a few tools
+in your back pocket, so you can use them depending on what the situation or the methods require.
+For example, what are you evaluating expectations or objectives? What is needed for the next step?
+So the first one is, well, when you evaluate, is the focus on looking backwards, or are you
+rather in the middle of the project, and are you evaluating what has been done in the past
+to see how you need to move forward? On the other hand, the situation might also be quite
+relevant. If you just have a meeting of four hours straight without any passes, and you tell the
+participants, well, we really have to do our evaluation right now, and it's going to take
+one extra hour that they might not like you very much, I think. So also how much time you have,
+how you will record the outcome of the evaluation. For example, if you have a meeting in the field
+and you have no blackboard, no flip chart, no thing to write, you are quite limited in the
+means that you have to do a full evaluation. In that case, I am going to present to you one
+specific tool. You can still do an evaluation that just not all of the options are possible in that
+scenario. The main distinction, I think, is not that most of the meetings happen inside or around
+the table, but one of the main considerations when choosing, well, if we have to do an evaluation,
+how can we do it, I think might be time. So I have listed the four tools and I've distinguished them
+based on how long do they take, and a round of plus minus can easily be done in less than 20
+minutes. So if you have just a little time and you just want a bit of feedback,
+to every member of my team, think you're moving okay, or are there really big problems that I
+want to address, then that is the ideal, because everyone just has to give one positive and one
+negative element. Living line takes a bit more time, about 20 minutes. The advantage of this
+one is that you don't need any infrastructure. You can basically do it anywhere where you are.
+Creative representation has lost about 30 minutes, and the one that we are going to do is the
+evaluation deal, which I feel is a more, I'm not going to say the most valuable one, because, of
+course, you are limited in time, but it's the one, I think, that leaves the largest benefits.
+So without further ado, each of the first three tools exists out of a few steps. I'm just going
+to quickly go through them. If you say, well, you would like to try this, please let me know.
+So a round of plus minus is very simple. Make a circle of shares, and you don't really need
+shares if you don't have any nearby, and arrange the flip chart, or the power point that
+instantiated everyone can clearly see it. Ask people to individually reflect on one positive
+and negative elements. You as project leader, or if you are asked to organize the evaluation,
+what you do is you just draw a line in the blackboard, plus minus, and you write down the most
+important positive and negative elements. The same issue is mentioned twice, and this is known
+I just mean, draw a stripe behind that argument, and you can, in just a few minutes, get a very
+clear view, and if all the members of the project team indicate the same negative point, that might
+steer you in a certain direction, that might give you a lot of useful information moving forward.
+By the end, you make summary, so that everyone appreciates his or her effort moving forward.
+A living line is a second one. Some of you might have heard of this type of evaluation tool,
+so what you do is you write 0% and 100% in two different cards, and you separate them in the
+room, and you give a few statements, and you ask the members of your team to situate themselves
+somewhere on this line, and you can even, depending on the specific context, let's say that
+you are going to school, and you're working, you've heard the fruit of school, right? It's
+like one of the projects that we do, and it's all about mobilizing the community, having parents
+and teachers and children participate, feed us data, and to know where are the dangerous points.
+If you are doing such a project, which is a bit less formal, you can replace the 0% and 100%
+sign in the morning, a bit smiley, for example. I just feel the audience a bit, and then secondly,
+just ask the people, you put the objectives on the PowerPoint, for example. In this case,
+I picked the four elements that I mentioned about the DAC criteria,
+doesn't cost a lot of effort, and there are six questions, six statements, and you can quickly
+go through them at the same time, you get a lot of feedback on a very short period of time,
+it's going to take a bit more time than a previous one, specifically because the participants have
+to organize themselves, they have to move through the room, but on the other hand, this is something
+that you can do outside. Basically, you don't need any infrastructure, you need two pieces
+of paper, and I think that most people carry that with them almost always. That's why I like this one.
+Then a third project tool in the context of evaluation is the creative representation.
+Three steps have made groups of four to six people, asking groups to discuss and summarize
+main things they learned and issues encountered, let's say about five minutes. Each group then
+looks for materials in the room, which I can use to illustrate those elements, and finally you
+make a round and each group presents their perspective. The way you can look at this tool
+is as a 3D rich picture almost, and I do know that in the past we discussed the rich picture in
+the context of initiating the project, but there are also quite a few books and literature which
+mention that a rich picture can be used throughout an entire project. You can also use it a little
+more at the end, and in this case it is more or less used during the closure phase, but instead of
+just drawing, they can bring physical elements to create rebranding. Finally, there is the
+evaluation wheel. A few arguments pro this project tool is it's very creative and flexible,
+it's simple and accessible, and finally it provides a long-term visual index.
+Some of you might have heard of a spider diagram, basically it's this, and this is also the tool
+that we are going to apply, and remember the DAC criteria that I just listed. In a few minutes,
+I'm going to ask you if you had to evaluate your project, which are the elements that you would
+like to evaluate, and I've created an Excel file. I'm quickly going to create this, and you can
+evaluate yourself based on the group you are present in. Also, this method can be used to
+measure how well a project meeting is meeting anticipated targets, and also how an organization's
+capacity can change over time, and it's a bit of a shame I can't draw on the paper.
+Basically, this is the evaluation wheel. There are a few steps to create this tool,
+but instead of one person determining what are you going to evaluate, you ask that question to the
+group, and each time a few sub-members or sub-groups determine, well, that's an important thing for us
+to evaluate, and you write it on a card and you paste it on here. I could quickly draw this on
+the blackboard, and as you can see, in this evaluation tool, six different factors are
+evaluated, and let's say that you are evaluating your communication. Somewhere, there is a problem
+in your project, because you see that some of you, they communicate by email, some of you,
+they call each other social media, and you notice that quite a lot of the time,
+some of my project members are not aware of what's going on, and they miss a lot of information,
+so your assumption is communication is the problem. You can use this as soon as you notice this
+problem, and people will score themselves, and let's say that these six are all elements of
+communication, and let's say oral communication, written communication, location of where you
+communicate, and so on, and the first time you fill it out, everyone scores himself, and you see
+that most of the people, they score themselves lower than 50, so the way that your wheel will fill
+itself will be very small, only a fraction of the wheel will be filled. Next time, have two months
+in the future, and you see communication is going a lot better. Let's see where we specifically
+improved ourselves. You use the same tool, the same parameters, and you will notice that the people
+that they will indicate that they have a much higher score on all those six skills related to
+communication, and what you can do then, which I think is very motivating, is just put them over
+next to each other, or even better, make it overlap, so that they can see their growth
+inside the framework of this project. So, to go through the four steps, and this is what
+we are going to do in just a moment, so I'm going to ask you to divide yourselves into subgroups,
+this is the interactive part, if you had to evaluate a project. Would you prefer to
+evaluate the assignment that you did for this course, the whole SG sustainable development goal,
+SGG assignment, or do you say, well, we also finished our transport innovation challenge,
+why don't we evaluate this project, because that was more for a required more effort,
+the assignment was only a part of this course, transport innovation challenge was the entire
+course. Any specific opinions regarding which of the two you want to evaluate?
+We didn't take the challenge for innovation, so let's stick with this one.
+So, I'm going to ask you to put yourselves into the groups of your sustainable development
+goal assignment, and then I'm going to ask you to find two topics that you would like to
+evaluate yourself on, and this can be either skill, either competence, either anything,
+communication, collaboration, conflict resolution, new names. I will organize a first round, so I
+give you a few minutes to see which are the two elements that you want to evaluate. I will do
+a first round, and as soon as the same element appears twice, I will write it down, as I will
+organize a second round for the new topics. Again, as soon as two different groups mention the same
+evaluation factor, I will write it down, then I will create the wheel, and then I will ask you,
+as soon as we have all the elements in the wheel, I'm asking you to create, to give me six
+different factors in total, I will give you the opportunity to indicate how you, as a group,
+score on that specific element of the evaluation, and finally we will discuss the results. I'm going
+to make a cloud, meaning that I will circle the answers and see whether they are moving towards
+the outside of the circle, meaning that you perform pretty well, or the more you go inward,
+the less ideal you think group performs. Regarding organization, there are a few options,
+depends on whether every group has a laptop, and you can do it completely digitally,
+otherwise I can use this one and just fill it out, but we will see that in a second.
+And finally, to conclude the monologue that I'm having here,
+this is the evaluation wheel, and this is a quite large one, that gives you some kind of idea
+how many elements that you can evaluate in the context of any given project. As you can see,
+there are distributed over six main categories, monitoring and evaluation, quite often these are,
+if you consult project literature, very often these are combined. We specifically did not do this,
+because it would be very confusing for discourse, because monitoring and control is a fourth phase,
+while the evaluation part of the closure is a fifth phase, but that's something that you quite
+often see. Analysis of the regional and national context, governance, for example, management
+and communication, broad participation are elements there, shared vision and identification
+of priorities, which I think is quite important. And finally, policy mix, policy in this context
+has nothing to do with law, more about the roadmap that you created, had the balance
+and the framework. And then, yeah, finally, it gives you a lot of useful information,
+also a lot of different types of information. Having the element that the participants can
+help construct the evaluation wheel is also very useful, because difficult piece,
+which might not be apparent for you, might surface that moment. Like I said before, it
+shows a journey of change, and you can create an overlap of or create or put the different
+evaluation wheels next to each other. The results can be aggregated into wheels for
+annual reports. That's also something that you see that if you are required to publish a
+project report or project progress report, this can be part of this. And finally,
+also something which is very nice, it's quite simple to use. Basically, it's just a spider
+diagram, essentially a scale questionnaire of the circle four. So these are the four,
+yeah, the three steps without step four discussion. And what you see, so this is just
+an overview, had to put on the screen while we are doing it. But as you can see on the right,
+that's what I created this year. This is also present on Blackboard under work session six,
+and it's not an PDF file, it's an Excel file. So you can download and use it whenever and
+however that you want. But the idea is that as soon as you are divided into your groups,
+if you're going to list six different indicators, and as soon as I fill it out and the name will
+appear, what we just said is that you write zero in the center, 50 in the middle and 100%
+at the outer edges. I changed it, I just used zero to 10, and every group can give their own
+score. You can see how your... Can you see highest performance? Yes. Does it give you a question?
+I even put on slides. I'm Blackboard. So this is the main advantage, just in one glance. Anyone
+who knows what this tool is about can see whether you evaluate yourselves positively or negatively,
+because the larger or the more circle is filled, the better that you've performed. And in this case,
+let's say that this is an evolution throughout time, this would mean that you are doing work
+poorly as you're moving forward. So that would be a big problem because you evaluated yourselves
+quite positively in the beginning and quite negatively at the end.
+Okay. How are you going? Are all the groups present in this room, or is someone sitting by
+him or herself? You are one group? Do you have your group members?
+We don't have one group. The three of you are also together? Okay. Three of you are also together?
+Does every group have a level? Yeah. In that case, how are we going to... We can do it by rule.
+I can quickly create a rule. Put it on there. It's on Blackboard. You can also download it
+and just use the Excel. It's fine. So seeing that you have...
+Seeing that you're almost sitting by group, if you're still separate from your group, I'm going
+to ask you to change seats and sit by your neighbors and think of the first element.
+What are the two things that you think you can evaluate for your Sustainable Development Goal
+for you?
+I really ultimately really don't need to just use something that isn't supported in my working
+class.
+We don't have to save yet because we are going to determine the six elements
+together. Then I will change the Excel to the new version with the right elements on Blackboard
+and then you can put it on there.
+You are able to download it?
+Okay, so two elements per group which we could possibly evaluate.
+Yes.
+Yes.
+We should be showing that.
+Before we go there, we can...
+But if you think, well, we have a lot of conflict in the group, conflict resolution is something
+I want to evaluate that's interesting. Another thing is ideation.
+For example, if you have a lot of troubles or you're very good at finding new ideas for your projects,
+that's something maybe you should call yourself iPhone. So there are a lot of options.
+Okay.
+Yeah.
+Okay.
+Okay.
+Now.
+Okay.
+You're finished?
+Yeah.
+You're more than welcome to join another group if you want.
+Or do you already have two indicators?
+You have?
+Yeah.
+We can already give it.
+Okay.
+There was a bit of noise.
+Would you please repeat?
+If there's a bit of culture researching.
+So research approach?
+Yeah.
+Communication.
+Okay.
+Yeah.
+You said evidence based, right?
+Yeah.
+Yeah.
+Yeah.
+So as soon as one element is twice on the left side, I will put it on the right.
+So the first is communication.
+Communication is writing.
+Yes.
+That's the first one.
+You found two?
+No ideas?
+Yeah.
+Yeah.
+Yeah.
+There's two elements.
+I wanted to say devotion.
+Yeah.
+We have communication and collaboration.
+Okay.
+So it meant that it's perfect.
+It means that everyone wants to evaluate themselves in communication.
+I can also give you six elements to evaluate yourself on.
+But then there's no interaction.
+In this way, you can indicate that there was a big problem.
+And I don't know about it.
+You can indicate it.
+But collaboration, does it fit together?
+Is it the same as word management or that's something else?
+What's your opinion?
+Collaboration and word management.
+Now, word management is tying resources, right?
+Yeah.
+Collaboration is more...
+Now, collaboration is quite a broad term.
+Collaboration means conflict solving, dividing the work,
+focusing on your personal strengths and weaknesses,
+so that there's a lot of elements in the concept of collaboration.
+But we also wrote down the dimension that it can be.
+That might be, indeed.
+I'm going to...
+While it's here.
+So, collaboration on specifically dimension.
+Yeah.
+I believe that people at home respond...
+Planning and communication.
+Thank you, Tinsai.
+Planning.
+Communication is already in the evaluation beam.
+However, project planning, I believe.
+Planning and time management, that is the same, right?
+So, this one, we have twice.
+Communication also twice.
+Time management, planning is going up there.
+Physical things in the problem of solving.
+Are you...
+Are you almost saying an interesting one?
+I don't think it's the same anymore,
+because my home is on the other side.
+To me, it's more of the same compromising.
+And I was saying less of our negotiation,
+but it's the same thing in thick lines.
+And which term would you prefer?
+A music game.
+Which one? Communication?
+No.
+Negotiation is more broad.
+But compromising means that you have to compromise your own stuff
+in order to make, to reach that line,
+or from this set of goals.
+Compromising, for example, if someone had to, I don't know,
+report or write everything out,
+and perhaps a lot of you would want to do it,
+but someone said, well, you know what,
+I will do this if you do that,
+that's compromise, that you've given your day to this.
+And negotiation,
+you have to negotiate to compromise, basically.
+So, there is a clear link between those two.
+I think in thick lines, it's less of words.
+Which term do you prefer?
+We don't mind.
+I like negotiation,
+because there was a certain coherence
+between communication, collaboration, negotiation.
+Negotiation?
+I will, otherwise this might take a bit too long,
+so normally I would have to wait till we got it.
+I can't, that's why I'm so stupid.
+Okay.
+Because you have to see it on the web.
+Yes?
+Quality.
+Quality, but I do remember outputs.
+So that's from this group, right?
+Is quality and outputs the same?
+Because output can be two things.
+It's quantity or quality.
+So, if you ended in a report of 365 pages,
+you got a lot of quantity,
+but not necessarily quality.
+So, are you, are you okay for you to limit
+the output to only quality,
+or is quantity also relevant for you?
+No, because we are, I think it's more important.
+Yeah, but so you want to score also important.
+If we have a very quality,
+if we have one task,
+or if we would do only one task,
+we should be like super perfect,
+but you will still,
+we wouldn't pass the exam,
+because there will be no one task done.
+Very good remark.
+So, do I have a yes or a no?
+Can we, just for this exercise,
+limit it to only quality?
+Yes.
+So, output,
+I can write quality of output.
+Quality and outputs is the fifth one.
+No.
+There's the fourth.
+We need two more.
+The people at home, creativity,
+specifically like it.
+Team performance and innovation.
+So, team performance, basically,
+because this is the innovation.
+So, I'm going to copy creativity
+and team performance.
+On the other hand, team performance and...
+Team performance
+and working management.
+Yeah, perhaps...
+We have quality and output
+and quality and output,
+twice,
+negotiation,
+compromise, twice.
+So,
+creativity and team performance
+only once.
+So, after the first round,
+we have
+these suggestions,
+but only four of them
+are mentioned twice.
+My idea now is that we do a second round
+and I'm going to ask you to
+list two other elements.
+They can be on here, of course.
+I'm going to give you another
+two or three minutes
+and figure, to figure out
+in group which of these elements
+or something completely new
+we should integrate in the innovation.
+We have two free slots left.
+I have one big notion.
+Like how devoted the team members
+are to certain things.
+I think it's really important.
+So, commitment also?
+So, commitment. It's probably the right word.
+For me, it's really important
+how committed are everyone
+to reach certain goals.
+Do you write devotion like this?
+It feels weird.
+Sorry.
+No, I was just explaining why
+from my perspective,
+it's not important to have commitment there
+because I think that if there is
+a commitment, then the final
+output or the goal
+is that you
+the commitment is more
+relevant rather than devotion.
+So, it's
+then I require one more
+topic from you and two more
+from the other groups.
+I'm going to say scope management.
+Scope management. Very nice one, thanks.
+Scope management. The online group
+conflict management
+is going on there.
+So far
+conflict, we don't have it, right?
+No.
+Maybe sustainability?
+Of course,
+for example,
+resource management
+or financial management,
+you can't use because
+you didn't have access to
+funding.
+But this, I think, is very interesting
+to think about the thing that we created.
+Is it sustainable?
+Or is it going to
+disappear after 10 or 15 years
+if we don't continuously
+keep it up to date and support it?
+It's a very interesting question.
+The group there. Two more.
+Shoot.
+Sustainability and conflict management
+that completes our
+evaluation.
+Competence.
+That isn't
+conflict management similar
+to negotiation.
+The negotiation between the members
+and if the negotiation
+isn't very well, then
+it leads to conflicts.
+Both of them
+are types of, I think,
+communication skills.
+I think that you need a conflict for conflict management.
+I don't think you need a conflict
+negotiation.
+In my opinion, there
+is a conflict management there.
+We have communication, negotiation
+and conflict management.
+Half of those parameters
+are very similar.
+So you would combine
+conflict management
+and negotiation
+and also compromising?
+I don't know.
+I'm only saying that
+these things are really similar
+and also the big part
+of the evaluation
+is about the communication
+of conflict management negotiations
+and the differences between them.
+They all seem like part of communicating.
+This might be a bit
+too broad. So why don't we
+distinguish the first one
+and the first one we make
+negotiation and compromising
+and the fifth one we leave at conflict management.
+Does that make sense?
+Yeah?
+I'm going to upload it
+and then in the groups you're sitting in
+you can give yourself a score
+and you can, I don't know,
+you can see how you did
+and is there an easy way
+to share it with me?
+Email perhaps?
+So no,
+you don't have to
+fill this out by yourself.
+So I'm going to
+replace
+communication
+with this one.
+I'm going to save it
+and I'm going to
+put it on blackboard.
+If I found
+it, I could find it.
+So
+I'm going to upload in a second.
+The one with the date
+behind it is the one
+we're going to use.
+Let me quickly check.
+Now every group,
+so if you go to course contents,
+work sessions, work session 6
+you will find a document.
+It's the one with the date behind it.
+So the 23rd of May.
+Ignore this one.
+Name.
+It's interesting for you if you're going to use this tool
+in a professional context later on
+and you actually want to
+collect data.
+But for now you can just
+indicate what your group number is
+and the project. I don't need names
+and you can score yourself on this one.
+Please do so and then email it to me
+and I will, if you feel comfortable
+emailing it to me
+just score yourself between
+0 and 10.
+And as you will
+see, if you score yourself
+the 8th
+on everything
+Oh yeah, everything is nice.
+Sustainability
+means sustainability of the
+output.
+Yes.
+I can make it
+very concrete
+sustainability, the questions
+that you can ask yourself
+is
+what we have created
+will have lost and will there be
+continuous positive impacts as a result
+of the development, project or initiative
+once that's fetched.
+Sustainability means
+So now you can download
+the file.
+Once you fill
+in one number there is no change
+but as soon as you fill out the second number
+you will see, so I entered
+8 everywhere and you see that I have a very nice
+build
+Sorry?
+During which course?
+It's not the first time there is an overlap
+right? I can remember
+the decision trees.
+We talked about the problem tree
+and we were in the OLA back then
+because in the
+age 4 or 5
+in Brazil and one of the students mentioned
+that there was also a decision
+to
+eliminate the course.
+I remember
+I might have
+to have a talk with the professor
+about that.
+What are the
+strengths
+and disadvantages
+or
+what are the strengths
+and disadvantages?
+Actually
+there was a really
+hard question because
+for the transformation challenge
+there was this belted team
+and I just sat down and had a discussion
+and the fight was all among you.
+Actually I could also create something
+and then you can score
+and you can compare
+your innovation wheels
+and based on that information
+because right now it was a quite abstract question
+I'm a thinker too
+but who scores themselves
+the highest?
+Just choose.
+I think I can
+choose.
+Oh
+we have a very good
+question.
+That's a 10
+sustainability of the output.
+What was the solution
+in the end?
+We didn't
+do any conversation.
+Are you okay?
+It's not even lonely to fire someone.
+As soon as you have scored yourself
+please email the document back.
+I don't need a group member
+just put an email and send it without
+you don't need to address me
+and do you want the file
+or do you want just the numbers
+easier for you to only copy?
+I would like to show the visual
+so the file could be very nice.
+Yeah.
+I never get used to work
+speaking on an English
+language.
+My name is
+Duchess.
+My name exists
+in almost all languages
+because you see the French
+language
+there is some
+meaning.
+It's not that anyone knows
+but I believe
+I really like my name so let me
+just see what I can do.
+Why is this boring?
+Edward
+Edward
+Edward
+Edward
+Edward
+we played
+But unfortunately, I think that's possible because they must also, I put the same horse
+in front of us, but I think, yeah, it's almost safe to try on the horse.
+Yeah, that's, one of the critiques, the logic is that most trackers, you get this 3-8
+We go on the same thing twice, what's the end of that?
+So, we are very dependent on this, we also try to be...
+Do you have a report on that?
+I think it might be interesting if I made the school a bit more complex, that it hasn't had a value
+for the people who study planning, and that the students who study safety still are into
+traditional school, that would be a good... thanks for...
+Let's see, everyone notes?
+No.
+Okay.
+Okay.
+See, thanks, because we're not on the model board.
+Okay.
+Can you share it with the team, please?
+The Excel?
+Yeah.
+Yeah.
+So, we can...
+I'm going to open it right now, part of the...
+I'm going to go back, so...
+Okay.
+Yes.
+Page 255.
+Sorry.
+Have you emailed?
+What?
+For a question.
+Okay.
+Okay.
+You're not the only introvert of innovation, you can also celebrate the projects you have.
+Basically you can promote yourself like one of the other.
+The idea is that if my list is successful, and I forget to say communication,
+you can go into the end of the list and let me know.
+By doing the study, I can find the ideas because I will go through the rounds and you have to listen.
+Okay, thank you very much.
+It provides me so much.
+We are working on the things I know you want to do.
+Which provides more information.
+Thank you very much.
+Are you talking about communication?
+Thank you very much.
+Yes, I get it.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thanks for your submission or do you want to mention anything specifically?
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.
+Thank you very much.

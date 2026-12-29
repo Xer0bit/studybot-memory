@@ -1,0 +1,386 @@
+Study manual
+Transport infrastructure_DL (4326)
+Academic year 2026-2027
+
+
+
+
+Coordinating lecturer: Prof. dr. Evelien Polders
+Co-lecturer: Prof. dr. ir. Ali Pirdavani & Brent Peters
+
+                                                          0
+Table of contents
+
+1     Introduction to the course ............................................................................................................ 2
+    1.1      Course details .......................................................................................................................... 2
+    1.2      Content and objectives ............................................................................................................ 2
+    1.3      Learning tracks ........................................................................................................................ 2
+    1.4      Prerequisites ............................................................................................................................ 3
+    1.5      Learning outcomes .................................................................................................................. 3
+
+2     Course material.............................................................................................................................. 5
+    2.1      Compulsory course material and handbooks .......................................................................... 5
+
+3     Evaluation....................................................................................................................................... 6
+    3.1      First exam opportunity ............................................................................................................. 6
+      A.     Conditions ................................................................................................................................ 6
+      B.     Consequences ......................................................................................................................... 6
+      C.     Tools during examination/evaluation ....................................................................................... 6
+      D.     Extra information...................................................................................................................... 6
+    3.2      Second exam opportunity ........................................................................................................ 7
+    3.3      Feedback exam results ........................................................................................................... 7
+
+4     Guidelines regarding the use of AI tools .................................................................................... 8
+
+5     Course organisation ...................................................................................................................... 9
+    5.1      Members of the teaching team ................................................................................................ 9
+    5.2      Organisation and teaching methods ........................................................................................ 9
+      A.     Lectures ................................................................................................................................... 9
+      B.     Q&A session ............................................................................................................................ 9
+      C.     Questions about the subject matter ....................................................................................... 10
+    5.3      Changes compared to academic year 2025-2026 ................................................................ 10
+    5.4      Practicalities ........................................................................................................................... 10
+
+6     Overview of learning activities ................................................................................................... 11
+
+
+
+
+                                                                                                                                                         1
+1 Introduction to the course
+1.1 Course details
+The course Transport Infrastructure is taught during the first semester of the first year of the
+Master of Transportation Sciences by distance learning and consists of 4 ETSC. This amounts
+to a total study load of 108 hours. The course consists of 108 self-study hours.
+
+
+
+1.2 Content and objectives
+The Transport Infrastructure course consists of nine lectures.
+
+The lectures introduce students to a wide array of aspects of road design. Students learn about
+the different types of roads, all of which should be designed in accordance with their function.
+Students will learn about the various elements of the road that should be taken into account
+when developing new transport infrastructure. Such elements include the road alignment,
+design speed, cross-section, intersections and discontinuities. Additionally, the course
+includes modules specifically focused on safe infrastructure design, speed management and
+infrastructure for public transport and vulnerable road users. There is also a lecture on road
+safety analysis by means of the AVOC methodology. The lectures conclude with a module on
+road construction and sustainable maintenance.
+
+The majority of your learning will be done through self-study, based on the course material that
+is made available online. You will have access to a range of useful online learning materials,
+such as online lectures, reading materials, as well as access to thousands of e-books, online
+journals and other resources via our online university library. Approximately mid-semester, an
+online interactive Question and Answer session will be organised, where students can meet
+the course lecturer and fellow students online and have the opportunity to go deeper into the
+course material.
+
+The objective of this course is to provide the student with insights into the various elements of
+road infrastructure. Students will learn to identify different types of roads, understand the
+design elements of road sections and intersections, and apply the relevant design manuals
+used in Belgium. In addition, they will acquire knowledge on how to design safe road
+infrastructure according to principles such as forgiving roads, while also becoming more
+familiar with infrastructure design that addresses the needs of vulnerable road users.
+
+
+
+1.3 Learning tracks
+The "Transport Infrastructure" course is a fundamental component of the "Infrastructure" theme
+within the "Transportation Scientist" learning track in the Master of Transportation Sciences
+program. The course Transport Infrastructure is situated within the infrastructure design theme
+of the Transportation Sciences curriculum.
+
+
+
+
+                                                                                               2
+Traffic systems are shaped by the interplay
+of various factors, including human
+behavior, vehicle characteristics, and
+infrastructure. Within this interaction, road
+infrastructure    provides     the   physical
+framework that conditions mobility and
+strongly influences both efficiency and
+safety. A thorough understanding of road
+infrastructure is therefore indispensable for
+analyzing traffic phenomena and for
+developing strategies aimed at sustainable
+and safe mobility.
+
+By focusing on the principles and practices
+of infrastructure design, this course
+establishes an essential foundation for the
+program. It complements and prepares
+students for other courses that concentrate
+more explicitly on traffic safety, thereby
+ensuring a coherent progression within the curriculum.
+
+Finally, the knowledge and competences acquired in this course are highly relevant to
+students’ future professional careers, where expertise in transport infrastructure design
+constitutes a key qualification in the broader field of transportation sciences.
+
+
+
+1.4 Prerequisites
+There are no specific prerequisites for this course.
+
+1.5 Learning outcomes
+The learning outcomes for the Transport Infrastructure course are outlined below. The learning
+outcomes (EC) define what a student is expected to know, perform, and demonstrate by the
+end of the program, while the partial competences (DC) describe the specific skills and
+knowledge that must be mastered along the way to achieve those outcomes.
+
+Learning outcome 2: The holder of the degree has in-depth knowledge and understanding of
+the concepts, methods, and (research) techniques of transportation sciences. He/she is able
+to apply the concepts, methods and (research) techniques in the field of transportation
+sciences adequately and autonomously.
+
+   -   Partial outcome: The student can autonomously select and justify appropriate
+       concepts, methods or techniques for scientific research based on a given context.
+
+   -   Partial outcome: The student autonomously applies the selected concepts, methods or
+       techniques for scientific research and interprets them adequately.
+
+
+
+
+                                                                                            3
+Learning outcome 4: The holder of the degree considers the society as a whole as an
+important stakeholder and reflects on the social relevance and consequences of
+recommendations/solutions and projects/assignments in a critical manner. In doing so, the
+holder of the degree strives, among other things, to have a sustainable impact on the region.
+
+   -   Partial outcome: The student is able to identify key stakeholders other than society and
+       demonstrate their relevance.
+
+   -   Partial outcome: The student is able to empathise with and take into account the views
+       of different stakeholders when assessing and developing different solution options.
+
+
+
+
+                                                                                             4
+2 Course material
+2.1 Compulsory course material and handbooks
+The compulsory course material for this course consists of:
+
+   -   The study manual
+
+   -   Slides, video recordings of the lectures and additional course materials are provided
+       via Blackboard
+
+
+
+
+                                                                                          5
+3 Evaluation
+3.1 First exam opportunity
+This course is evaluated by means of a written closed-book exam (100%). The exam is a mixed
+exam with multiple-choice questions and open-ended questions. For the multiple-choice
+questions, a higher cut-off mark will be applied to the multiple-choice questions. The more
+detailed information and instructions on how the cut-off mark will be calculated will be
+communicated later via Blackboard and during the Q&A session.
+
+All evaluations will be done online, whether by submission of assignments or by taking written
+or oral exams online, or a combination of assignments and exams. Written exams will be done
+with online proctoring (exam supervision) to retain the integrity of a supervised exam, while
+providing the flexibility of an online platform. For the online exams, distance learning students
+should ensure to have a laptop/pc with a working webcam and microphone, a charged mobile
+device (phone/tablet) and a stable internet connection (minimum upload speed of 1.5
+MB/second), as well as a quiet, secluded room to take the exam in.
+
+A. Conditions
+For the written closed-book exam with multiple choice questions, students must achieve a
+passing score based on the higher cut-off mark threshold. The more detailed information and
+instructions on how the cut-off mark will be calculated will be communicated later via
+Blackboard and during the Q&A session.
+
+B. Consequences
+If students do not achieve the passing score based on the higher cut-off mark threshold for the
+written closed-book exam with multiple choice questions, they must retake this exam during
+the second examination period. The more detailed information and instructions on how the cut-
+off mark will be calculated will be communicated later via Blackboard and during the Q&A
+session.
+
+C. Tools during examination/evaluation
+During the written closed-book exam, students may only use the simple calculator integrated
+into the online ANS exam platform. Graphic calculators are not allowed. Only the digital scratch
+paper provided within the online ANS exam platform may be used; any other form of scratch
+paper is not permitted.
+
+D. Extra information
+The written closed-book exam consists of a combination of open-ended and multiple-choice
+questions. A higher cut-off mark will be applied to the multiple-choice questions. The more
+detailed information and instructions on how the cut-off mark will be calculated will be
+communicated later via Blackboard and during the Q&A session.
+
+
+
+
+                                                                                               6
+3.2 Second exam opportunity
+The student must retake the written closed-book exam with multiple choice questions if they
+do not achieve the passing score based on the higher cut-off mark threshold for this
+component. The more detailed information and instructions on how the cut-off mark will be
+calculated will be communicated later via Blackboard and during the Q&A session.
+
+
+
+3.3 Feedback exam results
+According to the Education and Examination Regulations (OER) at Hasselt University,
+students are entitled to receive feedback on their examination results. After publication of the
+results in your student's file, the student may contact the teaching team to receive additional
+feedback.
+
+
+
+
+                                                                                              7
+4 Guidelines regarding the use of AI tools
+Generative AI (such as ChatGPT) is a tool capable of generating content. An ethical and critical
+attitude towards AI models and their content is required. Students must independently develop
+the necessary skills and meet the learning competencies of the program as described in the
+study guide and study manual. For this course, the general guidelines regarding AI use outlined
+in the AI policy and the Education and Examination Regulations (OER) of Hasselt University
+apply.
+
+This is a theoretical course evaluated by means of a written, closed-book exam. The use of AI,
+including generative AI tools, is strictly prohibited during the exam. Students are expected to
+demonstrate their understanding of the course material without external assistance, including
+AI, and must adhere to the ethical standards set forth in the program.
+
+
+
+
+                                                                                              8
+5 Course organisation
+5.1 Members of the teaching team
+The coordinating lecturer and contact person for this course is Prof. dr. Evelien Polders
+(evelien.polders@uhasselt.be).
+
+Prof. Dr. ir. Ali Pirdavani (ali.pirdavani@uhasselt.be) is a co-lecturer for this course and is
+responsible for the lectures focusing on road categorization, vertical and horizontal
+alignment, cross-section design, intersection design, discontinuities and road construction
+and maintenance.
+
+Mr. Brent Peters (brent.peters@uhasselt.be) is a co-lecturer for this course and is
+responsible for the lectures focusing on safe infrastructure design, road safety analysis,
+speed management and driving simulator research, and design for vulnerable road users.
+
+You should follow this step-by-step plan if you have a question about the subject matter from
+the lectures:
+   1. Review the slides of the lecture and check whether this answers your question.
+   2. Consult your fellow students by email, orally, or via Blackboard Discussions.
+   3. Contact the lecturer during the lecture or by posting your question on Blackboard
+       Discussions.
+Do not hesitate to use Blackboard Discussions. Other students can also benefit from your
+question!
+
+
+5.2 Organisation and teaching methods
+The course is organised through distance learning via recorded lectures and an online Q&A
+session.
+
+A. Lectures
+No attendance of classes is required for the Master of Transportation Sciences through
+distance learning. All course material is made available through our online e-learning platform
+Blackboard, including video footage of recorded lectures. Each time new course material is
+added, students will be notified by email or by an announcement on Blackboard.
+
+
+B. Q&A session
+On Tuesday, 24 November 2026, from 14:00 until 15:00 (Belgian Time), an online Q&A
+session will be organised through Blackboard Collaborate. During this session you can ask
+questions about the course material and assignments. This online session will also be recorded
+and made available on Blackboard for students who are not able to attend.
+
+More details about the Q&A session will be communicated closer to the 24th of November.
+
+
+
+
+                                                                                                  9
+You should post your questions by Friday 20 November 2026 at noon on Blackboard
+discussions. Questions that are posted later than this deadline will not be addressed during
+the Q&A session of 24 November, but will be answered directly on the discussion forum.
+
+
+C. Questions about the subject matter
+Questions about the subject matter are posted on the Blackboard discussion forum. The
+lecturer or your fellow students will formulate a reply on the discussion forum.
+
+
+
+5.3 Changes compared to academic year 2025-2026
+A new grading strategy was developed for the exam.
+
+
+
+5.4 Practicalities
+If you attend a feedback or Q&A session, we expect you to come prepared. This means
+submitting your specific questions in advance according to the instructions outlined in section
+5.2 B of this manual.
+
+
+
+
+                                                                                            10
+6 Overview of learning activities
+Week                   Description                 Lecturer            Lecture
+                       Lecture 1: Intro to                             Recording of lecture is
+                       Transport Infrastructure    Prof. dr. ir. Ali   made available on
+Week 1 – 22/09/2026
+                       and Road Classification     Pirdavani           Blackboard by the end
+                                                                       of this week
+                       Lecture 2: Alignment                            Recording of lecture is
+                       Design & Design Speed       Prof. dr. ir. Ali   made available on
+Week 2 – 30/09/2026
+                                                   Pirdavani           Blackboard by the end
+                                                                       of this week
+                       Lecture 3: Cross-section                        Recording of lecture is
+                       Design                      Prof. dr. ir. Ali   made available on
+Week 3 – 07/10/2026
+                                                   Pirdavani           Blackboard by the end
+                                                                       of this week
+                       Lecture 4: Intersection                         Recording of lecture is
+                       Design & Discontinuities    Prof. dr. ir. Ali   made available on
+Week 4 – 14/10/2026
+                                                   Pirdavani           Blackboard by the end
+                                                                       of this week
+                       Lecture 5: Safe                                 Recording of lecture is
+                       Infrastructure Design                           made available on
+Week 5 – 21/10/2026                                Mr. Brent Peters
+                                                                       Blackboard by the end
+                                                                       of this week
+                       Lecture 6: Road Safety                          Recording of lecture is
+                       Analysis                                        made available on
+Week 5 – 22/10/2026                                Mr. Brent Peters
+                                                                       Blackboard by the end
+                                                                       of this week
+                       Lecture 7: Speed                                Recording of lecture is
+                       Management                                      made available on
+Week 6 – 26/10/2026                                Mr. Brent Peters
+                                                                       Blackboard by the end
+                                                                       of this week
+                       Lecture 8: Design for                           Recording of lecture is
+                       Vulnerable Road Users                           made available on
+Week 7 – 03/11/2026                                Mr. Brent Peters
+                                                                       Blackboard by the end
+                                                                       of this week
+                       Lecture 9: Infrastructure                       Recording of lecture is
+                       Construction &              Prof. Dr. Ali       made available on
+Week 8 – 09/11/2026
+                       Maintenance                 Pirdavani           Blackboard by the end
+                                                                       of this week
+                       Responsive lecture: Q&A     Prof. dr. Ali       Recording of lecture is
+                       session                     Pirdavani           made available on
+Week 10 – 24/11/2026
+                                                                       Blackboard by the end
+                                                   Mr. Brent Peters    of this week
+
+
+
+
+                                                                                         11
+

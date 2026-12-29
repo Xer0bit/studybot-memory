@@ -1,0 +1,357 @@
+        Study manual
+Transport Modelling_DL (4327)
+
+
+
+
+                       Academic year 2026-
+                                      2027
+Table of contents
+
+Table of Contents
+1. Introduction to the course ................................................................................................ 3
+  1.1 Course details ............................................................................................................ 3
+  1.2 Content ..................................................................................................................... 3
+  1.3 Prerequisites .............................................................................................................. 3
+  1.4 Objectives .................................................................................................................. 4
+  1.5 Learning outcomes ...................................................................................................... 4
+2. Course material ............................................................................................................... 5
+  2.1 Compulsory course material and handbooks ................................................................... 5
+  2.2 Recommended course material ..................................................................................... 5
+3. Evaluation ...................................................................................................................... 5
+  3.1 Guidelines .................................................................................................................. 5
+     A. First chance exam opportunity ..................................................................................... 5
+     B. Second chance exam opportunity................................................................................. 5
+     C. Evaluation conditions (participation and/or pass) ........................................................... 5
+     D. Tools during examination/evaluation ............................................................................ 6
+4. Course organisation ......................................................................................................... 6
+  4.1 Staff .......................................................................................................................... 6
+  4.2 Contact ...................................................................................................................... 7
+  4.3 Course set-up ............................................................................................................. 7
+  4.4 Teaching methods ....................................................................................................... 7
+  5. Overview of the study activities ...................................................................................... 8
+
+
+
+
+                                                                   Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                                                  2/8
+1. Introduction to the course
+
+1.1 Course details
+The Transport Modelling course is part of the 1st Master year in Transportation Sciences.
+The course runs over first semesters and consists of a total of 4 credits (i.e. 108 study load
+hours).
+
+
+
+1.2 Content
+
+ This course includes:
+    - a brief history of traffic and transport models
+    - an analysis of the transport system
+    - a description of the structure of the traditional traffic and transport model
+    - a deepening of techniques that are necessary for modelling the different steps in
+ the traditional traffic and transport model
+    - application of these techniques in modelling the four steps:
+        o trip production and attraction
+        o trip distribution
+        o trip transport mode choice
+        o traffic assignment
+    - practical applications of the above methods on transport data
+
+
+1.3 Learning Track
+A Transport Modelling course in Transportation Sciences most commonly aligns with the
+Scientist learning track. The Scientist track is dedicated to acquiring knowledge of
+theoretical concepts and methods in the field of transportation. This course equips students
+with advanced skills in mathematical modeling, simulation techniques, and
+transport network analysis. These tools are central to transportation research and are
+critical for anyone pursuing a scientific approach to the field. Students learn to analyze
+complex datasets, calibrate models, and evaluate the performance of transport systems,
+all of which are critical research skills. This process mirrors the scientific method, aligning
+perfectly with the Scientist track’s emphasis on empirical research and data analysis. This
+course integrates transportation theory with practical applications, allowing students to
+apply theoretical knowledge (e.g., demand modeling) to simulate and predict
+transportation behavior under different conditions. Students learn about travel demand
+forecasting, network assignment, and traffic equilibrium models, all of which
+require a solid grasp of the underlying mathematical and theoretical principles that govern
+transportation systems. The course requires students to engage in extensive quantitative
+analysis, working with large datasets (e.g., traffic counts, travel surveys) and using
+statistical methods to calibrate models.
+
+The course provides a solid foundation for students to tackle complex transportation
+problems in their thesis research. It gives them the tools to model scenarios such as traffic
+congestion, multi-modal transportation networks, or environmental impacts of
+
+
+
+                                               Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                      3/8
+transportation systems, which can serve as core topics for their thesis. By aligning with
+the goals of the Scientist track, the Transport Modelling course equips students with the
+tools, methodologies, and mindset required to excel in technical and research-oriented
+roles in transportation sciences.
+
+                                                                       Transport
+                                                                       Modelling
+
+
+
+
+1.4 Prerequisites
+No specific starting competences are applicable for this course.
+
+1.5 Objectives
+The overall purpose of this course is to:
+
+   ▪   Introducing traditional transport model (4 Step Model) and their concepts
+
+   ▪   Develop an Understanding of application of the traditional transport modelling
+       methods
+
+1.6 Learning outcomes
+Learning outcome targeted in this course are as follows:
+
+   ▪   The master is able to apply frequently used modelling methods to various steps of
+       the 4-step model.
+
+   ▪   The master can solve practical problems with regard to 4-step models using the
+       various taught methods and techniques.
+
+   ▪   The master can reflect critically on model outputs.
+
+   ▪   For a concrete problem in transport modelling, the master student can select
+       suitable sub models within the 4-step model, taking into account the available traffic
+       data and desired model results.
+
+   ▪   The master can evaluate sub models in the 4-step model.
+
+
+
+
+                                              Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                     4/8
+   ▪   The master can critically assess the parameters of the sub models.
+
+   ▪   The master is able to solve a complex transportation problem autonomously using
+       the methods and techniques of transport modelling.
+
+   ▪   The master can assess the consequences of the selected choices.
+
+
+
+2. Course material
+2.1 Compulsory course material and handbooks
+The course material for this course is based on slides presented during the lectures and
+work sessions. These slides will be provided via the blackboard. Time to time some extra
+reading material will be provided on the blackboard relevant to a particular topic.
+
+2.2 Recommended course material
+The following book is recommended. Students can obtain these books form the library and
+can also purchase online. (Please note that some chapters from this book will also be
+provided on blackboard as extra reading material).
+
+   •   Modelling Transport,Ortúzar, J. and Willumsen, L.G.,4th edition,John Wiley & Sons
+       Ltd.
+
+
+
+3. Evaluation
+3.1 Guidelines
+A. First chance exam opportunity
+For this course, a close book exam will be arranged (ONLINE), which contains 100%
+marks.
+
+B. Second chance exam opportunity
+The second exam opportunity is similar to first chance exam opportunity.
+
+C. Evaluation conditions (participation and/or pass)
+Conditions
+   •   This evaluation of the course is based on marks obtained in the final exam out of
+       20.
+
+   •   During the teaching period, participation in class exercises and performing certain
+       tasks will not entail any marks towards passing this course.
+
+   •   To pass this course, student has to obtain at least 50% marks (i.e. 10 out of 20).
+
+Consequences
+
+
+
+                                            Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                   5/8
+If the student does not meet the set conditions, he/she will have to participate in a second
+examination opportunity.
+
+D. Tools during examination/evaluation
+During the written examination that will be held online, students are required to carry their
+scientific calculator (i.e. Texas Instruments / Casio). These calculators are usually known
+as non-programmable scientific calculators.
+
+E. Guidelines regarding the use of AI tools (e.g. ChatGPT)
+The general rule is to use AI tools as aids in the research process but not as substitutes
+for your intellectual contributions. Ensuring transparency, proper attribution, and
+alignment with ethical standards is crucial when incorporating AI into your Master's thesis
+work. Always check your specific program’s policies and supervisor for the most accurate
+and relevant guidelines. Some general guidelines are given below:
+    -   AI tools should not be used to generate content that is then presented as the student's
+        original work. All AI-generated content must be properly acknowledged, and students must
+        ensure that their thesis reflects their own understanding and effort.
+
+    -   While AI can aid in analysis and simulations, research design, hypothesis formation, and the
+        critical interpretation of results should be driven by the student. The intellectual contribution
+        must remain with the student, not the AI tool.
+
+    -   AI tools can assist in summarizing literature or identifying key research papers but should
+        not replace a comprehensive literature review conducted by the student. The understanding
+        and synthesis of the literature must be the student’s own.
+
+    -   AI-based language editing tools (e.g., Grammarly) can be used for grammar and style
+        checks, but students should avoid over-reliance on these tools for writing content.
+
+    -   Misrepresenting AI-generated work as personal intellectual output can lead to severe
+        academic penalties, including retraction of the thesis or disciplinary actions.
+
+
+
+F. Control for plagiarism
+Within article 9.1. paragraph 2 of the Education, Examination and Legal Position Regulations for
+students (EEL regulations) (in Dutch: ‘Onderwijs-, Examen- en Rechtspositiereglement’, OER) 2024-
+2025 plagiarism is defined as: “Plagiarism is an irregularity that consists of copying or translating
+the work of others, in an identical or slightly modified form and without proper acknowledgement of
+the source. Having texts written by third parties is also regarded as plagiarism”.
+
+
+
+
+4. Course organisation
+4.1 Staff
+    •   Prof. Dr. Muhammad Adnan:
+
+            o   Co-ordinating person responsible for this course
+
+            o   Lecturer for this course
+
+            o   Managing Theoretical content of the course
+
+
+
+                                                    Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                           6/8
+   •   Dr. Muhammad Wisal Khattak:
+
+          o   Teaching Assistant for this course
+
+          o   Managing work session/practical related content of the course
+
+
+
+4.2 Contact
+   •   Dr. Muhammad Adnan:
+
+          o   e-mail: muhammad.adnan@uhasselt.be
+
+   •   Dr. Muhammad Wisal Khattak:
+
+          o   e-mail: muhammadwisal.khattak@uhasselt.be
+
+4.3 Course set-up
+
+   •   For DL students, Lectures recordings will be available as per schedule indicated in
+       section 5. The plan/schedule is provided as a guideline to students so that they can
+       follow course material as per our expectations. Students are, however, free to study
+       on their own pace provided that expected discussions in the online sessions are
+       respected.
+   •   Course is organized as mixed teaching, theory and relevant exercises will be
+       taught for each topic.
+
+   •   There are no formal assignments that are required to be prepared, however,
+       students are encouraged to perform certain exercises, so that they can fully
+       understand the concepts.
+
+   •    Students can ask questions via e-mail, blackboard discussion forums and also
+       during the feedback moments.
+
+   •   2 feedback moments (response lectures) are also arranged. Refer to the schedule
+       in section 3.
+
+   •   Communication intended for the entire group that emanates from the coordinating
+       person, is always placed as an "announcement" on Blackboard.
+
+
+
+4.4 Teaching methods
+The following group moments are provided for this course:
+
+   •   Lectures and work sessions recordings will be provided via the blackboard to deliver
+       the content of the course.
+   •   9 theory lectures and 6 Work sessions materials will be provided. The relevant study
+       material will be available before or latest at the stated date mentioned in table
+       available in section 5
+   •   In total, 2 feedback moments are scheduled, these can be considered as Q/A
+       sessions.
+
+   •   Presence is not mandatory in feedback moments/Response Lectures.
+
+
+
+                                             Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                    7/8
+   •    Theory concepts are delivered via class presentations/slides in lectures.
+
+   •    Practical aspects of the course are covered through detailed exercises solved during
+        the work sessions.
+
+5. Overview of the study activities
+Semesters Week              Date                   Availability of Material on the BlackBoard and
+No.                                                              Feedback moments
+
+
+Week 1                                             Read Study Manual
+(21/09/2026)
+Week 2                      29/09/2026             Lecture 1 (Introduction)
+                                                   (slides + Recording)
+                            29/09/2026             Lecture 2 (Trip Generation)
+                                                   (slides + Recording)
+                            29/ 09/2026            Work Session 1 (Trip Generation)
+                                                   (Slides+ Recording)
+Week 3                      06/10/2026             Lecture 3 (Trip Distribution : Growth Factor Models)
+                                                   (Slides + Recording)
+                            06/10/2026             Work Session 2 (Trip Distribution: Growth Factor Models)
+                                                   (Slides + Recording)
+Week 4                      13/10/2026             Lecture 4 (Trip Distribution: Gravity Models)
+                                                   (Slides + Recording)
+                            13/10/2026             Work Session 3 (Trip Distribution : Gravity Model)
+                                                   (Slides + Recording)
+Week 5                      23/10/2026 at 5:00 -   Feedback Moment (Q/A sessions), this will be arranged via
+                            6:00pm CEST)           BB class collaborate, (5:00 -6:00 pm CEST)
+
+Week 6                      27/10/2026             Lecture 5 (Transport Mode Choice)
+                            27/10/2026             Work Session 4 (Transport Mode Choice)
+                                                   (Slides + Recording)
+Week 7                      03/11/2026             Lecture 6 (Traffic Assignment-Private)
+
+
+Week 8                      10/11/2026             Lecture 7 (Traffic Assignment – Shortest path determination)
+
+Week 9                      17/11/2026             Lecture 8 (Traffic Assignment – Private – part 2)
+                            17/11/2026             Work Session 5 (Traffic Assignment- Private – part 1)
+                                                   (Slides + Recording)
+Week 10                     24/11/2026             Lecture 9 (Traffic Assignment-Public)
+                            24/11/2026             Work Session 6 (Traffic Assignment- Public)
+                                                   (Slides + Recording)
+Week 12                     11/12/2026 at (5:00    Feedback Moment (Q/A sessions), this will be arranged via
+                            to 6:00pm CET)         BB class collaborate, (5:00 -6:00 pm CET)
+
+(21/12/2026 – 03/01/2027)                                Christmas Break
+
+18/01/2026- 06/02/2027                                      Exam Period
+
+
+
+
+                                                       Study manual 2026-2027, 1st Semester, Transport Modelling_DL
+                                                                                                               8/8
+

@@ -1,0 +1,167 @@
+
+--- slide 1 ---
+Group exercise 2: video analytics for traffic assessment
+Use measured traffic data from the Hasselt intersection to answer two engineering questions.
+IMOB | Intelligent Solutions in Transportation | October 2026
+1
+Minutes
+Activity
+0–10
+Introduction and setup
+10–30
+Measure traffic flow and composition
+30–50
+Examine pedestrian activity
+50–70
+Calculate and interpret results
+70–85
+Group comparison
+85–90
+Debrief and submission
+Group assignments
+Case A: traffic flow
+Groups 1, 3, 5, 7
+Case B: pedestrians
+Groups 2, 4, 6
+All groups use the same Hasselt video.
+
+--- slide 2 ---
+The traffic camera is a measurement instrument
+Draw survey instruments, collect results, then check the evidence against the recording.
+IMOB | Intelligent Solutions in Transportation | October 2026
+2
+What the lab measures
+1.  Count line: road-user type and direction
+2.  Speed histogram at a count line
+3.  Zone: entries, exits, dwell time
+4.  Trajectories: positions and speed estimates
+A measurement is not automatically a reliable traffic finding.
+
+--- slide 3 ---
+Task 1: how many road users pass the survey line?
+Case A
+:
+Traffic flow and composition
+IMOB | Intelligent Solutions in Transportation | October 2026
+3
+1. Position a count line
+Place the line across a selected movement. Record its location and direction.
+2. Record the count
+Use the survey table to identify the number of cars, bicycles and pedestrians.
+3. Check your result
+Replay a short segment and compare manual observations with the counter.
+
+--- slide 4 ---
+Task 1: from counts to traffic composition
+Use percentages and observed flow rates. Report the survey duration.
+IMOB | Intelligent Solutions in Transportation | October 2026
+4
+Worked example
+:
+12
+All L1 crossings
+10
+Car crossings
+Car share = (10 ÷ 12) × 100 = 83.3%
+Observed flow rate = count ÷ observation duration
+Explain your result
+•  Which movement does this line cover?
+•  Can the result represent the whole junction?
+•  What happens if a track ID changes?
+•  Are all road-user types detected equally well?
+Example totals apply only to the exported L1 survey.
+
+--- slide 5 ---
+Task 2: what happens at the pedestrian crossing?
+Case B
+:
+Pedestrian activity from an observation zone
+IMOB | Intelligent Solutions in Transportation | October 2026
+5
+1. Identify the observation zone
+Describe where Z1 is placed, and what entry into the zone means.
+2. Read the survey events
+Check enter and leave timestamps for a pedestrian ID.
+3. Interpret dwell time
+Time in a zone is not necessarily waiting time at a signal.
+
+--- slide 6 ---
+Task 2: calculate pedestrian activity
+Use the exported entry and exit events from the same observation zone.
+IMOB | Intelligent Solutions in Transportation | October 2026
+6
+Worked example
+:
+Indicator
+Z1
+Pedestrian visits
+25
+Mean dwell time
+about 2.71 s
+Individual dwell time
+leave time
+-
+enter time
+What can we conclude?
+•  How many pedestrians entered the zone?
+•  Does a long stay indicate waiting or movement?
+•  What might cause false entries or exits?
+•  What other data would confirm a delay problem?
+Zone dwell time is not a measured pedestrian signal delay.
+
+--- slide 7 ---
+What should a traffic engineer check?
+The video analytics tool provides estimates; validation is part of the work.
+IMOB | Intelligent Solutions in Transportation | October 2026
+7
+Measurement
+Possible error
+How to check
+Directional count
+Missed or double-counted track
+Replay sample crossings
+Road-user class
+Car / bicycle / person mistaken
+Compare bounding boxes with video
+Zone entries
+Poor zone placement or track breaks
+Check boundaries and IDs
+Dwell time
+Includes walking through the zone
+Inspect entry/exit and movement
+A numerical result can be correct for the exported data but still be unsuitable for a wider conclusion.
+
+--- slide 8 ---
+Group comparison: what does the evidence support?
+Both cases describe the same intersection, but answer different questions.
+IMOB | Intelligent Solutions in Transportation | October 2026
+8
+Case A
+:
+Flow and composition
+Case B
+:
+Pedestrian activity
+Measured counts and proportions
+Zone visits and dwell times
+Road-user movements through a line
+Activity within a defined area
+Possible traffic management application
+Possible pedestrian monitoring application
+Discuss together:
+What can each indicator establish? What remains unknown? What would you measure next?
+
+--- slide 9 ---
+End goal: report your traffic engineering assessment
+Use measured data, state the observation period, and distinguish observation from interpretation.
+IMOB | Intelligent Solutions in Transportation | October 2026
+9
+1. Measure
+Use the assigned count line or zone and export the results.
+2. Calculate
+Show at least two indicators with units and observation period.
+3. Validate
+Check selected observations against the recorded video.
+4. Conclude
+Answer the assigned question, give one limitation and one next measurement.
+Submission: group worksheet and a two-minute explanation.

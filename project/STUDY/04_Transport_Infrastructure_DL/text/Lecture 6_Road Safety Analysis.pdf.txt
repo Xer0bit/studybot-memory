@@ -1,0 +1,414 @@
+Transport Infrastructure – 4326
+        Road safety analysis (AVOC)
+
+
+
+
+                                      1
+Content
+1. AVOC
+  1. Data collection
+  2. Analysis
+2. Assignment
+
+
+
+
+                       2
+AVOC
+• AVOC = “Aanpak van VerkeersOngevallenConcentraties”
+• Dutch -> “Traffic Crash Concentration Approach”
+• Unsafe traffic situations
+• Grouping or clustering of traffic crashes
+• At the meso level: crashes on 1 intersection or road section
+
+
+
+
+                                                                 3
+AVOC
+Goals:
+• Find unsafe hotspots
+• Find similarities in
+  crashes
+• Can the infrastructure or
+  use of this intersection
+  be improved?
+
+
+
+                              4
+AVOC: Data collection
+Data collection
+• Correct registration of (all) crashes
+• Distinction between:
+   • Material damage
+   • Injuries
+   • Death
+• Minimal input error
+• Collect all essential information
+• Origin: police data
+   • +/- 100% of crashes with injury
+   • Unknown coverage of crashes with material damage
+
+                                                        6
+Data collection
+
+
+
+
+                  7
+Data collection
+• Amount of crashes is important!
+• Dutch approach:
+  • ≥ 10 crashes in 3-5 years
+  • OR
+  • ≥ 5 similar crashes
+• Flemish approach:
+  • ≥ 3 crashes in 3 years
+
+
+
+
+                                    8
+Scoring method
+5-3-1 method:
+• At the victim level
+• 1 point per light injury (L)
+• 3 points per severe injury (H)
+• 5 points per death (D)
+• Sum: 1L + 3H + 5D = score
+
+Accounting for vulnerable road users:
+• Victim was pedestrian, cyclist or moped user: *1.7
+-> More weight to crashes with vulnerable road users (VRUs) to deal
+with potential underregistration
+                                                                      9
+Black spots
+Black spot:
+• 1L + 3H + 5D > 15 in 3 years time
+• According to Flemish Road Administration: 258 intersections in
+  2019-2021
+• Priority for intersections
+
+
+
+
+                                                                   10
+Black spots
+
+
+
+
+              11
+Black spots (example)
+8 traffic crashes in 2021-2023
+• 3 material damage
+• 3 with light injuries (2 cyclists, 1 moped rider, 2 car drivers)
+• 1 with severe injuries (1 motorcyclist)
+• 1 with deaths (1 car driver)
+
+• Score: ((3*1.7) + (2*1)) + (1*3) + (1*5) = 15.1 > 15 -> Black
+  spot!
+
+                                                                     12
+AVOC: analysis
+Analysis process
+• Collect and enrich data
+• Process data
+• Identify coherent relations
+• Set up hypotheses
+• Test hypotheses
+• Identify measures
+
+
+
+
+                                14
+1: Collect data
+• Police reports
+• Type of crash
+• Date and hour
+• Exact location
+• Status of those involved
+• Technical observations: weather, road condition, …
+• Aggravating circumstances (e.g., DUI)
+• Trajectories
+
+                                                       15
+1: Collect data
+Enrich data with:
+• Likely cause of the crash
+• Speeds
+• Road user at fault
+• Maneuver diagram
+
+
+
+
+                              16
+1: Collect data
+Traffic data
+• Function and use of the road
+• Priority rules (traffic signals, signs)
+• If known: traffic intensities
+• Terrain knowledge is nice to have
+
+Other
+• Input road manager (city/municipality, …)
+• Complaints of residents
+
+                                              17
+2: Process data
+                                           Example of maneuver symbol
+
+
+
+Per report: create a maneuver diagram
+• Based on accounts of those involved
+• Distinction between:
+  • Day/night
+  • Type of road user
+  • Injury
+  • Road condition
+  • Direction
+  •…
+• Daily tracking -> minimal work when requesting crash data
+  afterwards
+                                                                        18
+2: Process data
+                        Overview of Maneuver Symbols
+• Overview of maneuver symbols
+Persons involved        Consequences           Vehicle condition        Road condition
+         Car                        Deaths               Moving                  Snow/Ice
+
+         Pedestrian                 Injuries             Stationary              Wet
+
+         Cyclist                    Material             Backing up              Dry
+                                    Damage
+         Moped user                 None                 Braking
+
+         Motorcyclist                                    Accelerating   Others
+
+         Truck           Lighting                        Skidding                Had a stop sign
+
+         Bus                        Night                                        Had a red light
+
+         Tram                       Twilight                                     DUI (alcohol)
+
+         Animal                     Day                                          DUI (drugs)
+
+                                                                                 Obstacle
+                                                                                                   19
+2: Process data
+
+
+
+
+                  20
+2: Process data
+
+
+
+
+                  21
+2: Process data
+
+
+
+
+                  22
+3: Identify coherent relations
+Start from:
+• Maneuver diagrams
+• Crash list
+  • Type of crashes
+  • Amount of injuries + status
+  • Month, Day, Hour
+  •…
+Search similarities
+Identify dominant crash type(s)
+
+                                  23
+              3: Identify coherent relations
+Day of
+Dag vanthede
+           week
+             w eek   00     01     02     03     04     05     06       07       08     09     10         11      12     13      14     15         16     17     18     19     20     21     22      23    End total
+                                                                                                                                                                                                           Eindtotaal
+Monday
+maandag              0,0%   0,4%   0,0%   0,0%   0,0%   0,4%   0,0%    1,1%      0,4%   0,4%   1,1%       0,0%    0,7%   0,4%    1,8%   1,5%       2,2%   1,8%   0,7%   0,0%   0,4%   0,4%   0,0%   0,4%      13,9%
+Tuesday
+dinsdag              0,0%   0,0%   0,0%   0,0%   0,0%   0,0%   1,5%    0,4%      1,5%   0,7%   1,5%       1,1%    0,0%   0,4%    0,4%   1,1%       2,6%   2,2%   0,0%   0,7%   0,0%   0,4%   0,0%   0,4%      14,6%
+Wednesday
+woensdag             0,0%   0,0%   0,0%   0,0%   0,0%   0,0%   1,5%    1,5%      1,8%   1,8%   1,1%       0,7%    0,4%   0,7%    1,1%   0,7%       1,5%   1,1%   0,7%   0,0%   0,4%   0,7%   0,0%   0,4%      16,1%
+Thursday
+donderdag            0,0%   0,0%   0,0%   0,0%   0,0%   0,0%   0,0%    1,8%      1,8%   1,1%   0,0%       0,7%    2,2%   1,5%    1,1%   0,4%       1,5%   1,8%   2,9%   0,0%   0,4%   0,0%   0,0%   0,0%      17,2%
+Friday
+vrijdag              0,4%   0,0%   0,0%   0,0%   0,4%   0,4%   0,4%    1,1%      0,7%   1,1%   0,7%       1,5%    2,6%   0,7%    0,7%   2,2%       1,5%   2,2%   1,5%   0,0%   0,7%   0,4%   0,0%   0,7%      19,7%
+zaterdag
+Saturday             0,7%   0,4%   0,0%   0,0%   0,4%   0,0%   0,0%    0,4%      1,1%   0,4%   0,4%       0,0%    0,7%   1,1%    1,8%   0,0%       0,7%   1,5%   0,4%   0,7%   0,4%   0,4%   0,0%   0,4%      11,7%
+zondag
+Sunday               0,0%   0,0%   0,0%   0,4%   0,4%   0,4%   0,0%    0,0%      0,0%   0,4%   0,4%       0,7%    1,1%   0,7%    0,4%   0,0%       0,4%   0,7%   0,4%   0,7%   0,0%   0,0%   0,0%   0,0%        6,9%
+Eindtotaal
+End total            1,1%   0,7%   0,0%   0,4%   1,1%   1,1%   3,3%     6,2%     7,3%   5,8%   5,1%       4,7%    7,7%   5,5%    7,3%   5,8% 10,2% 11,3%         6,6%   2,2%   2,2%   2,2%   0,0%   2,2%     100,0%
+
+
+
+                                                                    Amount              Gender
+                                                                    Road user           Male                   Female           End total
+                                                                    Driver                          46                   20                  66
+                                                                    Cyclist                           1                                        1
+                                                                    Cyclist, light                    2                   1                    3
+                                                                    injuries
+                                                                    Passenger                         1                   1                    2
+                                                                    Passenger,                        1                   1                    2
+                                                                    light injuries
+                                                                    Eind total                      51                   23                  74
+                                                                                                                                                                                                    24
+3: Identify coherent relations
+
+
+
+
+                                 25
+4: Set up hypotheses
+• Per type of crash: why does this conflict happen?
+
+• Most difficult part of the process!
+• Take into account (too) many variables
+• Watch out for fragmentation
+
+• Is a hypothesis even possible?
+
+
+                                                      26
+4: Set up hypotheses
+Example:
+• Hypothesis 1: Despite traffic
+  signals, this intersection is
+  not conflict free
+• Hypothesis 2: Inappropriate
+  speed of traffic from the
+  R71
+• Hypothesis 3: Poor visibility
+  and/or confusion of
+  direction of arrow traffic
+  lights (green <-> red)
+                                  27
+5: Test hypotheses
+Look at most common crash situation and test (in theory), or observe:
+• Same time
+• Same road condition + weather
+• Same road users
+
+Watch for:
+• Intersection design
+• Behavior and # road users
+• Intensities
+                                                                    28
+5: Test hypotheses
+Site visit
+
+Observing user behavior is important!
+• Speed
+• Manner of positioning
+• Manner of braking/stopping/accelerating
+• Vehicle categories (sedan vs SUV vs truck)
+•…
+
+Photo or video reporting is nice to have
+
+                                               29
+5: Test hypotheses
+Example:
+• Hypothesis 1: Despite traffic
+  signals, this intersection is not
+  conflict free
+• Turning traffic needs to give
+  way to traffic going straight
+  ahead
+• Traffic just passed several
+  conflict free traffic signals ->
+  creates expectations!
+• Hypothesis is correct
+
+                                      30
+5: Test hypotheses
+Example:
+• Hypothesis 2: Inappropriate speed
+  of traffic from the R71
+• Speed: 50 km/h, by traffic sign
+  C43
+• Close to other signalized
+  intersection
+• Too little space to reach high
+  speeds, except from the direction
+  of Kuringen
+• Speed measurements show no
+  problems
+• Hypothesis is incorrect
+
+                                      31
+5: Test hypotheses
+Example:
+• Hypothesis 3: Poor visibility and/or
+  confusion of direction or arrow
+  traffic lights (green <-> red)
+• Traffic signals to the left from
+  direction of Kuringen: no
+  separation from traffic going
+  straight ahead
+• Maneuver diagrams show no
+  conflicts with traffic driving through
+  red lights
+• More research for behavior
+  needed
+• Hypothesis is as of now incorrect
+                                           32
+5: Test hypotheses
+Supplementary research
+• Insufficient certainty?
+• Stop analysis
+• Start supplementary research
+
+Some possibilities
+• Check accounts of police report (confidential!)
+• Interview those involved, or survey residents
+• Ask road manager
+• Observe conflicts
+
+                                                    33
+6: Define measures
+Infrastructural measures
+Sensibilization
+Enforcement
+
+Measure conform the road function
+• Only aimed at crash causes
+• Mind potential side effects
+   • E.g. longer waiting times may lead to traffic jams
+• Take guidelines into account
+• Budget!
+                                                          34
+Summary
+   Collect data
+
+
+   Process data                                       End AVOC study
+                                                       No
+
+Identify relations   Supplementary research         Hypothesis correct?
+                          No
+                                                       Yes
+
+Set up hypotheses      Hypothesis correct?           Define measures
+                                              Yes
+
+ Test hypotheses
+
+
+
+                                                                          35
+Questions?
+

@@ -1,0 +1,306 @@
+UHasselt | IMOB | Intelligent Solutions in Transportation
+
+
+
+ITS workshop student solutions
+Assessment of ITS interventions
+Prof. Ansar Yasar • 7 October 2026
+These solutions follow the seven-page student workbook and cover both assigned cities. Compare your
+working as well as your final answers. The numerical results follow the stated assumptions; the written
+answers below illustrate sound reasoning rather than a single compulsory wording.
+All city figures and intervention effects are fictional teaching assumptions. Round final answers to two decimal
+places where needed, keeping intermediate values unrounded.
+
+Main results for checking
+ Indicator                                                           Hasselt                      Dubai
+
+ Incident delay avoided                                     1,125 vehicle-min/incident   6,750 vehicle-min/incident
+ Reduction in incident delay                                          75%                          75%
+
+ Current average passenger wait                                     5.50 min                     6.30 min
+
+ Average wait with regular service                                  5.00 min                     5.00 min
+
+ Saving per boarding passenger                                      0.50 min                     1.30 min
+
+ Daily passenger waiting saved                                 500 person-min/day          2,080 person-min/day
+
+ Net signal-priority benefit                                +14.50 person-min/event      −10.83 person-min/event
+
+
+
+How to interpret these results
+A positive benefit means time is saved. Dubai’s negative priority result means that cross-street users lose
+more time than bus passengers gain in that particular event. It does not mean that every priority request in
+Dubai would be harmful.
+The three interventions use different units and time bases. Vehicle-minutes per incident, person-minutes per
+day and person-minutes per event cannot be added or ranked directly. A larger number does not, by itself,
+identify the best investment.
+
+Guide to this solutions sheet
+Task 1 calculations and interpretation: pages 2–3.
+Task 2 calculations and interpretation: page 4.
+Task 3 calculations and interpretation: page 5.
+Example group recommendations: page 6.
+
+
+
+
+                                                                                                    Student solutions | 1
+UHasselt | IMOB | Intelligent Solutions in Transportation
+
+
+Task 1 Incident detection and clearance
+Workbook pages 2–3, questions 1–2. Only incident duration changes with ITS. Arrival flow and both
+capacities remain unchanged.
+
+Question 1 Growth and reduction rates
+Growth = (arrivals − incident capacity) ÷ 60.
+Reduction after clearance = (normal capacity − arrivals) ÷ 60.
+The inputs are vehicles/hour. Dividing by 60 gives vehicles/minute.
+
+ Calculation                                                      Hasselt                          Dubai
+
+                                                            (1,200 − 900) ÷ 60               (1,800 − 1,200) ÷ 60
+ Queue growth
+                                                             = 5 vehicles/min                  = 10 vehicles/min
+
+                                                            (1,800 − 1,200) ÷ 60             (2,400 − 1,800) ÷ 60
+ Queue reduction
+                                                              = 10 vehicles/min                = 10 vehicles/min
+
+
+
+Question 2 Current and improved conditions
+Largest queue = growth × incident duration. Recovery = largest queue ÷ reduction.
+Total queue duration = incident duration + recovery.
+Total delay = ½ × largest queue × total queue duration.
+
+ Result                            Hasselt current              Hasselt ITS        Dubai current         Dubai ITS
+
+ Incident duration (min)                   20                       10                  30                    15
+
+ Largest queue
+                                     5 × 20 = 100               5 × 10 = 50        10 × 30 = 300       10 × 15 = 150
+ (vehicles)
+
+ Recovery (min)                      100 ÷ 10 = 10              50 ÷ 10 = 5        300 ÷ 10 = 30       150 ÷ 10 = 15
+
+ Total duration (min)                20 + 10 = 30               10 + 5 = 15        30 + 30 = 60         15 + 15 = 30
+
+                                     ½ × 100 × 30               ½ × 50 × 15        ½ × 300 × 60        ½ × 150 × 30
+ Delay (vehicle-min)
+                                       = 1,500                     = 375             = 9,000             = 2,250
+
+Why ½? The queue rises steadily from zero to its peak, then falls steadily to zero. Its average size is half its
+peak. Total delay adds waiting across vehicles: average queue × time. One vehicle waiting 10 minutes
+contributes 10 vehicle-minutes.
+Hasselt: delay avoided = 1,500 − 375 = 1,125 vehicle-minutes per incident.
+Percentage reduction = 1,125 ÷ 1,500 × 100 = 75%.
+Dubai: delay avoided = 9,000 − 2,250 = 6,750 vehicle-minutes per incident.
+Percentage reduction = 6,750 ÷ 9,000 × 100 = 75%.
+Model conditions: no initial queue, constant flows within each phase, immediate capacity restoration, no
+diversion, no upstream blockage and no second incident. Restored capacity exceeds arrivals.
+
+
+
+
+                                                                                                        Student solutions | 2
+UHasselt | IMOB | Intelligent Solutions in Transportation
+
+
+Task 1 Interpretation and queue sketches
+Workbook page 3, questions 3–5.
+
+Question 3 Current and improved queue triangles
+
+
+
+
+Each labelled point is (time in minutes, queue in vehicles). The peak marks incident clearance. The final point
+on the time axis marks disappearance of the queue.
+Hasselt: current queue peaks at minute 20 and clears at minute 30; with ITS it peaks at minute 10 and clears
+at minute 15. Dubai: the corresponding times are 30 and 60 minutes, then 15 and 30 minutes.
+Why does halving incident duration reduce delay by 75%? Growth is unchanged, so half the incident time
+produces half the peak queue. With the same reduction rate, recovery also takes half as long. The triangle is
+therefore half as high and half as wide: ½ × ½ = ¼ of the original area. The remaining delay is 25%, so the
+saving is 75%.
+
+Question 4 Information and the action after an alert
+An acceptable answer for either city is: a detector or camera sends an incident alert with its location and
+timestamp to the control room. The operator verifies the event, identifies the response required and
+dispatches the appropriate team. The benefit depends on this operational response, not simply on installing a
+detector.
+Record incident onset, detection, verification, dispatch, team arrival and restoration of capacity. Compare the
+total onset-to-restoration time and its component intervals for incidents of similar severity, location and traffic
+conditions. This tests whether the assumed shorter incident duration occurs in practice.
+
+Question 5 Normal capacity equal to arrival flow
+The queue would not disappear under this model. Reduction = (normal capacity − arrivals) ÷ 60 = 0
+vehicles/minute. Every newly available space is used by another arrival, leaving no spare capacity to reduce
+the existing queue. Dividing the queue by zero gives no finite recovery time. Recovery would require fewer
+arrivals, greater capacity or another change in conditions.
+
+
+
+
+                                                                                                  Student solutions | 3
+UHasselt | IMOB | Intelligent Solutions in Transportation
+
+
+Task 2 Bus headways and passenger waiting
+Workbook pages 4–5, questions 1–4. Headway means the gap between successive buses at the same stop.
+
+Questions 1 and 2 Calculations
+Mean headway = sum of gaps ÷ 4. Average wait = sum of squared gaps ÷ (2 × sum of gaps). A long gap
+receives more passengers, each waiting half the gap on average. This is why its contribution contains gap ×
+gap ÷ 2.
+
+ Calculation                                                        Hasselt                      Dubai
+
+ Four current headways (min)                                      6, 14, 8, 12                4, 16, 6, 14
+
+ Their squares (min²)                                           36, 196, 64, 144            16, 256, 36, 196
+
+ Sum of headways / sum of squares                              40 min / 440 min²           40 min / 504 min²
+
+ Current mean headway                                           40 ÷ 4 = 10 min             40 ÷ 4 = 10 min
+ Current average wait                                       440 ÷ (2 × 40) = 5.50 min   504 ÷ (2 × 40) = 6.30 min
+
+                                                             (10 + 10 + 10 + 10) ÷ 4     (10 + 10 + 10 + 10) ÷ 4
+ ITS mean headway
+                                                                    = 10 min                    = 10 min
+
+ ITS average wait                                                10 ÷ 2 = 5 min              10 ÷ 2 = 5 min
+
+ Saving per passenger                                         5.50 − 5 = 0.50 min         6.30 − 5 = 1.30 min
+
+                                                                 0.50 × 1,000                1.30 × 1,600
+ Daily saving
+                                                             = 500 person-min/day       = 2,080 person-min/day
+
+Workbook illustration: gaps of 4 and 8 minutes give (4² + 8²) ÷ [2 × (4 + 8)] = 80 ÷ 24 = 3.33 minutes. Half their
+mean gap gives only 3 minutes and misses the extra waiting caused by uneven service.
+
+Question 3 Why waiting changes without more buses
+Both city patterns still average 10 minutes per headway. Regular spacing removes the long gaps that affect
+more passengers. AVL supplies bus positions and timestamps; dispatch software identifies uneven spacing
+and the dispatcher adjusts terminal departures. An arrival display alone does not regulate the service.
+
+Question 4 When the estimate may fail
+If passengers arrive shortly before a scheduled bus, their arrivals are not random and waiting can be lower
+than predicted. If a full bus leaves people behind, they wait for another bus and the formula understates
+waiting. Observe passenger arrivals, actual boarding times, bus arrival times and people unable to board
+during comparable periods.
+Both cases assume a repeating pattern, steady random arrivals, unchanged demand, boarding on the next
+bus and no onboard delay from terminal adjustments. The daily benefit concerns this stop only, not onboard
+time, costs or connecting services.
+
+
+
+
+                                                                                                     Student solutions | 4
+UHasselt | IMOB | Intelligent Solutions in Transportation
+
+
+Task 3 Bus priority at a traffic signal
+Workbook page 6. Calculate the balance for one complete priority event, including signal recovery.
+
+Worked calculations for both cities
+Bus benefit = passengers × seconds saved per passenger.
+Cross-street loss = vehicles × people per vehicle × added seconds.
+Net benefit = (bus benefit − cross-street loss) ÷ 60.
+
+ Calculation                                                       Hasselt                    Dubai
+
+                                                                    45 × 30                   30 × 25
+ Bus benefit
+                                                            = 1,350 person-seconds     = 750 person-seconds
+
+ People affected on cross street                             20 × 1.2 = 24 people      50 × 1.4 = 70 people
+
+                                                                   24 × 20                    70 × 20
+ Cross-street loss
+                                                            = 480 person-seconds      = 1,400 person-seconds
+                                                            (1,350 − 480) ÷ 60           (750 − 1,400) ÷ 60
+ Net benefit
+                                                        = +14.50 person-min/event    = −10.83 person-min/event
+
+Occupancy converts vehicles into people. A fractional average is possible because it describes many
+vehicles. Dividing by 60 converts person-seconds into person-minutes. The result is a combined time change
+across people, not the saving of each passenger.
+
+Should the controller grant priority
+Hasselt: yes, under the stated total-person-time objective and provided safety conditions allow it. The bus
+saving exceeds cross-street loss by 870 person-seconds, or 14.50 person-minutes.
+Dubai: decline this request under the same objective. The cross-street loss exceeds the bus saving by 650
+person-seconds. The negative benefit means an increase in total delay of 10.83 person-minutes. Keep the
+minus sign in the answer.
+
+An acceptable selective priority rule
+Consider requests from late or heavily loaded buses when cross-street queues are limited. Estimate bus
+benefit and cross-street loss before granting the request. Bus load or lateness can be part of a rule, but
+lateness alone does not demonstrate a positive time balance. Preserve pedestrian clearance and safe signal
+transitions.
+For example, holding Dubai’s other inputs fixed, more than 1,400 ÷ 25 = 56 bus passengers would be needed
+for a positive time saving. At 56 the balance is zero. This optional threshold illustrates the model; a real
+controller would need current measurements and safety checks.
+
+Assumptions and safe operation
+The model assumes one request, no overlap, the stated saving or delay for each affected person, and no
+additional affected users. Real assessment must check these assumptions. Signal priority adjusts normal
+timings within permitted limits. Emergency pre-emption interrupts the normal sequence for an exceptional
+request. A favourable time balance alone does not establish safety.
+
+
+
+
+                                                                                                  Student solutions | 5
+UHasselt | IMOB | Intelligent Solutions in Transportation
+
+
+Group recommendation Example answers
+Workbook page 7, questions 1–4. There is no single required intervention. I would accept a different
+recommendation if it uses the results correctly and explains the operating action, evidence and limitations.
+The examples below address all four questions.
+
+Hasselt example A trial of AVL based departure control
+1. Choice and evidence. We would address uneven bus spacing first. Regular departures reduce average
+waiting from 5.50 to 5.00 minutes and save 500 person-minutes per day at the modelled stop. Signal priority
+also has a positive balance of 14.50 person-minutes per event, but its event-based result cannot be ranked
+directly against a daily saving.
+2. ITS arrangement. Each bus sends its position and timestamp to dispatch software over the
+communications network. The software identifies the gaps. A dispatcher adjusts departures at the terminal
+and monitors whether buses maintain the intended spacing.
+3. Assumption and trial evidence. The estimate assumes random passenger arrivals and no onboard penalty.
+Collect bus arrival times, passenger arrival and boarding times, and any holding time with passengers aboard.
+Compare similar weekdays and service periods with similar demand, timetable and road conditions.
+4. Practical concern. Terminal adjustments may disrupt driver breaks or connecting services. Agree operating
+limits with dispatch staff, protect scheduled breaks and record missed connections during the trial.
+
+Dubai example A trial of faster incident response
+1. Choice and evidence. We would trial faster incident verification and dispatch. The assumed change
+reduces delay from 9,000 to 2,250 vehicle-minutes per incident, avoiding 6,750 vehicle-minutes, or 75%. The
+supplied bus-priority request increases combined delay by 10.83 person-minutes per event, so we would not
+grant that request under the time-saving objective.
+2. ITS arrangement. Detectors or cameras send a location and timestamped alert to the control room. An
+operator verifies the event and dispatches a response team through the communications system. The team
+reports arrival and restoration of capacity.
+3. Assumption and trial evidence. The 15-minute improved duration is an assumption. Record onset,
+detection, verification, dispatch, arrival and restoration times. Compare incidents of similar severity, location,
+time of day and traffic demand. Check for diversion and upstream queues, which the simple model excludes.
+4. Practical concern. False alerts can waste response resources and rushed clearance can create safety
+risks. Use an agreed verification procedure, retain safe incident-management procedures and measure false
+alerts and response workload.
+
+Class comparison
+Prepare a two-minute explanation linking the problem, two results and the proposed action. The cities differ
+because their supplied flows, headways, demand and cross-street effects differ, not because a city name
+determines performance. A common investment appraisal would additionally need incident frequency, vehicle
+occupancy, priority-event counts and costs. Avoid adding benefits that overlap.
+
+
+
+
+                                                                                                  Student solutions | 6
+

@@ -1,0 +1,520 @@
+Okay, so we now move on to the next set of discussion which is more about trip generation
+Okay, so today we will discuss this trip generation further and then in the
+In the next session
+We will try to discuss few exercises in relation to trip generation because the next class is basically a work session
+So without wasting any time we move on
+To discuss this production attraction, which is trip generation
+So some definitions what influences production and attraction. I think I have discussed most of these points already
+But we will go over them quickly and then what kind of models that are actually used in order to
+To model these phenomena of trip generation, which is production and attraction
+So there are two types of models that are used in practice, which is linear regression model and
+Category models so we'll discuss both of these in the in the in the next few slides
+And then the last step, which is the balancing of production and attraction
+So if the production and attraction are not balanced, how we can balance them so that it can be so the output of the trip generation
+Can be actually used in the latest stage
+Okay
+So the goal here is to prediction of total number of trips produce attracted for each zone of the study area
+So there are two types of models that we will develop in the trip generation stage
+one is for production and then another one is for correction and
+It is useful to make a classification according to movements different classification office
+So
+So trip arises when a person moves from the place where he performs a certain activity under the place where he performs
+Okay, so for example, I moved to university to actually deliver lecture
+So I was previously at my home and then I move I made a trip in order to reach to university to actually do a particular activity there
+So is starting point of my trip is known as origin and point of my trip is known as destination
+And if my trip origin and destination are in the same zone
+Then it is known as intra-zone of trip for example
+There is a zone boundary and I am traveling within a zone boundary as well
+Okay, I'm not going out of my zone of boundary
+So those trips are known as intradone strips. For example, you are just going to a particular
+Shop, which is just a few steps away from your home
+So and it is considered within your zone as well. So
+it is
+it is
+Known as intradone trip trips from a to a okay, so origin is same and destination origin and destinations are actually same
+However trips, which is actually occurred between the two zones which are different then it is known as interzonal trips and usually
+When we when we talk about trips, it is basically interzonal trips not intradonal trips
+Okay, so
+So here you we understand first some classification of the trips. So there is a home-based trip
+there is known home-based trips and
+and
+And the goal of the trip which is also known as a trip motive. So what we mean by home-based trip
+trip which is
+originated from home or
+destined from home is
+Is known as home-based trip
+All of the trips where each end of the trip is not home
+The particular end of the trip is not home that is known as the non home-based trip
+Okay, so there is also a concept of tour as well
+Which is the combination of various trips
+So number of trips of which the first one is start at home and the last one also end there
+So we define a tour in a way that
+Your origin and destination points are same and in between there may be many trips as well
+Okay, so you start for example, I came to I went to university and then from university
+I came back home. So it is considered as one tool
+okay, that consists of two trips and
+Sometimes I also make a tour from a work location as well
+For example, I started my trip from a work location my office
+Okay, to go to somewhere which in order to take a lunch and then come back home come back to workplace again
+So this is also a kind of a tour as well, which is known as work-based tool
+So usually we have home-based tours and we have work-based tours
+So it is possible that you may have multiple stops in between in the home-based or work-based tours
+In the next slide, we will do more sort of like
+go over these concept and
+You can see in the diagram. Where is there is a home and
+There's a work location also there as well and
+It is a shopping mall. There's this board saw and consider that all these trips are
+Interzonal trips. Okay, all these places are in different zones
+So you started your first trip from home to work. Okay, and from work to
+You actually went to shopping mall to buy some groceries, let's suppose and then you came back home again and after
+Resting at home for some amount of time
+Then you actually perform another tour
+Which is another trip towards the sports hall and you play at some sport
+You do this particular activity there and then you come back home again
+Okay, so this could be a usual daily activity pattern of an individual. Okay, how we actually move
+So what are the the trip classification here
+So the first trip is because one of the end of the trip is home. That's why it is home-based trip
+Okay, similarly
+If you talk about the second trip, there is
+there is
+The any end of the trip is not home. So it is known as non home-based trip. Okay
+but the first trip was actually towards work and
+because
+many people are actually in the in the study area or
+Usually do a work because this is a very important activity most people are actually doing so that is why we have a
+Very clear categorization of these kind of activities
+Because people are actually moving toward work and that actually create this morning peak condition
+So that is why we are dealing with such kind of trips in in a in a separate category
+So so we have a classification as home-based
+Work trip, which is the first trip
+similarly
+From work when you went to shopping mall
+So either of the end of the trip is not home. So it is non home-based trip
+Okay, it is generated at workplace and it is ended at a shopping mall
+Similarly, you have another
+Trip as well, which is trip number three it one of the end of the trip is home
+So but it is not originated from the workplace. So this kind of trip is known as home-based other trip
+Okay, so apart from work we we define all motive as others
+And the and the trip number four trip number five
+These are one end of the trip is home as well. So these are home-based, but the purpose is different
+So different than work. So it is home-based other trips
+Okay, so this is how we
+classified
+the trips as well
+between the zones
+that you can see a home base trips non home base trips and
+So you you can see some some
+classification as well which is HBW NHB HBO
+Okay, so HBW is home-based work trip
+NHB is non home-based trip and
+HBO is home-based other trip
+There is also a possibility that from workplace you went to a lunch and then you come back to workplace. Okay, that is
+You can see in this particular slide. So you went to a lunch place and then you come back to workplace as well
+Okay, so this could also be classified as
+Non home-based trip and this is also a non home-based trip as well
+Okay, however, this is what we mean by the work base tool
+okay
+Which is
+Started from the workplace and it is ended at the workplace. However, if you if you talk about
+the
+This one this slide
+Which is
+This contains in the daily activity pattern. They are two tours. For example, one tour is started from home
+You went to work you then go to shopping and then you come back home again
+So you started from home and ended at home. So this is one particular tour as well
+And this is another tour as well, which is I started from home again and it is ended at home
+So that entire daily activity pattern contains many tour
+Okay, so this is what we mean by the tour definition that you have seen earlier
+Okay, okay, so it is further
+Okay, so now we come back to our trip generation stage again, which is
+production and attraction
+So the production is dependent on
+Various characteristics household for example their income their composition for example, how many households?
+How many members are actually living whether the household composition is actually based on?
+To adults which is just a husband and wife or there is a child exists
+so if there is a child exists there may be more trips because
+In order to actually fulfill the requirements of the child. He may need to go to school or somewhere
+Okay, so the composition may cause different patterns in terms of in terms of number of trips, okay
+And how many persons are actually living which is the household size?
+Some personal characteristics of
+also cause
+Production for example different age gender work status car position if you have a car
+You tend to actually travel more because it is easy to travel
+and
+if you are working then
+Your trip pattern would be different if you are a student your trip pattern may be different as well
+Okay, so all these characters six are actually
+Causing some sort of like
+Different patterns in terms of trips
+That the person is actually doing in order to fulfill it their needs and
+That leads to different kind of like
+Production from from from the zone as well
+Furthermore in the production stage
+We also consider the characteristics of the zone as well would be land use and land price urban density or
+The total population of the zone as well a population density of the zone as well
+Land use may be characterized as as a zone which is just a residential zone
+So there may be very high chances that it produce more trips because from residential area in the morning
+There will be much larger trips whether actually produced towards the workplaces
+Okay
+And and land price
+Could also be one of the characteristics that could be used in order to define production
+accessibility is also a
+Concept that has been used in order to to model production for example scope and quality of the transport modes
+Available from the zone. Okay. So for example, they are no public stops available to a particular zone
+So the accessibility is very limited. So there are high chances that
+Only a few individuals will actually travel there where they
+Because the public transport mode is not available or maybe they are actually using different modes. So accessibility could cause
+different production
+from a particular zone
+however
+This accessibility is actually used very rarely in the production model usually the characteristics of zones and
+Characteristics of households or persons are actually used
+the accessibility notion is actually used in trip distribution and and
+and model split stages. So this could be a major shortcoming and
+Because the production model is not sensitive to the changes in the in the transportation
+for example
+We decided that
+In that from the next year onwards
+There will be a new route of public transport that is passing through these these these zones and previously
+The zones are actually not having any kind of like public transport bus stops or transport or route. So
+If in the more if in your model this this accessibility notion is not there
+then
+You won't be able to actually major the effect of that introduction of the transport
+Public transport route into the production stage. Okay, so that effect will not be present
+So your model is insensitive. So this could be a major shortcoming. However
+People try to understand more in terms of how the production model needs to be developed and whether we
+Can actually use accessibility some more sometimes it has been used sometimes it has been ignored, but you know that what is the
+Result of that particular ignorance if you if you are not using accessibility
+You are not able to to to see the the results of the model which is based on
+Any changes in the transportation system?
+Okay, so what influences attraction it has number of jobs that a particular zone has have
+Okay, or or offering again land use in terms of how many
+Surface area is of industry how many surface area of education or how many schools are actually there or how many universities are
+How many
+Education units to be more more precise. Yeah, how many education units that a particular zone is actually offering
+How many shops are there? How many other services that the land use can actually provide?
+Whether there is any recreational area as well and what is the extent of that recreational area?
+What type of that recreational areas and again urban density or population density?
+So these are the usual factors that
+Used in the in the attraction models along with the accessibility as well
+So in attraction usually people have realized the importance of accessibility and it has been used in the models as well
+Okay
+Okay, so the previous slides mostly concerned about
+Person transport. Okay, we are just talking about how many trips
+Is originating from particular zone in terms of household characteristics or in terms of the land use characteristics for particular zone
+But there are other kind of like trips which are which can be produced
+based on the freight transport and again
+We are using various factors in order to describe what could be
+the
+the
+contributing factors to to
+To freight transport for example number of employers for company
+revenue of a company type of a company build surface
+accessibility of company as well above in question factors can apply to both production and production
+And freight transport is sometimes important because it it plays a huge role in in traffic and transport policy
+In usual transport model sometimes it is ignored
+In a way that we just use a percentage of freight transport at the very last stages and artificially introducing
+Those freight transport into the model, but sometimes
+If if your modeling framework is very detailed, then you again for freight transport
+we have you start with
+trip generation stage and then trip distribution stage and
+And maybe because it could not be using any
+Model split because all of them are actually based on
+based on trucks on the road network
+So so there is no model split concept within the freight transport
+Because the mode is already being defined, but other stages are actually important
+You can see from the last point is that freight transport accounts for around percent on the main road network
+Okay, so it is a it is a kind of traffic
+Which is usually ignored, but it should not be in in the transport model
+Okay, so the important thing in now is to understand how we can use linear regression model to
+To develop production and traction models. Okay
+So regression model, you know is basically based on an independent variable
+Which could be more independent variables, for example x1 x2 x3 there are all independent variables
+And y is dependent on these x variables. Okay
+So y is a dependent variable x1 x2 x3 are independent variable
+So what we try to do here is that
+We we we define y as our trip production
+Okay, so the trip production could be at zonal level or it could be at
+household level, which is this aggregated. Okay, usually
+Production models are actually developed at a household level and sometimes it is also
+developed at a zonal level as well
+So if if they are at zonal level, then it is known as aggregated production models
+If they are household level, then it is known as
+Disaggregated models, but for household level you need to have
+Information about household as well
+If you don't have information about household for example household income
+household size
+household composition
+If you don't have these kind of variables
+Then you actually rely on zonal level models or aggregated models
+So y here is your dependent variable, which is trip production
+And x1 x2 x3 are various factors based on which your y is dependent
+Okay, and this beta naught is known as the constant of the model intercept of the model as well
+Beta 1, beta 2 and beta 3 is presenting the effect of each variable
+On to y
+Okay, it is a marginal effect of each variable on to y
+So if you consider all
+Variable constant
+Then one if you increase
+x1 to one unit
+How much change it will occur in y it will be equals to the beta of that particular variable
+So that is why it is known as a marginal effect
+Of a particular variable on to dependent variable. So this is the interpretation of
+Your betas, which is the coefficients of your variables that and and
+In order to develop a model what we do basically is to estimate
+These coefficients. So this is our main function when we try to develop a model
+We already know the data of trip production. We already know the data of
+Various influencing factors
+We relate them to each other and try to estimate these betas
+and once we knows betas then we have a complete relationship and
+Then this particular model can be used for future stages in order to put the x1 x2 x3 of the future
+Uh
+Stage in order to actually get the value of y for
+For that particular future years
+So this is why the models are actually being developed
+Okay
+There is also a category model as well
+It is
+a method
+I would not say it is now a new method because it has been originated since 60s
+But it is another method that could be decide immigration. Okay
+Mainly it is used for production, but also I have seen models which are for attraction as well
+Okay
+It is like it seems very complicated to you in terms of the notifications that have been used
+But the idea here is very simple and I think before explaining
+These expression to you we should go into the next slide to actually
+See what is the basic idea?
+So basic idea is that you stratify
+Your data into various categories and for each strata
+You have the
+The
+trip generation rate or average trip generation rate
+so
+The assumption of this category model that you should know average number of trips
+Uh to a particular household strata
+For example, if you see red numbers
+in this particular matrix
+Or before explaining those red numbers
+What I mean by strata is for example, you are trying to develop a production model
+at an household level
+And you have just only two characteristics of household
+Which is the car ownership
+of the household and the number of
+persons
+Which are actually present or living in a household
+And then you categorize and that is why you this particular kind of like model is known as category number
+So you categorize as zero cars one cars and two or more cars
+Similarly in terms of the number of persons that are living in a house
+You categorize as one person house two person house and three person house
+So
+So for
+These kind of strata
+You need to know what is the average number of trips that are actually produced for example a house
+that contains zero cars
+and that
+And only one person is living how many average number of trips that are actually producing from such houses
+This is what we mean by
+the t
+to the power p which is p is here as
+A motive so it is an average number of trips
+For example, our motive is just work here at the moment. So average number of trips
+Average number of trips
+That are being generated from a particular household
+Okay
+H here is a particular type of household
+And the and the type is actually defined based on zero cars and one person
+So all those red numbers that you can see in this particular table are actually defining those
+Average number of trips. Okay
+This is also known as trip rates average number of trip rates
+and
+What we do next is
+multiply
+These average trips with a particular factor and what is that factor?
+How many such houses are there in our study area?
+example
+The house that has zero cars and have one person. They are 40 numbers in your study area
+So you multiply 40 with 0.0
+And this 40 is actually represented here in this
+Notation as the factor a i number of household of type h in zone
+In zone i zone could be your study area as well
+So it is basically a multiplication of these two numbers
+And then you need to add all those
+Multiplications together for example 40 multiplied by 0.0
+and then you add
+What is the result of 15 multiply by 0.5 and then you add further?
+What is the result of 11 multiply by 0.9?
+and so on that you so it is kind of like known as
+First you do a product of the two numbers and then you sum across all those
+products that you find out so it is basically
+a multiplication between the two numbers which is red and
+Green and then you basically sum across all those numbers
+So if you multiply these numbers together
+And then you sum them
+The total will be 212 trips. So this is what we mean by the trip production
+So the category model is defined based on
+The the first thing
+You need to know is the household stratification or whatever the stratification that you are actually using
+And the average number of trips that these instead are actually producing
+And also you need to know how many of such
+Household are there in your zone or in your study area
+So you but basically multiply these two numbers together and then sum across
+all
+Instead that you have
+So so this is 212 trips that you actually obtain is basically
+First you do the product and then you sum
+Okay, so what is the advantage using a category model
+So you are using grouping of household, which is independent of the zoning system
+Okay, so for each zone you can have a same kind of like
+Category model and you can use the same same model to
+To find out what is the production of of
+From each zone
+and
+Another advantage is that
+There is no assumption about the form the relationship between response and explanatory variable
+And what we mean by that
+In in linear regression model, you are assuming that there is a linear relationship between
+Your y and a particular x variable. So that is why it is known as linear regression model
+Okay, however here it is not necessary the relationship could not be linear for example
+The trip rate could be
+Not linearly increasing from zero cars to one car or two or two or more cars
+So it is 0.0 for one car. It is 0.4 and for two or more car. It is 1.1
+So the relationship is not linear if you just talk about one person household
+Similarly across the person of household, which is having zero cars again the relationship is not linear
+So it is not necessary to have a linear relationship
+Or any other kind of like a relationship. It is just based on an average
+number of trips that are actually produced
+Or that are being used
+Average number of trips that are actually being generated from every data of the household
+Okay, so what are the disadvantages
+The disadvantage of this model is that there is no extrapolation possible outside the chosen stratification
+For example, once you have defined your list data, which is based on this
+Then you cannot have a household which is of four persons or or five persons
+So usually what we do is we define the last category as a non-ending category
+So that is what you can see here two or more cars three or more persons
+Okay, so last category is always an open ending category
+In order to address that particular limitation
+So if you if you do not have for example, zero one car and two zero cars one cars and two cars
+Then you cannot have
+Fine then it is difficult to actually define a production
+For the household which is having one person it contains three cars, let's suppose
+Because you don't have this particular feature in your category model
+So no extrapolation possible outside the chosen stratification and the the remedy is that you have your last category as non-ending category
+Very large samples needed at least 50 observation needed per stratum
+For example of 100 a strata minimum sample size of 5400 probably more due to school distribution
+Okay, so how we find out these numbers which is representing here as red
+It is obviously you need to
+to do a particular survey of
+Of a particular of your study area and you find that kind of household
+Which is actually
+Representing your stratification
+For example, you need to find out household that have zero cars and have one person and then for each
+Such household use you ask how many trips
+Uh, they are actually producing
+And then you take an average of it
+Okay, so what it says that
+You have to have at least 50 observation to have a particular very good average
+Okay, so let's suppose if you have more strata
+Your sample size will be will be more in order to actually define that average rate of trip
+So this is the second point is
+Is about disadvantage of this kind of model
+No effective way to choose a stratification variable. So this is all sort of like based on intuition that you
+You
+You choose a variable and how you can categorize that particular variable
+And suppose you want to increase the number of stratification variables their sample size must increase enormously
+For example, suppose there is one extra variable with three levels that play along
+That is 324 strata from at least 5400 to 16200 observation
+So if you increase your variable if you increase your categories of the variable
+Your sample size requirement will be much much larger
+So we stop here until
+Okay, so if you see the last slide
+Balancing is something which is
+Or
+If you can also join through blackboard session as well, okay, if you do not have the
+The system with you you can join through your mobile
+So what we mean by balancing is that when
+There when the production and attractions are not consistent
+Or which means that the production from all loans, okay, so how we define productions
+Trips which are actually
+Originating or producing from a particular zone. So let's suppose in your study area
+There are five zones and they have produced some trips
+Okay, and if they are not equal to
+Then total number of trips that are attracted to all zones in your study area
+Then there is an inconsistency that has been introduced
+in your
+First stage which is trip generation
+And you need to balance that inconsistency, okay
+Which means production and attractions
+Are not equal
+You also see the submission sign as well in the presentation, which means that you need to sum
+All the trips that are produced from different zones
+Together and that some needs to be equal to all the trips that are attracted to all the zones in your study
+Okay, so there is a submission sign as well
+That means we are talking about total number of productions
+And total number of attractions
+And this should be equal to each other
+Okay
+Yeah
+I just black hole question all the way, but I cannot project my screen
+Yeah
+Just wait for me for one minute here. Those who are following online session
+Okay
+Oh, I need to
+Oh
+Wait, so just
+Thank you very much
+Okay
+Sorry for this small introduction, there are some guys up here
+Who are checking the system. So now it is working well
+And everybody could follow
+Okay, so this slide says that production needs to be equal to the attraction which is from all zones of your study area
+and
+And if they are not equal to each other, then there is some problem
+There is some inconsistency and we need to actually remove this inconsistency
+So there is one method that has been defined in the literature
+in order to balance that particular inconsistency, which is
+Based on the model that has been
+Giving you a total number of productions
+So what we do basically is to find out this particular
+Multiplying factor, which you can see in the bottom of the slide that is alpha
+It is equals to t divided by the total number of attractions and what is t is basically the total number of productions
+So what you do basically is try to
+Find out the ratio between these two quantities that you can see in the equation
+Okay, always put production on top
+why
+because
+it has been believed that
+the
+The total number of productions or the model that are producing productions. For example linear regression models or category model
+They are more reliable
+compared to the attraction model
+okay, because
+To obtain the parameters or to obtain the variables that are actually used in production models is much more convenient
+and much more
+You can say reliable variables
+So it has been believed that
+That these models can actually produce better results compared to the attraction models. So we see that
+the productions are
+more
+or you can say
+More appropriately predicted from the models compared to attractions
+And that is why what we do is we divide production
+Total number of production with the total number of attraction to get a factor and that factor needs to be multiplied
+by
+the attractions
+in order to make it consistent with
+With the production
+We will do one particular problem in relation or exercise in relation to death in the
+In few moments and in this way we try to balance between production and attraction
+Okay
+So this alpha needs to be multiplied by
+attraction of each zone
+okay, so once you multiply
+then
+Attraction may be increased for each zone or it may be decreased depending upon what is the value of alpha you actually open
+For example, if the productions are larger compared to attraction the alpha value will be equals more than one
+And for each zone attraction you need to multiply with those factors with this particular factor that you obtain
+So in this way you are increasing number of attraction to each zone and then when you
+Make a submission it will be equal to the total number of production
+Okay, and if this alpha is less than one
+Then all of your attraction that are produced from each zone needs to be reduced by that amount of factor
+And then you need to actually submit and see whether it is equal to production as well or not

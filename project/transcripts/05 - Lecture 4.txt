@@ -1,0 +1,390 @@
+Last time we have actually discussed strip distribution modeling and that was part one
+of that particular model and in which we have actually discussed the growth factor model
+and what are different variants of growth factor model that you have seen.
+For example, just a uniform growth factor model you have seen also singly constrained
+growth factor model you have now you have also seen doubly constrained growth factor
+model and this was we have actually done few exercise in relation to doubly constrained
+growth factor model.
+So now we move on to part two of strip distribution in which we will discuss another type of model
+that is used for strip distribution and usually it is known as gravity model and because of
+the word gravity model it is basically inspired from the Newton's law of universal gravitation
+and you can all you can see that there are two bodies which have some force of attraction
+between them and this force of attraction between them is actually proportional to their
+masses m1 multiplied by m2 and it is inversely proportional to the square of the distance
+between them.
+So this is the kind of a model that was proposed by Newton and then that model becomes an equation
+by a gravitational constant okay so you multiply by gravitational constant.
+So based on the similar notion the trips between the two zones which is what we trying to actually
+find out here which is Tij is basically being predicted.
+So what are the I mean instead of masses because for two zones we cannot use masses so instead
+of masses what we do what we use is the productions of the two zones.
+So you can see in the first formula that has been proposed by an author or researcher in
+1955 it is very similar to what you can see in the in the case of universal sorry Newton's
+law.
+So instead of masses they have used number of trips that are actually produced from I
+and number of trips that are produced from J as an equivalent proxy to masses of the
+two zones okay and then they have also used the distance between them which is the distance
+from centroid of one zone to centroid of another zone okay so this is Dij and you can also
+see the square so very similar to what you have seen in the equation of Newton's gravitation
+and it is being multiplied by a particular constant as well which is alpha so in order
+to find out trips accurately you need to actually estimate this alpha parameter okay.
+So it was too simplistic and in second attempt it has been further modified.
+So instead of now using the production of two zones the approach that has been proposed
+later on in the second attempt is that you are using production of the first zone and
+the attraction of the the end of the zone for which you actually wanted to know what
+is the trip distribution between zone I and zone J okay so you see symbols O I and D J
+so O I stands for number of trips produced from I and D stands for number of trips distance
+towards J so this has been used as a sort of replacing the masses in the Newton's gravitational
+law and instead of just using the square of the distance they have still followed the
+same parameter which is distance however instead of using the square they have used the value
+n so this n can be from 0.6 to 3.5 so so so you see now the number of parameter has been increased
+in order to find in order to actually apply the second attempt so you also need to estimate
+alpha and you also need to estimate the value of n this should be between 0.6 to 3.5
+so so instead of just having the alpha coefficient for the expression now you are actually estimating
+two variables alpha n and n in order to distribute trips between them for the whole study area
+however in the third attempt this model has been further improved and now
+in the denominator previously we were using distance but now instead of a denominator
+actually multiplying a kind of a function with the same values that you have in the numerator
+and that function is actually known as the cost function okay the cost function is cij
+cij is a cost between origin i and destination j and it is following a particular functional form
+we will discuss what will be that functional form is in a few minutes or instead you can see in the
+in this slide as well so this cost function can have an exponential function okay and this
+exponential function is minus beta times cij this cost function can be a power function
+and if it is a power function then it is what you see similarly in the second attempt so instead
+of distance now we have actually changed as cij and because now this is actually just multiplying
+with alpha times oi and dj factor so that is why you see the power as minus n okay so it is very
+similar to the formula that you have seen in the second attempt okay almost the same formula but
+only distance has been changed with with cost that's the only difference
+similarly we have
+another expression for the cost function which is the combination of the exponential function
+and power function so both of these functions are combined together and we develop another
+function which is known as the combined function so in some studies they have used this exponential
+function in some studies they have used power function and you are also can able to use combined
+function as well so the idea is the same here that as the cost between the two zones increases
+there is lesser number of trips that are being going from zone i to zone g okay so
+we move on to the next slide and see how this cost functions are actually behaving
+so here in this graph you can see some some example of the cost function that are being
+used in various studies for example you can see that as the trip cost increases
+the value of this cost function decreases okay and if you see this formula
+where it is actually multiplied so the cost increases the value of the f
+cij will actually decrease and it will actually decrease the number of trips between the two
+zones number of trips between i and j so the theme is saying that you have
+some parameters that is representing masses in the Newton's gravitational law
+and you have some some other parameter that is actually reducing the number of trips
+which is actually there is some force of attraction there are some parameters that
+are actually explaining the attraction and there are some parameters that are actually
+explaining the deterrence between the two zones okay so in order to replicate the
+notion of attraction what we are actually using is the number of trips generated from i
+and number of trips attracted towards j so if both of these values are higher that means
+there will be higher number of trips between i and j and if the distance or any sort of cost
+which is a deterrence function is increases okay so the value of this deterrence function decreases
+and it is actually reducing the trips between i and j so the third attempt is being considered as
+a more sort of like a rigorous attempt in which you also need to find out values of alpha and
+values of beta as well and sometimes if you are using power functions then you need to find out
+value of n and if you are using combined function then you are playing with three parameters alpha
+beta and n as well okay so more sort of like estimation is required
+okay so come back to this particular diagram so you see is that all functions for example the
+exponential functions and also the combined function that you can see which is the the
+graph that is following a skewed bell shaped so for the first 20 minutes if the trip for the
+first 10 minutes if the if the trip cost increases this value is also increased however
+as soon as the trip cost is more than 10 minutes the value are decreased very sharply
+okay so the idea behind the combined function is that when the travel time between the two zones
+are very small or yeah like the travel time between the two zones is in the range of 0 to 10
+minutes and if within that those 10 minutes if it is increasing the value of the the function
+is also increased okay however as soon passes 10 minutes or that particular threshold value
+it is keep on decreasing so the combined function at this notion however all other functions
+that you can see which is the the power function as well as the exponential function with different
+beta values the beta values here you can see is minus one as well and minus 0.01 and then minus
+0.3 so for all these beta values the the value of fcij is with increasing the cost
+the value of fcij is always decreasing okay
+okay so why we are actually saying that we can use cost because
+instead of using a distance the cost the thing which is actually explaining the distribution
+of trips very well and this cost contains and sometimes this this is not just only a monetary
+cost but it is a combination of various parameter that are that are kind of a parameter which are
+actually representing a deterrence between the two zones and those parameters could be distance
+travel time and also the monetary cost and sometimes you will see that this cost is is
+measured only in travel times this cost is measured as a combination of travel time and the
+monetary cost and this cost is measured as a combination of distance travel time and monetary
+cost okay so all these parameters are combined together to develop one particular equation
+that is representing a cost however in this graph that you can see below the cost is expressed in
+terms of minutes so they have used travel time or they have used they have converted this monetary
+cost into into time units which is in minutes so this is also possible
+okay so without going into the very deep discussion of how this cost needs to be
+evaluated in terms of travel time monetary cost and linear combination we will see
+that how this given model is is being used in the trip distribution modeling and
+and what are the steps that you need to perform in order to calculate tij
+which is the number of trips between origin zone i and the destination zone j
+okay so we move on to the slide to represent the further modification in the gravity model
+which is the modification which is similar to what you have seen in the doubly constrained
+growth factor model so instead of this proportionality of constant alpha we are now using ai and bj
+okay so this ai is the origin specific
+balancing factor and bj is destination specific balancing factor
+so in the case of the the growth factor model ai was denoted as origin specific growth factor
+and the bj was actually known as the destination specific growth factor so instead of growth factor
+we here we are actually using the term balance factors okay and because we are actually now
+introducing these balancing factors origin and destination is specific so you have to actually
+perform the similar sort of like iterative mechanism in order to find out tij or in order
+to apply this this thing in order to actually find out this tij based on the gravity gravity model
+okay so this so the the the idea remains the same that in order to do the first set of iteration
+you set your bj equals to one and update ai then you use the just the calculated value of ai
+update pj and continue until the convergence is achieved we will do some exercises in relation
+to this notion to see how this needs to be applied okay so we see one another type of example in which
+the gravity model has been achieved and then we will see how we can use whatever is available
+data in order to find out the trips between the two zones
+so what it says that remind the distribution using a gravity model with cost function
+so the cost function is an exponential function and the value of beta is also given okay which is
+0.10 and the cost matrix which is the cij the cost between zone i and zone j is actually given
+so so in order to apply the gravity model in order i mean if you if you remember in the case of
+growth factor model you need to have this base matrix okay which is a base origin destination
+trip matrix but for gravity law or sorry for gravity model we don't need this base matrix
+but we need the cost matrix okay the distance between the two zones or the travel time between
+the two zones or cost between the two zones in any units okay and this matrix will actually define
+how we will distribute the trips between the two zones this is the idea of
+of the gravity model so instead of using the base matrix we are using the cost matrix okay
+and here the cost matrix is defined in terms of
+travel time and therefore all the values that are actually given between the two zones for
+example one to one the travel time is actually given as three minutes one to two it is 11 minutes
+and remember one more thing that this is if you are talking about trips which are actually
+going from zone one and destined towards zone two you're talking about the centroidal travel times
+okay which is 11 minutes it is given but if you see that the travel time for zone one to one is
+also provided and what we do is we need to find out how many trips which are actually going from
+zone one and they are also destined in zone one as well and how much is the travel time and we do
+an average of that travel time to give you one number and that is what we mean by this three
+minutes here okay so for example if you're talking about distance then you always need
+to measure in terms of centroidal from centroid point to centroid point okay in travel time you
+have a luxury that you can use an average value of the trips travel time that the that has been
+actually observed from for various trips so in this way you actually need to develop your cost
+metrics and along with the cost metrics you also required whatever the trip generation model is
+actually produced which is the productions and the attraction values so this is also being used
+in order to distribute the trips according to this cost metrics and what is our target value in
+terms of production and attractions okay so sometimes this cost metrics is also known as
+a scheme metrics okay so either they are actually familiar with the scheme metrics sometimes this
+cost metrics is also known as level of service metrics okay so they are various names for the same
+kind of like a matrix sometimes it is known as level of service metrics sometimes it is
+known as a scheme metrics and something is known as cost metrics so you need so these these terms
+are actually used interchangeably and the the meaning is is actually the same the idea is that
+they are representing zone to zone cost in terms of minutes in terms of distance in terms of
+monetary cost or in terms of some combined values which is based on distance travel time and and the
+monetary cost okay so what we need to do that we need to use this exponential cost function
+okay which is exponential of minus beta times cij and what we need to find out is to make sure
+that there is a maximum of one percent difference with the given target value so whatever values
+that you obtain as sum of the trip produced from zone one two three and four and you then compare
+it with the target the difference should not be more than one percent same is for destinations as well
+also determine the total number of trips categorized according to the following cost interval
+okay so they have also asked you that regardless of the zones they have asked you that for the
+following cost interval for example one to four if the cost is one to four how many trips
+that are actually categorized according to that particular cost interval so we will see how we
+will answer this this specific question as well okay so how you can
+how you can actually do the calculation in relation to this particular problem
+the first step is to set up a matrix with the cost function values as input
+then determine the base matrix by using a growth factor model based on the total number of trips
+and the total function value so you have this cost matrix okay which have the units in minutes
+so you just use this the exponential function which is provided to you
+having a beta values as 0.1 so and use a cij value which is 3 so 0.1 times 3 which will give you
+point 0.3 I guess so 0.03 and then you take an exponential of minus 0.03 that will give you
+these numbers okay so you just need to apply this formula for each cost
+entry which is provided in for this matrix and then you calculate what is the exponent
+of minus beta time those cijs okay and then you also need to take a sum across the row and sum
+across the column and you have the final value which is 5.71 as well okay
+so once you have that performed at a step now the next step is to prepare the base matrix
+so first calculate the cell ratio with which you must multiply each cost function value
+and then perform that multiplication so you know that your total number of trips
+that are actually performed in this area is 1962 and you have the total cost value
+total cost function value which is equal to 5.71 so you take a ratio between these two quantities
+1962 divided by 5.71 okay it will give you the kind of a total
+number of trips per unit cost value and then what you need to do is
+is multiply a specific matrix entity which is 0.74 in order to get
+value which is 254.39 so 1962 was the total number of trips that are actually
+conducted in the study area 5.71 is the total cost function value so if you take a ratio between
+these two quantities what will you what you will get it you will get the number of trips
+per unit of cost function value okay and then you know that for t11 the cost function value
+0.74 so you just need to multiply it by 0.74 and you will actually obtain a kind of a base
+matrix okay so same operation you need to do for all the entries of this base matrix
+so now the quantities you see in the base matrix is basically representing the number of trips
+that are originated from a particular zone and destined towards a particular zone
+also you need to take a sum of these quantities okay and you have these target values
+so this matrix forms the basis of comparison in the iteration the row columns total columns
+must be reached as close as possible okay so what you need to do is you perform
+like several iterations like you have performed in the doubly gross factor model
+first assume the values of ai's as based on
+the division between the target oi and the and the sum that is actually appearing
+and then assuming all bj's as constant equals one and then again perform the next step of the
+same iteration and so what we have done we have performed those iteration after four complete
+iterations we have calculated this matrix and you can see that the the the target values are
+almost similar to to what you actually obtain as the column sums and the row sums and if you
+calculate the ratio of the target values over the calculated values you will also see that the below
+the specified they are actually below the specified maximum of sum that is actually required so in
+this way you basically apply the gravity model given that you are now available with the scheme
+matrix instead of or cost matrix or level of service matrix instead of the base od matrix okay
+there was one more question that they have asked that for each cost interval you need to find out
+the the trips categorized according to those intervals so how we can answer this question
+you do this by having a look in the original cost matrix in order to see where these trips are
+actually located and then look in the predicted matrix how many trips can be seen in the corresponding
+cells okay so so you see the first category which is one to four so what you need to do is
+you need to identify given cost matrix for which zone conditions we have the value of the cost
+matrix which is from one to four okay so you see that in zone number one to one you see the cost
+matrix that is the value that is given is three which is lying in between one to four and also
+for zone two to uh sorry so for zone combination two to this is also lying between one to four
+so for so what you need to do is you need to find out what is the value of t11 and what is the value
+of t12 in the final matrix okay and then you just need to add add if i don't think so there is any
+other value lying between one to four now so the value of t11 and the value of t12 need to be added
+together and these are the values of the trips that are categorized in the interval cost interval
+between one to four we have t11 which is equals to 156.09 and t12 which is equals to 203.40
+both these values are added together and finally you have obtained the value which is 359.9 okay so
+in this way you need to find out for each cost category how many trips are actually being
+categorized so this is very simple to answer but to answer this this next question you need
+to have this final OD matrix based on the gravity model okay okay so what are the advantages and
+disadvantages of the gravity model so the basic advantage that it provides that the gravity model
+actually relies in the definition of the cost function okay so for example if the cost between
+the two zones is increased by providing some sort of like or removing some sort of infrastructure
+for example there was previously a bus route available between uh that is actually the trips
+between zone one to zone two and now that bus service has been actually removed so now most
+of the people are actually traveling using their own car or maybe they are actually
+using taxi so that means the cost has been actually increased so one component of the cost has been
+increased so so so people will actually uh so because of this increase will lessen amount of
+trips that are actually going from zone one to zone two so because of this cost function it is
+and the gravity model is considered as a more sort of like a rigorous approach compared to the
+growth factor model because now it has been uh it it has been considered as some sort of like a
+policy that can be done for trip at trip distribution stage if you are just relying on the growth
+factor model you cannot find out like if there is some changes in the in the in the way the
+transport system works that is actually not reflected in the growth factor model but the
+gravity model actually give you that particular notion that if there is some changes occurred in
+the in the transit system it will affect the cost matrix and it will affect the trip distribution
+matrix as well that will you actually produce and the second advantage is that there is no
+base matrix required only the cost and the target value from the uh production and from the trip
+generation stage the disadvantages is again the regulations which are actually involved
+if you are applying this because this is always a doubly constrained approach okay
+some practical considerations that you need to remember and this is also for for the growth
+factor model as well and so this is part of the trip distribution okay so it is not related to
+to just only gravity model and what is that it is its passness there are many zeros in a matrix
+suppose you have a study area with 500 zones so if you have a 500 zone that means you are dealing
+with a matrix that contains 500 500 uh entries which is around 250 000 cells and that around 2.5
+million trips are expected during the peak period this means that on an average there are about 10
+trips per cell but some ordered pairs contains more trips than others for example from residential
+zone to a higher employment zone so that there are many cells with a relatively small number of
+expected trips and sometimes your matrix will be seen like as you see in the example of this pass
+matrix where you see some zero values between zone number two zone number one and zone number three
+and zone number four okay and if this is the base matrix that you have and you apply a growth factor
+model okay and let's suppose you are actually using a doubly constrained approach and because
+the zeros are actually present in the base matrix it will be continuously be zero cells will continuously
+be zeros uh while you are actually performing several iterations okay
+in the case of the the gravity model based on whatever is the cost function values sometimes
+the value between uh in the two zones is very very small and equivalent to zero
+and then you perform the iteration it will always be the same like you are actually getting these
+zero values continuously as you are actually performing those iterations so you see after
+10 iterations you have this value between zone two to zone two is is has been increased which is
+388.1 okay but all other entries are actually remains zero so if you see previously the target
+values was equals to 460 and in your base matrix the sum is coming out as 50 which is because
+there are mainly zero values but now in order to reach to this target value you are
+performed several items okay after 10 iterations so this 50 has been increased to 388.1 and all others
+values are still remain at zero because the calculation required whatever is the base
+value matrix and it is zero all other things will become zeros as well so so if you perform
+like 20 iterations the 460 may be reached for zone two two and all other values will become zero as
+well okay so so so there is some sort of like a mistake in the base matrix and that has been
+propagated until the 10th iteration maybe if you are performing 20 iterations it will keep on
+doing the same however you see we have performed another type of iterations and assuming that
+there is just only one trip so between zone two to zone four so instead of zero if you
+just have one if you just add one here so there is one trip between two to four
+and if you perform those iterations the the values then see now is between two to two is
+339 and two to four is around 119 so it is just because of that is small addition it will change
+the entire matrix okay so so it is very important that there is no error in your original data
+in your base matrix okay because if your base matrix is wrong applying the growth model the
+predictive matrix will be also have the same sort of like error which are actually propagated
+so and this base matrix is also necessary in the case of the gravity model as well because
+in the gravity model you are also preparing first the base matrix but this base matrix is
+actually based on the cost matrix so if the cost is very very low for certain zone combination
+then it may lead to have a low value of the cost function and this low value of the cost function
+will have a very high value of the trips between the two zones and if the cost function have a
+very very high value for example in one particular entity here the cost matrix is given as as
+200 minutes okay so because this 200 minutes this cost function will actually provide a very very
+high value for a particular zone combination and the number of trips that you will see
+in the in the base matrix is very very low maybe almost equal to zero and this zero will
+actually be propagated in your final predicted matrix as well so you need to be very sure that
+the cost matrix is good enough and oh and it will actually produce a good enough base matrix as well
+another sort of like consideration that you need to see is external zones
+model that depends on cost or distance can be questions when modeling e to e and e i trips
+what the e to e trip is external to external trips or external to internal trips okay so for
+example in your study area you have five zones and this is representing a particular city but
+because it is a city so there is some adjacent areas from which the trips can actually come into
+into into the city as well so the the areas outside the city can be considered as
+as external zones okay so from those external zones there will be some trips that are actually
+coming into the city and that is known as external to internal e i trips okay and there may be
+some trips which are actually using the city infrastructure but are there they are actually
+passing from the city so these trips are actually considered as external to external trips for
+example if you are talking about hassles okay in the hassle there is one particular highway is actually
+going on and there may be set trips which are actually going from gang to some other area
+and they are actually using the highway which is available in hassle or maybe they are using the
+hassle infrastructure road in order to move to that particular external zones so those trips
+are actually considered as external to external trips so they are using this the study area
+infrastructure but these trips are not distanced any zone in your study area but outside the zone
+so we need to treat them separately because if you if your model actually depends on the cost
+or distance then then these trips may be questioned because you do not have the values
+of the of the of the in the cost matrix to actually deal with such such a trips
+so this will be treated separately
+intra-zonal trips only centroid costs are taken into account for example
+if you are just using a distance as a cost matrix and I told you that the distance needs to be
+measured from centroid to centroid and you are talking about a trip between zone one to zone one
+so they are generated from the zone one and they are also destined towards zone one as well
+okay so in that case the distance will be equals to zero because the centroid is the same point
+so so we are trying to use a different sort of a parameter if you want to consider
+intra-zonal trips as well okay so instead of distance you can use average travel time between
+a particular zone as a as a form of a deterrence from value so or you may use cost or maybe use
+any other parameter that is actually representing a deterrence okay but if you are just using
+distance then it won't be sufficient because the distance will be actually zero from that
+centroid to the same centroid so this is actually a rough approach if you are just using a distance
+okay and if you are using a cost which is zero that means that means because of the cost is zero
+all the and you are considering the intra-zonal trips because of the very very low value of the cost
+it is high chances that majority of the trips that are actually produced from zone one they are
+destined towards zone one as well because the cost is very low okay so this calculation will
+give you the wrong kind of like answers in terms of prediction
+so usually when you are dealing with a very large study area these intra-zonal trips are
+actually not considered into into account so if you see the diagonal of the matrix is always equals
+to zero okay so we are not considering intra-zonal matrix if your study area is is very very large
+okay so these are the few things that I want to discuss about trip distribution
+and I think we have some time left if you have any question you can raise
+otherwise we need to move on to discuss the next stage which is
+which is trip distribution or which is model split
+yes uka can you can if you have question you can just say
+good morning yeah
+my question is in the initial slide we had we arrived 0.74
+okay 0.74 just simplify a little calculation yeah just from 3 to 0.74
+okay so you have this given matrix which is cost in minutes 3 and this is what we mean by the cij
+okay which is cij value and if you apply this this function exponential minus beta times cij
+and the beta value is 0.10 then you will end up in the value which is equals 2.74 so it is just
+application of this formula on the cost matrix
+okay is it by multiplication no it is three times 0.10 you multiply these two values
+and then you have a negative sign and then you take an exponential of those numbers
+you will give it will give you this 0.74 you know what we mean by the exponential
+yes yeah e to the power minus 0.10 times 3 will give you this 0.74 okay thank you so you know that
+the value of e is equals to how much 2.7 something if I recall my movie yeah 2.714 something
+so 2.704 whatever it is to the power minus 0.108 to 3 will actually give you this 0.74
+all values that you see in this matrix okay thank you
+in the practical consideration of external zones what is their influence on the trip distribution
+yeah so the idea is that if you have considered the external zones
+adjacent to your study area and because the trips are actually produced from those
+zone to your study area as well they are actually using the city infrastructure
+in order to move to another external zone so that means when you reach to the trip assignment
+stage where you are talking about how many vehicles will be on a particular road and
+of what type of vehicle is actually using a particular road then those trips will also be
+taken into account okay in in traffic assignment stage in this way you have a better value of
+the the idea of the condition that are actually producing reduced by the number of vehicles
+okay if but if you don't not consider those external to external or external to internal
+trips that means whatever the the it means that your whatever your study area it is basically
+an island okay and usually it is not possible so always there is an influence of an external
+area for your study area as well and you do consider those adjacent area in order to reflect
+a proper value of the congestion while you are actually reached at the assignment stage
+you are basically right that it is something is in relation to route selection
+okay so I think we should
+between similar zones you mean the same zone
+like zone one to zone yeah okay so if your cost matrix is basically based on distance
+and you measure distance from centroid so obviously the cost value is is zero okay
+and distance is not reflecting a very good parameter in terms of representing the cost
+so you may use diff other values as well for example travel time but how you will
+measure the cost based on travel time so so you need to see how many number of trips
+that are going that are produced from zone one and they have a destination at zone one and what are
+their average travel time what are the travel times and then you do an average and then you can
+say that the cost of movement between the same zone is around this much value
+so in this you can use travel time but usually when you are doing such a study
+you are doing for a very large study area and you tend to ignore those intraconal
+intraconal trips okay so all the diagonals of your cost matrix and also your trip distribution
+matrix is almost zero okay

@@ -1,0 +1,339 @@
+
+--- slide 1 ---
+Transport modelling
+Transport mode choice
+Prof. Dr. Muhammad Adnan
+
+--- slide 2 ---
+Transport mode choice
+4-step Transport model:
+Step 1: Generation: production &amp; attraction
+Step 2: Trip distribution
+Step 3: Transport mode choice (or modal split)
+Step 4: Traffic assignment
+
+--- slide 3 ---
+Transport mode choice
+2 types of modal split models
+Simultaneous distribution-modal split
+Sequential distribution-modal split
+
+--- slide 4 ---
+Simultaneous distribution-modal split
+Untill now: 1 trip distribution model (for all modes)
+Travel time (minutes)
+
+--- slide 5 ---
+Simultaneous distribution-modal split
+Untill now: 1 trip distribution model (for all modes)
+However, we can consider a distribution model for every mode
+Travel time (minutes)
+Remark: each mode has its own travel time !
+
+--- slide 6 ---
+Simultaneous distribution-modal split
+Each mode has its own travel time: example
+Car:		10 min
+0.62304 		85.7 %
+Bike:	30 min
+0.10387		14.3 %
+Trip from A to B
+Cost function value
+Shares
+Travel time (minutes)
+FOUTEN VERBETEREN !
+
+--- slide 7 ---
+Simultaneous distribution-modal split
+Each mode has its own travel time: example
+Car:		10 min
+0.62304 		85.7 %
+Bike:	30 min
+0.10387		14.3 %
+Cost function value
+Shares
+Travel time (minutes)
+Trip from A to B
+
+--- slide 8 ---
+Simultaneous distribution-modal split
+Each mode has its own travel time: example
+Car:		10 min
+0.62304 		85.7 %
+Bike:	30 min
+0.10387		14.3 %
+Cost function value
+Shares
+Travel time (minutes)
+Trip from A to B
+
+--- slide 9 ---
+Simultaneous distribution-modal split
+Each mode has its own travel time: example
+Car:		10 min
+0.62304
+85.7 %
+Bike:	30 min
+0.10387
+14.3 %
+Trip from A to B
+Cost function value
+Shares
+Travel time (minutes)
+
+--- slide 10 ---
+Simultaneous distribution-modal split
+Once the
+cost function values
+for
+each transport mode
+are known we can just apply the classic
+doubly constrained
+updating technique in order to determine the
+origin-destination matrix
+.
+Example:
+Car:		10 min
+0.62304
+Bike:	30 min
+0.10387
+Suppose that intrazonal travel times equal 5 minutes for cars and 10 minutes for bikes. Suppose furthermore that travel times from A to B and from B to A are equal for both transport modes.
+Cost function value
+Trip from A to B
+
+--- slide 11 ---
+Simultaneous distribution-modal split
+Example: continued
+Car:		 5  min
+0.70599
+Bike:	10 min
+0.61598
+Intrazonal trip
+Cost function value
+Travel time (minutes)
+
+--- slide 12 ---
+Simultaneous distribution-modal split
+Suppose that the productions and attractions are as follows:
+P
+A
+= 100
+P
+B
+=   80
+A
+A
+=   75
+A
+B
+= 105
+Now, determine the origin-destination matrix for car and bike based on a simultaneous distribution-modal split model (max. difference = 1%)
+
+--- slide 13 ---
+Simultaneous distribution-modal split
+Solution:
+1) Determine the cost function values for each zone pair and mode
+2) Determine the summed cost function values
+
+--- slide 14 ---
+Simultaneous distribution-modal split
+Solution:
+3) Apply a uniform growth factor model with factor 180/4,09 to get a base OD matrix:
+
+--- slide 15 ---
+Simultaneous distribution-modal split
+Solution:
+4) Apply a doubly constrained growth factor model:
+
+--- slide 16 ---
+Simultaneous distribution-modal split
+Solution:
+4) Apply a doubly constrained growth factor model (continued):
+
+--- slide 17 ---
+Simultaneous distribution-modal split
+Solution:
+5) Determine the car and bike OD matrix:
+Example Cell AA: 53,88*0,70599/(0,70599+0,61598)=28,77
+
+--- slide 18 ---
+Transport mode choice
+2 types of modal split models
+Simultaneous distribution-modal split
+Sequential distribution-modal split
+
+--- slide 19 ---
+Sequential distribution-modal split
+Random utility theory
+Discrete choice models
+are usually derived under the premise of a
+utility maximising consumer
+and therefore use random utility theory. This sub-section presents the main aspects of this theory.
+In random utility theory it is assumed that an individual will derive
+utility
+from alternatives.
+An individual will
+choose
+the alternative that he/she will derive the
+highest utility
+from
+
+--- slide 20 ---
+Sequential distribution-modal split
+Random utility theory
+Example
+:
+Consider a person taking into account
+3 alternatives
+for a specific trip:
+car, bus and bike
+To this person car, bus and bike have a certain utility (see it as “profit” to this person):
+This person will choose the alternative with the highest utility
+The question however is how to compute
+these utilities
+
+--- slide 21 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+The utility that a person derives from an alternative depends on several aspects:
+Person-related characteristics:
+driver license (yes/no)
+Age
+Gender
+Income
+Alternative-specific characteristics:
+Transfer point (in case of public transport): extra time or cost
+Trip-related characteristics :
+Distance
+
+--- slide 22 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+These different aspects are components of so-called utility functions, for example:
+The person will choose the alternative with the highest utility, however another person with the same characteristics might choose a different alternative
+
+--- slide 23 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+In order to take taste variations into account we consider a
+random component
+in each utility function:
+This random component follows a so-called Gumbel distribution (very similar to a Gauss distribution)
+
+--- slide 24 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+This random component follows a so-called Gumbel distribution (very similar to a Gauss distribution):
+Probability density function
+
+--- slide 25 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+In order to take taste variations into account we consider a
+random component
+in each utility function:
+A question arises: how to determine the choice for an alternative ?
+
+--- slide 26 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+A question arises: how to determine the choice for an alternative ?
+Choice for an alternative is now based on probability:
+
+--- slide 27 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+More generic:
+This model is called a
+discrete choice model
+(because of choice between finite number of alternatives) of type
+Multinomial Logit Model
+(or
+MNL
+)
+(J = number of alternatives)
+
+--- slide 28 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+Let’s go back to our utility functions:
+And assume this model:
+
+--- slide 29 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+Variables:
+income = 0 (low) or 1 (high)
+transfer = 0 (no transfer) or 1 (transfer)
+tt = travel time in minutes
+If person A has a
+high income
+and there is a
+bus transfer point
+on the way from origin to destination, and assume travel times
+15 minutes
+and
+30 minutes
+for car and bus respectively, then:
+
+--- slide 30 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+
+--- slide 31 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+Variables:
+income = 0 (low) or 1 (high)
+transfer = 0 (no transfer) or 1 (transfer)
+tt = travel time in minutes
+If person B has a
+low income
+and there is
+no
+bus transfer point
+on the way from origin to destination, and assume travel times
+15 minutes
+and
+30 minutes
+for car and bus respectively, then:
+
+--- slide 32 ---
+Sequential distribution-modal split
+Random utility theory
+Example (continued)
+:
+
+--- slide 33 ---
+Sequential distribution-modal split
+Random utility theory
+Property of MNL model
+:
+Let’s add a fixed value (positive or negative) to all utility functions in the previous example:
+Probabilities do not change !
+This is the reason why we can assume that the utility function of 1 alternative equals 0. This alternative is the reference alternative.
+
+--- slide 34 ---
+Questions ?

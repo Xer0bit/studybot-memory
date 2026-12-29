@@ -1,0 +1,1912 @@
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar    February 24, 2011   13:12   Printer Name: Yet to Come
+
+
+
+
+               5
+               Trip Distribution Modelling
+
+               We have seen how trip generation models can be used to estimate the total number of trips emanating
+               from a zone (origins, productions) and those attracted to each zone (destinations, attractions). Productions
+               and attractions provide an idea of the level of trip making in a study area but this is seldom enough
+               for modelling and decision making. What is needed is a better idea of the pattern of trip making, from
+               where to where do trips take place, the modes of transport chosen and, as we shall see in Chapter 10, the
+               routes taken.
+                  The pattern of travel can be represented, at this stage, in at least two different ways. The first one
+               is as a ‘trip matrix’ or ‘trip table’. This stores the trips made from an Origin to a Destination during a
+               particular time period; it is also called an Origin Destination (O-D) matrix and may be disaggregated by
+               person type and purpose or perhaps the activity undertaken at each end of the trip. This representation is
+               needed for all assignment models.
+                  The second way of presenting a trip pattern is to consider the factors that generate and attract trips, i.e.
+               on a Production-Attraction (P-A) basis, with Home generally being treated as the ‘producing’ end, and
+               Work, Shop etc as the ‘attracting’ end. By necessity, a P-A matrix will cover a longer time span, (usually
+               a day) than an O-D matrix. Take for example a journey to school and back. On an O-D basis this will
+               generate one trip in the morning from Home to School and one back in the afternoon; on a P-A basis the
+               Home end will generate two school trips and the School end will attract two school trips during the day.
+               Note that the P-A treatment is closer, but not equivalent, to the idea of tours.
+                  Trip patterns obtained through intercept surveys (i.e. roadside interviews or public transport ques-
+               tionnaires) will result in O-D matrices which are probably partial; not all O-D pairs would have been
+               sampled. Even the combination of intercept and home interview surveys will fail to produce matrices
+               where all cells have been sampled. Modelling is required to generate fuller matrices in either P-A or
+               O-D format.
+                  A number of methods have been put forward over the years to distribute trips (from a trip generation
+               model) among destinations; some of the simplest are only suitable for short-term, tactical studies where
+               no major changes in the accessibility provided by the network are envisaged. Others seem to respond
+               better to changes in network cost and are therefore suggested for longer-term strategic studies or for
+               tactical ones involving important changes in relative transport prices; these are often P-A based.
+                  Trip Distribution is often seen as an aggregate problem with an aggregate model for its solution. In
+               fact, most of its treatment in this chapter shares that view. However, the choice of destination can also be
+               treated as a discrete choice (disaggregate) problem, and treated with models at the level of the individual.
+               This is discussed in greater detail in subsequent chapters.
+
+
+               Modelling Transport, Fourth Edition. Juan de Dios Ortúzar and Luis G. Willumsen.
+               © 2011 John Wiley & Sons, Ltd. Published 2011 by John Wiley & Sons, Ltd.
+
+
+
+
+                                                                     175
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar         February 24, 2011    13:12    Printer Name: Yet to Come
+
+
+
+
+              176                                                                                                    Modelling Transport
+
+
+                 This chapter starts by detailing additional definitions and notation used; these include the idea of
+              generalised costs of travel. The next section introduces methods which respond only to relative growth
+              rates at origins and destinations; these are suitable for short-term trend extrapolation. Section 5.3 discusses
+              a family of synthetic models, the best known being the gravity model. Approaches to model generation,
+              in particular the entropy-maximising formalism, are presented in section 5.4. An important aspect of
+              the use of synthetic models is their calibration, that is the task of fixing their parameters so that the
+              base-year travel pattern is well represented by the model; this is examined in section 5.5. Section 5.6
+              presents a variation on the gravity model calibration theme which enables more general forms for the
+              model. Other synthetic models have also been proposed and the most important of them, the intervening-
+              opportunities model, is explored in section 5.7. Finally, the chapter concludes with some practical issues in
+              distribution modelling.
+
+
+              5.1     Definitions and Notation
+              It is now customary to represent the trip pattern in a study area by means of a trip matrix. This is
+              essentially a two-dimensional array of cells where rows and columns represent each of the z zones in the
+              study area (including external zones), as shown in Table 5.1.
+                 The cells of each row i contain the trips originating in that zone which have as destinations the zones
+              in the corresponding columns. The main diagonal corresponds to intra-zonal trips. Therefore: Tij is the
+              number of trips between origin i and destination j; the total array is {Tij } or T; Oi is the total number of
+              trips originating in zone i, and Dj is the total number of trips attracted to zone j. Pi is the number of trips
+              produced or generated in a zone i and Qj those attracted to zone j.
+                 We shall use lower case letters, tij , oi and dj to indicate observations from a sample or from an earlier
+              study; capital letters will represent our target, or the values we are trying to model for the corresponding
+              modelling period.
+                 The matrices can be further disaggregated, for example, by person type (n) and/or by mode
+              (k). Therefore:
+
+                     Tijkn are trips from i to j by mode k and person type n;
+
+                     Oikn is the total number of trips originating at zone i by mode k and person type n, and
+                     so on.
+
+
+                                  Table 5.1      A general form of a two-dimensional trip matrix
+
+                                                                            Destinations
+                                                                                                            
+                                  Origins          1         2        3        ... j        ... z                Tij
+                                                                                                            i
+
+                                  1               T 11      T 12     T 13     . . . T 1j   . . . T 1z       O1
+                                  2               T 21      T 22     T 23     . . . T 2j   . . . T 2z       O2
+                                  3               T 31      T 32     T 33     . . . T 3j   . . . T 3z       O3
+                                  ..
+                                   .
+                                   I              Ti1       Ti2      Ti3      . . . Tij    . . . Tiz            Oi
+                                   ..
+                                    .
+                                    Z             Tz1       Tz2      Tz3      . . . Tzj    . . . Tzz        Oz
+                                                                                                       
+                                        Tij       D1        D2       D3       . . . Dj     . . . Dz     ij Tij = T
+                                    i
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar    February 24, 2011    13:12     Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                             177
+
+
+                  Summation over sub- or superscripts will be indicated implicitly by omission, e.g.
+                                                        
+                                                 Tijn =      Tijkn
+                                                                 k
+                                                                                        
+                                                        T =           Tij    and    t=        tij
+                                                                 ij                      ij
+
+                  In some cases it may be of interest to distinguish the proportion of trips using a particular mode and
+               the cost of travelling between two points:
+
+                       pijk is the proportion of trips from i to j by mode k;
+                       cijk is the cost of travelling between i and j by mode k.
+
+                  The sum of the trips in a row should equal the total number of trips emanating from that zone; the sum
+               of the trips in a column should correspond to the number of trips attracted to that zone. These conditions
+               can be written as:
+                                                              
+                                                                   Tij = Oi                                        (5.1a)
+                                                                      j
+                                                                      
+                                                                            Tij = D j                               (5.1b)
+                                                                      i
+
+                  If reliable information is available to estimate both Oi and Dj then the model must satisfy both
+               conditions; in this case the model is said to be doubly constrained. In some cases there will be information
+               only about one of these constraints, for example to estimate all the Oi ’s, and therefore the model will
+               be said to be singly constrained. Thus a model can be origin or production constrained if the Oi ’s, are
+               available, or destination or attraction constrained if the Dj ’s are at hand.
+                  The cost element may be considered in terms of distance, time or money units. It is often convenient to
+               use a measure combining all the main attributes related to the disutility of a journey and this is normally
+               referred to as the generalised cost of travel. This is typically a linear function of the attributes of the
+               journey weighted by coefficients which attempt to represent their relative importance as perceived by
+               the traveller. One possible representation of this for mode k is (omitting superscript k for simplicity):
+
+                                           Cij = a1 tijv + a2 tijw + a3 tijt + a4 tijn + a5 Fij + a6 φ j + δ         (5.2)
+
+               where
+                  tijv is the in-vehicle travel time between i and j;
+                  tijw is the walking time to and from stops (stations) or from parking area/lot;
+                  tijt is the waiting time at stops (or time spent searching for a parking space);
+                  tn ij is the interchange time, if any;
+                  Fij is a monetary charge: the fare charged to travel between i and j or the cost of using the car for
+                  that journey, including any tolls or congestion charges (note that car operating costs are often not
+                  well perceived and that electronic means of payment tend to blur somehow the link between use
+                  and payment);
+                  φ j is a terminal (typically parking) cost associated with the journey from i to j;
+                  δ is a modal penalty, a parameter representing all other attributes not included in the generalised
+                  measure so far, e.g. safety, comfort and convenience;
+                  a1 . . .6 are weights attached to each element of cost; they have dimensions appropriate for conversion
+                  of all attributes to common units, e.g. money or time.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011     13:12     Printer Name: Yet to Come
+
+
+
+
+              178                                                                                    Modelling Transport
+
+
+                 If the generalised cost is measured in money units (a5 = 1) then a1 is sometimes interpreted as the
+              value of time (or more precisely the value of in-vehicle time) as its units are money/time. In that case, a2
+              and a3 would be the values of walking and waiting time respectively, and in many practical studies they
+              have been taken to be two or three times the expected value of a1 .
+                  The generalised cost of travel, as expressed here, represents an interesting compromise between
+              subjective and objective disutility of movement. It is meant to represent the disutility of travel as
+              perceived by the trip maker; in that sense the value of time should be a perceived value rather than an
+              objective, resource-based, value. However, the coefficients a1 . . . 6 used are often provided externally to
+              the modelling process, sometimes specified by government. This presumes stability and transferability
+              of values for which there is, so far, only limited evidence.
+                  As generalised costs may be measured in money or time units it is relatively easy to convert one into
+              the other. For example, if the generalised cost is measured in time units, a1 would be 1.0, a2. . .3 would
+              probably be between 2.0 and 3.0, and a5. . .6 would represent something like the ‘duration of money’.
+                  There are some theoretical and practical advantages in measuring generalised cost in time units.
+              Consider, for example, the effect of income levels increasing with time; this would increase the value of
+              time and therefore increase generalised costs and apparently make the same destination more expensive.
+              If, on the other hand, generalised costs are measured in time units, increased income levels would appear
+              to reduce the cost of reaching the same destination, and this seems intuitively more acceptable. There
+              are formal reasons in evaluation to prefer expressing generalised cost in time units; the interested reader
+              is referred to the excellent book by Jara-Dı́az (2007).
+                  A distribution model tries to estimate the number of trips in each of the matrix cells on the basis of any
+              information available. Different distribution models have been proposed for different sets of problems
+              and conditions. We shall explore, first, models which are mainly useful in updating a trip matrix, or in
+              forecasting a future trip matrix, where information is only available in terms of future trip rates or growth
+              factors. We shall then study more general models, in particular the gravity model family. We shall finally
+              explore the possibility of developing modal-split models from similar principles.
+
+
+              5.2 Growth-Factor Methods
+              Let us consider first a situation where we have a basic trip matrix t, perhaps obtained from a previous
+              study or estimated from recent survey data. We would like to estimate the matrix corresponding to the
+              design year, say 10 years into the future. We may have information about the growth rate to be expected
+              in this 10-year period for the whole study area; alternatively, we may have information on the likely
+              growth in the number of trips originating and/or attracted to each zone. Depending on this information
+              we may be able to use different growth-factor methods in our estimation of future trip patterns.
+
+
+              5.2.1   Uniform Growth Factor
+              If the only information available is about a general growth rate τ for the whole of the study area, then
+              we can only assume that it will apply to each cell in the matrix:
+
+                                                       Tij = τ · tij for each pair i and j                            (5.3)
+
+                Of course τ = T/t, i.e. the ratio of expanded over previous total number of trips.
+
+              Example 5.1 Consider the simple four-by-four base-year trip matrix of Table 5.2. If the growth in traffic
+              in the study area is expected to be of 20% in the next three years, it is a simple matter to multiply all cell
+              values by 1.2 to obtain a new matrix as in Table 5.3.
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011     13:12         Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                            179
+
+
+                                        Table 5.2     Base-year trip matrix
+                                                                                                      
+                                                          1           2           3             4
+                                                                                                       j
+
+                                          1             5             50        100           200      355
+                                          2            50              5        100           300      455
+                                          3            50            100          5           100      255
+                                          4           100            200        250            20      570
+                                          
+                                                      205            355        455           620     1635
+                                           i
+
+
+                  The assumption of uniform growth is generally unrealistic except perhaps for very short time spans
+               of, say, one or two years. In most other cases one would expect differential growth for different parts of
+               the study area.
+
+                                        Table 5.3     Future estimated trip matrix with τ = 1.2
+                                                                                                      
+                                                          1           2           3             4
+                                                                                                       j
+
+                                          1             6             60        120           240      426
+                                          2            60              6        120           360     546
+                                          3            60            120          6           120     306
+                                          4           120            240        300            24     684
+                                          
+                                                      246            426        546           744     1962
+                                           i
+
+
+
+               5.2.2    Singly Constrained Growth-Factor Methods
+               Consider the situation where information is available on the expected growth in trips originating in
+               each zone, for example shopping trips. In this case it would be possible to apply this origin-specific
+               growth factor (τ i ) to the corresponding rows in the trip matrix. The same approach can be followed if
+               the information is available for trips attracted to each zone; in this case the destination-specific growth
+               factors (τ j ) would be applied to the corresponding columns. This can be written as:
+
+                                                    Tij = τi · tij for origin-specific factors                       (5.4)
+                                                Tij = τ j · tij for destination-specific factors                     (5.5)
+
+               Example 5.2 Consider Table 5.4, a revised version of Table 5.2 with growth predicted for origins:
+
+                                        Table 5.4      Origin-constrained growth trip table
+                                                                                    
+                                                     1       2       3      4               Target Oi
+                                                                                          j
+
+                                          1           5        50      100      200      355         400
+                                          2          50         5      100      300      455         460
+                                          3          50       100        5      100      255         400
+                                          4         100       200      250       20      570         702
+                                          
+                                                    205       355      455      620     1635        1962
+                                           i
+
+
+               This problem can be solved immediately by multiplying each row by the ratio of target Oi over the base
+               year total ( j ), thus giving the results in Table 5.5.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar     February 24, 2011    13:12      Printer Name: Yet to Come
+
+
+
+
+              180                                                                                         Modelling Transport
+
+
+                                   Table 5.5    Expanded origin-constrained growth trip table
+                                                                                     
+                                               1        2         3         4                 Target Oi
+                                                                                             j
+
+                                     1         5.6       56.3       112.7       225.4        400    400
+                                     2        50.5        5.1       101.1       303.3        460    460
+                                     3        78.4      156.9         7.8       156.9        400    400
+                                     4       123.2      246.3       307.9        24.6        702    702
+                                     
+                                             257.7      464.6       529.5       701.2       1962   1962
+                                      i
+
+
+
+              5.2.3    Doubly Constrained Growth Factors
+              An interesting problem is generated when information is available on the future number of trips origi-
+              nating and terminating in each zone. This implies different growth rates for trips in and out of each zone
+              and consequently having two sets of growth factors for each zone, say τ i and  j . The application of an
+              ‘average’ growth factor, say Fij = 0.5 (τ i +  j ) is only a poor compromise as none of the two targets or
+              trip-end constraints would be satisfied. Historically a number of iterative methods have been proposed to
+              obtain an estimated trip matrix which satisfies both sets of trip-end constraints, or the two sets of growth
+              factors, which is the same thing.
+                 All these methods involve calculating a set of intermediate correction coefficients which are then
+              applied to cell entries in each row or column as appropriate. After applying these corrections to say, each
+              row, the totals for each column are calculated and compared with the target values. If the differences are
+              significant, new correction coefficients are calculated and applied as necessary.
+                 In transport these methods are known by their authors as Fratar in the US and Furness elsewhere. For
+              example Furness (1965) introduced ‘balancing factors’ Ai and Bj as follows:
+
+                                                          Tij = tij · τi ·  j · Ai · B j                                (5.6)
+
+              or incorporating the growth rates into new variables ai and bj :
+
+                                                                 Tij = tij · ai · b j                                    (5.7)
+
+              with ai = τ i Ai and bj =  j Bj .
+                 The factors ai and bj (or Ai and Bj ) must be calculated so that the constraints (5.1) are satisfied. This
+              is achieved in an iterative process which in outline is as follows:
+
+              1. set all bj = 1.0 and solve for ai ; in this context, ‘solve for ai ’ means find the correction factors ai that
+                 satisfy the trip generation constraints;
+              2. with the latest ai solve for bj , e.g. satisfy the trip attraction constraints;
+              3. keeping the bj ’s fixed, solve for ai and repeat steps (2) and (3) until the changes are sufficiently small.
+
+                 This method produces solutions within 3 to 5% of the target values in a few iterations when certain
+              conditions are met. A tighter degree of convergence may be important from the perspective of model
+              system consistency, see Chapter 11. This method is often called a ‘bi-proportional algorithm’ because of
+              the nature of the corrections involved. The problem is not restricted to transport; techniques to solve it
+              have also been ‘invented’, among others, by Kruithof (1937) for telephone traffic and Bacharach (1970)
+              for updating input-output matrices in economics. The best treatment of its mathematical properties seems
+              to be due to Bregman (see Lamond and Stewart 1981).
+                 It will be shown below that this method is a special case of entropy-maximising models of the gravity
+              type if the effect of distance or separation between zones is excluded. But in any case, the Furness method
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011      13:12    Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                            181
+
+
+               tries to produce the minimum corrections to the base-year matrix t necessary to satisfy the future year
+               trip-end constraints.
+                  The most important condition required for the convergence of this method is that the growth rates
+               produce target values Ti and Tj such that
+                                                                     
+                                                      τi   tij =     j    tij = T                               (5.8)
+                                                        i       j         i        i
+
+                 Enforcing this condition may require correcting trip-end estimates produced by the trip
+               generation models.
+
+               Example 5.3 Table 5.6 represents a doubly constrained growth factor problem:
+
+                                   Table 5.6       Doubly constrained matrix expansion problem
+                                                                                       
+                                                      1        2       3        4              Target Oi
+                                                                                              j
+
+                                       1                5       50     100     200            355       400
+                                       2               50        5     100     300            455       460
+                                       3               50      100       5     100            255       400
+                                       4              100      200     250      20            570       702
+                                       
+                                                      205      355     455     620           1635
+                                       i
+                                       Target Dj      260      400     500     802                      1962
+
+
+               The solution to this problem, after three iterations on rows and columns (three sets of corrections for all
+               rows and three for all columns), is shown in Table 5.7:
+
+                                Table 5.7     Solution to the doubly constrained matrix expansion problem
+                                                                                           
+                                                   1          2        3         4                 Target Oi
+                                                                                                    j
+
+                                  1                  5.25    44.12     98.24    254.25         401.85      400
+                                  2                 45.30     3.81     84.78    329.11         462.99      460
+                                  3                 77.04   129.50      7.21    186.58         400.34      400
+                                  4                132.41   222.57    309.77     32.07         696.82      702
+                                  
+                                                   260.00   400.00    500.00    802.00          1962
+                                   i
+                                  Target Dj          260       400       500           802                1962
+
+
+                  Note that this estimated matrix is within 1% of meeting the target trip ends, more than enough accuracy
+               for this problem.
+
+
+               5.2.4    Advantages and Limitations of Growth-Factor Methods
+               Growth-factor methods are simple to understand and make direct use of observed trip matrices and
+               forecasts of trip-end growth. They preserve the observations as much as is consistent with the information
+               available on growth rates. This advantage is also their limitation as they are probably only reasonable for
+               short-term planning horizons or when changes in transport costs are not to be expected.
+                  Growth-factor methods require the same database as synthetic methods, namely an observed (sampled)
+               trip matrix; this is an expensive data item. The methods are heavily dependent on the accuracy of the
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011    13:12     Printer Name: Yet to Come
+
+
+
+
+              182                                                                                    Modelling Transport
+
+
+              base-year trip matrix. As we have seen, this is never very high for individual cell entries and therefore the
+              resulting matrices are no more reliable than the sampled or observed ones. Any error in the base-year may
+              well be amplified by the application of successive correction factors. Moreover, if parts of the base-year
+              matrix are unobserved, they will remain so in the forecasts. Therefore, these methods cannot be used to
+              fill in unobserved cells of partially observed trip matrices.
+                  Another, important, limitation is that the methods do not take into account changes in transport costs
+              due to improvements (or new congestion) in the network. Therefore they are of limited use in the analysis
+              of policy options involving new modes, new links, pricing policies and new zones.
+
+
+
+              5.3     Synthetic or Gravity Models
+              5.3.1   The Gravity Distribution Model
+              Distribution models of a different kind have been developed to assist in forecasting future trip patterns
+              when important changes in the network take place. They start from assumptions about group trip
+              making behaviour and the way this is influenced by external factors such as total trip ends and distance
+              travelled. The best known of these models is the gravity model, originally generated from an analogy
+              with Newton’s gravitational law. These models estimate trips for each cell in the matrix without directly
+              using the observed trip pattern; therefore they are sometimes called synthetic as opposed to growth-
+              factor models.
+                 Probably the first rigorous use of a gravity model was by Casey (1955), who suggested such an
+              approach to synthesise shopping trips and catchment areas between towns in a region. In its simplest
+              formulation the model has the following functional form:
+
+                                                                        α Pi P j
+                                                                Tij =                                                (5.9)
+                                                                          dij2
+
+              where Pi and Pj are the populations of the towns of origin and destination, dij is the distance between i
+              and j, and α is a proportionality factor (with units trips·distance2 /population2 ).
+                 This was soon considered to be too simplistic an analogy with the gravitational law and early improve-
+              ments included the use of total trip ends (Oi and Dj ) instead of total populations, and a parameter n for
+              calibration as the power for dij . This new parameter was not restricted to being an integer and different
+              studies estimated values between 0.6 and 3.5.
+                 The model was further generalised by assuming that the effect of distance or ‘separation’ could be
+              modelled better by a decreasing function, to be specified, of the distance or travel cost between the zones.
+              This can be written as:
+
+                                                            Tij = α Oi D j f (cij )                                 (5.10)
+
+              where f (cij ) is a generalised function of the travel costs with one or more parameters for calibration.
+              This function often receives the name of ‘deterrence function’ because it represents the disincentive to
+              travel as distance (time) or cost increases. Popular versions for this function are:
+
+                                              f (cij ) = exp(−βcij )        exponential function                    (5.11)
+                                              f (cij ) = cij−n              power function                          (5.12)
+                                              f (cij ) = cijn exp(−βcij )   combined function                       (5.13)
+
+                The general form of these functions for different values of their parameters is shown in Figure 5.1.
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011     13:12      Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                              183
+
+
+
+
+                                                    Figure 5.1    Different deterrence functions
+
+
+               5.3.2    Singly and Doubly Constrained Models
+               The need to ensure that the restrictions (5.1) are met requires replacing the single proportionality factor
+               α by two sets of balancing factors Ai and Bj as in the Furness model, yielding:
+                                                              Tij = Ai Oi B j D j f (cij )                            (5.14)
+                  In a similar vein one can again subsume Oi and Dj into these factors and rewrite the model as:
+                                                                  Tij = ai b j f (cij )                               (5.15)
+                  The expression in (5.14) or (5.15) is the classical version of the doubly constrained gravity model.
+               Singly constrained versions, either origin or destination constrained, can be produced by making one set
+               of balancing factors Ai or Bj equal to one. For an origin-constrained model, Bj = 1.0 for all j, and
+                                                                
+                                                        Ai = 1          D j f (cij )                                (5.16)
+                                                                               j
+
+                  In the case of the doubly constrained model the values of the balancing factors are:
+                                                              
+                                                       Ai = 1        B j D j f (cij )                                 (5.17)
+                                                                           j
+                                                                    
+                                                          Bj = 1                   Ai Oi f (cij )                     (5.18)
+                                                                           i
+
+                  The balancing factors are, therefore, interdependent; this means that the calculation of one set requires
+               the values of the other set. This suggests an iterative process analogous to Furness’s which works well
+               in practice: given set of values for the deterrence function f (cij ), start with all Bj = 1, solve for Ai and
+               then use these values to re-estimate the Bj ’s; repeat until convergence is achieved.
+                  A more general version of the deterrence function accepts empirical values for it and these depend
+               only on the generalised cost of travel. To this end, travel costs are aggregated into a small number (say 10
+               or 15) of cost ranges or cost bins, indicated by a superscript m. The deterrence function then becomes:
+                                                                       
+                                                            f (cij ) =     F m δijm                                    (5.19)
+                                                                               m
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011    13:12    Printer Name: Yet to Come
+
+
+
+
+              184                                                                                        Modelling Transport
+
+
+
+
+                                         Figure 5.2    Typical trip length distribution in urban areas
+
+
+
+              where F m is the mean value for cost bin m, and δijm is equal to 1 if the cost of travelling between i and j
+              falls in the range m, and equal to 0 otherwise.
+                 The formulations (5.11) and (5.12) have one parameter for calibration; formulation (5.13) has two,
+              β and n, and formulation (5.19) has as many parameters as cost bins. These parameters are estimated
+              so that the results from the model reproduce, as closely as possible, the trip length (cost) distribution
+              (TLD) of the observations. A theoretical reason for this requirement is offered below, but meanwhile it
+              is enough to note that the greater the number of parameters, the easier it is to obtain a closer fit with the
+              sampled trip length distribution.
+                 It has been observed, in particular in urban areas, that in the case of motorised trips, the trip length
+              distribution has a shape of the form depicted in Figure 5.2. This shows that there are few short motorised
+              trips, followed by a larger number of medium-length trips; as distance (cost) increases, the number of
+              trips decays again with a few very long trips. The negative exponential and power functions reproduce
+              reasonably well the second part of the curve but not the first. That is one of the reasons behind the
+              combined formulation which is more likely to fit better both parts of the TLD. The greater flexibility of
+              the cost-bin formulation permits an even better fit. However, the approach requires the assumption that
+              the same TLD will be maintained in the future; this is similar but more stringent to requiring β to be the
+              same for the base and the forecasting years.
+                 It is interesting to note that the bulk of the representational and policy relevance advantages of the
+              gravity model lies in the deterrence function; the rest is very much like the Furness method.
+
+
+
+              5.4     The Entropy-Maximising Approach
+              5.4.1   Entropy and Model Generation
+              We shall introduce now the entropy-maximisation approach which has been used in the generation of a
+              wide range of models, including the gravity model, shopping models and location models. The approach
+              has a number of followers and detractors but it is generally acknowledged as one of the important
+              contributions to improved modelling in transport. There are several ways of presenting the approach;
+              we have chosen an intuitive rather than strictly mathematical formulation. For a stricter presentation and
+              references to related and alternative approaches, see Wilson (1974).
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011   13:12    Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                               185
+
+
+                  Consider a system made up of a large number of distinct elements. A full description of such a system
+               requires the complete specification of its micro states, as each is distinct and separable. This would
+               involve, for example, identifying each individual traveller, its origin, destination, mode, time of journey,
+               and so on. However, for many practical purposes it may be sufficient to work on the basis of a more
+               aggregate or meso state specification; following our example, a meso state may just specify the number
+               of trips between each origin and each destination. In general, there will be numerous and different micro
+               states which produce the same meso state: John Smith and Pedro Pérez, living in the same zone, may
+               exchange destinations generating different micro states but keeping the same meso state.
+                  There is always an even higher level of aggregation, a macro state, for example the total number of
+               trips on particular links, or the total trips generated and attracted to each zone. To obtain reliable measures
+               of trip making activity it is often easier to make observations at this higher level of aggregation. In fact,
+               most of our current information about a system is precisely at this level. In a similar way, estimates
+               about the future are usually restricted to macro-state descriptions because of the uncertainties involved
+               in forecasting at more disaggregate levels: for example, it is easier to forecast the population per zone
+               than the number of households in a particular category residing in each zone.
+                  The basis of the method is to accept that, unless we have information to the contrary, all micro states
+               consistent with our information about macro states are equally likely to occur. This is in fact a sensible
+               assumption given our ignorance about meso and micro states. A good way of enforcing consistency with
+               our knowledge about macro states is to express our information as equality constraints in a mathematical
+               programme. As we are interested in the meso-state descriptions of the system, we would like to identify
+               those meso states which are most likely, given our constraints about the macro states.
+                  It is possible to show, see Wilson (1970), that the number of micro states W {Tij } associated with the
+               meso state Tij is given by:
+                                                                              T!
+                                                            W {Tij } =                                                (5.20)
+                                                                              ij Tij !
+
+                  As it is assumed that all micro states are equally likely, the most probable meso state would be the one
+               that can be generated in a greater number of ways.
+                  Therefore, what is needed is a technique to identify the values of {Tij } which maximise W in (5.20).
+               For convenience we seek to maximise a monotonic function of W, namely log W, as both problems have
+               the same maximum. Therefore:
+                                                               T!                   
+                                              log W = log              = log T ! −    log Tij !                    (5.21)
+                                                               ij Tij !             ij
+
+                  Stirling’s (short) approximation for log X! = X log X − X, can be used to make it easier to optimise:
+                                                                   
+                                                 log W = log T ! −     (Tij log Tij − Tij )                       (5.22)
+                                                                         ij
+
+                  Usually the term log T! is a constant, therefore it can be omitted from the optimisation problem. The
+               rest of the equation is often referred to as the entropy function:
+                                                                  
+                                                     log W  = −      (Tij log Tij − Tij )                        (5.23)
+                                                                    ij
+
+                                      
+                  Maximising log W , subject to constraints corresponding to our knowledge about the macro states,
+               enables us to generate models to estimate the most likely meso states, in our case the most likely matrix
+               T. The key to this model generation method is, therefore, the identification of suitable micro, meso and
+               macro state descriptions, together with the macro level constraints that must be met by the solution to
+               the optimisation problem.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011         13:12          Printer Name: Yet to Come
+
+
+
+
+              186                                                                                                          Modelling Transport
+
+
+                 In some cases, there may be additional information in the form of prior or old values for the meso
+              states, for example an outdated trip matrix t. The problem may be recast with this information and the
+              revised objective function becomes:
+                                                           
+                                             log W  = −      (Tij log Tij /tij − Tij + tij )                (5.24)
+                                                                       ij
+
+                 This is an interesting function in which each element in the summation takes the value zero if Tij = tij
+              and otherwise is a positive value which increases with the difference between T and t. Therefore −log
+              W  is a good measure of the difference between T and t; it can further be shown that
+                                                                                        (Tij − tij )2
+                                                           − log W  ≈ 0.5                                                             (5.25)
+                                                                                        ij
+                                                                                                   tij
+
+              where the right-hand side is another good measure of the difference between prior and estimated meso
+              states. Models can be generated minimising −log W  subject to constraints reflecting our knowledge
+              about macro states. The resulting model is the one with the meso states closest to the prior meso states,
+              in the sense of equation (5.24) or approximately (5.25), and which satisfies the macro state constraints.
+
+
+              5.4.2   Generation of the Gravity Model
+              Consider the definition of micro, meso and macro states from the discussion above. The problem
+              becomes the maximisation of log W  subject to the following two sets of constraints corresponding to the
+              meso states:
+                                                               
+                                                        Oi −        Tij = 0                                     (5.26)
+                                                                                   j
+                                                                              
+                                                                     Dj −              Tij = 0                                          (5.27)
+                                                                                i
+
+                 These two sets of constraints reflect our knowledge about trip productions and attractions in the zones
+              of the study area. We are only interested in matrix entries that can be interpreted as trips, therefore we
+              need to introduce the additional constraint that:
+                                                                             Tij ≥ 0
+                The constrained maximisation problem can be handled forming the Lagrangian:
+                                                                                         
+                                                                                 
+                                                                         
+                                L = log W +      αi Oi −       Tij +      αi D j −      Tij                                             (5.28)
+                                                       i                       i                    j                  i
+
+                Taking the first partial derivatives with respect to Tij and equating them to zero we obtain:
+                                                           ∂L
+                                                                 = − log Tij − αi − α j = 0                                          (5.29)
+                                                           ∂ Tij
+              therefore
+                                             Tij = exp (−αi − α j ) = exp (−αi ) exp (−α j )
+                The values of the Lagrange multipliers are easy to find; making a simple change of variables:
+                                             Ai Oi = exp (−αi )               and           B j D j = exp (−α j )
+              we obtain
+                                                                     Tij = Ai Oi B j D j                                                (5.30)
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011     13:12      Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                             187
+
+
+                  On the other hand, the use of −log W  as an objective function generates the model:
+
+                                                                Tij = Ai Oi B j O j tij                              (5.31)
+
+               which is, of course, the basic Furness model. The version resulting in equation (5.30) corresponds to
+               the case when there is no prior information, e.g. all tij = 1. These two models are close to but not
+               yet the gravity model. What is missing is the deterrence function term. Its introduction requires an
+               additional constraint:
+                                                          
+                                                              Tij cij = C
+                                                                    ij
+
+               where C is the (unknown) total expenditure in travel in the system (in generalised cost units if they are
+               in use). Restating this constraint as
+                                                             
+                                                        C−        Tij cij = 0                                     (5.32)
+                                                                              ij
+
+               one can maximise log W  subject to (5.26), (5.27) and (5.32), and using the same constrained optimisation
+               technique it is possible to obtain the Lagrangian:
+                                            ⎧             ⎫                                                  
+                                     ⎨              ⎬                                          
+                                         
+                    L = log W +          αi Oi −       Tij +        α j D j −     Tij + β C −         Tij cij    (5.33)
+                                            ⎩             ⎭
+                                     i                 j                  j               i                 ij
+
+
+                  Again, taking its first partial derivatives with respect to Tij and equating them to zero gives
+                                                    ∂L
+                                                          = − log Tij − αi − α j − βcij = 0                       (5.34)
+                                                    ∂ Tij
+               therefore
+
+                                    Tij = exp (−αi − α j − βcij ) = exp (−αi )ex p (−α j )ex p (−βcij )        (5.35)
+
+                  Making the same change of variables as before one obtains:
+
+                                                           Tij = Ai Oi B j D j exp (−βcij )                          (5.36)
+
+               which is the classic gravity model. The values for the balancing factors can be derived from the
+               constraints as:
+                                                                                              
+                            Ai = 1        B j D j exp (−βcij )  and B j = 1        Ai Oi exp (−βcij )
+                                          i                                                   i
+
+                  If one of (5.26a) or (5.26b) is omitted from the constraints a singly constrained gravity model
+               is obtained.
+                  The Lagrange multipliers αi and α j are the dual variables of the trip generation and attraction con-
+               straints and relate to the variations in entropy for a unit variation in trip generation and attraction. The
+               value of β is related to the satisfaction of condition (5.32). In general C can only be estimated and
+               therefore β is left as a parameter for calibration in order to adjust the model to each specific area. Values
+               of β cannot, therefore, be easily borrowed from one place to another. A useful first estimate for the value
+               of β is one over the average travel cost; in effect, β is precisely measured in inverse of travel cost units.
+                  The use of a different cost constraint, such as (5.37) instead of (5.32),
+                                                                
+                                                          C −       Tij log cij = 0                                  (5.37)
+                                                                         ij
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar     February 24, 2011    13:12    Printer Name: Yet to Come
+
+
+
+
+              188                                                                                         Modelling Transport
+
+
+              results in a model of the form
+                                                                                                   −β 
+                                          Tij = Ai Oi B j D j exp (−β  log cij ) = Ai Oi B j D j cij                     (5.38)
+              i.e. the gravity model with an inverse power deterrence function!
+                 The reader can verify that the use of constraints (5.32) and (5.37) leads to a gravity model with a
+              combined deterrence function. A further interesting approach is to disaggregate constraint (5.32) into
+              several trip cost groups or bins indicated, as before, by a superscript m:
+                                                        
+                                                 Cm −        Tij cij δijm = 0 for each m                      (5.39)
+                                                            ij
+
+                The maximisation of (5.23) subject to (5.26), (5.27) and (5.39) leads to:
+                                                                                 
+                                         Tij = Ai Oi B j D j    F m δijm = ai b j   F m δijm                              (5.40)
+                                                                   m                     m
+
+              which is, of course, the gravity model with a cost-bin deterrence function. This model has some attractive
+              properties, which will be discussed in section 5.6.
+
+
+              5.4.3    Properties of the Gravity Model
+              As can be seen, entropy maximisation is quite a flexible approach for model generation. A whole family of
+              distribution models can be generated by casting the problem in a mathematical programming framework:
+              the maximisation of an entropy function subject to linear constraints representing our level of knowledge
+              about the system. The use of this formalism has many advantages:
+
+              1. It provides a more rigorous way of specifying the mathematical properties of the resulting model.
+                 For example, it can be shown that the objective function is always convex; it can be shown also that,
+                 provided the constraints used, say (5.26) and (5.27) have a feasible solution space, the optimisation
+                 problem has a unique solution even if the set of parameters Ai and Bj is not unique (one is redundant).
+              2. The use of a mathematical programming framework also facilitates the use of a standard tool-kit of
+                 solution methods and the analysis of the efficiency of alternative algorithms.
+              3. The theoretical framework used to generate the model also assists in providing an improved interpre-
+                 tation of the solutions generated by it. We have seen that the gravity model can be generated from
+                 analogies with the physical world or from entropy-maximising considerations; the latter are closely
+                 related to information theory, to error measures and to maximum likelihood in statistics, and the three
+                 provide alternative ways of generating the same mathematical form of the gravity model. Although
+                 the functional form is the same, each theoretical framework provides a different interpretation to the
+                 problem and the solution found. Each may be more appropriate in specific circumstances. We shall
+                 come back to this equifinality issue in Chapter 8.
+              4. The fact that the gravity model can be generated in a number of different ways does not make it
+                 ‘correct’. The appropriateness of the model depends on the acceptability of the assumptions required
+                 for its generation and their interpretation. No model is ever appropriate or correct in itself, it can only
+                 be more or less suitable to handle a decision question given our understanding of the problem, of the
+                 options or schemes to be tested, the information available or collectable at a justifiable cost, and the
+                 time and resources securable for analysis; see the discussion on calibration and validation below.
+
+                  It is interesting to contrast the classical gravity model as in equation (5.36) with Furness’s method as
+              derived above in equation (5.31). We can see that one possible interpretation of the deterrence function
+              is to provide a synthetic set of prior entries for each cell in the trip matrix (i.e. use of exp (− β cij ) instead
+              of tij ). Both the deterrence function and the prior matrix tij take the role of providing ‘structure’ to the
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar     February 24, 2011         13:12      Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                                                    189
+
+
+               resulting trip matrix. This can be seen more clearly if one multiplies and divides the right-hand side of
+               equation (5.31) by T and subsumes this constant in the balancing factors:
+
+                                                                 Tij = T ai b j tij /T = ai bj pij                                     (5.41)
+
+               where pij = tij /T, thus giving a better-defined meaning to ‘structure’ as the proportion of the total trips
+               allocated to each origin-destination pair.
+
+
+               Example 5.4 It is useful to illustrate the gravity model with an example related to the problem of
+               expanding a trip matrix. Consider the cost matrix of Table 5.8 together with the total trip ends as in Table
+               5.6, and attempt to estimate the parameters ai and bj of a gravity model of the type:
+
+                                                                    Tij = ai b j exp (−βcij )
+
+                                      Table 5.8    A cost matrix and trip-end totals for a gravity model estimation
+                                                                    Cost matrix (minutes)
+                                                             1                2          3              4            Target Oi
+                                       1                      3               11        18              22              400
+                                       2                     12                3        12              19              460
+                                       3                     15.5             13         5               7              400
+                                       4                     24               18         8               5              702
+                                       Target Dj            260              400       500             802             1962
+
+
+               given the information that the best value of β is 0.10. The first step would be to build a matrix of the
+               values exp (−β cij ), as in Table 5.9.
+
+                                Table 5.9    The matrix exp (−β cij ) and sums to prepare for a gravity model run
+
+                                                                             exp (−β cij )
+                                                                                                                                 
+                                                    1                   2                    3                   4
+                                                                                                                                 j
+
+                                 1                 0.74               0.33              0.17                 0.11              1.35
+                                 2                 0.30               0.74              0.30                 0.15              1.49
+                                 3                 0.21               0.27              0.61                 0.50              1.59
+                                 4                 0.09               0.17              0.45                 0.61              1.31
+                                 
+                                                   1.34               1.51              1.52                 1.36              5.74
+                                  i
+
+
+                                                                                                             
+                    Base               1                2                3               4                                Target      Ratio
+                                                                                                             j
+
+                    1             253.12           113.73             56.48            37.86             461.19               400     0.87
+                    2             102.91           253.12            102.91            51.10             510.04               460     0.90
+                    3              72.52            93.12            207.23           169.67             542.54               400     0.74
+                    4              31.00            56.48            153.52           207.23             448.23               702     1.57
+                    
+                                  459.54           516.45            520.15           465.87            1962.00
+                     i
+                    Target        260              400               500              802
+                    Ratio           0.57             0.77              0.96             1.72
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar     February 24, 2011   13:12      Printer Name: Yet to Come
+
+
+
+
+              190                                                                                             Modelling Transport
+
+
+                 With these values we can calculate the resulting total ‘trips’ (5.74) and then expand each cell in the
+              matrix by the ratio 1962/5.74 = 341.67. This produces a matrix of base trips which now has to be
+              adjusted to match trip-end totals. This process is the same as Furness iterations. The values for ai and bj
+              are the product of the corresponding correction factors; these factors will then be multiplied by the basic
+              expansion factor 341.67. The resulting gravity model matrix is given in Table 5.10.
+
+                 Table 5.10    The resulting gravity model matrix with trip length distribution
+                                                                                     
+                                 1             2           3            4                       Target         Ratio      ai
+                                                                                      j
+
+                    1          155.73       99.00        64.46        74.17         393.36             400      1.02     1.17
+                    2           57.54      200.22       106.73        90.98         455.56             460      1.01     1.07
+                    3           25.87       47.01       137.16       192.77         402.81             400      0.99     0.68
+                    4           20.86       53.77       191.65       444.08         710.37             702      0.99     1.28
+                    
+                               260.00      400.00       500.00       802.00        1962.00
+                      i
+                    Target     260         400          500          802
+                    Ratio        1.00        1.00         1.00         1.00
+                    bj         179.17      253.50       332.37       570.53
+
+
+
+                                                                 Ranges (min)
+                    Cost       1.0–4.0      4.1–8.0      8.1–12.0        12.1–16.0        16.1–20.0          20.1–24    Sum
+                    Trips      355.9         965.7         263.3            72.9               209.2          95.0      1962
+
+
+                The reader may wish to verify that the balancing factors ai and bj are only unique to a multiplicative
+              constant. It is also possible to calculate, as usual, the standard balancing factors Ai and Bj dividing each
+              corresponding ai and bj by the target values Oi and Dj .
+
+
+
+              5.4.4       Production-Attraction Format
+              Note that the Gravity model can also be used with a Production-Attraction format. In fact, there are
+              some very good reasons to prefer the P-A format in demand modelling. The P-A approach is closer to
+              dealing with simple tours (from and to home) rather than trips. Travellers would consider, in choosing
+              their destination, the cost of getting there and returning home and not just the outward journey. The
+              gravity model is then treated in the same way as for trips although travel costs and the interpretation
+              of the results are, of course, different. In this case, one should use an average of the costs of travelling
+              between the two zones. These costs should correspond to the correct time periods: the generalised cost
+              of the outward and inward journeys. These times will depend on the trip purpose. In an aggregate model,
+              these times can only be an average as some travellers will have earlier and others later, the two legs of
+              the tour. The correct average measure, an inclusive value or logsum, will be discussed at a later chapter.
+              Note further, that using the sum of the two costs (outward and return trips) for an extended gravity model
+              with a new β’ is not consistent with the most accepted theories of behaviour.
+                 The resulting P-A matrix will have to be converted into a directional O-D matrix in order to perform
+              the assignment procedure. To achieve this it is essential to have the distribution of the times for outbound
+              and inbound trips, the best source of which will come from a good set of home interviews; during
+              intercept surveys the answers to the question about ‘return’ trips are fairly unreliable. If we are only
+              interested in the 24-hour case, the two demand matrices are practically the same as it is assumed that
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011   13:12   Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                             191
+
+
+               each production–attraction trip is made once in each direction during the day. This is of course, an
+               approximation but probably a reasonable one.
+                  However, when a shorter-period OD matrix is required, some trips will be made in the production-
+               to-attraction direction while others only in the opposite one. Two different approaches can be used to
+               overcome this problem. The first is very simplistic and requires to produce a matrix for just a single
+               purpose, typically ‘to work’, and then assume that these trips follow just one direction of travel, thus
+               producing, for example, the morning journey to work from production to attraction. Survey data must
+               be used to correct for shift work, flexible working hours and trips for other purposes being made during
+               the morning peak; however, the pattern of the morning peak is still dominated by this journey-to-work
+               purpose. The second and better approach is to use survey data directly to determine the proportions of
+               the matrices for each purpose which are deemed appropriate for the part of the day under consideration.
+               For example, a typical morning peak matrix may consist of 70% production-to-attraction movements
+               and only 15% of attraction-to-production movements.
+                  There is a case for handling the mode choice model also in a P-A format. The same argument used
+               for the gravity model applies here. The choice of mode of travel is surely dependent on all trips of the
+               tour; at least the P/A format captures the attributes of two of these trips. This argument is even stronger
+               for any advanced ‘time of travel choice’ model.
+
+
+               5.4.5    Segmentation
+               The gravity model can be applied with different levels of segmentation. The most obvious one is by
+               journey purpose as different ‘generators and attractors’ will apply for Journey to Work, to School,
+               Shopping and Other.
+                  It may also be desirable to segment by person type, at least ‘car owners’ and ‘non car owners’ as
+               they are likely to have slightly different influences in trip patterns and would certainly perceive costs in
+               different ways. Most non-car owners will perceive public transport costs as the measure of separation.
+               Car owners, on the other hand, will be influenced by a combination of car and public transport costs,
+               their two basic options. In this case, an appropriate average of these should be incorporated in the model,
+               again a logsum as discussed later.
+                  Although this segmentation, car and non-car owners, is possible at the production end it is not quite
+               appropriate for the attraction end, especially in forecasting mode. Therefore, we will have these two
+               segments competing for a set of job (and education) places at the attraction end. This requires a very
+               simple extension of the gravity model equivalent at using an asymmetric matrix of 2NxN.
+
+
+               5.5 Calibration of Gravity Models
+               5.5.1    Calibration and Validation
+               Before using a gravity distribution model it is necessary to calibrate it; this just makes sure that its
+               parameters are such that the model comes as close as possible to reproducing the base-year trip pattern.
+               Calibration is, however, a very different process from validation of a model.
+                  In the case of calibration one is conditioned by the functional form and the number of parameters
+               of the chosen model. For example, the classical gravity model has the parameters Ai , Bj , and β (that is
+               Z + Z + 1 parameters, Z being the number of zones). The parameters Ai and Bj are calibrated during the
+               estimation of the gravity model, as part of the direct effort to satisfy
+                                                                                     constraints
+                                                                                               (5.1). Note that at least
+               one of the Ai or Bj is redundant as there is an additional condition i Oi =       j D j = T , and therefore
+               one of the (5.1) constraints is linearly dependent on the rest. The parameter β, on the other hand, must
+               be calibrated independently, as we do not have complete information about the total expenditure C in the
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011   13:12   Printer Name: Yet to Come
+
+
+
+
+              192                                                                                    Modelling Transport
+
+
+              study area. If we had this information, we could have used it directly without having to estimate β by
+              other means. If the combined deterrence function (5.13) is used, we would have an additional parameter
+              and therefore some additional flexibility in calibrating the gravity model.
+                 The validation task is different. In this case one wants to make sure the model is appropriate for
+              the decisions likely to be tested with it. It may be that the gravity model is not a sufficiently good
+              representation of reality for the purpose of examining a particular set of decisions. It follows from this
+              that the validation task depends on the nature of the policies and projects to be assessed.
+                 A general strategy for validating a model would then be to check whether it can reproduce a known
+              state of the system with sufficient accuracy. As the future is definitively not known, this task is sometimes
+              attempted by trying to estimate some well- documented state in the past, say a matrix from an earlier
+              study. However, it is seldom the case that such a past state is sufficiently well documented. Therefore,
+              less demanding validation tests incorporating data not used during estimation are often employed, for
+              example: to check whether the number of trips across important screenlines or along main roads is
+              well reproduced.
+
+
+              5.5.2   Calibration Techniques
+              As we have seen, the parameters Ai and Bj are estimated as part of the Furness (bi-proportional) balancing
+              factor operations. The parameter β must be calibrated to make sure that the trip length distribution (TLD)
+              is reproduced as closely as possible. This is a tall order for a single parameter. We shall see later how to
+              improve on this but meantime, what is needed is a practical technique to estimate the best value for β,
+              say β ∗ .
+                 A naive approach to this task is simply to ‘guess’ or to ‘borrow’ a value for β, run the gravity model and
+              then extract the modelled trip length distribution (MTLD). This should be compared with the observed
+              trip length distribution (OTLD). If they are not sufficiently close, a new guess for β can be used and the
+              process repeated until a satisfactory fit between MTLD and OTLD is achieved; this would then be taken
+              as the best value β ∗ . Note that a set of home or roadside interviews will produce OTLDs with much
+              greater accuracy than that of individual cell entries in the trip matrix, because the sampling rate for trip
+              lengths is in effect much higher in this case.
+                 The naive approach is not, however, very practical. Running a doubly constrained gravity model is
+              time consuming and the approach provides no guidance on how to choose a better value for β if the
+              current one is not satisfactory. Conventional curve-fitting techniques are unlikely to work well because
+              the gravity model is not just non-linear but also complex analytically; the Ai ’s and Bj ’s are also functions
+              of β through the two sets of equations (5.17) and (5.18).
+                 A number of calibration techniques have been proposed and implemented in different software pack-
+              ages. The most important ones were compared by Williams (1976), who found that a technique due to
+              Hyman (1969) was particularly robust and efficient. We shall describe briefly here Hyman’s method.
+                 At any stage in the calibration process a trip matrix T (β), function of the current estimate of β, is
+              available. This matrix also defines a total number of trips ij Ti j (β) = T (β). The method is based on
+              the following requirement for β:
+                                                                                             
+                                        c(β) =      [Tij (β)cij ]/T (β) = c∗ =     (Nij Cij )/   Nij                  (5.42)
+                                                  ij                            ij          ij
+
+                      ∗
+              where c is the mean cost from the OTLD and Nij is the observed (and expanded) number of trips for
+              each origin destination pair. The method can be described as follows:
+
+              1. Start the first iteration making m = 0 and an initial estimate of β 0 = 1/c∗ .
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011    13:12      Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                              193
+
+
+               2. Using the value of β 0 calculate a trip matrix using the standard gravity model. Obtain the mean
+                  modelled trip cost c0 and estimate a better value for β as follows:
+                                                                    βm = β0 c0 /c∗
+               3. Make m = m + 1. Using the latest value for β (i.e. β m−1 ) calculate a trip matrix using a standard
+                  gravity model and obtain the new mean modelled trip cost cm−1 and compare it with c∗ . If they
+                  are sufficiently close, stop and accept β m−1 as the best estimate for this parameter; otherwise go to
+                  step 4.
+               4. Obtain a better estimate of β as:
+                                                              (c∗ − cm−1 )βm − (c∗ − cm )βm−1
+                                                    βm+1 =
+                                                                         cm − cm−1
+               5. Repeat steps 3 and 4 as necessary, i.e. until the last mean modelled cost cm−1 is sufficiently close to
+                  the observed value c∗ .
+
+                 The recalculations in step 3 are made to approximate closer to the equality in (5.42). A few improve-
+               ments can be introduced to this method, in particular from the computational point of view. Hyman’s
+               approach has been shown to be robust and to offer, in general, advantages over alternative algorithms.
+
+
+               5.6     The Tri-proportional Approach
+               5.6.1    Bi-proportional Fitting
+               We have seen in section 5.4.2 how Furness’s method can be derived from a mathematical programming
+               framework. This non-linear mathematical program can be solved by a number of algorithms, including
+               Newton’s method. However, it is possible to show that the method originally proposed by Furness is
+               indeed a practical and efficient algorithm, in particular for large matrices. The method is often referred to
+               as the bi-proportional algorithm as it involves successive corrections by rows and then columns to satisfy
+               the constraints; the algorithm stops when the corrections are small enough, i.e. when the constraints are
+               met within reasonable tolerances.
+                  The conditions necessary for the existence of a unique solution are that
+                                                                                          constraints
+                                                                                                   (5.26a) and (5.26b)
+               define a feasible solution space in non-negative Tij ’s. This requires i Oi =         j D j but this is not a
+               sufficient condition. The model has a multiplicative form and therefore it preserves the zeros present in
+               the prior matrix {tij }. The existence of many zero entries in the prior matrix may prevent the satisfaction
+               of one or more constraints. In summary, the product ak bj ck is unique but not each individual factor;
+               there are two-degrees of indeterminacy (say α and β) that can have arbitrary values without affecting the
+               value of the product:
+                                                             ai αb j βck /αβ = ai b j ck
+
+               Example 5.5 Consider the case where a previously empty zone k is expected to see development in
+               the future, thus originating and attracting trips. The cell entries for tik and tkj would have been zero
+               whilst the future Ok and Dk are non-zero. Therefore in this case there are no possible multiplicative
+               correction factors capable of generating a matrix satisfying the constraints for zone k. It may be possible,
+               however, to replace these empty cell values by ‘guesses’, i.e. suitable values borrowed from similar
+               zones. Nevertheless, the presence of zeros in the prior matrix may cause subtler but no less difficult
+               problems. If we try to solve the problem in Example 5.1 but with the prior matrix in Table 5.11, it will
+               be found that this problem has no feasible solution in non-negative Tij ; there are only 11 unknowns and
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar           February 24, 2011   13:12    Printer Name: Yet to Come
+
+
+
+
+              194                                                                                               Modelling Transport
+
+
+              7 independent constraints but the position of the zeros is such that there is no feasible solution and the
+              bi-proportional algorithm oscillates without converging.
+
+                                  Table 5.11 A revised version of the doubly constrained growth factor
+                                  problem in Table 5.6
+                                                                                       
+                                                    1      2         3        4                  Target Oi
+                                                                                               j
+
+                                      1                   5      50       100      200        355         400
+                                      2                   0      50         0        0        50          460
+                                      3                  50     100         5      100        255         400
+                                      4                 100     200       250       20        570         702
+                                      
+                                                        155     400       355      320       1230
+                                      i
+                                      Target Dj         260     400       500      802       1962
+
+
+                 Readers familiar with linear algebra will be able to describe this problem in terms of the rank of the
+              original and an augmented matrix containing the last column in Table 5.7. Furthermore, the reader may
+              verify that after 10 iterations with this problem the corrected matrix stands as in Table 5.12:
+
+                            Table 5.12           The matrix from problem in Table 5.11 after 10 Furness iterations
+                                                                                                 
+                                                     1          2          3          4                    Target Oi
+                                                                                                    j
+
+                              1                       3.4        0.7       61.0      355.3          420      400
+                              2                       0        388.2        0          0            388      460
+                              3                      65.5        2.8        5.9      345.7         420       400
+                              4                     191.2        8.3      433.1      101.0         734       702
+                              
+                                                    260        400        500        802           1962
+                                  i
+                              Target Dj             260        400        500        802                    1962
+
+
+                Several comments can be made at this stage:
+
+
+              1. The matrix after 10 iterations looks quite different from the prior one, thus casting some doubt about
+                 the realism, either of the old matrix, its zeros or the new trip-end totals.
+              2. The main problem seems to be in the second row, where there is a big difference (about 20%) between
+                 target and modelled total. There is no way this row can add up to 460 as the only non-zero cell entry
+                 has a maximum of 400 trips. The constraints do not generate a feasible solution space.
+              3. The problem seems ill-conditioned, e.g. a small change in a cell entry can make the problem a feasible
+                 one and produce a fairly different trip matrix. For example, the zero in cell t2, 4 could have arisen
+                 because of the sample used; replacing this zero by a 1 produces the matrix in Table 5.13 after the
+                 same 10 iterations. This is a much improved match with a fairly different matrix. In fact, it matches
+                 the targets with better than 1% accuracy. There is now a feasible solution space.
+
+
+                 Real matrices are often sparse and the occurrence of this type of difficulty cannot be discarded as
+              an academic problem. Failure to converge in a few iterations may well indicate that the presence and
+              location of zeros in the prior matrix prevents the existence of a feasible solution with the new trip ends.
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar    February 24, 2011         13:12     Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                                      195
+
+
+                                 Table 5.13 The matrix from problem in Table 5.11 plus a single trip in cell
+                                 2, 4 after 10 Furness iterations
+                                                                                      
+                                                    1          2   3         4                 Target Oi
+                                                                                                   j
+
+                                   1                   4.1           4.5     76.2       315.4      400         400
+                                   2                   0           339.2      0         119.1      458         460
+                                   3                  77.3          17.0      7.2       298.5      400         400
+                                   4                 178.6          39.3    416.6        68.9      703         702
+                                   
+                                                     260           400      500         802       1962
+                                    i
+                                   Target Dj         260           400      500         802                1962
+
+
+
+               5.6.2    A Tri-proportional Problem
+               We have already presented the gravity model with a very flexible deterrence function that takes discrete
+               values constrained by a functional form for each cost bin. This was written in equation (5.40) as:
+                                                                     
+                                                        Tij = ai b j    F m δijm
+                                                                                  m
+
+                  The main advantages of this model are its flexibility and the ease of calibration. In effect, we can
+               define any number of cost bins and the deterrence function can take any positive value for them; we
+               could even represent situations where, for example, there are few short trips, many intermediate trips,
+               few long trips and again a larger number of long-distance commuting trips.
+                  The calibration of this model requires finding suitable values for the deterrence factor F m for each
+               cost bin so that the number of trips undertaken for that distance is as close as possible to the observed
+               number. This task is, in fact, very similar to the problem of grossing up a matrix to match trip-end totals.
+               In this case we can start with a unity value for the deterrence factors and then correct these and the
+               parameters ai and bj until the trip ends and the TLD constraints are met. It seems natural to extend the
+               bi-proportional algorithm to handle this third dimension (cost bins) and utilise a tri-proportional method
+               to calibrate the model.
+                  The principles behind the technique were proposed by Evans and Kirby (1974). Murchland (1977)
+               has shown that the application of successive corrections on a two-, three- or multi-dimensional space
+               conforms to just one of a group of possible algorithms to solve this type of problems; furthermore, the
+               method is simple to program and does not make excessive demands on computer memory.
+
+               Example 5.6 The tri-proportional algorithm can be illustrated with the problem stated in Table 5.8 and
+               with the trip length distribution (cost-bin) targets of Table 5.14.
+
+                          Table 5.14     TLD target values for a tri-proportional gravity model calibration
+                                                                           Ranges
+                                        1.0–4.0      4.1–8.0          8.1–12.0        12.1–16.0    16.1–20.0         20.1–24+
+                           TLD            365          962               160             150          230                95
+
+                 The model can then be solved using balancing operations to match trip targets by origin, destination
+               and cost bin. After five complete iterations, the matrix and modelled trips by cost bin Tk shown in
+               Table 5.15 are obtained.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar       February 24, 2011       13:12      Printer Name: Yet to Come
+
+
+
+
+              196                                                                                                 Modelling Transport
+
+
+                      Table 5.15 The matrix from problem in Table 5.14 after five iterations, including values for
+                      balancing factors ai , bj and Fk
+                                                                                                      
+                                        1              2            3                 4                                    ai
+                                                                                                            j
+
+                       1             161.6            102.5                 60.8              72.5        397.4           1.27
+                       2              56.5            199.4                101.2             101.0        458.0           1.13
+                       3              18.9             48.7                116.7             217.1        401.4           0.60
+                       4              23.0             49.5                221.3             411.5        705.3           1.14
+                       
+                                     260              400                  500               802          1962
+                        i
+                       bj             0.57                0.70                0.87            1.63
+
+                                                                           Ranges
+                                   1.0–4.0        4.1–8.0             8.1–12.0    12.1–16.0          16.1–20.0       20.1–24+
+                       TLD           365            962                  160         150                230              95
+                       Tk           360.9          966.5               159.0        149.8              230.3            95.5
+                       Fk          224.55         220.13               87.54       102.05              54.66           34.90
+
+                 Of course, in this case the balancing factors are again not unique, at least up to two arbitrary multi-
+              plicative constants. Another way of expressing this is to say the balancing factors have two degrees of
+              indeterminacy, the two multiplicative constants. It is easy to see that if we multiply each ai by a factor
+               and each bj by another factor τ , and then divide each F k by  τ , the modelled matrix will remain
+              unchanged.
+
+
+              5.6.3     Partial Matrix Techniques
+              The tri-proportional calibration method has been used with a full trip length distribution, i.e. one that
+              has an entry from observations in each cell. It would certainly be advantageous if one could calibrate
+              a suitable gravity model without requiring a complete or full trip matrix. This is particularly important
+              as we know that the cost of collecting data to obtain a complete trip matrix is rather high; furthermore,
+              the accuracy of some of the cell entries is not very high and in calibration we actually use aggregations
+              of the data, namely the TLD and the total trip ends Oi and Dj . Having explored the preferred methods
+              for calibration, it should be clear that the possibility of calibrating gravity models with an incomplete or
+              partial matrix does actually exist. For example, we can calibrate a gravity model with exponential cost
+              function just with the total trip ends and a good estimate of the average trip cost, c∗ .
+                 The calibration of a gravity model with general deterrence function using the tri-proportional method
+              is even more attractive in this case, as we could use just roadside interviews on cordons and screen-lines
+              to obtain good TLDs and trip ends for some but not all the zones in the study area. There would be no
+              need to use trip generation models except for forecasting purposes.
+              Example 5.7 The basic idea above can be described with the aid of a 3 × 3 matrix. Consider first a
+              bi-proportional case where the full matrix-updating problem is to adjust a base-year matrix as follows:
+                                                                       adjusted to produces
+                                                  a       b      c        P              A     B     C
+                                                  d       e      f        Q              D     E     F
+                                                  g       h      i        R              G     H     I
+
+
+                                                  S       T   U
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011      13:12     Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                             197
+
+
+                 In the case of a partial matrix, for example a survey where entries a and h cannot be observed, we
+               would adjust only to trip ends excluding the corresponding total:
+
+                                                                             adjusted to   produces
+                                                 b     c                       P—A                B    C
+                                             d   e     f                        Q            D    E    F
+                                             g         i                       R—H           G         I
+
+
+                                             S—A       T —H       U
+
+                 To fill in the missing cells we could use a gravity model; in the case of this example, one without
+               deterrence function:
+
+                                                                      Tij = ai b j
+
+                  The estimated values of ai and bj (using data from the observed cells) would then be used to fill in
+               these cells.
+                  An extension to the tri-proportional case is almost trivial. Kirby (1979) has shown that there are two
+               basic conditions required for a valid application of this approach:
+
+
+               1. The gravity model must fit both the available data we have and the data that are not avail-
+                  able, i.e. the model must be a good model for the two regions of the matrix: the observed and
+                  the unobserved.
+               2. The two regions of the matrix should not be separable, i.e. it should not be possible to split the matrix
+                  into two or more independent matrices, typically:
+
+
+                                                                 Internal                           External
+
+                                                     ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                                     ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                                     ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                  Internal           ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                                     ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                                     ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                                     ××××××××××××                             ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗
+
+                                                     ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗                    ××××××××
+                                  External           ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗                    ××××××××
+                                                     ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗ ∗                    ××××××××
+
+
+
+                   The problem is that each separate area has the two (or three in the tri-proportional case) degrees of
+                   indeterminacy and therefore the balancing factors cannot produce unique products, and hence trip
+                   estimates. This problem is also referred to as the non-identifiability of unique products for unobserved
+                   cell entries. As the figure above shows, this is likely to occur when roadside interviews take place
+                   only on a cordon to a study area. The provision of interviews on a screen-line will probably eliminate
+                   the problem as it would generate observations for the ‘internal-internal’ matrix.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar       February 24, 2011        13:12        Printer Name: Yet to Come
+
+
+
+
+              198                                                                                                                  Modelling Transport
+
+
+              5.7     Other Synthetic Models
+              5.7.1   Generalisations of the Gravity Model
+              The classic gravity model is by far the most commonly used aggregate trip distribution model. It has
+              a number of theoretical advantages and there is no lack of suitable software to calibrate and use it. It
+              can be easily extended further to incorporate more than one person type and it can even be used to
+              model certain types of freight movements. However, the classic gravity model does not exhaust all the
+              theoretical possibilities. We explore here three other approaches which, although they are much less
+              used, offer real alternatives to the classic gravity model. The first one is simply a generalisation of the
+              gravity model itself; the second one is the intervening-opportunities model, and the third one the family
+              of direct demand models discussed in Chapter 6.
+                 A number of authors have suggested extending the classic gravity model to account for not just the
+              deterrent effect of distance but also for the fact that the farther away one is willing to travel the greater
+              the number of opportunities to satisfy your needs.
+                 Fang and Tsao (1995) suggested an entropy distribution model with quadratic costs:
+                                                              Tij = Ai B j Oi D j e−βCij −λTij Cij                                              (5.43)
+                                                                1                                                1
+                                         Ai =                                  ,         Bj =                                                 (5.44)
+                                                       B j D j e−βCij −λTij Cij                           Ai Oi e−βCij −λTij Cij
+                                                 j                                                    j
+
+                  They call it a self-deterrent gravity model. The inclusion of a ‘congestion term’ λTij Cij in the exponent
+              is the main extension to the classic model. The parameters β and λ are expected to have the same sign; if
+              they have a different sign this would indicate that certain trips have economies of scale: they become more
+              attractive the greater number of people undertaking them. If λ = 0 we have the classic gravity model.
+                 De Grange et al. (2010) generalised this approach and proposed to:
+                              min                       1                       ρ                 λ 
+                                     Z=        Tij Cij +       Tij (ln Tij − 1) −      Tij ln Sij +       Cij Tij2
+                              {Tij }        ij
+                                                         β ij
+                                                                                  β ij
+                                                                                                    2β ij
+
+                            s.t.                                                                                                                (5.45)
+                            
+                                   Tij = Oi    (μi )
+                             j
+                            
+                                   Tij = D j   (γ j )
+                             i
+
+              where
+                                                                              
+                                                                              n
+                                                                    Sij =                 Dk e−C jk                                             (5.46)
+                                                                               k=1
+                                                                             k=i,k= j
+
+
+              This term Sij represents the accessibility to destinations as perceived from the origin i. Applying the
+              optimality conditions to (5.45) results in
+                                                          Tij = Ai B j Oi D j (Sij )ρ e−βCij −λTij Cij                                          (5.47)
+                                                                                 1
+                                                          Ai =                                                                                 (5.48)
+                                                                    B j D j (Sij )ρ e−βCij −λTij Cij
+                                                                     j
+
+                                                                                     1
+                                                          Bj =                                                                                 (5.49)
+                                                                         Ai Oi (Sij )ρ e−βCij −λTij Cij
+                                                                    i
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar     February 24, 2011   13:12     Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                               199
+
+
+                 They find the best fit parameters using Maximum Likelihood techniques.
+                 Here if calibration results in ρ = 0 we find Fang and Tsao’s model. This is a very general model that
+               De Grange et al. estimated for Santiago using different levels of aggregation.
+
+
+               5.7.2     Intervening Opportunities Model
+               The basic idea behind the intervening-opportunities model is that trip making is not explicitly related
+               to distance but to the relative accessibility of opportunities for satisfying the objective of the trip. The
+               original proponent of this approach was Stouffer (1940), who also applied his ideas to migration and the
+               location of services and residences. But it was Schneider (1959) who developed the theory in the way it
+               is presented today.
+                  Consider first a zone of origin i and rank all possible destinations in order of increasing distance
+               from i. Then look at one origin–destination pair (i, j), where j is the mth destination in order of distance
+               from i. There are m −1 alternative destinations actually closer (more accessible) to i. A trip maker would
+               certainly consider those destinations as possible locations to satisfy the need giving rise to the journey:
+               these are the intervening opportunities influencing a destination choice. Let α be the probability of a trip
+               maker being satisfied with a single opportunity; the probability of her being attracted by a zone with D
+               opportunities is then α D.
+                  Consider now the probability qim of not being satisfied by any of the opportunities offered by the mth
+               destinations away from i. This is equal to the probability of not being satisfied by the first, nor the second,
+               and so on up to the mth:
+                                                              qim = qim−1 (1 − α Dim )                                 (5.50)
+               therefore, omitting the subscript i for simplicity we get
+                                                              q m − q m−1
+                                                                          = − α Dm                                     (5.51)
+                                                                  qm
+                    Now, if we make xm the cumulative attractions of the intervening opportunities at the mth destination:
+                                                                   
+                                                             xm =       Dm
+                                                                          m
+
+               we can rewrite (5.50) as
+                                                       q m − q m−1
+                                                                   = −α [xm−1 − x m ]                                  (5.52)
+                                                          q m−1
+                    The limit of this expression for infinitesimally small increments is, of course,
+                                                                 dq (x)
+                                                                        = −α dx                                        (5.53)
+                                                                  q (x)
+                    Integrating (5.53) we obtain:
+                                                         log q (x) = −αx + constant
+               or
+                                                              q (x) = Ai exp (−αx)                                     (5.54)
+               where Ai is a parameter for calibration. This relationship expresses the chance of a trip purpose not
+               being satisfied by any of the m destinations (m = 1, . . ., M) from i as a negative exponential function
+               of the accumulated or intervening opportunities at that distance from the origin. The trips Tijm from i to
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011   13:12     Printer Name: Yet to Come
+
+
+
+
+              200                                                                                    Modelling Transport
+
+
+              a destination j (which happens to be the mth away from i) is then proportional to the probability of not
+              being satisfied by any of the m − 1 closer opportunities minus the probability of not being satisfied by
+              any of the opportunities up to the mth destination:
+
+                                               Tijm = Oi [qi (x m−1 ) − qi (x m )]
+                                                                                                                     (5.55)
+                                               Tijm = Oi Ai [exp(−αxm−1 ) − exp(−αxm )]
+
+                It is easy to show that the constant Ai must be equal to
+                                                                             
+                                                      Ai = 1/ 1 − exp(−αx M )                                        (5.56)
+
+              to ensure that the trip end constraints are satisfied. The complete model then becomes:
+
+                                                              [exp(−αx m−1 ) exp(−αxm )]
+                                                  Tijm = Oi                                                          (5.57)
+                                                                   [1 − exp(−αx M )
+
+                 Wilson (1970) has shown that this expression can also be derived from entropy-maximisation
+              considerations.
+                 The intervening-opportunities model is interesting because it starts from different first principles in its
+              derivation: it uses distance as an ordinal variable instead of a continuous cardinal one as in the gravity
+              model. It explicitly considers the opportunities available to satisfy a trip purpose at increased distance
+              from the origin. However, the model is not often used in practice, probably for the following reasons:
+
+              r the theoretical basis is less well known and possibly more difficult to understand by practitioners;
+              r the idea of matrices with destinations ranked by distance from the origin (the nth cell for origin i is
+                not destination n but the nth destination away from i) is more difficult to handle in practice;
+              r the theoretical and practical advantages of this function over the gravity model are not overwhelming;
+              r lack of suitable software.
+
+                 In Chapter 12 we will discuss a more general version of this model that combines gravity and
+              intervening-opportunities features. This is due to Wills (1986) and lets the data decide which combi-
+              nation of the two models fits reality better. However, the computational complexity of this new model
+              is considerable.
+
+
+
+              5.7.3   Disaggregate Approaches
+              The whole discussion about distribution models has been cast in terms of zonal based produc-
+              tions/attractions and origins and destinations. We may have increased disaggregation by considering
+              journey purposes and simple person types (with and without a car). Couched in these terms we obtain
+              the number of trips undertaken between each OD pair. It can be argued, as it is in Chapters 7 to 9, that
+              this is too coarse to capture the rich characteristics of travel behaviour; to achieve this capture we need
+              to mode to the level of individuals, or at least, representative individuals.
+                 In this context we do not deal with the number of trips to a particular destination but rather with
+              the probability that a (representative) individual would choose a particular destination to satisfy some
+              basic need. These disaggregate models are probabilistic although they may share apparently similar
+              functional forms.
+                 For example, a disaggregate model that would consider the choice of destination as discussed in
+              Chapter 7, is likely to have a multinomial logit model structure with a form similar to a singly constrained
+              gravity model.
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011   13:12   Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                            201
+
+
+               5.8     Practical Considerations
+               We have discussed a number of frequently used models to associate origins and destinations and estimate
+               the number of trips between them. While doing so, we have omitted a number of practical considerations
+               that must necessarily affect the accuracy attainable from the use of such models. These stem from the
+               inherent limitations of our modelling framework and our inability to include detailed descriptions of
+               reality in the models. We shall discuss these features under the general headings below.
+
+
+               5.8.1    Sparse Matrices
+               Observed trip matrices are almost always sparse, i.e. they have a large number of empty cells, and it is
+               easy to see why. A study area with 500 zones (250 000 cells) may have some 2.5 million expected total
+               trips during a peak hour. This yields an average of 10 trips per cell; however, some OD pairs are more
+               likely to contain trips than others, in particular from residential to high employment areas, thus leaving
+               numerous cells with a very low number of expected trips. Consider now the method used to observe this
+               trip matrix, perhaps roadside interviews. If the sampling rate is 20% (1 in 5) then the chances of making
+               no observations on a particular OD pair are very high.
+                  This sampled trip matrix will then be expanded, probably using information about the exact sampling
+               ratios in each interview station. The problem generated when expanding empty cells has already been
+               alluded to in section 5.3.4. It may be possible to fill in gaps in the matrix through the use of a partial
+               matrix approach; alternatively, it may be desirable to ‘seed’ empty cells with a low number and use
+               an alternative matrix expansion method such as that discussed in Chapter 12. It is important to realise,
+               however, that ‘observed’ trip matrices normally contain a large number of errors and that these will be
+               amplified by the expansion process.
+
+
+               5.8.2    Treatment of External Zones
+               It may be quite reasonable to postulate the suitability of a synthetic trip distribution model in a study
+               area, in particular for internal-to-internal trips. However, a significant proportion of the trips may have
+               at least one end outside the area. The suitability of a model which depends on trip distance or cost, a
+               variable essentially undefined for external trips, is thus debatable.
+                  Common practice in such cases is to take these trips outside the synthetic modelling process: roadside
+               interviews are undertaken on cordon points at the entrance/ exit to the study area. The resulting matrix
+               of external-external (E − E) and external-internal (E − I) trips is then updated and forecast using
+               growth factor methods, in particular those of Furness. However, a number of trip ends from the trip
+               generation/attraction models correspond to the E − I trips and these must be subtracted from the trip-end
+               totals for inclusion as constraints to the synthetic models.
+
+
+               5.8.3    Intra-zonal Trips
+               A similar problem occurs with intra-zonal trips. Given the limitations of any zoning system, the cost
+               values given to centroid connectors are a very crude but necessary approximation to those experienced in
+               reality. The idea of an intra-zonal trip cost is then poorly represented by these centroid connector costs.
+               Some commercial software allows the user to add/subtract terminal costs to facilitate better modelling
+               of these trips; the idea is that by manipulating these intra-zonal costs one would make the gravity model
+               fit better. However, this is not very good; it is actually preferable to remove intra-zonal trips from the
+               synthetic modelling process and to forecast those using even simpler approaches. This typically assumes
+               that intra-zonal trips are a fixed proportion of the trip ends calculated by the trip generation models.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011    13:12    Printer Name: Yet to Come
+
+
+
+
+              202                                                                                     Modelling Transport
+
+
+                 Moreover, intra-zonal trips are not normally loaded onto the network as they move from a centroid
+              to itself. This makes it less essential to model them in detail. However, in reality, some of these trips
+              use the modelled network. Nevertheless, this problem is probably of significance only for rather coarse
+              zoning systems.
+
+
+              5.8.4   Journey Purposes
+              Different models are normally used for different trip purposes and/or person types. Typically, the journey
+              to work will be modelled using a doubly constrained gravity model while almost all other purposes will be
+              modelled using singly constrained models. This is because it is often difficult to estimate trip attractions
+              accurately for shopping, recreational and social trips and therefore proxies for trip attractiveness are
+              used: retail floor space, recreational areas, population.
+                 Some trip purposes may be more sensitive to cost and therefore deserve the use of different values for
+              the deterrence function.
+
+
+              5.8.5   K Factors
+              The gravity model can provide a reasonable representation of trip patterns provided they can be explained
+              mainly by the size of the generation and attraction power of zones and the deterrence to travel generated
+              by distance (generalised cost). We recognise that most individual decisions on residential location and/or
+              choice of employment incorporate many other factors; therefore, the gravity model could only model
+              destination choice at an aggregate level if the importance of these other factors were much reduced on
+              aggregation. However, there are always aggregate effects that do not conform to a simple gravity model.
+              In some circumstances, there may be pairs of zones which have a special association in terms of trip
+              making; for example, a major manufacturer may be located in one zone and most of its employees in
+              another, perhaps as a result of a housing estate developed by the company. In this case, it is likely that
+              more trips will take place between these two points than predicted by any model failing to consider
+              this association, for example the gravity model. This has led to the introduction of an additional set of
+              parameters Kij to the gravity model as follows:
+                                                       Tij = K ij Ai Oi Bij exp (−βcij )                              (5.58)
+                 Some practical studies have used these K factors in an attempt to improve the calibration of the model.
+              This, of course, they do; with the full set of K factors we now have even more flexibility than necessary
+              to reproduce the observed trip matrix; in fact, just the K factors are enough to achieve this; the other
+              parameters are surplus to requirement: Kij factors identical to the observed Tij will do the trick; but then
+              we no longer have a model nor any forecasting ability left.
+                 The best advice that can be given in respect of K factors is: try to avoid them. If a study area has a
+              small number of zone pairs (say, less than 5% of the total) with a special trip making association which is
+              likely to remain in the future, then the use of a few K factors might be justified, sparingly and cautiously.
+              But the use of a model with a full set of K factors cannot be justified. However, K factors are related to
+              incremental forms of the gravity model as we discuss in Chapter 12.
+
+
+              5.8.6   Errors in Modelling
+              It would appear that many of these practical issues reduce the accuracy of the modelling process. This
+              is, in effect, true and it constitutes a reflection of the contrast between the limitations of the state of the
+              art in transport modelling and the complexities and inherent uncertainties of present and future human
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011   13:12        Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                              203
+
+
+               behaviour. These practical issues are not restricted to distribution modelling; they are present, in one
+               form or another, in other parts of the modelling process.
+                  Because many of the cells in a trip matrix will have small values, say between 0 and 5 in the sample and
+               perhaps 20 to 30 in the expanded or synthesised matrix, their corresponding errors will be relatively large.
+               A small number of studies have tackled the task of calibrating synthetic models and then comparing the
+               resulting trip matrices with observed ones. An investigation by Sikdar and Hutchinson (1981) used data
+               from 28 study areas in Canada to calibrate and test doubly constrained gravity models. The researchers
+               found that the performance of these models was poor, equivalent to a randomly introduced error in the
+               observations of about 75 to 100%; these results reinforce the call for caution in using the results of such
+               models. This should not be entirely surprising; to model a trip matrix with the use of a few parameters
+               (twice the number of zones for an exponential deterrence function) is a very tall order. This is certainly
+               one of the reasons why few studies nowadays make use of the gravity model in its conventional form.
+               In many cases, however, it is desirable to consider how changes in transport costs would influence trip
+               patterns, in particular for more optional purposes like shopping and recreation. In these cases, the idea of
+               using pivot point or incremental versions of the gravity model becomes more attractive, see Chapter 12.
+                  The treatment of errors in modelling has received attention for some time. There seem to be two
+               methods deserving consideration in this field: statistical and simulation approaches. Statistical methods
+               are very powerful but they are not always easy to develop or to implement. They follow the lines suggested
+               in Chapter 3 when discussing the role of data errors in the overall accuracy of the modelling process.
+               Errors in the data are then traced through to errors in the outputs of the models. The UK Department
+               of Transport provides advice in the Traffic Appraisal Manual (Department of Transport 1985) on the
+               sensitivity of distribution models to errors in the input data. To some extent the simplest problem is
+               to follow data errors, in particular those due to sampling, through the process of building matrices. A
+               more demanding problem is to follow these errors when a synthetic distribution model is used. One of
+               the advances of the early 1980s was the development of approximate analytical techniques to estimate
+               the output errors due to sampling variability. For example, the work of Gunn et al. (1980) established
+               approximate expressions for the confidence interval for cell estimates for the tri-proportional formulation
+               of the gravity model. The 95% confidence interval for the number of trips in a cell (i, j) is given by the
+               range {Cij /Tij to Tij Cij }, where Cij is a confidence factor given by:
+                                                 ⎛ ⎡                                               ⎤0.5 ⎞
+                                                                                     
+                                                 ⎜                                                      ⎟
+                                      C ij = exp ⎝2 ⎣1           n ijk + 1      n ijk + 1    n ijk ⎦ ⎠               (5.59)
+                                                            ij                 jk            ki
+
+
+               where nijk are the number of trips sampled in the observed cells and therefore the summations are over
+               observed cells only. This expression covers only errors due to sampling; data collection and processing
+               errors are likely to increase the range. Moreover, there are other sources of error in the model estimates
+               which are more difficult to quantify; these are mis-specification errors, due to the fact that the model is
+               only a simplified and imperfect representation of reality. Mis-specification errors will, again, increase
+               the range for any confidence interval estimates.
+                  Simulation techniques may play a useful role in cases where analytical expressions for confidence inter-
+               vals of model output do not exist and are difficult to develop. One can calibrate a model assuming that the
+               data available contain no errors; one would then introduced controlled, but realistic, variability in the data
+               and recalibrate the model. This process could be repeated several times to obtain a range of parameters,
+               each calibrated with a slightly different set of ‘survey’ data. This process is, of course, quite expensive
+               in time and computer resources and it is therefore attempted mostly for research purposes. However, this
+               type of research can provide useful insights into the stability of model parameters to data errors.
+                  A simpler use of Monte Carlo simulation is in testing the sensitivity of model output to input data in a
+               forecasting mode. One knows that future planning data are bound to contain errors; the use of simulation
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar    February 24, 2011   13:12     Printer Name: Yet to Come
+
+
+
+
+              204                                                                                                      Modelling Transport
+
+
+              in this case involves the introduction of reasonable ‘noise’ into these data and then running the model
+              with each of these future data sets. The results provide an idea of the sensitivity of model output to
+              errors in these planning variables. As no recalibration is involved (the model is assumed to be calibrated
+              with no errors in the base year) the demand on time and resources, although large, is less than in the
+              previous case.
+
+
+
+              5.8.7   The Stability of Trip Matrices
+              The stability of trip matrices over time is an issue seldom discussed in transport demand modelling. We
+              know from experience that reality is not entirely repeatable from day to day. We can observe significant
+              day-to-day variations at the level of traffic flows on any link in a network. One would typically expect
+              some 10% variation on flow levels on similar days and on the same day of the week over similar weeks (i.e.
+              excluding seasonal variations). These variations are easily observed, as permanent and semi-permanent
+              automatic traffic counters are easy to install and maintain and are mostly reliable. These variations in
+              traffic flows may result from at least two sources: variations in the trip matrices that originate them
+              and day-to-day changes in route choice. The question arises, therefore, about the extent of day-to-day
+              variations at the level of trip matrix cell values. This information is much more difficult to come by as
+              very rarely repeated data is collected on trip matrices, in the same location, on different days.
+                 Traffic counts are the result of an aggregation of trips into trip matrices and therefore this aggregation
+              process will tend to compensate some of the random variations at the trip matrix level. Leonard and
+              Tough (1979) report on the collection of detailed origin– destination (trip table and traffic count) data on
+              four consecutive days in the centre of Reading, UK. The data was collected to help in the development
+              of a detailed simulation model. Observers recorded car number plates, thus tracking the route vehicles
+              took through the centre of Reading together with their points of entry/exit and parking. Therefore, there
+              were no interview or reporting errors but only a 10% sample was collected over four days (Monday to
+              Thursday) for some 80 links and 40 zones. However, the data was independently analysed by Willumsen
+              (1982) to look at day-to-day variations at link flow and OD matrix level. He used the percentage mean
+              absolute error (%MAE) for both traffic levels and trip matrices:
+                                                                                                           
+                                                                     
+                                          % MAE = 100 % ×                  |V − V |
+                                                                               a      b
+                                                                                                      V   a
+                                                                                                                                    (5.60)
+                                                                     a                           a
+
+
+              and
+                                                                                                          
+                                                                     
+                                          % MAE = 100 % ×                  |Tija − Tijb |             Tija                          (5.61)
+                                                                     ij                          ij
+
+
+              where the indices a and b relate to observed flows V and OD trips Tij on different days. Willumsen (1982)
+              found that typical variations were:
+
+
+                                                  Tuesday                  Wednesday                                Thursday
+                          % MAE            Link        Matrix         Link            Matrix                  Link       Matrix
+                          Monday             11             76            11                72                 12          75
+                          Tuesday                                         13                68                 14          85
+                          Wednesday                                                                            12          70
+P1: TIX/XYZ    P2: ABC
+JWST054-05    JWST054-Ortuzar   February 24, 2011   13:12   Printer Name: Yet to Come
+
+
+
+
+               Trip Distribution Modelling                                                                             205
+
+
+               Here we see that the day-to-day variations at flow level are consistent with expectations, whereas those
+               at the trip matrix level are much larger. This is partly because, at trip matrix level, we are dealing with
+               small values and sparse matrices, but even then the evidence suggests that variations at this level can be
+               quite significant.
+                  This is a rather ‘inconvenient truth’ because it weakens the case for collecting travel data on different
+               days and putting it all together in an ‘average (usually working) day’. The representativeness of this
+               average day is seldom questioned and we have few tools to consider it seriously. This limitation applies
+               to all our approaches: aggregate, disaggregate and activity based models.
+                  These results suggest that efforts to obtain a very accurate trip matrix may not be warranted as it
+               will only be a snapshot. The objective for a destination choice model in this context should not be
+               to replicate an observed or underlying trip matrix, but to estimate one that captures the main features
+               of the underlying trip matrices that, when loaded onto the network, produce link flows consistent
+               with observations.
+                  The results also suggest that one should be more careful when testing how the value of a scheme or
+               plan changes with variations in the estimated trip matrix used during assessment. Sensitivity analysis
+               seems a particularly appropriate way to investigate the effects of varying the trip matrix.
+
+
+               Exercises
+               5.1 A small study area has been divided into four zones and a limited survey has resulted in the following
+                   trip matrix:
+
+
+                                                       1              2           3           4
+
+                                            1          –               60        275          571
+                                            2          50              –         410          443
+                                            3         123              61         –            47
+                                            4         205             265         75           –
+
+
+                    Estimates for future total trip ends for each zone are as given below:
+
+
+                                                        Estimated future        Estimated future
+                                            Zones            origins              destinations
+
+                                            1                  1200                     670
+                                            2                  1050                     730
+                                            3                   380                     950
+                                            4                   770                     995
+
+
+                   Use an appropriate growth-factor method to estimate future inter-zonal movements.
+                   Hint: check conditions for convergence of the chosen method first.
+               5.2 A study area has been divided into three large zones, A and B on one side of a river and C on the
+                   other side. It is thought that travel demand between these zones will depend on whether or not the
+                   O−D pair is at the same side of the river. A small sample home interview survey has been undertaken
+                   with the following results:
+
+                    Blank entries indicate unobserved cells.
+P1: TIX/XYZ      P2: ABC
+JWST054-05      JWST054-Ortuzar     February 24, 2011   13:12       Printer Name: Yet to Come
+
+
+
+
+              206                                                                                      Modelling Transport
+
+
+
+                                                                                Destination
+                                             Origin                 A                B            C
+
+                                             A                      12              10            8
+                                             B                                       5            3
+                                             C                       4                            7
+
+
+
+                     Assume a model of the type Tij = Ri Sj Fk where the parameter Fk can be used to represent the
+                  fact that the O−D pair is on the same side of the river or not. Calibrate such a model using a
+                  tri-proportional algorithm and fill the empty cells in the matrix above.
+              5.3 A transport study is being undertaken incorporating four cities A, B, C and D. The travel costs
+                  between these cities in generalised time units are given below; note that intra-urban movements are
+                  excluded from this study:
+
+
+                                                                          Destination
+                                             Origin        A              B              C       D
+
+                                             A             –             1.23        1.85       2.67
+                                             B            1.23            –          2.48       1.21
+                                             C            1.85           2.48          –        1.44
+                                             D            2.67           1.21        1.44         –
+
+
+                    Roadside interviews have been undertaken at several sites and the number of drivers interviewed is
+                    shown below together with their respective origins and destinations. Blank entries indicate unob-
+                    served cells.
+
+                                                                           Destination
+                                             Origin             A          B             C        D
+
+                                             A                  –          6                      2
+                                             B                             –             1        4
+                                             C                  8                        –        8
+                                             D                  6          18            6        –
+
+
+                       Assume now that a gravity model of the type Tij = Ri Sj Fk is to be used for this study area with
+                    only two cost bins. The first cost bin will cover trips costing between 0 and 1.9 and the second trips
+                    costing more than 1.9. Calibrate such a model using a tri-proportional method on this partial matrix.
+                    Provide estimates of the parameters Ri , Sj and Fk and of the missing entries in the matrix, excluding
+                    intra-urban trips. Are these estimates unique?
+

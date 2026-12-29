@@ -1,0 +1,1982 @@
+[
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_675226_1",
+  "title": "Course information",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_675229_1",
+  "title": "Study guidelines",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_675230_1",
+  "title": "Study manual",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686088_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_675231_1",
+  "title": "Course schedule",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686089_1",
+  "title": "Course content",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686093_1",
+  "title": "PowerPoints",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686325_1",
+  "title": "PRECEDE-PROCEED",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686114_1",
+  "title": "Step 1",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686187_1",
+  "title": "Step 1",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686115_1",
+  "title": "Step 2",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686188_1",
+  "title": "Step 2",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686116_1",
+  "title": "Step 3",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686189_1",
+  "title": "Step 3",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686094_1",
+  "title": "Handbook",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686117_1",
+  "title": "Chapter 1",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686190_1",
+  "title": "Chapter 1",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686118_1",
+  "title": "Chapter 4",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686191_1",
+  "title": "Chapter 4",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686119_1",
+  "title": "Chapter 5",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686192_1",
+  "title": "Chapter 5",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686120_1",
+  "title": "Chapter 6",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686193_1",
+  "title": "Chapter 6",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686095_1",
+  "title": "Assignment",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686121_1",
+  "title": "Assignment instructions",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686122_1",
+  "title": "Example: PPT & recording",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686194_1",
+  "title": "Example: PPT & recording",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686123_1",
+  "title": "Example: portfolio",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686195_1",
+  "title": "Example: portfolio",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686124_1",
+  "title": "Example: accompanying note",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686196_1",
+  "title": "Example: accompanying note",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686096_1",
+  "title": "Online module",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686125_1",
+  "title": "Reader",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686098_1",
+  "title": "Paper social cognition models and health behaviour",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686129_1",
+  "title": "Paper social cognition models and health behaviour",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686099_1",
+  "title": "Lecture recordings - Kaltura Media Gallery",
+  "handler": "resource/x-bb-bltiplacement-KalturaMediaGallery",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686090_1",
+  "title": "Online module - How to understand road user behaviour",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686100_1",
+  "title": "Introduction - module 2",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686091_1",
+  "title": "Evaluation",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Behavioural Interventions_DL",
+  "cid": "_21005_1",
+  "id": "_686110_1",
+  "title": "Exam assignment - 1st chance",
+  "handler": "resource/x-bb-asmt-test-link",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_675258_1",
+  "title": "Course information",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_675261_1",
+  "title": "Study guidelines",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_700520_1",
+  "title": "Introduction to the Course - Welcome Video",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_708387_1",
+  "title": "Intelligent Solutions in Transportation - Overall",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_708484_1",
+  "title": "Study Manual_IST",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_675263_1",
+  "title": "Course schedule",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_675259_1",
+  "title": "Course content",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714606_1",
+  "title": "Reading Material",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714607_1",
+  "title": "civitas-case-study-intelligent-transport-systems-bologna.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714608_1",
+  "title": "ITS.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714609_1",
+  "title": "Paper_13701.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714610_1",
+  "title": "TransportreviewITSpaper-2012.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714705_1",
+  "title": "Lecture 1 & 2 Videos",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714707_1",
+  "title": "videos 1 & 2",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_712995_1",
+  "title": "Introduction_to_IST_Les1.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714816_1",
+  "title": "Introduction-to-the-course-2026---2027.mp4",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_714671_1",
+  "title": "IST_Les2",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_715563_1",
+  "title": "Work Session1",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_715567_1",
+  "title": "WS-Briefing.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_715566_1",
+  "title": "IST_Student_Solutions.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_715565_1",
+  "title": "IST_Student_Workbook.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_715586_1",
+  "title": "Tool-WS1.html.zip",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717032_1",
+  "title": "Work Session 2",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717033_1",
+  "title": "Video_Analytics_Introduction.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717034_1",
+  "title": "WorkSession2_Briefing.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717035_1",
+  "title": "events.csv",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717036_1",
+  "title": "WorkSession2.docx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717037_1",
+  "title": "WorkSession2_Instructor_Guide_and_Solutions.docx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717038_1",
+  "title": "trajectories.csv",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_717229_1",
+  "title": "IST_Les3",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_718522_1",
+  "title": "IST_Les4",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_718859_1",
+  "title": "Work Session - 3",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_718860_1",
+  "title": "Traffic_Detectors_Pre_Reading.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_718871_1",
+  "title": "Traffic_Detectors_Workshop_Intro.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_718861_1",
+  "title": "Traffic_Detectors_Student_Workbook.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_718862_1",
+  "title": "Traffic_Detectors_Solved_Workbook.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_720408_1",
+  "title": "IST_Les5",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_720716_1",
+  "title": "Work Session 4",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_720717_1",
+  "title": "WorkBook.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_720718_1",
+  "title": "GroupsData.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Intelligent Solutions in Transportation_DL",
+  "cid": "_21008_1",
+  "id": "_720719_1",
+  "title": "Solutions.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_675245_1",
+  "title": "Course information",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_675248_1",
+  "title": "Study guidelines",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_675249_1",
+  "title": "Study manual",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_707178_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_675250_1",
+  "title": "Course schedule",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706870_1",
+  "title": "Course content",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706873_1",
+  "title": "Lectures - Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706884_1",
+  "title": "Prof Dr Geert Wets - Lecture 1",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706885_1",
+  "title": "Prof Dr Geert Wets - Lecture 2",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706886_1",
+  "title": "Prof Dr Geert Wets - Lecture 3",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706874_1",
+  "title": "Self-study videos - Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706888_1",
+  "title": "Business Model CANVAS",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706889_1",
+  "title": "CATWOE Model",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706890_1",
+  "title": "Scenario planning",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706891_1",
+  "title": "STEEP analysis",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706892_1",
+  "title": "AI in Academics",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706875_1",
+  "title": "Literature",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706893_1",
+  "title": "Business model generation - Osterwalder & Pigneur",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706906_1",
+  "title": "Business model generation - Osterwalder & Pigneur",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706894_1",
+  "title": "TUT-POL report 2018",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706907_1",
+  "title": "TUT-POL report 2018",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706895_1",
+  "title": "Urban transport policies in Latin America and The Caribbean",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706908_1",
+  "title": "Urban transport policies in Latin America and The Caribbean",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706896_1",
+  "title": "Supporting Performance Based Planning and Programming through Scenario Planning.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706897_1",
+  "title": "Insights into the scenario planning methodology.pdf",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706877_1",
+  "title": "Assignment",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706902_1",
+  "title": "Example assignment",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706909_1",
+  "title": "Example assignment",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706903_1",
+  "title": "Guidelines assignment",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706910_1",
+  "title": "Guidelines assignment",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706878_1",
+  "title": "Using AI",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_707139_1",
+  "title": "Guidelines AI - European Commission - Third Version",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706904_1",
+  "title": "Guidelines AI - European Commission - First Version",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706905_1",
+  "title": "Guidelines AI - European Commission - Fact sheet",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706879_1",
+  "title": "Lecture recordings & self-study videos - Kaltura Media Gallery",
+  "handler": "resource/x-bb-bltiplacement-KalturaMediaGallery",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706871_1",
+  "title": "Evaluation",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706880_1",
+  "title": "Case study paper - 1st chance period",
+  "handler": "resource/x-bb-asmt-test-link",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706881_1",
+  "title": "Critical reflection - 1st chance period",
+  "handler": "resource/x-bb-asmt-test-link",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Sustainable Transportation Policy_DL",
+  "cid": "_21007_1",
+  "id": "_706883_1",
+  "title": "Case study paper & critical reflection - 2nd chance period",
+  "handler": "resource/x-bb-asmt-test-link",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_677951_1",
+  "title": "Course information",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_677954_1",
+  "title": "Study guidelines",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_677955_1",
+  "title": "Study manual",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_685611_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_677956_1",
+  "title": "Course schedule",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_677952_1",
+  "title": "Course content",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679874_1",
+  "title": "Introduction to the course",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679886_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679875_1",
+  "title": "Lectures",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679877_1",
+  "title": "Lecture 1: Introduction to transport infrastructure & road classification",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679887_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679921_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679888_1",
+  "title": "Lecture 1_Intro to TI and Road Classification_part 1",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679889_1",
+  "title": "Lecture 1_Intro to TI and Road Classification_part 2",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679878_1",
+  "title": "Lecture 2: Alignment design & design speed",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679890_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679913_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679891_1",
+  "title": "Lecture 2_Alignment Design & Design Speed_part 1",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679892_1",
+  "title": "Lecture 2_Alignment Design & Design Speed_part 2",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679879_1",
+  "title": "Lecture 3: Cross-section design",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679893_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679914_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679894_1",
+  "title": "Lecture 3_Cross-section Design_part 1",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679895_1",
+  "title": "Lecture 3_Cross-section Design_part 2",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679880_1",
+  "title": "Lecture 4: Intersection design & discontinuities",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679896_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679915_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679897_1",
+  "title": "Lecture 4_Intersection Design & Discontinuities_part 1",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679898_1",
+  "title": "Lecture 4_Intersection Design & Discontinuities_part 2",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679881_1",
+  "title": "Lecture 5: Safe infrastructure design",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679899_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679916_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679900_1",
+  "title": "Lecture 5_Safe Infrastructure Design_part 1",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679901_1",
+  "title": "Lecture 5_Safe Infrastructure Design_part 2",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679882_1",
+  "title": "Lecture 6: Road safety analysis",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679911_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679917_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679912_1",
+  "title": "Lecture 6_Road safety analysis",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679883_1",
+  "title": "Lecture 7: Speed management",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679902_1",
+  "title": "Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679918_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679903_1",
+  "title": "Lecture 7_Speed Management_part 1",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Infrastructure_DL",
+  "cid": "_21354_1",
+  "id": "_679904_1",
+  "title": "Lecture 7_Speed Management_part 2",
+  "handler": "resource/x-bb-blti-link",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696322_1",
+  "title": "Course Introductory Video",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696335_1",
+  "title": "Introduction-video-4327-Transport-Modelling.mp4",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696321_1",
+  "title": "Course information",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696326_1",
+  "title": "Study guidelines",
+  "handler": "resource/x-bb-externallink",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696327_1",
+  "title": "Study manual",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696336_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696323_1",
+  "title": "Course content",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696324_1",
+  "title": "Kaltura Media Gallery",
+  "handler": "resource/x-bb-bltiplacement-KalturaMediaGallery",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696329_1",
+  "title": "Theoretical Content",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696337_1",
+  "title": "Lecture 1",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696354_1",
+  "title": "Lecture 1: Slides only",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696385_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696338_1",
+  "title": "Lecture 2",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696357_1",
+  "title": "Lecture 2: Slides only",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696394_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696339_1",
+  "title": "Lecture 3",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696359_1",
+  "title": "Transport_Modelling__3_Distribution_part_1.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696340_1",
+  "title": "Lecture 4",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696361_1",
+  "title": "Transport_Modelling__4_Distribution_part_2 .pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696330_1",
+  "title": "Practical/Work Session Content",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696345_1",
+  "title": "Work Session 1",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696371_1",
+  "title": "Work Session_1 Slides",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696398_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 4,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696346_1",
+  "title": "Work Session 2",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696373_1",
+  "title": "WS 2_Transport_Modelling DL__3_Distribution_part_1_Excercises.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696374_1",
+  "title": "WS 2_Transport_Modelling DL__3_Distribution_part_1_Exercises_solution.xlsx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696347_1",
+  "title": "Work Session 3",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696375_1",
+  "title": "WS 3_Transport_Modelling DL__4_Distribution_part_2_Exercises.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696376_1",
+  "title": "WS 3_Transport_Modelling DL__4_Distribution_part_2_Exercises_solution.pptx",
+  "handler": "resource/x-bb-file",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696331_1",
+  "title": "Reading Material",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 1,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696351_1",
+  "title": "Modelling Transport-Book Chapters",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696383_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696352_1",
+  "title": "Traffic Analysis Zones: Guidelines",
+  "handler": "resource/x-bb-folder",
+  "status": "HTTP404",
+  "depth": 2,
+  "has_children": true
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_696384_1",
+  "title": "ultraDocumentBody",
+  "handler": "resource/x-bb-document",
+  "status": "HTTP404",
+  "depth": 3,
+  "has_children": false
+ },
+ {
+  "course": "Transport Modelling_DL",
+  "cid": "_20182_1",
+  "id": "_669456_1",
+  "title": "Evaluation",
+  "handler": "resource/x-bb-lesson",
+  "status": "HTTP404",
+  "depth": 0,
+  "has_children": true
+ }
+]

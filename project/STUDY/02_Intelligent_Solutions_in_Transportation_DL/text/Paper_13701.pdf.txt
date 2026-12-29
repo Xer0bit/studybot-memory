@@ -1,0 +1,587 @@
+See discussions, stats, and author profiles for this publication at: https://www.researchgate.net/publication/267810980
+
+
+
+Potentials For Intelligent Transportation Systems Deployment In Developing
+Countries- A Case Study
+
+Conference Paper · June 2014
+
+
+
+CITATION                                                                                                  READS
+
+1                                                                                                         1,493
+
+
+5 authors, including:
+
+           Sakib Mahmud Khan                                                                                         Kakan Dey
+           Clemson University                                                                                        West Virginia University
+           46 PUBLICATIONS 153 CITATIONS                                                                             47 PUBLICATIONS 651 CITATIONS
+
+              SEE PROFILE                                                                                                 SEE PROFILE
+
+
+
+           Mizanur Rahman                                                                                            Kelsey Lantz
+           University of Alabama                                                                                     Clemson University
+           46 PUBLICATIONS 248 CITATIONS                                                                             7 PUBLICATIONS 18 CITATIONS
+
+              SEE PROFILE                                                                                                 SEE PROFILE
+
+
+
+
+Some of the authors of this publication are also working on these related projects:
+
+
+                Assessing the Experience of Providers and Users of Transportation Network Company Ridersharing Services View project
+
+
+
+                Connected and Autonomous Vehicles View project
+
+
+
+
+ All content following this page was uploaded by Sakib Mahmud Khan on 31 October 2016.
+
+ The user has requested enhancement of the downloaded file.
+    POTENTIALS FOR INTELLIGENT TRANSPORTATION SYSTEMS
+     DEPLOYMENT IN DEVELOPING COUNTRIES- A CASE STUDY
+                                    Sakib Mahmud Khan
+                                Graduate Research Assistant
+                                     Clemson University
+                             18G Lowry Hall, Clemson, SC 29634
+                           +1-864-569-1082, sakibk@g.clemson.edu
+
+                                      Kakan Dey, Ph.D.
+                                     Clemson University
+                             18G Lowry Hall, Clemson, SC 29634
+                             +1-313-523-0865, kdey@clemson.edu
+
+                                      Mizanur Rahman
+                                 Graduate Research Assistant
+                                     Clemson University
+                              18G Lowry Hall, Clemson, SC 29634
+                             +1-864-650-2926, mdr@g.clemson.edu
+
+                                        Kelsey Lantz
+                                 Graduate Research Assistant
+                                     Clemson University
+                              139 Lowry Hall, Clemson, SC 29634
+                            +1-724-825-5951, klantz@g.clemson.edu
+
+                         Mashrur Chowdhury, Ph.D., P.E., F.ASCE
+                        Mays Professor of Transportation Engineering
+                          Glenn Department of Civil Engineering
+                                    Clemson University
+                            216 Lowry Hall, Clemson, SC 29634
+                            +1-864-656-3313, mac@clemson.edu
+
+
+                                           ABSTRACT
+
+Intelligent Transportation Systems (ITS) application is common mostly in the industrialized
+nations, but many large cities in the developing world have yet to develop a basic plan and
+architecture for ITS deployment. However, the same arguments that have influenced
+transportation planners, engineers and policy makers of the developed countries to plan and
+implement ITS also apply to developing countries. This paper examines the applicability of ITS
+in one of the most densely populated cities of the world, the Dhaka, the capital of Bangladesh - a
+developing country in South East Asia. This paper describes the prevailing condition of the urban
+transportation system and its interlinked problems, and identifies the potential for ITS application
+in the Dhaka city to improve the performance of the transportation system. We propose an ITS
+architecture that could be used to develop and implement an effective citywide ITS system. This
+study concludes that the implementation of ITS in Dhaka city would be cost-effective for both
+
+                                                -1-
+the users and the government. Although the primary focus of this paper is on the transportation
+system of Dhaka city, many of the recommended ITS applications outlined in this paper are also
+relevant to major cities like Dhaka in other developing countries.
+
+Keywords: ITS in developing country, Dhaka city transportation system, ITS architecture
+
+
+                                        INTRODUCTION
+
+The reasons that spurred the development of intelligent transportation systems (ITS) in developed
+countries are the motivation and ‘targets to achieve’ for developing countries. Congestion,
+capacity and safety problems have been affecting the mobility of people and goods in developed
+and developing countries alike. However, with the urgent need for basic transportation
+infrastructure, such as roads and bridges, developing countries have not prioritized developing
+ITS systems to improve operational efficiency of existing infrastructure. Benefits of ITS
+infrastructure have not been explored for developing countries. Building basic transportation
+infrastructure and transportation services takes priority and any investment to manage and control
+traffic utilizing ITS technologies is not part of their solutions to transportation problems in those
+countries.
+
+A study by the World Bank suggested that one important advantage developing countries have in
+the development of ITS system is that they have a latecomer advantage (1). Developing nations
+can adopt existing proven ITS development initiatives and technologies from the developed
+countries which makes their ITS deployment much cheaper because, unlike their predecessors,
+they do not have to deal with expensive trial and error deployments. Since developing countries
+are still building their road infrastructure, they can plan and integrate them with the ITS system
+rather than deploying ITS later. Most developing countries also have a well-developed
+communication system in terms of cellular phones and Internet that can be used for ITS.
+
+The first step in ITS application deployment in developing countries is to identify the problems
+that could be efficiently solved through ITS compared to traditional transportation solutions such
+as building new roads which require significantly more investment compared to ITS solutions.
+Potential issues for ITS applications must also be identified and analyzed. An architectural layout
+of a planned ITS application is the first step in deployment.
+
+This study looks at issues and potential for ITS applications in the busiest and most densely
+populated city of Dhaka, where population density is estimated to be almost 115,000 per square
+mile (2). Finally this study proposes a near-term ITS architecture for Dhaka.
+
+
+            EXISTING TRANSPORTATION CONDITION OF BANGLADESH
+
+Severe disorder is perceived in local transportation systems of Dhaka. Growth of the motorized
+vehicle fleet (over 10%) has reached such an extent where the scope of traffic improvement is
+becoming confined (3). Here, weak infrastructure has led to the heterogeneous mixing of vehicles
+
+                                                 -2-
+on road. The situation worsens with poor pavement conditions. Moreover, the number of non-
+registered and road unworthy vehicles is on the rise, compromising roadway safety. Due to lack
+of proper implementation of transport planning and effective management, streets have become
+outnumbered with vehicles and remain motionless for hours. Following are the major identified
+problems of the transportation system in Bangladesh.
+
+                                      Road Infrastructure
+
+Dhaka has a population of 12 million (7) including the daily floating population. In the year
+2008, Gross Municipal Product (GMP) of Dhaka is registered at $85 billion. Here annual per
+capita income is estimated at $1,350, with almost 34% of households living below the poverty
+line (8). According to Dhaka Metropolitan Development Plan (DMDP), the road proportions in
+Dhaka are - primary road 6.7%, secondary road 3.7%, feeder 5.21% and narrow roads 84.6% (3).
+In Dhaka, as per STP (Strategic Transport Plan, 2005) study, survey showed that 22% of the trips
+are made by walking, 29% by rickshaw, 31% by transit (bus, rail) and 18% by non-transit modes
+(private cars); and yet unmeasured small percentage of newly introduced waterway transportation
+in the eastern sections of city’s periphery. With these limited infrastructure resources, the
+transportation system in Dhaka city is found on the verge of collapse especially during peak
+hours.
+
+                                       Traffic Operation
+
+As traffic demand has already surpassed the roadway capacity, traffic flow of Dhaka is headed
+towards an ever halted situation. Congested roads are very common in urban areas like in Dhaka,
+which is one of the fastest growing cities in the world experiencing an increasing entry of people
+from across the country, which has pushed for many recent steps of modernization in
+transportation infrastructure. But here traffic composition becomes more complicated with
+heterogeneous mixing of motorized and non-motorized vehicles. Only 8% of the total area is
+occupied by roads (3). The cost of congestion and traffic in Dhaka is about US $520 million per
+annum. About 60 percent victims of road fatalities in Dhaka are pedestrians as well as drivers and
+passengers of non-motorized vehicles (9). According to a study, it is found that the extent of peak
+period in Dhaka city is ever increasing and average vehicle travel speed is reduced to almost 8
+kmph (3). It is also observed that a significant share of people travel within the city by transit
+vehicles like bus or rail. Still, public transportation is not prioritized in Dhaka in the way it
+should be. Traffic signals exist, but drivers do not follow them and consequently, traffic police
+must control vehicle movement manually. All these factors result in serious gridlocks on major
+roads in the city. Similar situation prevails in all big cities in developing countries, such as in
+Mexico City, where 20% of workers spend more than 3 hours traveling to and from work place
+every day, and 10% people spend over 5 hours (4).
+
+                                          Traffic Safety
+
+Bangladesh is a very accident prone country. According to a study, Bangladesh has a very high
+road accident casualty rate with official figures indicating more than 60 deaths per 10,000 motor
+vehicles. On average every day around eight persons die in road accidents (5). The following
+Figure 1 shows the types of different accident severity in Bangladesh from the year 1998 to 2010
+(6). From this record is it explicitly observed that among the total 61941 accidents, almost two-
+                                                -3-
+thirds of accidents (64.7%) are fatal accidents, which means accidental death of people and
+serious property damage. Such a high rate of fatal accidents directly impacts on local economy
+for a middle-income developing country like Bangladesh. In Dhaka city, the rate of fatal
+accidents is not that high compared to whole country, since the vehicle speed is low due to
+congestion. But number of interruptions due to the traffic stop-and-go situation is high and
+sudden rear-end collision due to aggressive driving behavior is very common.
+
+                                                65%          Fatal
+                             6%                              Grieveous
+                                                             Simple
+                             6%
+                                                             Collision
+                               23%
+
+   Figure 1 Summary of different accident severity in Bangladesh from 1998 to 2010 (Source:
+                             Accident Research Institute, 2010)
+                                      Environmental Issues
+
+Due to weak vehicle fitness enforcement program, the number of aged vehicles is rising in Dhaka
+city. This fast growth of aged vehicles (20 years and older) broadens the scope of hazardous
+environmental emissions on the roads. Though adequate legal provisions have been made in the
+Motor Vehicle Ordinance in Bangladesh, these legal provisions are unfortunately neither
+observed properly nor enforced strictly. One study shows that service life of an intra-city bus is
+almost 54 percent more than that of inter-city buses; this shows the aged fleet of intra-city transit
+buses (10). Relatively poor quality buses or trucks remain fully functional for a reduced time than
+standard life expectancy in Bangladesh which emit harmful gases (CO2, SO2 etc) and suspended
+particulate material (SPM). According to a study, average SPM levels for 24 hours in Dhaka city
+are about 2 times higher than the Bangladeshi standard (200 µg/m3) in residential areas and are
+more than 10 times higher than the WHO guidelines (120 µg/m3) in commercial areas (11). Thus
+taking the advantage of poor monitoring system, defective vehicles are threatening the overall
+environment in the city.
+
+
+                             POTENTIAL ISSUES AND SCOPES
+
+From the previous discussion, it is observed that improper and inadequate transportation and
+land-use planning, heterogeneous vehicle mix and lack of efficient traffic management strategies
+are the root causes of overall traffic mismanagement in Dhaka city. Serious deterioration of the
+roadway environment and increasing number of fatal traffic crashes necessitate deploying a cost-
+effective intelligent transportation system for safe and smooth traffic operations. ITS can directly
+influence overall traffic by dramatically increasing mobility and safety on the road as well as the
+efficiency of travelers and operators. Another significant concern is that the law enforcement
+agencies have had severe difficulties in controlling the urban crime that can be partly attributed to
+the slow traffic flow in the city. Criminals have been able to rob motorists and successfully flee
+on foot via the super-congested roadways. The police, in such cases are helpless, unable to pursue
+them to make arrests in the congested traffic network. Although Dhaka Metropolitan Police
+
+                                                 -4-
+installed the digital surveillance system for traffic management and crime control, setting up a
+unified control room, due to lack of maintenance and skilled manpower, this project finally
+resulted in failure without any significant improvement. The recent trend of developing android-
+based software in Dhaka to inform nearest police station for suspected traffic incidents is highly
+appreciated, but deployment level is still small in scale, and ITS based network surveillance and
+incident reporting can make the traffic operations much better from every perspective. Following
+Table 1 contains the detail of ITS deployment scope in Dhaka city.
+
+                  Table 1: Scope and Potential Benefits of ITS application in Dhaka City
+
+  Scope of ITS                                  Potential Benefits of ITS Applications
+  Applications
+
+                           Uncertainty regarding traffic conditions and traveling times is one of the major causes
+                            of increasing car ownership in Dhaka city. By providing reliable traveler information
+                            about different modes will assist travelers to plan accordingly.
+     Traveler              It can be used in bus stops to prioritize public transportation in Dhaka city, which in
+   Information              long run can solve fragmented car ownership and parking problem in Bangladesh.
+                           Such system can save traveler time to a great extent, thus can easily contribute to
+                            national economy of Bangladesh.
+   Intersection            Having proper signal cycle and the split of green times among different direction at
+      Control               intersection, with help to control aggressive behavior of drivers in Dhaka city.
+
+                           Emergency situations (like road accidents) can be easily detected and validated which
+Incident Detection          will ensure quick clearance of incident scene and reduce incident induced congestion.
+                           Traffic management systems ensure that the road network capacity is used to its
+                            maximum. It employs coordinated traffic signals, traffic surveillance systems using
+                            CCTV, and post incident non-recurrent traffic congestion mitigation.
+    Traffic                Congestion pricing concept may be another useful tool to handle the peak hour rush
+  Management                hour congestion due to traffic demand excess of capacity.
+                           The kernel of the system is the Traffic Management Center (TMC) that gathers data
+                            from the sensors network and relays information to the users.
+
+Proper planning is a must for a systematic deployment of ITS in Dhaka. As the National ITS
+Architecture developed for the U.S. could be used as a template for developing an ITS
+deployment plan for the Dhaka urban area, we propose the following deployment plan for Dhaka
+based on the resources of existing U.S. National ITS Architecture (12).
+
+
+                           FRAMEWORK FOR AN ITS DEPLOYMENT PLAN
+
+ITS planning has been evolved from a localized development to national unified architecture to
+promote interoperability among rapidly changing ITS technologies in developed countries such
+as National ITS Architecture developed by Federal Highway Administration (FHWA) in United
+States of America (US) (12). To accelerate the quick adoption of this national ITS infrastructure
+development framework, it is required by local and state transportation agencies to follow ITS
+planning steps adopted in National ITS Architecture in order to receive federal funding. Similar
+
+
+                                                          -5-
+initiatives could be followed in Bangladesh to encourage and maximize the benefits and
+effectiveness of ITS deployment.
+                          Identify Problem Areas for ITS Applications
+The first task will be to identify application areas where ITS can be a cost-effective solution.
+Potential areas for ITS applications include pedestrian warning systems, special warning systems
+for slow-moving non-motorized vehicles, special signal systems virtually separating motorized
+and non-motorized vehicles by lanes within the same right-of-way, signal coordination, video
+surveillance of traffic flow and centralized traffic control center for coordinating city-wide traffic
+management.
+                        Identify Stakeholders and Their Responsibilities
+The task will include identifying the stakeholders responsible for the proposed ITS applications.
+Among the stakeholders, a champion must be identified who will lead the effort. This task also
+involves identifying roles and responsibilities in ITS. Table 2 shows potential ITS stakeholders
+for Dhaka and their existing responsibilities.
+                                     Identify Service Packages
+Service packages provide a set of deployment oriented ITS services. Each service package
+presents a set of functions and relationships between the functions that are required to work
+together to provide a particular transportation service to solve a particular problem. The
+following service packages can be applied in the short-term (in three years). More service
+packages could be added beyond short-term planning.
+             City of Dhaka Network Surveillance
+             City of Dhaka Surface Street Control
+             Traffic Information Dissemination
+             Traffic Incident Management System
+             Standard Rail-road Grade Crossing
+             Transit Traveler Information
+                                    Develop a Deployment Plan
+Near-term service packages must work together to optimize the overall functionality of ITS
+deployment by utilizing the capabilities of each stakeholders as identified in Table 2. Different
+service packages identified for near-term deployment must be connected by appropriate
+information flows between the elements to achieving integration. The flow diagrams detail how
+various market packages will work together. Figure 2 shows the diagram connecting the selected
+short-term service packages, demonstrating how various service packages will work together in
+sharing responsibilities by sharing information and management functions. Turbo Architecture
+7.0 software was used to develop the integrated service package diagram developed in US
+National ITS Architecture and customize the information flows between the ITS system
+elements. Turbo Architecture software allows users to develop a physical representation of a
+regional or project ITS architecture in tabular and graphical outputs (13).
+After connecting the service packages, a deployment schedule will be developed for
+implementing the selected service packages that will, when fully deployed following the
+integrated service package framework, work together to provide the required functionalities.
+
+                                                 -6-
+Additionally, the ITS deployment plan needs to be evaluated periodically to ensure that it is
+achieving the objectives. If necessary, the deployment plan will be modified based on the system
+evaluation results.
+            TABLE 2 Potential Stakeholders for ITS Applications in Dhaka, Bangladesh
+
+Sl.
+                Stakeholder name                                    Existing Responsibilities
+No
+
+1.    Bangladesh Railway                  Bangladesh Railway (BR) is the organization which deals with rail travel in
+                                          Bangladesh including Dhaka City.
+2     BIWTA                               Bangladesh Inland Water Transport Authority (BIWTA) is a government
+                                          authority that controls water transport within Dhaka City and also within the
+                                          whole country.
+
+
+3     BRTC                                Bangladesh Road Transport Corporation (BRTC) is an autonomous
+                                          organization that operates the bus fleet for both long trip (intercity) and short
+                                          trip (Intra-district).
+
+4     Grameen phone, City Cell, Airtel,   Wireless telephone providers.
+      Banglalink, Teletalk
+5     Commercial Vehicle Operators        Stakeholder representing the commercial vehicle operators (trucking
+                                          companies) in Dhaka City
+6     DCC                                 Dhaka City Corporation (DCC) is responsible for maintaining the arterials
+                                          and other minor streets in Dhaka City.
+7     DESA                                Dhaka Electric Supply Authority (DESA) is responsible for transmission of
+                                          electric power in Dhaka City.
+8     Dhaka City Fire Brigade             Dhaka City Fire Brigade is an emergency service fire suppression provider
+                                          within the city. It also provides ambulance services.
+9     Dhaka City Parks and Recreation     Dhaka City Parks and Recreation is responsible for city parks and parkway
+                                          maintenance, recreational programming and implementation, and special
+                                          events.
+
+10    DMP                                 Dhaka Metropolitan Police (DMP) provides law enforcement services to the
+                                          city of Dhaka.
+11    Healthcare Providers                Stakeholder representing all of the healthcare providers (e.g., Hospitals) in
+                                          Dhaka City.
+12    Local Media                         Stakeholder representing all media outlets that plan to disseminate
+                                          transportation-related information.
+13    LRBS                                Stakeholder representing long route bus services.
+14    Motor Labor Union                   Stakeholder representing the union of motor labors in Dhaka city.
+15    Public Works Department             Public Works Department providing for the design, construction and
+                                          maintenance of public buildings in Dhaka and Bangladesh.
+16    Telephone and Telegraph             The telephone and telegraph board provides the land line phone connection
+                                          in Dhaka City.
+17    WASA                                Water and Sewerage Association (WASA) in Dhaka City supplies water and
+                                          collect sewer and dispose them after minor treatment.
+
+
+                                                      -7-
+               TABLE 2 Potential Stakeholders for ITS Applications in Bangladesh (continued)
+
+
+Sl.
+                  Stakeholder name                                    Existing Responsibilities
+No.
+
+18    Zia International Airport Authority    Stakeholder with control and authority of the Zia International Airport which
+                                             is the only airport in Dhaka City for International and domestic Air travel.
+
+19    BRTA                                   Bangladesh Road Transport Authority (BRTA) is the public agency
+                                             responsible for periodical vehicle safety checks, vehicular emission
+                                             monitoring, route permit issuance for Dhaka city and Bangladesh.
+20    Dhaka city’s private bus               This privately owned bus transportation system (multiple owners) is
+                                             responsible for city’s transit which is government regulated with respect to
+                                             fares.
+21    Directorate of Housing and Urban       This Government agency has the authority and control of the planned
+      Planning                               development of Dhaka city as well as neighborhood streets and mobility
+                                             plans.
+22    Bangladesh Armed Forces (Army, Navy,   The military of Bangladesh supervises emergency transportation needs
+      Air Force)                             (during floods, tornados, or political activities affecting transportation) with
+                                             complete control of the existing systems.
+23    LGED                                   Local Government Engineering Department (LGED) is the largest
+                                             engineering agency (having more than 10,000 engineers and technicians)
+                                             responsible for the development and maintenance of transportation in rural
+                                             areas as well as ‘connecting roads’ for the production points (rural) and
+                                             markets (city).
+24    Satellite Television Channels          The popular Satellite Channels such as NTV, Channel-I, and ATN Bangla
+                                             frequently involve in reporting any difficult traffic situation in Dhaka city.
+25    Transportation Centers (TCs)           BUET, CUET, NSU and others public or private have institutionalized
+                                             transportation centers to perform research and development on
+                                             transportation problems.
+26    RAB, CHEETAHS                          Special security forces such as Rapid Action Battalion (RAB), Cheetahs,
+                                             and other agencies responsible for crime reductions occasionally handle
+                                             Dhaka city’s congestion.
+27    DUTP related task forces, committees   Dhaka Urban Transport Project (DUTP), an ongoing project for Dhaka
+                                             city’s transport development has been equipped with a few responsible
+                                             task forces/committees to improve traffic in Dhaka.
+
+
+                         ISSUES AND POTENTIALS FOR ITS DEPLOYMENT
+
+Economic and institutional issues hinder the deployment of ITS in developing countries. The
+high unemployment rate and low per capita income causes lack of public support for ITS, and
+technology in transportation (i.e. ITS investment is usually at the bottom of the priority list) (1).
+The existing infrastructure cannot keep pace with the exponentially increasing population that
+leads to rapid urbanization and traffic demand. Because of little or no institutional support, most
+developing nations lack the training and expertise required for the planning, design, operation and
+maintenance of ITS infrastructure.
+
+Bangladesh is one of the least developed nations in the world, and the socio-economic constraints
+make deployment of large ITS systems difficult. Still, there exist multiple innovative approaches
+for planning and development of ITS mainly in developing countries such as ‘Affordable ITS’,
+‘ITS enhancing reliability and business efficiency’, the development of a ‘Step-by-Step
+
+                                                        -8-
+FIGURE 2 Architecture Flow Diagram connecting the six near-term Service Packages.
+
+                                       -9-
+Architecture” and ‘Public Private Partnership’(1). The good news is that the international
+development agencies and development partners have come forward to assist with building the
+nation’s transportation network. A US funded $284 million Dhaka Urban Transport Project
+(DUTP) has been launched to increase capacity and reduce congestion in Dhaka, improving the
+public transport system, and strengthening the policy and regulatory framework. The
+International Development Agency has provided US $117 million for the DUTP while the
+Government of Bangladesh will finance the rest (14). One objective of this project is to prepare a
+long term Urban Transport Plan to cope with future traffic growth, improve road safety (by
+introducing a safety management system), reduce congestion (by implementing a congestion
+management system) as well as protect the environment through maintaining air quality. Thus
+Dhaka can follow the desired leapfrogging concept to implement ITS as proposed by World Bank
+(1). But first, they need ITS adaptive legislation and planning. The planning has to be staged and
+proactive to reach long term goals. Bangladesh needs to ‘walk before you run’ as with limited
+financial resources (19).
+
+
+             ITS APPLICATIONS: IN OTHER DEVELOPING COUNTRIES
+
+Some developing countries have started introducing ITS in their big and busy cities. The Annual
+Road Management Seminar in 1999 discussed the requirement of a comprehensive strategic plan,
+flexibility and thorough understanding of the local conditions, for ITS deployment in developing
+countries (15). Some of the examples of ITS application (in full or partial components) are listed
+below which are influencing the respective government to take further steps in order to promote
+use of ITS in a larger scale:
+     Praveen Kumar et al. has developed an internet and wireless based GIS-T technology
+        ATIS to distribute information for fixed route transportation facilities in Hyderabad city,
+        India (16).
+     Malaysia deployed an Integrated Transport Information System (ITIS) in 1996 for real
+        time traffic information for a 200 km stretch of roads in the Klang Valley. The cost of the
+        project was US $ 2.5 million (17).
+     On the Czech Republic-Germany border, VMS is used to display parking instructions for
+        truck on the D5 expressway (17).
+     Bucharest deployed a weather information system in 2000 on its national highway # 1 at
+        the cost of US $ 1.2 million (17).
+     The traffic information in Brazil provides congestion information to the public via the
+        Internet (17).
+     A multilane free flow traffic monitoring system deployed in India in 2003 can detect
+        traffic characteristics using laser based vehicle sensors (17).
+     A nationwide toll collection system completed in 2002 in Mexico gives real time
+        information about traffic volumes and revenues for all cars (17).
+     The bus control system in Ploiesti, Romania uses GPS and Global System for Mobile
+        Communication (GSM) technology to locate buses (17).
+     Bogotá, Columbia deployed GPS and cellular phone technologies to overhaul its bus
+        system in 2000 with a 32 percent reduction in travel time (17).
+
+
+
+                                               -10-
+      In Bangkok (Thailand), traffic information system helps the traffic management center
+       assess traffic conditions on the 2nd stage expressways. The average response time to
+       emergency calls is 8 minutes [10].
+      Taiwan is implementing advanced traffic management systems to improve freeway and
+       tunnel operations (18).
+      Brazil implemented a road concession program in 1996. The expenditure on toll roads is
+       around US$1.4 billion pa while revenues are around US$1.1 billion. Concessionaries paid
+       the tax which is worth of US$99 million, of which about US$48 million are paid as the
+       ‘Tax over Services’ (ISS) to finance health, education, social and environmental
+       improvements. Also, nearly 500 municipalities benefit from these funds (19).
+      Mexico is building new roads most of which are toll roads (5850 km), The toll is
+       collected electronically with the help of Automatic Vehicle Identification (AVI). There
+       federal government is planning to develop 3000 km of tolled roads in its second
+       concessionary program (19).
+
+These experiences from developing countries will help motivating policy makers and planners
+from Dhaka city about incorporating ITS technology for both short-term and long-term planning.
+As found in many studies, ITS application can dramatically increase the capacity, safety and
+mobility of the overall transportation system with relatively lower investments compared to
+building new roads and facilities.
+
+                                        CONCLUSIONS
+
+Although the concept of ITS applications in congested city like Dhaka in a developing country
+may seem unrealistic, it provides a perfect opportunity for ITS to make a difference. Already
+many transitional and developing countries have started to invest in ITS. If transportation
+stakeholders from Dhaka remain reluctant, the total economy of Bangladesh may suffer as Dhaka
+is the main economic hub of the country. To be proactive, now is the best time to include ITS
+planning in national and regional transportation and economic planning. Currently, congestion in
+both Dhaka and other major cities in Bangladesh cost millions of dollars. Moreover, pollutants
+from motorized vehicles cost the city and its residents additional millions of dollars in health
+costs. The use of outdated traffic signal systems and traffic operational practices are also
+hindrance to efficient traffic mobility. From the past experience of other developing countries, it
+is justified that ITS will be a cost-effective solution to reduce the congestion, and improve safety
+on Dhaka streets.
+
+                                         REFERENCES
+
+   (1) Toshiyuki Yokota, “Innovative Approaches to the Application of ITS in Developing
+       Countries,” World Bank Report, July 2004.
+
+
+
+
+                                               -11-
+                         (2) Sakib Mahmud Khan and Mashrur Chowdhury “ITS for One of the Most Congested
+                             Cities in the Developing World? Dhaka Bangladesh: Challenges and Potentials [ITS in
+                             Developing Countries]” Intelligent Transportation Systems Magazine, IEEE, 6(2), 2014,
+                             pp. 80-83
+                         (3) Sakib Mahmud Khan and Md. Shamsul. Hoque, “Vehicle Depreciation Caused By Stop-
+                             And-Go Situation in Dhaka City,” International Conference on Traffic and Transport
+                             Enginee-ring, Belgrade, Serbia, 2012, pp. 131-139.
+                         (4) Muhammad Ahsanul, Habib, Monsur Ahmed and Md. Zahid Hasan Siddiquee,
+                             “Transportation Problems and System Deficiencies of Dhaka City an Integrated Approach
+                             for Solutions”, BURP thesis, Department of Urban and Regional Planning (URP), BUET,
+                             Dhaka, Bangladesh, 2005.
+                         (5) K. M. Maniruzzaman and Raktim Mitra, “Road Accidents in Bangladesh,” IATSS
+                             Research, 29(2). 2005.
+                         (6) MAAP5 Database, Accident Research Institute, Bangladesh University of Engineering
+                             and Technology. 2010.
+                         (7) Bangladesh Bureau of Statistics, 2013 [Online], Available at:
+                             http://www.bbs.gov.bd/PageWebMenuContent.aspx?MenuKey=439
+                         (8) Wikipedia article, “Dhaka”, 2013. [Online]. Available at:
+                             http://en.wikipedia.org/wiki/Dhaka
+                         (9) Md. Mazharul Hoque and Tanvir Hossain, “Augmentation of Mass Transit Mode in
+                             Dhaka, Bangladesh,” 11th International Conference of CODATU, April 2004.
+                         (10)         Abu Ahmed Sufian, Sakib Mahmud Khan, Ishtiak Ahmed, Sababa Islam and
+                             Niloy Saha, “Safety Analysis: Observed Deficiencies in Existing Transport System in
+                             Bangladesh”, International Journal of Urban Planning and Transportation (IJUT), 2013.
+                         (11)         Muhammad Mahadi, “Air Pollution in Dhaka City”, 2013. [Online], Available at:
+                             http://www.bangladeshenvironment.com/index.php/polution-s/air-polution/291-air-
+                             pollution-in-dhaka-city
+                         (12)         US Department of Transportation, National ITS Architecture, Version 5.0, 2013.
+                             [Online]. Available at: www.iteris.com/itsarch
+                         (13)         Federal Highway Administration, Turbo Architecture, 3.0, 2005.
+                         (14)         Zahid Hossain, “Traffic congestion in Dhaka”, 2013. [Online]. Available at:
+                             http://issuu.com/zdhnsu/docs/tfc_comgestion_in_dhk
+                         (15)         The Annual Road Management Seminar in 1999: Innovative Road Maintenance
+                             Contracting Practices, 1999.
+                         (16)         Praveen Kumar, Varun Singh and Dhanunjaya Reddy, “Advanced traveler
+                             information system for Hyderabad City,” IEEE Transactions on Intelligent Transportation
+                             Systems, Vol. 6, No. 1, pp. 26- 37, 2005.
+                         (17)         Toshiyuki Yokota, “Appendix: ITS Applications around the World,” ITS
+                             Technical Note for Developing Countries, World Bank Report, July 2004.
+                         (18)         E.C. Chang, “Advanced traffic management and its application in Taiwan,” Texas
+                             Transportation Institute, University of Texas, TX, 1998.
+                         (19)         John C Miles and Kan Chen, “PIARC Intelligent Transportation System
+                             Handbook”, 2nd Edition, 2004.
+
+
+                                                                  -12-
+
+
+View publication stats
+

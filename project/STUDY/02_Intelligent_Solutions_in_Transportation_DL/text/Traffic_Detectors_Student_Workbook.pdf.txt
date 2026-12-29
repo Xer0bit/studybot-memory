@@ -1,0 +1,658 @@
+                        Traffic detector work session
+                          Student workbook • 90 minutes • Seven groups
+Your group is advising a road authority on a traffic detector installation. Use your assigned site card to describe
+traffic, audit three candidate systems and recommend the least expensive option that meets every requirement. Be
+ready to defend the recommendation with numbers and a physical explanation.
+
+What you will submit
+•   One group response containing calculations, a completed candidate audit and a short recommendation. Use
+    the response spaces or a separate document with the same headings.
+•   One completed row in the shared class results table on the last page. Every group uses the same output units.
+
+Materials and group roles
+Use this workbook, your assigned site card, the lecture slides and a calculator or spreadsheet. No internet research
+or coding is needed. Nominate a coordinator, a calculator, a checker and a reporter; combine roles as needed. All
+members should understand the recommendation.
+
+Minutes                        Activity                                          Required output
+
+0–8         Read the brief and your group card            Identify needs and constraints
+
+8–28        Task 1 Interpret traffic measurements         Flow, four speeds, mean speed and occupancy
+
+28–48       Task 2 Audit the candidates                   Quality measures for A, B and C
+
+48–65       Task 3 Select a system                        Feasibility checks and five year costs
+
+65–75       Task 4 Explain and check                      Recommendation, risk and additional field test
+
+75–89                        Share results                Seven reports of two minutes each
+
+89–90                           Close                                          One class conclusion
+
+
+
+How to use the pages
+Pages 2–6 contain common instructions, explained formulas and a technology reference. Pages 7–13 contain group
+cards: Group 1 uses page 7, Group 2 page 8, and so on. Use only your group card. Page 14 is the shared results
+table. All numerical inputs and costs are teaching assumptions, not supplier quotations or universal technology
+ratings.
+
+
+
+
+                                                                                                   ITS student workbook | 1
+Task 1 Calculate flow and spot speed
+Use your group card’s 15 minute traffic observation for one lane. Its verified vehicle count and occupied time are
+independent of the detector validation tests in Task 2. The four timed vehicles are a small sample, not the full traffic
+stream.
+
+Symbol       Meaning                                                            Unit or value
+
+q            Vehicle flow for the observed lane                                 vehicles per hour per lane
+
+Nref         Verified vehicle count in the traffic observation                  vehicles
+
+T            Duration of the traffic observation                                15 × 60 = 900 seconds
+
+d            Distance between sensing positions A and B                         metres
+
+Δti          Time taken by vehicle i to travel from A to B                      seconds
+
+vi           Spot speed of vehicle i, where i = 1, 2, 3 or 4                    kilometres per hour
+
+
+
+Vehicle flow
+                                                               Nref
+                                                      q=            × 3600
+                                                                T
+In words: divide the number of vehicles by the observation time, then express that rate per hour. Nref / T gives
+vehicles per second. There are 3600 seconds in an hour, so multiplication by 3600 changes the unit to vehicles per
+hour.
+For your data, T = 900 s, so 3600 / 900 = 4. Multiply your 15 minute vehicle count by four. This is an hourly
+equivalent rate; it does not predict how many vehicles will pass in the next hour.
+Worked example A separate count of 50 vehicles in 5 minutes gives T = 300 s and q = (50 / 300) × 3600 = 600 vehicles
+per hour for that lane.
+
+Spot speed of each timed vehicle
+                                                                 d
+                                                        vi =        × 3.6
+                                                                Δti
+In words: speed is distance divided by travel time. With metres and seconds, d / Δt i gives metres per second. To
+convert to km/h, multiply by 3600 seconds per hour and divide by 1000 metres per kilometre. That conversion is
+3600 / 1000 = 3.6.
+Worked example With d = 12 m and Δt = 0.60 s, the speed is 12 / 0.60 = 20 m/s. Then 20 × 3.6 = 72 km/h.
+Your steps: use d = 10 m from your card. Divide 10 by each of the four travel times, then multiply each result by 3.6.
+Match the same vehicle at both sensing positions and assume its speed is constant between them.
+
+
+
+
+                                                                                                 ITS student workbook | 2
+Task 1 Calculate mean speed and occupancy
+Mean of the four spot speeds
+                                                      v1 + v2 + v3 + v4
+                                            vmean =
+                                                              4
+vmean is the arithmetic mean of your four speeds in km/h. Add the four individual speeds, then divide by four
+because there are four equally weighted observations. The result describes this small sample.
+Calculate the speeds first. Dividing distance by the average travel time gives a different type of average because
+speed and travel time have an inverse relationship. Use the arithmetic mean requested here.
+Worked example Four speeds of 60, 72, 48 and 60 km/h give a total of 240 km/h. Their mean is 240 / 4 = 60 km/h.
+
+Time occupancy of the detection zone
+                                                           B
+                                                   O=        × 100
+                                                           T
+O is occupancy in percent. B is the total occupied time in seconds. T is the full observation time in seconds. Use T =
+900 s for your group card.
+In words: find the fraction of the observation during which the zone was occupied. B / T is a fraction between zero
+and one. Multiply by 100 to express that fraction as a percentage. Count any overlapping occupied intervals only
+once.
+Worked example A zone occupied for 42 s during a separate 120 s observation has O = (42 / 120) × 100 = 35%. It was
+occupied for 35 out of every 100 seconds on average.
+Occupancy describes time at one detection zone. It is not directly the number of vehicles per kilometre. Vehicle
+length, zone length and vehicle speed also influence it.
+
+Record the Task 1 results
+Flow q                    Speed 1                Speed 2                 Speed 3                Speed 4
+veh/h/lane                km/h                   km/h                    km/h                   km/h
+
+
+
+
+Mean of four speeds in km/h                                 Occupancy in percent
+
+
+
+
+Round speeds and percentages to one decimal place and flow to a whole number. Keep unrounded values for
+comparisons. Check that all four travel times are positive and that occupancy is between 0% and 100%.
+Write one limitation of using four spot speeds to describe the whole observation.
+________________________________________________________________________________
+
+
+
+
+                                                                                                ITS student workbook | 3
+Task 2 Check detection quality
+Audit candidates A, B and C separately. Each has a test containing exactly 100 true vehicle passages. These tests are
+separate from the traffic observation in Task 1. For this task, use 100 as the reference total, not your group’s N ref.
+
+Symbol           Meaning
+
+Ntrue            Number of true vehicles in the validation test, always 100 here
+
+TP               True positives: correctly matched vehicles, at most one per true vehicle
+
+FP               False positives: extra or duplicate detections
+
+FN               False negatives: true vehicles that the detector missed
+
+Nrep             Number of detections reported by the detector
+
+
+
+Missed vehicles and reported detections
+                                              FN = Ntrue - TP = 100 - TP
+Every true vehicle is either correctly matched or missed. Subtract the correct matches from the true total to find
+the misses.
+                                                      Nrep = TP + FP
+The detector’s output includes correct detections and extra detections. Add those two groups to find the reported
+total.
+
+Recall and precision
+                                                                   TP
+                                                  Recall =              × 100
+                                                                  Ntrue
+Recall asks: of all the true vehicles, what percentage did we detect correctly? Divide by the true total. Since N true =
+TP + FN, this is also TP / (TP + FN) × 100.
+                                                                   TP
+                                                Precision =             × 100
+                                                                   Nrep
+Precision asks: of all the reported detections, what percentage were correct? Divide by the reported total. Since
+Nrep = TP + FP, this is also TP / (TP + FP) × 100.
+
+Signed count error
+                                                              Nrep - Ntrue
+                                          Count error =                    × 100
+                                                                 Ntrue
+Subtract the true count from the reported count and divide by the true count. A positive result means
+overcounting; a negative result means undercounting. Multiplication by 100 gives percent error.
+Worked example TP = 90 and FP = 10 give FN = 10 and Nrep = 100. Recall = 90%, precision = 90% and count error = 0%.
+Ten missed vehicles and ten extra detections cancel, so a correct total can hide poor detection.
+
+
+
+
+                                                                                                  ITS student workbook | 4
+Tasks 3 and 4 Compare cost and recommend
+Five year cost of each package
+                                                        C5 = E + I + 5 × M
+Symbol        Meaning                                                                                    Unit
+
+C5            Total cost over five years                                                                 euros
+
+E             Equipment purchase cost, paid once                                                         euros
+
+I             Initial installation cost, paid once                                                       euros
+
+M             Annual operation and maintenance cost                                                      euros per year
+
+
+Add equipment and installation once. Multiply M by five because it is paid in each of five years: M + M + M + M + M
+= 5 × M. Annual costs include repeat deployment where your card specifies it.
+Worked example E = €2000, I = €800 and M = €300 per year give C5 = 2000 + 800 + (5 × 300) = €4300.
+Compare complete packages for one study lane. Assume no discounting, inflation, residual value, removal cost or
+costs outside the listed items. C5 is total cost, not annual cost. Compare it with the five year budget on your card.
+
+Complete the audit and make the selection
+A package passes only if it supplies every required function, obeys the road cutting constraint, has recall and
+precision each at least 95.0%, and has C5 within the budget. A value exactly on a limit passes. Check limits using
+unrounded values.
+Fill every row below. Choose the lowest cost package among those that pass all rules. If none passes, report that
+result and list the unmet requirements. A low price cannot compensate for a failed requirement.
+
+                                                             Count error
+Option   FN      Reported      Recall %        Precision %                 C5 €   Pass or failed rule
+                                                             %
+
+A
+
+B
+
+C
+
+
+
+Task 4 Explain the recommendation
+On a separate sheet, write 100–150 words explaining your selected sensor’s physical principle and fit with the site.
+Explain why you rejected the cheapest alternative if it differs. Answer your card’s discussion question. Identify one
+site specific failure risk and propose one additional field test with a measurable pass criterion. Label the criterion as
+your proposal.
+Passage matching alone does not verify speed, stopped presence, classification or weight accuracy. Your extra test
+should check a required function or an operating condition not fully verified by the passage test. Copy the selected
+package’s results to the shared class table.
+
+
+
+
+                                                                                                        ITS student workbook | 5
+Technology reference for all groups
+Use this summary with the lecture slides to explain a choice. Exact capabilities depend on the model, configuration,
+mounting and processing. For the numerical selection, use the supplied specifications on your group card.
+
+Family                         Physical principle            Use and important limitation
+
+                                                             Tubes suit temporary axle surveys. Dedicated piezoelectric, bending
+                     Axle contact, deformation or load
+Pressure sensitive                                           plate, capacitive, bridge or load cell WIM systems estimate loads.
+                     produces a signal.
+                                                             Axles need grouping into vehicles.
+
+                     Conductive vehicles change the          Presence and passage; paired loops measure speed. Road cuts and
+Inductive loop
+                     inductance of a buried wire loop.       pavement maintenance matter.
+
+                     Vehicles disturb the Earth's magnetic   Some magnetometers detect stopped presence. Search coil
+Magnetic
+                     field.                                  detectors need movement and provide passage data.
+
+                     Transmitted radio energy reflects       Basic CW Doppler measures moving traffic. Suitable FMCW
+Microwave radar
+                     from vehicles.                          equipment also measures range and stationary presence.
+
+                     Active laser systems transmit light;    Laser scanners can measure geometry. Simple passive detectors do
+Infrared             passive systems receive thermal         not provide the same geometric detail. Weather and lens dirt
+                     radiation.                              matter.
+
+                     Reflected sound pulses measure          Pulsed units can measure presence. Temperature, wind and pulse
+Ultrasonic
+                     distance.                               timing affect results.
+
+                     Microphone arrays analyse traffic       Useful passage detection depends on sound and background noise;
+Passive acoustic
+                     sound.                                  quiet slow traffic can be difficult.
+
+                     Software interprets calibrated          Can count, track and classify. Lighting, occlusion, camera position
+Video processing
+                     camera images.                          and privacy need attention.
+
+                                                             Matched samples can estimate travel time. Detectable devices are
+                     Readers observe and sometimes
+Bluetooth and WiFi                                           an uncertain sample; device counts do not directly equal vehicle
+                     match device identifiers.
+                                                             counts.
+
+
+Lecture connection: slides 3–8 introduce capabilities and sensor systems; 10–25 pressure sensors and WIM; 26–35
+loops and magnetic detection; 36–44 radar; 45–54 infrared; 55–61 ultrasound and acoustics; 62–70 video and
+device detection; 71–74 compare strengths and weaknesses. Slide numbers refer to the supplied deck.
+
+
+
+
+                                                                                                         ITS student workbook | 6
+Group 1 site card
+Signal approach
+A signal controller needs vehicle count and continuous presence of vehicles waiting at the stop line. Road cutting is
+allowed during planned works. Validate performance during darkness and rain.
+Required functions: Count and stopped vehicle presence.
+Hard constraints: Road cutting is allowed. Five year budget at most €6,000. Recall and precision must each be at
+least 95.0%.
+
+Traffic observation for Task 1
+
+Duration T              Reference vehicles Nref                     Occupied time B                        Spacing d
+
+900 s                                  180                               198 s                               10 m
+
+
+
+Timed vehicle                                                1                    2                3                    4
+
+Δt between A and B in s                                     0.72                 0.90             1.20                 0.80
+
+
+
+Candidate packages for Tasks 2 and 3
+ID                Package              TP     FP     E€            I€       M €/yr      All required functions      Road cut
+
+A               Inductive loop         98     2     1,800        2,200           250             Yes                    Yes
+
+B       Basic CW Doppler radar         99     1     1,200          800           150              No                    No
+
+C               FMCW radar             97     2     3,500        1,000           200             Yes                    No
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+
+Discussion question
+Explain why excellent passage counting does not establish suitability for a signal stop line.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+
+                                                                                                       ITS student workbook | 7
+Group 2 site card
+Motorway lane
+The road authority needs count, speed and stopped vehicle presence on a motorway lane. Pavement cutting is
+prohibited. The performance test represents heavy spray and poor visibility.
+Required functions: Count speed and stopped vehicle presence.
+Hard constraints: No road cutting. Five year budget at most €7,000. Recall and precision must each be at least
+95.0%.
+
+Traffic observation for Task 1
+
+ Duration T               Reference vehicles Nref                    Occupied time B                        Spacing d
+
+ 900 s                                   300                              144 s                               10 m
+
+
+
+ Timed vehicle                                                1                    2                3                    4
+
+ Δt between A and B in s                                     0.36                 0.40             0.45                 0.48
+
+
+
+Candidate packages for Tasks 2 and 3
+ ID                 Package              TP     FP    E€            I€       M €/yr      All required functions      Road cut
+
+ A                FMCW radar             97     2    4,000        1,000           300             Yes                    No
+
+ B               Video processor         90     1    2,200          800           400             Yes                    No
+
+ C       Paired inductive loops          99     0    1,600        3,800           250             Yes                    Yes
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+
+Discussion question
+Explain why the highest detection recall may still lead to an infeasible installation.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+
+                                                                                                        ITS student workbook | 8
+Group 3 site card
+Freight screening
+A freight site needs vehicle count and axle load estimates to identify trucks for a separate weighing check. Road
+cutting is allowed. The performance test represents closely spaced trucks. Axle load estimates are for screening.
+Required functions: Count and axle load screening.
+Hard constraints: Road cutting is allowed. Five year budget at most €16,000. Recall and precision must each be at
+least 95.0%.
+
+Traffic observation for Task 1
+
+Duration T              Reference vehicles Nref                   Occupied time B                         Spacing d
+
+900 s                                  120                              270 s                               10 m
+
+
+
+Timed vehicle                                               1                    2                3                    4
+
+Δt between A and B in s                                    1.20                 1.50             1.80                 1.00
+
+
+
+Candidate packages for Tasks 2 and 3
+ID                Package              TP     FP     E€           I€       M €/yr      All required functions      Road cut
+
+A       Piezoelectric WIM package      96     3    6,000        4,000           600             Yes                    Yes
+
+B       Bending plate WIM package      98     1    8,500        4,500           500             Yes                    Yes
+
+C       Paired inductive loops         99     1    2,000        2,000           200              No                    Yes
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+WIM means weigh in motion. The packages include their required electronics and vehicle detection. Count recall is
+not a weight accuracy result and does not establish suitability for legal enforcement.
+
+Discussion question
+Explain why accurate vehicle counting cannot demonstrate accurate axle weight measurement.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+
+                                                                                                      ITS student workbook | 9
+Group 4 site card
+Vehicle classification
+A transport agency needs vehicle count and geometric classification into cars, vans and heavy vehicles. Cutting the
+road is prohibited. Both the supplied video and laser packages support these classes. The test represents low light
+and partial occlusion.
+Required functions: Count and geometric vehicle classification.
+Hard constraints: No road cutting. Five year budget at most €8,000. Recall and precision must each be at least
+95.0%.
+
+Traffic observation for Task 1
+
+Duration T               Reference vehicles Nref                    Occupied time B                       Spacing d
+
+900 s                                   210                              180 s                               10 m
+
+
+Timed vehicle                                                1                    2                3                   4
+
+Δt between A and B in s                                     0.60                 0.72             0.80                0.90
+
+
+
+Candidate packages for Tasks 2 and 3
+ID                 Package              TP     FP    E€            I€       M €/yr      All required functions      Road cut
+
+A       Active infrared laser scanner   98     1    5,000        1,000           300             Yes                   No
+
+B               Video processor         95     4    2,500        1,000           500             Yes                   No
+
+        Simple passive infrared
+C                                       97     1    1,000          700           150              No                   No
+        detector
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+
+Discussion question
+Explain why detecting emitted heat does not automatically provide a geometric vehicle class.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+
+                                                                                                    ITS student workbook | 10
+Group 5 site card
+Sheltered bus corridor
+A single lane under a canopy needs vehicle count and stopped vehicle presence. The mount is sheltered from strong
+wind and has temperature compensation. Road cutting is prohibited. The test represents headlight glare at night.
+Required functions: Count and stopped vehicle presence.
+Hard constraints: No road cutting. Five year budget at most €6,000. Recall and precision must each be at least
+95.0%.
+
+Traffic observation for Task 1
+
+Duration T               Reference vehicles Nref                   Occupied time B                        Spacing d
+
+900 s                                   240                              360 s                               10 m
+
+
+
+Timed vehicle                                                1                    2                3                   4
+
+Δt between A and B in s                                     0.90                 1.20             1.44                1.80
+
+
+
+Candidate packages for Tasks 2 and 3
+ID                 Package              TP     FP    E€            I€       M €/yr      All required functions      Road cut
+
+A               Video processor         92     3    2,000        1,000           250             Yes                   No
+
+B                FMCW radar             98     2    3,500        1,000           250             Yes                   No
+
+C       Pulsed ultrasonic package       96     2    2,000        1,200           200             Yes                   No
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+
+Discussion question
+Explain why a slow sheltered lane may suit ultrasound better than an exposed high speed site.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+
+                                                                                                    ITS student workbook | 11
+Group 6 site card
+Quiet covered access
+An access road needs a count of passing vehicles, including quiet electric vehicles at low speed. Road cutting is
+prohibited. Continuous stopped presence is not required. The test represents this quiet low speed traffic.
+Required functions: Vehicle passage count.
+Hard constraints: No road cutting. Five year budget at most €4,000. Recall and precision must each be at least
+95.0%.
+
+Traffic observation for Task 1
+
+Duration T              Reference vehicles Nref                    Occupied time B                       Spacing d
+
+900 s                                   90                              225 s                               10 m
+
+
+
+Timed vehicle                                               1                    2                3                   4
+
+Δt between A and B in s                                    1.80                 2.40             3.60                1.50
+
+
+
+Candidate packages for Tasks 2 and 3
+ID                 Package              TP    FP    E€            I€       M €/yr      All required functions      Road cut
+
+A       Passive acoustic array          85    2    1,000          500           150             Yes                   No
+
+B       Pulsed ultrasonic package       97    1    1,500        1,000           200             Yes                   No
+
+C       Search coil magnetic detector   98    1     900         1,800           120             Yes                   Yes
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+
+Discussion question
+Distinguish a search coil passage detector from a magnetometer capable of stopped presence detection.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+
+                                                                                                   ITS student workbook | 12
+Group 7 site card
+Repeated temporary survey
+A team needs vehicle count and spot speed for one week each year over five years. Equipment must be removable
+and the road cannot be cut. The supplied tube and piezoelectric packages include paired sensing positions and axle
+to vehicle processing. Bluetooth observations are device samples.
+Required functions: Vehicle count and spot speed.
+Hard constraints: No road cutting. Five year budget at most €3,000. Recall and precision must each be at least
+95.0%.
+
+Traffic observation for Task 1
+
+Duration T              Reference vehicles Nref                     Occupied time B                       Spacing d
+
+900 s                                  150                               135 s                               10 m
+
+
+Timed vehicle                                                1                    2                3                   4
+
+Δt between A and B in s                                     0.80                 0.90             1.00                1.20
+
+
+
+Candidate packages for Tasks 2 and 3
+ID                Package              TP     FP     E€            I€       M €/yr      All required functions      Road cut
+
+        Paired pneumatic tube
+A                                      97     2     500            200           300             Yes                   No
+        package
+
+        Paired embedded
+B                                      99     1     1,800        2,200           150             Yes                   Yes
+        piezoelectric package
+
+        Bluetooth device detector
+C                                      55     5     700            200           100              No                   No
+        pair
+
+
+TP and FP refer to each package’s separate 100 vehicle validation test. The traffic observation above is
+independent. A “Yes” capability flag describes the supplied package, not every device in that family.
+For this repeated temporary survey, M includes yearly handling, replacement parts and redeployment. Tube
+outputs in the validation test are processed vehicle records, not raw axle pulses. Bluetooth “TP” here means
+manually matched vehicle associations in this teaching test, not all devices within a vehicle.
+
+Discussion question
+Explain why neither a raw axle total nor a raw device total is automatically a vehicle total.
+First choice and main reason
+________________________________________________________________________________
+
+
+
+                                                                                                    ITS student workbook | 13
+Shared class results
+Each group fills one row after completing its candidate audit
+Report the reference flow, mean of the four spot speeds and reference occupancy. For quality and cost, report only the selected package. Include its option
+letter and sensor name. Use one decimal place for speeds and percentages, and whole euros for cost.
+
+               q            Sample mean       O                                         Recall      Precision     Five year cost
+Group                                                Selected option and sensor                                                           Main site risk
+           veh/h/lane          km/h           %                                           %            %                €
+
+
+1
+
+
+2
+
+
+3
+
+
+4
+
+
+5
+
+
+6
+
+
+7
+
+
+
+
+Class discussion
+Which site made the cheapest package unsuitable? Where did the distinction between moving passage and stopped presence matter? Which additional field
+tests would you prioritise before installation?
+
+
+
+
+                                                                                                                                        ITS student workbook | 14
+

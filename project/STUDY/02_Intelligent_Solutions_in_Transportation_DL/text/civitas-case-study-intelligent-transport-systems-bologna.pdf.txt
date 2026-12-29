@@ -1,0 +1,246 @@
+                                         CASE STUDY
+                                         Intelligent transport
+                                         systems for better
+                                         urban mobility
+                                             Transport Telematics
+
+
+
+
+                                         In dense urban areas, public space is an important resource that often a source of conflict
+                                         between different users. In recent years, the Municipality of Bologna has deployed a mobility
+                                         strategy strongly focused on the use of intelligent transport systems (ITS) for traffic regulation
+                                         and enforcement. These are considered fundamental for an effective implementation of
+                                         mobility policies. A new platform has been introduced to collect, integrate and elaborate
+                                         data coming from ITS infrastructure in the city, transmitting information in real time on the
+                                         traffic situation to citizens. Such systems have also been used at traffic lights to control the
+     bologna                             abuse of red light crossings, with a dramatic reduction of accidents and injured people.
+                                         Another useful application of this technology has been to reduce instances of double parking
+                                         of vehicles, especially in the arterial roads fundamental for the public transport.
+
+                                                                                               The high demand for transport in the city and
+                                          Municipal context
+                                                                                               surrounding areas results in a high level of
+Municipal Profile                        Bologna is the capital of the Emilia Romagna          pollutant emissions with a low diffusion rate.
+Location                                 region in Italy. The town, 140.85 km2 in size         As such, Bologna experiences high levels of air
+Bologna, Italy                           and with 380,000 inhabitants, is located in the       pollution, particularly fine particulate matter. The
+Population                               centre of the country. Surrounded by plains,          city centre’s narrow streets further complicate the
+380,000                                  hills, woods and the Apennines Mountains, the         matter.
+Land Area                                city has developed around a historic centre
+140.85 km2                               dating from the Middle Ages. The city centre is       In June 2007, Bologna approved its Urban Traffic
+CIVITAS Budget                           characterised by very narrow streets with their       Master Plan. This outlines a strategy to address
+Five partners were involved in the       famous arcades, or porticoes.                         inter alia improving the circulation of traffic,
+implementation of CIVITAS MIMOSA                                                               road safety, reducing environmental and noise
+measures in Bologna. The total cost of   Even though this layout makes road space              pollution, and achieving energy savings.
+the 19 measures is 6,596,648.12 €        particularly cramped, the centre is still the focus
+(with the requested EC contribution:     of much public, commercial and cultural life.
+EUR 4,071,283.59 €)
+
+1                                                                                                                           www.civitas.eu
+                                                            CASE STUDY | Bologna, Italy
+
+
+
+bologna in CIVITAS
+Bologna (Italy) participated in CIVITAS
+MIMOSA, an innovative collaboration
+between the cities of Bologna (Italy), Funchal
+(Portugal), Gdansk (Poland), Tallinn (Estonia),
+and Utrecht (Netherlands). The motto of the
+project is “Making Innovation in MObility and
+Sustainable Actions.”
+CIVITAS MIMOSA 
+With cities drawn from a range of geographical
+and economic situations, MIMOSA cities
+implemented a range of 69 activities, aimed at
+guaranteeing mobility to all citizens without
+burdening the environment or weakening
+the cities’ economy. Shaping a new mentality
+where conscientious behaviour is perceived as
+rewarding rather than a sacrifice was at its heart.
+This effort was reinforced by a host of technical
+
+
+
+                                                                                                                                                                     © Stephan Köhl er
+and physical measures. It ran from 2008-2012.
+Read more at:
+www.civitas.eu/display-all-projects
+
+
+
+
+                                                        • Information through the more than 40
+    Introduction                                                                                                Taking a closer look
+                                                          variable message signs;
+   Intelligent transport system (ITS) instruments       • Transmit real-time traffic information via web,      The innovative solutions carried out through
+   can provide concrete and efficient solutions           SMS, email, satellite GPS, and car navigation        the implementation of the Cisium platform is
+   to many traffic problems. Before the start of          systems.                                             based around integrating and improving control
+   CIVITAS, Bologna had already introduced a                                                                   of real-time traffic situation, access restrictions
+   number of ITS technologies to improve control        Through CIVITAS, the opportunity arose to              and critical event management.
+   and management of urban mobility. The                complete and fine tune Cisium and to produce
+   Municipality decided to expand these actions         and disseminate information related to traffic in      The new system receives online traffic data
+   within CIVITAS in order to test the feasibility      the city to the public.                                from the sensors and calculates the optimal
+   and the effectiveness of regulatory action                                                                  algorithms for dynamic variation of traffic
+   implemented via ITS instruments.                     ITS can also be useful in reducing traffic             light phases and prioritisation of buses. It
+                                                        congestion and boosting road safety. Before            also takes into account congestion events or
+   Specifically, the Municipality of Bologna saw        CIVITAS, illegal double parking was not efficiently    accidents to generate redirection paths and
+   the necessity to integrate a set of instruments      controlled in the city. This strongly inhibited        suggest to citizens alternative solutions to car
+   for traffic planning, control and monitoring.        public transport and the circulation of private        use (Park&Ride, bike paths, etc) especially for
+   The solution was an integrated platform in           and freight vehicles, not to mention cyclists          areas protected by enforcement cameras. This
+   a distributed environment called the Cisium          and pedestrians. The narrow streets of Bologna
+   traffic control centre. This platform connects       compounded the issue. This attitude needed
+   and integrates the municipality’s ITS systems. It    to be changed in order to better regulate the
+   controls the majority of the traffic lights in the   normal parking on offer and to leave the road
+   city and influences traffic communications in        more available for circulation. Illegal on-street
+   the whole metropolitan area, in order to achieve     parking has been reduced via electronic mobile
+   optimal real-time traffic management. The main       enforcement.
+   functionalities are:
+   • Centralised traffic light control through          An innovative system based on ITS, has been
+      sensors and traffic light equipment;              tested to evaluate its effectiveness as an
+   • Integration with the limited traffic zone/bus      automatic enforcement system to reduce
+      lane control gates;                               accidents, injuries and fatalities at junctions with
+   • Integration with the real-time bus control         traffic lights.
+      centre for bus prioritisation;
+
+                                                                                                                              Enforcement cameras in place
+
+
+   2                                                                                                                                       www.civitas.eu
+                                                          CASE STUDY | Bologna, Italy
+
+
+
+
+framework is complemented by a database
+of statistical data giving the technicians of
+the municipality an online vision of the traffic
+evolution and the real use of the permits to
+access limited traffic zones. The information
+helps refine access policies for the city.
+
+In order to improve the platform’s efficiency, it
+was necessary to fine-tune traffic models and
+scenarios, conduct an evaluation analysis and
+launch a dissemination campaign for road users.
+Essentially, the system has been improved by
+means of software refinement, extensive testing
+and bug fixing, as well as configuring data
+relating to cartography, traffic light topology
+and indicators, subsystem integration, variable
+message signs and public transport travel times.
+                                                                                                   Launching the Scout system to detect illegal parking
+Traffic monitoring and parameter fine-
+tuning was carried out through the use of a
+new mathematical algorithm for congestion             Another instrument, Stars, is a technological          Since STARS has been introduced, an increase in
+detection implemented in Cisium. It is based          system for red light crossing control and              respect of the traffic code has been observed.
+on modifications of data provided by the bus          automatic enforcement. A camera is placed              In terms of accidents and the related amount
+control centre and by traffic lights.                 within a protective device close to a junction.        of severely injured persons, a considerable
+                                                      It then detects and issues a fine to vehicles that     reduction has been registered since the
+Dissemination activities were largely performed       jump red lights.                                       programme was activated. All in all, accidents
+through a new dedicated webpage launched                                                                     and severe injuries have decreased by 45
+to provide the public with real-time information      Such photos are then sent to the municipal             percent.
+on traffic conditions and traffic events. A press     police department, where agents check and
+conference was also held to explain the features      validate the information. Fines are automatically      Lessons learned
+of the system.                                        sent to transgressors. Photos are stored for
+                                                      eventual legal complaints and statistical              The ITS-based measures implemented in
+Expanding on digital synergies, Bologna signed        evaluation.                                            Bologna are very complex in terms of the
+an agreement with Google to provide traffic                                                                  software and technology used. The system
+data for publication on the Google traffic service,    Results                                               records different types of data, which are not
+becoming the first city in Italy to do so.                                                                   always comparable. The effort required in
+                                                      With the introduction of the Cisium platform,          terms of technical testing and fine-tuning of
+One of the main causes of traffic congestion in       a more general technical framework has been            the systems often involved greater input than
+Bologna, illegal on-street parking also hinders       put in place, which allows technicians to better       scheduled, both in terms of money and time.
+the circulation of public transport vehicles. To      understand the evolution of the whole urban
+discourage this behaviour, within CIVITAS an          mobility scenario. Citizens also benefit through       Implementing the traffic control centre took
+automatic enforcement system named Scout              up-to-date information which helps them                quite a long time and required much effort,
+was further improved. This system is based on         make choices. The system also guarantees bus           in terms of analysis, testing and developing
+the use of cameras equipped with GPS location         prioritisation at traffic lights, so that when a bus   algorithms. However, this extensive work made
+devices to support municipal police officers in       is approaching the junction, the traffic light         it possible to study all aspects of the system in
+issuing fines for illegally parked vehicles that      aims to turn green if possible. There has been a       depth and to focus on particularly important
+obstruct public transport routes and speed up         general improvement in traffic conditions, with        details.
+the enforcement process. The process consists of:     bus drivers now noticing the difference.
+• taking a photo of the cars illegally parked;                                                               The implementation process showed that the
+• automatic number plate recognition and fine         The introduction of the Scout system has               daily work of internal personnel is fundamental
+   process activation from picture detection;         provided encouraging results. In areas controlled      and cannot be replaced by contributions from
+• a GPS satellite application on board allows         by the system, illegal on-road parking is down by      consultants or other third parties. Numerous
+   the exact position of the vehicle to be            55 percent. Traffic congestion has reduced, while      occasions occurred where internal technicians
+   determined, in order to avoid dispute when         bus regularity has increased.                          were able to provide the software company
+   the fine has been issued.                                                                                 with a logical solution. In-depth knowledge of
+
+
+3                                                                                                                                        www.civitas.eu
+                                                          CASE STUDY | Bologna, Italy
+
+
+
+
+the local traffic context was often essential in      order to obtain significant benefits. Furthermore,      Key contacts
+solving puzzles.                                      such measures could be replicated in other cities       Mauro Borioni
+                                                      due to the positive cost/benefit ratio. Compared        Municipality of Bologna
+Another aspect that is often underestimated           to the investment, operation and maintenance            [mauro.borioni@comune.bologna.it]
+when considering ITS deployment is the                costs, it is possible to achieve significant results.
+impact of maintenance both of the systems                                                                     References or sources
+themselves and also of the on-street equipment.       In terms of the CISIUM platform, the next step will     www.civitas.eu/content/new-traffic-control-centre
+This activity, though necessary, is very resource     be to perform stronger integration and roll-out
+demanding. Furthermore, it is an indispensable        new capabilities in data mining and geographic          www.civitas.eu/content/automatic-enforcement-
+                                                                                                              traffic-lights
+activity throughout the systems’ life.                analysis of traffic phenomena, using business
+                                                      intelligence tools. This better understanding of        www.civitas.eu/content/reducing-illegal-street-
+To manage the maintenance of all ITS                  traffic and parking demand/supply will allow the        parking
+installations, Bologna created a specific             city to plan new activities with more scientific
+department, which was a major contribution in         criteria. It will also facilitate clear and useful
+making the measure successful.                        communication with citizens.
+
+A vital and important step was to include the         Due to the success of the measure, the
+citizen in the decision making process. The           Municipality of Bologna would like to extend
+municipality had to consider cultural and social      the STARS system. The risk involved is that
+acceptance of the proposed mobility policies          up-scaling this measure (installing cameras on
+and ITS. Essentially, a dialogue among different      more crossroads) could challenge acceptability
+views present needed to be created to ensure          of the system and damage the municipality’s
+maximum effect. This work, also involving             reputation. This question is still open and
+                                                                                                              Acknowledgements
+political support, is decisive for the success of     depends on political support.
+                                                                                                              These demand management measures have
+the measures.                                                                                                 been implemented by the Municipality of
+                                                      Cities interested in this kind of intervention          Bologna, the Emilia-Romagna Region and ATC/
+Upscaling and transferability                         must focus their attention on communication,            Tper (public transport company at regional
+                                                                                                              level), with the support of ClickUtility (a team of
+                                                      as financial sanctions are easily interpreted as
+                                                                                                              professionals experts in the field of local public
+The scale of ITS coverage has already been            simply a way for the administration to earn             services) and TeMA (consulting agency for
+extended to all urban areas in Bologna. Cities        revenue through fines. Public administrations           mobility and local public transport services).
+interested in ITS-based measures should               must demonstrate how fines are simply a last
+consider in advance that a large portion of the       resort when incorrect behaviour persists.               Legal notice and copyright
+urban network must be involved in the project in                                                              The views expressed in this publication are the
+                                                                                                              sole responsibility of the authors specified and do
+                                                                                                              not necessarily reflect the views of the European
+                                                                                                              Commission or the CIVITAS VANGUARD Initiative.
+                                                                                                              All text in this publication is based upon
+                                                                                                              experiences gathered by the CIVITAS Initiative. All
+                                                                                                              text and images can be republished in their
+                                                                                                              current or adapted form, however, in either case,
+                                                                                                              they must be attributed to the CIVITAS Initiative.
+
+
+                                                                                                              Publisher
+                                                                                                              ICLEI – Local Governments for Sustainability,
+                                                                                                              Freiburg, Germany
+                                                                                                              Executive Director: Wolfgang Teubner
+
+
+                                                                                                              Date written
+                                                                                                              27 September 2012
+
+
+                                                                                                              Series editors
+                                                                                                              Ciara Leonard
+                                                                                                              Sean Carroll
+                                                                                                              Gloria Spezzano (ICLEI)
+
+                                                    Traffic data for Bologna as available on Google           Layout
+                                                                                                              Stephan Köhler (ICLEI)
+
+
+4                                                                                                                                        www.civitas.eu
+

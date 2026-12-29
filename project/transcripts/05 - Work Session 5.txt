@@ -1,0 +1,701 @@
+start recording this session. And now we move on to.
+Okay, so this is the work session number five. And what we need to do in this particular work
+session is to do some exercises in relation to traffic assignment.
+And these exercises are actually related to part of the traffic assignment where we
+try to solve user equilibrium when we are provided with a certain network and their
+network attributes. And then we need to assign certain amount of traffic onto that particular
+network. And then there are various methods available to perform this user equilibrium.
+So we will learn how to perform the incremental assignment and then how to perform this method
+of successive averages. Okay, so we start with our first problem.
+So if you see these slides that are also available on Blackboard right now.
+And if you see the exercise number one says that we have two connecting roads between A and B.
+So A is, let's say, one particular point in the road network. And B is another point. And
+people want to move from A to B. Okay. And this A to B could be a centroidal node as well.
+Which is actually reflecting a centroidal node for particular zone.
+So what we have is route number one and route number two. So we have route number one which is
+connecting A and B via a particular tunnel. Okay. And then we have route number two which
+is passing through some network. But there is no information provided. However,
+what is provided? U is the travel time function that you can see in the brackets.
+And for example, if you want to move from A to B, the travel time that needs to be consumed
+is equals to 10 plus the amount of traffic on this route number one divided by 160.
+Okay. So this is the BPR type road function that is available.
+Then we have route number two
+which is given as a very high capacity road. So there is no effect of traffic on
+the travel time for this particular route. And therefore, whichever amount of traffic
+that will move to route two, it will always consume 15 minutes to reach to point B.
+So what we need to do is we have to determine the equilibrium assignment.
+And what we require to know within that equilibrium assignment
+is to find out the values of travel time on route one, travel time on route two,
+which is given as subscript one and subscript two and volume on V1 and volume on V2.
+And in total, we have to assign 1,000 vehicles
+onto these two routes which are actually available.
+Okay. So how do we approach this particular exercise?
+So it says that you have to do equilibrium assignment. And for equilibrium assignment,
+you have various methods available. One is incremental assignment, then another one is
+method of successive averages. But then you also know that based on the definition of the
+equilibrium assignment that if it is a very small network, the definition of equilibrium assignment
+says that you need to equate the travel times of the two routes. Okay. And you develop some
+equations. And by solving those equations, you can still find out what are the values of E1,
+T2, V1 and V2. Okay. Without going into the details of incremental assignment
+and the method of successive averages. Because this is very simple network that is available
+that can be solved by solving set of equations. So anybody remember
+how we can, we have actually discussed this in the class. So how we can solve this one?
+Okay.
+It is complete silent. I guess everybody is solving.
+But if any of you have any idea how to approach this one, and then we will see
+that how we can find the solutions is actually required by this exercise.
+Yes. So we have an answer from Tamrat. I hope I pronounced the name correct.
+Says that we need to equate the two travel times, travel time on route one and travel
+time on to route two. Okay. So in this way, we have one equation. And if you see that
+through by solving that equation, you can find out the value of V1. Because
+in T2, there is just only 15 minutes. There is no V2, which is actually involved. So you can
+using this just one equation, you can find out the value of V1. And then you can put this value
+V1 into the second equation, which is Tamrat as written as V1 plus V2 is equals to 1000.
+So if you found out values of V1, just put it into this second equation, then it will give you the
+value of V2. Anyone have already solved this one?
+Can you provide me the value of V1, V2?
+Okay. V1 is 800. So obviously, the V2 will be equals to 200 because these need to be equated
+with each other. Sorry. The sum of these two should be 1000.
+Okay. So this is a very simple problem to start with. And I hope everybody have actually performed
+this exercise. Simple maths. And you just need to form two equations. So in the second slide,
+you can see, I have provided a solution. We have one equation, which is formed by
+V1 plus V2 is equals to 1000. Why it is equals to 1000? Because total traffic that needs to be
+assigned to these two routes is equals to 1000. So some traffic will go from route one, some traffic
+will go from route two, but the total will be equals to 1000. And because we wanted to find out
+the equilibrium, the definition of equilibrium says that V1 should be equals to T2. Both travel
+times should remain equal at an equilibrium. And we know how we can, because the travel time
+equation is actually provided for route one and also for route two. So N plus V1 divided by 160
+should equals 15. And if you solve the first equation, which is developed by equating the two
+travel times, you will find out the value of V1. And once you know the value of V1, you can use
+the first equation, which is V1 plus V2 to obtain the value of V2. So I guess this is very simple.
+And I hope everybody has actually know how to solve this one. Okay, so now we move on to the
+very complex, or you can say the next exercise. It is more complex than what you have seen in the
+first exercise. So this is some network. Now it is provided to us.
+And for each link of this particular network, you are provided with a travel time function.
+You can see for link between A to C, travel time function is given as 1 plus 0.001 V.
+For link between C to E, again, you are provided with the travel time function, which is 2 plus
+0.01 times V and so on for all other links. Okay, link between B to D, then D to C, and D to E.
+Okay. And the end of the slide, it says that volume from A to X
+to B equals to 100 vehicles per hour. That means from A to X, 100 vehicles wants to move. Okay.
+And from B to X, 500 vehicles per hour actually want to move.
+So if you can see this particular network,
+all links are actually one way type of link. Okay, because the arrows mention the movement
+in which the traffic will actually, the direction in which the traffic will move.
+So these are one way kind of links.
+So if the traffic wants to move from A to X, how many routes are available in this network?
+Okay, answer.
+Yes, A to C, and then from C to E, and then from E to X. Okay.
+And if you want to move from B to X,
+there are two routes available, B to D, then from D to C, C to E, and then E to X.
+All traffic can actually move
+from B to D, then D to E, and then from E to X. Okay.
+So I hope there is no confusion in relation to this.
+Yeah, so there are two routes available, not just one route. If you want to move from
+B to X, so you can use B to D, and then D to C, and C to E, and then you can move to X.
+Or you can move from B to D, then E, and then E to X. Okay.
+So you can move from like this, or you can go like this in order to reach this point.
+The traffic, which is moving from B to X, they have two routes available.
+And the traffic, which wants to move from A to X, they have only one route available,
+because they cannot use this link. So only they need to go straight.
+Okay. So the traffic for which just only one route is available,
+then what you will do with that particular traffic, you assign all the traffic to that route,
+because there is no option available. Okay. That is the only option that you can use
+in order to reach point X. So you have to assign all the traffic
+that wants to move from A to X to AC, and then C to E, these two links.
+The hundred vehicles will actually move to A to C, and then those hundred vehicles will
+further move from C to E. And this is the amount of traffic is because of movement from A to X,
+is coming on to link AC and CE. Any confusion until that point?
+So I guess no. If you want to assign traffic, which is moving from B to X,
+there are two routes available. Okay. Because there are two routes available,
+you need to see which one is more attractive to the individuals or the vehicles,
+and they will choose more attractive routes. Okay.
+And because the people can actually move between the two routes,
+at some point in time, there will be an equilibrium condition.
+And because of that equilibrium condition, we need to make sure that the total travel time
+for the two routes, which traffic is actually moving from B to X, would be similar to each other.
+Okay.
+So this is some sort of like an initial idea of the problem that you are actually right now in
+front of you. So if we move to the next slide, it says that you have to perform
+incremental assignment procedure, obtain an approximate equilibrium assignment.
+And when you are performing this incremental assignment method, you have to perform in a way
+that you are making proportions of traffic. And you will make proportion of traffic as 40%,
+30%, 20%, and 10%. So this is also provided to you. Okay. If it is not provided,
+then you may need to assume certain proportions. And the best proportion that you can assume is
+basically what you can see in this particular slide as well. So we start with 40%, then 30%,
+then 20%, and then 10%. They also mentioned that for the same network, you also use the MSA method
+to obtain an approximate equilibrium assignment.
+How many, and they also ask how many iterations are necessary so that you are reaching to a value
+of delta, which is a threshold value, that is 0.01. And you at least need to perform two iterations.
+Let the examiner or the evaluator that is checking your scripts may be aware that how
+you're performing those two iterations. And once you know that, once he can understand that you can
+perform two iterations, then it means you can do these sort of like calculations further to reach
+at the threshold value. So we have this network available to us. And we need to perform
+incremental assignment first in order to answer part A of the problem.
+And then part B says that for the same problem, you have to use MSA method.
+So anyone who remembers what we,
+how this in-kill method has been,
+and how the algorithm was actually developed for the incremental, what are the few steps
+that you need to perform when you're actually applying this incremental method.
+Okay, I may have some answer, I guess.
+We have to determine traffic volume. Yes, you have to determine traffic volume,
+but there are various steps in which you can finally reach to an equilibrium position.
+So the first thing that you need to do is to
+find out what we mean by this 40%, 30%, 20%, and 10% that you need to assign at each.
+Okay. So you have basically
+two kind of volumes here, or you can say your OD matrix is basically based on
+one origin destination combination, which is A and X, and another origin destination
+combination, which is B to X. Okay. And both these traffic needs to be taken as the proportion
+in the first step. So the first proportion that you need to assign
+is 40%. So you need to make 40% of the traffic that is going from A to X,
+and you also need to take the 40% of traffic that is going from B to X.
+Once you determine those 40% values, then what is the next step?
+Okay.
+Any idea what you need to do next?
+The next process is to see the shortest path,
+shortest path between A to X, and also the shortest path between B to X.
+You know that from A to X is just only one route available, and obviously that will be
+the shortest path because there is no option. But from B to X, there are two routes available,
+and from the two routes you need to find out which is the shortest path.
+And once you find out the shortest path,
+then you need to assign all those traffic, which is the 40% for A to X, and 40% for B to X,
+those shortest path. In this way, you are actually completing the first step of the problem.
+But once you assign those 40%, you need to recalculate the amount of cost based on those
+travel time function for each path. And then the next step will be actually based on that
+amount of cost. Do you have any confusion in that?
+So there are basically three steps.
+The first step is to make the proportion of traffic.
+The second step is to find out, once you know what are the proportion of traffic that needs
+to be assigned, you need to find out the shortest path for each origin destination combination.
+For example, A to X and also B to X. And once you know what are the shortest path,
+then those 40% or whatever the traffic that you have calculated as 40%
+need to be assigned to those shortest path. Once it is done, then you need to recalculate
+the amount of cost because each path, because now there is some volume on the paths or on the links,
+okay, that is making one particular path. So you need to find out the cost of those links again
+based on whatever the traffic you have assigned.
+And you need to repeat the same process for the next iteration.
+So some of you are performing those or getting out these calculations.
+I move to this slide.
+So I just show you the first three steps.
+For the first kind of like iteration of this process,
+and then you need to perform the second and third yourself.
+So in the next slide, I have mentioned here the steps that you need to perform for incremental
+assignment. So what it says there, initially consider all flows on all links equals to zero.
+And then you need to determine the shortest path.
+Okay, apply an all or nothing assignment for the current proportional matrix.
+Okay, for example, in the first, you have the proportional matrix, which is 40%.
+And this will result in the flow F.
+Add flows to the previously calculated flows by means of this formula and update
+all the constants. We have assigned traffic based on the shortest path. You need to recalculate
+or update your link cost, which is the travel times. And then you need to repeat the process,
+which is second and third dimension in second and third. And you need to repeat until the times
+when you have assigned all traffic onto the network. So the first step of this solution is to
+is to create your proportions of of traffic.
+Okay, so, so this is how I have created the proportions of traffic that needs to be assigned
+to that network. We have three different zones, A, B, X. Okay, and you know that from A to X,
+there will be, there are 100 vehicles that need to be assigned. And from B to X, 500 vehicles
+that are required to move. And if you take the 40% of that, you just multiply it by 0.4.
+So you have the proportional matrix, which is one, A to X. So in the first step, you need to assign
+40 vehicles from A to X. And in the, and for B to X is 200 vehicles. Then when you're performing
+the second iteration of this incremental assignment, you need to take another proportion, which is 0.3
+of the original matrix,
+which is just multiplying the numbers by 0.3. And then original matrix again needs to be
+multiplied by 0.2, have the proportional matrix for the third iteration.
+In the same manner, you have to multiply it by 0.1 to have the proportional matrix for
+for the fourth iteration. So is this a step clear? This is before you are actually using
+that three step, that four steps that are mentioned here. Okay.
+So first of all, what you need to do is to make your proportional matrix.
+Once you have done that, then you need to perform this incremental assignment
+based on these four, you can say steps.
+So what is the first step? Take your first proportional matrix.
+Okay. And, and based on the network that is provided to you, find out what are the shorath.
+Assuming that there is no vehicle on the network, all B values actually equals to 0.
+So how you calculate travel times then, the first part of the equation. Okay.
+And that is given in the network. So I hope you already have your, the networks definition
+with you, the travel times with you. If not, you can see this slide,
+which is this one. So if you assume in the first step that all these are actually equals to 0.
+So the travel times are just the first part of, of this, these equations.
+And based on that, you need to find out the shortest path for especially
+for the traffic which is moving from B to X, because the traffic which is moving from A to X,
+that is just only one path available. And obviously that will be the shortest path.
+However, from B to X, there are two paths or two possible routes that the traffic can actually use.
+And if you see that if we have all V equals to zeros, then
+the traffic will actually move from B to E, the cost will be one. And from D to C, the cost
+will be equals to 3.4 plus one. And then if they move from C to E,
+so 4.4 plus 2.0, that will be equals 6.4. Total travel time
+for vehicles that are moving from B to D, then D to C and then C to E and then reaching to X,
+the cost will incur in terms of travel time is equals to 6.4. Sorry, yes, 6.4.
+If they are actually using the path which is B to D and then D to E in order to reach X,
+the cost will incur is 11.5, which is 12.5. So which one is the shortest path? The shortest path
+is the one which is going from B to D, then D to C, then C to E and then you are reaching at X.
+So the traffic which is moving from A to X, they will follow just one path which is A to C, C to E,
+to X. The traffic which is moving from B to X, they will actually follow the shortest path which
+is B to D, D to C and then C to E. So once you know the shortest path, you take the first
+functional matrix, assign that matrix to the shortest path.
+Once you have assigned, because previously there is no
+values of V, so this is the first step of the iteration.
+Vn minus 1, which you can see in this equation,
+Vn minus 1, which is written in the third step, is actually equals to 0 and whatever the value
+of F, which is because you have assigned the matrix, that will become the value of F.
+And based on this new volume, you update all the link costs, which means if I move back to my
+network, so whatever the flows that you have assigned, you just need to use this equation
+of the value of V's into that and recalculate the travel time of all links.
+So in this way, you are actually completing the third step of your
+incremental assignment procedure. Once you have done that, you have
+complete your first iteration, then you need to move to step two,
+in which you take another matrix, which is the next proportional matrix, find out again the shortest
+path and assign that matrix to those shortest path.
+And once you assign the traffic, that will be the value of F and because you know that
+previously on some link, there will be some volume, because this is the second iteration.
+So you need to combine that volume with the new value of F that you have just assigned,
+find out the total volume on a particular link,
+and then using those travel time function, update all the link cost.
+In this way, you have completed the second step, the third step.
+Then you need to repeat the same process again for the third matrix that you have developed,
+and then you have to do the same process for the fourth matrix that you have.
+This is what we mean by incremental assignment. So incremental is basically based on the fact that
+you are not assigning all traffic at once. You are making proportion of your matrix
+and you are assigning those proportions in a step by step.
+That is one way to reach the equilibrium.
+Any confusion?
+Or do you want to see how I have solved this for the first iteration or the second iteration,
+and then you can perform yourself third and fourth?
+Just complete silence. I am not sure I am talking to all.
+Are you still with me? Are you following me?
+So I will solve the first few steps and then you will follow any questions because last time
+I have heard that in incremental assignment, few students have some issues in terms of
+understanding, so that is why I am going step by step.
+Okay.
+So once you have done this particular step, I think this step is clear
+that you have to actually make proportion of your matrix.
+Whatever the traffic that is moving from A to X and B to X,
+you need to multiply it by respective proportions, which are actually provided
+in the question. And if not, the best is you can make it in four proportions
+and use these ones, these values, 0.4, 0.3, 0.2 and 0.1.
+Okay. Once you have done that,
+then you have to actually apply that three steps that I have shown you earlier.
+And the first step is to find out the shortest path, assuming that there is
+no volume on the links. Okay. All V values that you can see in these links are equals to 0.
+So once this is 0,
+then you end up with only the constant values of these equations. Okay. Like this,
+that you can see in this slide.
+And based on that, you need to find out the shortest path.
+You don't need to apply here the Dijkstra algorithm that we have seen in the previous
+work session because this is very simple network. And for this simple network,
+you can just visualize and see what will be the shortest path from B to X because from A to X,
+there is just one path available. There is no confusion in terms of determining the shortest
+path from A to X. However, if someone is wanting to move from B to X, there are two
+paths available. And from these two paths, you need to find out what will be the shortest path.
+The word path and route is, is I'm using based on a combination of these edges. Okay.
+So for B to X, there is one path which is actually like this is composed of this link,
+this link and this link. Okay. Three links. And there is another path which is like this,
+find another route, which is this, and it is composed of this link and this link.
+As we have seen earlier, that this is the shortest path from B to X,
+which is composed of link B to D, D to C, and C to E.
+So what we will do,
+we will assign all over traffic to that particular path that you can see in the
+in the blue arrows. Okay. So for A to X, this is because this is the only path,
+so this is the shortest path. And from B to X, this is your shortest path. Because the travel
+time here is 6.4, the travel time for this path is more than 6.4. So this is your shortest path.
+So the first step is done and you can write down whatever you have found out in a particular table
+so that you know what was the volume in the previous step.
+So that you are performing the next iteration, you know
+that what was the volume that has been assigned. So I can
+illustrate this particular table. This is N, which is the number of iteration. Okay. So you are
+at the first step right now. So that is why you are just having 0th iteration.
+And in 0th iteration, what you have to do, you consider all your traffic volume to be 0s.
+So A to X, 0 volume, B to X, 0 volume. Okay. And there are how many routes? There are three routes.
+One is A to C, then C to E and E to X. Another route, which is B to D and then D to C.
+And then C to E and E to X. And the last route is B to D, D to E and E to X. I have mentioned
+the amount of travel time that you just found out in the previous step. Okay.
+Time for A to C and then E and X is 3, 6.4 and 12.5 for these routes.
+So now this is the first step of the algorithm.
+And in the next step, what you need to do is apply an all or nothing assignment
+for the current proportional matrix. Okay. So you take the first matrix that you have
+and assign based on which method, all or nothing assignment. What is all or nothing assignment?
+All traffic needs to be assigned to the shortest path.
+So this is your first matrix that you just created.
+And you need to assign the values which you see A to X.
+There are total vehicles that need to be assigned. The first iteration is 40 and from B to X
+you have to actually assign 200 traffic. Okay. So I'm moving into the next slide.
+From A to X, you take 40 vehicles and assign those 40 vehicles to this path because this is the
+shortest one. Or that's the only path that you have. 40 vehicles are assigned here. 40 vehicles are
+actually assigned here. Okay. And then you have to assign amount of vehicles which you calculate
+for the first iteration for B to X, which is 200. These 200 needs to be assigned to this
+particular path. So 200 here, 200 on this link and 200 on this link.
+So in this way, you have actually completed the second step of your incremental assignment process.
+And the next part is to actually do this calculation.
+So this step says that whatever the previous value of B,
+you need to add with the new value of F that you have just done in the second step.
+And then consider this as V. And then once you know the total way, you update all link cost.
+Okay. So how you can do that?
+Here you have 40 vehicles.
+Here you have 40 vehicles which are actually coming because of the traffic moving from
+B to X. And the same link, you have 200 vehicles which are coming because traffic
+needs to be moved from B to X and they need to use this particular path.
+So on C, you have the total volume which is equals to 40 plus 200 that is equals to 240.
+Okay. However, on all other links, they have the single value of volume that is
+assigned on the second step.
+So once you have these total values of volume that you determine for each link,
+what you need to do, update the link cost.
+So now consider this V as 40 and find out the value of T. Similarly, this V equals 200 and
+find out the value of T. This V is equals to 200 find out value of C. This V is equals to 200 plus
+40. Then it needs to be multiplied by 0.01. And then you update this link cost. Okay.
+And on this link, there is no traffic at all.
+Based on that, if you calculate for route A to C and then C to E to X, this route,
+you have the total cost which is equals to 5.44. How you have determined this one?
+Simply putting this 40 into this equation. Okay. You see this.
+And then you need to put 40 plus 200, which you can see here.
+Then multiply it by 0.01. And then you need to add with the value which is 2.0.
+And then you add all these components to get the final value of this path,
+which is equals to 5.44.
+The next step, what you need to do is to update the cost for this particular path
+is 200. That needs to be multiplied by 0.001 plus 1. Okay. Similarly, this is just 200 as well.
+And for this one, you have 40 plus 200 into 0.01 plus 2. And the total cost of this path
+is equals to 9.2. So the traffic which actually moved from B to D, D to C, and then C to E
+to reach X will consume 9.2 units of time,
+which may be in minutes or which may be in hours. So it depends on what units you are
+actually available with these values. Usually it is in terms of minutes.
+9.2 minutes will be consumed by this traffic to reach to X from B.
+And because there is no volume here, so for this route B to D, D to E,
+you have total amount of traffic which is 200 here. So you are adding this component of the
+travel time. And then there is no volume here. So it is 0. It will give you the total value
+of travel time as 12.7. So this route that is not being used at the moment, but still you need to
+update the link cost because part of this route has been actually used.
+Okay. So in this way, you complete your table for the first iteration,
+where for A to X, you assign 40. For B to X, you assign 200 vehicles.
+Okay. And the travel time for this particular route A to C, C to E,
+E to X that you have calculated in the previous step, 5.44.
+For this route, you calculated travel time, which is 9.2. And for this route,
+you calculate travel time, which is equal to 12.7.
+This is the first
+iteration. What you need to do next is to based on these values of travel time,
+that you just computed in the first step, 5.44, 9.2, and 12.7.
+Because the traffic, which is going from A to C, C to E, and E to X is just only one path available.
+So they still use the same path. There is no notion of purpose path determination here.
+However, traffic that needs to move from B to X, there are two paths available.
+One is now giving cost, which is 9.2. Another one is giving cost, which is 12.7. So still this
+path is more attractive and this shortest one. So the next portion matrix that you have calculated
+already is need to assign to this path and this path. Do you want me to go again with
+this particular step, or you are able to understand?
+Any confusion?
+Okay. So I will quickly go once again to this particular step that we have just performed.
+We start with,
+yeah, okay. So we start with this particular, at this particular point, where we know that
+this is the network available. And the first step says that all volume needs to be considered as 0.
+Okay. And if we have considered them 0, this is the time, this will be the cost that each link
+will actually incur 1, 2, 11.5, 3.4, 1.0. Okay. Because it is on the first proportion of the
+total volume that you need to assign, that first proportion that you have calculated as
+40% of your original total volume that you need to assign. So out of 40 vehicles,
+out of 100 that you need to assign from origin A to X, because A to X, there is only one root
+available. So all volume or all traffic that should be assigned to this particular root,
+okay, A to C, C to X, C to E and then X.
+Similarly, from B to D, D to C, and C to E, you have to assign some traffic, because this is the
+shortest path in order to reach B to X. Why it is the shortest path? Because if you just calculate
+the travel times, or just sum all these travel times of these links to 3.4 and 1, it will give
+you value which is equals to 6.4. And for this path, the travel time is 12.5, okay, 11.5 plus 1.
+That is why we assign all our traffic to this shortest path. That is equals to 200.
+Why it is 200? Because the total proportion of traffic is,
+if the total value of pair B to X needs to be multiplied by 0.4 and it will give you the
+value which is equals to 200. Okay, so once you have done that,
+then the next step says that you need to update the link cost, okay. Now you have some volume on
+this link, you have some volume on this link, you have some volume on this link and you use the
+the same definition of the travel time provided to you earlier
+in order to calculate the travel time. You may notice that for this particular link,
+some traffic is actually coming from this direction and some traffic will actually
+coming from this direction, okay. So in total, the total volume here is 240 and you need to use
+here as V in order to update the travel time. So based on these, you have to calculate your
+travel time and you calculate cost. That means you calculate your travel time and this is what
+we have done. So for this path, this is 5.44 and how it is being done, 40 multiplied by this value
+plus 1 and then 240 multiplied by this value here and then plus 2, which will give you 5.44 for this
+path. For this path, you need to do the same. This one, for this one and this one and this one and
+if you just put whatever the volume that you have calculated for these links, it will give you the
+value which is equals to 9.2. Similarly, you also need to calculate the new cost of this path as well
+because part of this path is actually being used but this link has not been used. So you have
+just use whatever the previous value that is available there and that is equals to 0.
+So total cost for this particular path is now 12.7 and then you just update this particular table
+so that you can move on to the next iteration. What you need to do in the next iteration,
+take the proportion of the metrics that you need to assign in the next iteration,
+which is 30% of the total amount of traffic
+and this will become the values that you need to assign now
+because you have to assign all traffic of a to x to this path. There is no shortest path
+but there is no other path. So whatever the value here, this will come here as well
+and based on the previous value and the new value to add both of these values together
+to obtain the travel time. Because remember the step in which you have to take the previous value
+and the new value as well. You need to add both these volume figures
+to come up with the travel times and the same thing you have to repeat for this path and for
+this path as well. I am going through the second iteration for you and I will not discuss the third
+one and the fourth one. The solution will be actually available on the blackboard
+and if you want to go through that, you can go through.
+And whatever the exercises we are actually doing in these particular sessions,
+I request you to perform these exercises again
+because you also need to
+aware yourself that how much time that is directly consuming in order to make solutions
+for these kind of exercises. So based on that notion, you have to perform in the exam the same way
+because the exam will be actually limited in terms of time.
+So you also need to make sure that how much amount of time you are actually consuming these
+exercises or in these steps, following these steps.
+Okay, so in the next step, you take the next proportion matrix which is 0.3 of your original one.
+Now you have to have AX which is equal to 30, BX is equal to 150
+because this is the shortest path from A to X. So all traffic needs to be assigned to this
+this path, 30 vehicles.
+And this is also a shortest path as you have seen in the table
+that this path is still like 12.7 and this one is something around
+9.2. So all the traffic will actually be assigned to this particular path again
+for which is which is which want to move from B to X.
+So 150 vehicles in the next iteration need to be assigned in this iteration needs to be assigned
+to to this particular path. So once you know that you have assigned the traffic on to the
+links, then you need to use this equation in order to find out total volume
+and then once you know the total volume, you need to update the link cost. Okay, find out the travel times.
+So previously on this link, there were 200 vehicles. Now in this step 150, so you have to add
+these two. On this link, there previously it was 40. Now because of this iteration,
+30 more vehicles have actually inserted here. This becomes 70. Similarly,
+because of the traffic which is moving in this direction, you have 20 vehicles.
+And because of traffic that is moving in this direction, you have 200 plus 150 vehicles.
+So here, on this link, you have in total 70 plus 350 vehicles. And that will be the total
+volume on this link. So once you know what are the total volumes on these links,
+you need to use these equations
+in order to update the travel times.
+So for this route,
+I have calculated the travel times as like this, you see here we are using 40 plus 30 plus 200
+plus 150 into this volume, then it is multiplied by 0.01 and 2.0. Similarly, in this case here,
+we have just only 40 plus 30. So for this particular route, the total cost is now 7.27.
+For this route, 200 plus 150, then 200 plus 150, this travel time function,
+and then we have 40 plus 30, 200 plus 150, and this particular function.
+This will give you 11.3. For this route again, you have to
+calculate the total cost, because now 150 more has been assigned on part of this route as well,
+200 plus 150. And on this route, volume is again 0 because this is
+a high cost route, no volume has been actually assigned here so far. So still it is 12.85.
+Once you know the 12, these link, these cost of the routes, you can go and update your table.
+Okay, so in the next iteration, you have 30 and 150. The total volume now here is 70,
+which is composed of 30 plus 40. And total volume here is now 350, which is composed of 200 plus
+this 150. Okay, and here it is always 0. But the travel time is keep updating because of,
+because one part of this route is having some volume. It is also a part of this.
+So in this way, you will need to complete your second iteration. The same process,
+you need to apply for third iteration, but in third iteration, you have first need to find out
+what is the proportion of the metrics that you need to assign. And that metrics need to be assigned
+to this path, because for A to X, this is the only path. And if you see,
+this path is again the shortest one. So all traffic in the third assignment will actually go to this
+particular path as well. So I'm not going to repeat all this, because it is the same thing.
+But we have reached to this third iteration's values. Okay. Again, what you see is
+for the fourth portion of traffic that you still need to assign,
+which will you assign into A to X as well, because that's the only one path. But here,
+which one is the shortest path is still this one. Okay, 12.7, 12.95. This is again the shortest path.
+And all traffic needs to be assigned to this path, which is going from B to X.
+This has been done in this
+two slides. And finally, you have these values. Once you have assigned all the fourth
+or last proportion of your metrics, you end up with reaching that the total volume,
+which is 100 on this path, and the total volume is 9.1, or sorry, total travel time is 9.1.
+And for B to X, the total volume is 500. That has been assigned to this path.
+It costs 13.4. There is no traffic which is going to this path.
+However, the cost is now, if you still have some more value of some more
+amount of traffic that needs to be assigned, then you can clearly see that now the traffic
+will actually assign to this particular path because this is more attractive than this one.
+Or this is the shortest one than this one. But because you have assigned all the traffic,
+you can stop now. And there is only one remark that from B to D, D to E to X,
+there is no traffic that has been using the route.
+Okay, so any question until now?
+Shall we move on to the next problem, which is using the same network?
+But instead of using this incremental assignment method,
+we use method of successive averages.
+Okay.
+So, part B says that you need to assign the traffic on to the network based on method
+of successive averages. Last class, we have discussed this particular method.
+It says that, again, there are like few steps.
+You usually consider all flows on the links to be equal to zero, which is the same as
+you may have in the incremental assignment. Then you need to determine the shortest path.
+Apply an all-or-nothing assignment for the complete matrix. This will result in flow F.
+And only this step is different than incremental step. Okay. So, in incremental step, what you have
+is first you divide your total amount of traffic that needs to be assigned into increments. Okay.
+And then perform these steps. Here, what you are doing is, you are not doing that particular
+step. You are using all the traffic that needs to be assigned to the network at once. However,
+first two steps are very similar, but in the third step, you see that we are using an equation,
+which is a kind of successive average equation. Okay.
+Where you take whatever the volume on the links at the previous step, multiply it by 1 minus phi.
+And then the new volume that you have assigned in the second step, multiplied by phi. And you need
+to assume the value of phi as well. So, value of phi usually have some numbers as well.
+In various books, it is used as a constant. Okay. As 0.5. So, half you take the new volume
+and half you take for the previous volume. And in this way, you make an average,
+combination of the previous and new volume. The method of successive average says that
+this phi needs to be 1 over the iteration number. Okay.
+In the first iteration, this will be 1 over 1. The second iteration, this will be 1 over 2.
+In the third iteration, this will be 1 over 3. So, in this way, this keep decreasing.
+This is the only difference that we have in method of successive averages,
+that you have to find out the new volume based on the equation.
+Once you know the volume, then you need to update all linked costs that you also did
+in the incremental assignment. And in the fourth step, what you need to do is
+go back to step 2 and 3 and repeat all the subsequent steps as it is
+in order to reach the kind of a P defined number of iterations. Or you also need to calculate
+the delta value after each iteration and see whether you reach an equilibrium stage.
+We can solve few iterations here so that you know how this method needs to be applied in this
+example for this exercise. The first step is very similar. You assume all volumes are equals to 0
+and find out what are the shortest paths. For A to X, because this is the only path
+that is the shortest one, for B to X, you know that from your previous
+knowledge of solving this method, this exercise using incremental assignment that this is the
+shortest path. This has been done again here, again here the same. And then in this way,
+we have determined that this blue arrows are actually indicating that this is the shortest path
+from B to X. So what you need to do in the next step is to assign all traffic on to the shortest path.
+You don't need to take proportions here. This is what is the difference between this method and
+the previous one. Because you know that from A to X, 100 vehicles want to move so you assign
+all those 100 vehicles on to this path. So 100 here and 100 here. And from B to X,
+you know that 500 vehicles want to move. So 500 vehicles on this link, 500 vehicles on this link
+and 500 vehicles on this one. So all total volume of the traffic that you are given with
+need to be assigned to the shortest path. This will be the value of F.
+Once it has been done,
+for example, you have actually seen part of the table here.
+So the first thing is for each iteration, you need to find out first what is the value of F
+and then what is the value of V.
+How you will find out the value of V using this equation because now you need to apply
+this formula in order to find out the total volume.
+So you know that there is some value of F that you provided or that you have assigned to this
+particular network on three different routes. That is why for A C to E to X, we have 100.
+For B to D, D to C, then C to E, we have 500. And for this route, we have zero.
+So the phi equals one by n. One means the iteration number. And because phi is equals
+to one by n, so that means right now it is one by one. So one divided by one and it will be
+subtracted by one. So this will become zero. So only you have this particular value of F A
+to be written down as because your phi equals to one in the first iteration.
+So you end up with this just F A value. So this is how you need to update your table.
+So F needs to become now B.
+Any issues until this point?
+Nothing. So we can move on further. So this is our first iteration.
+And this is not the complete first iteration. On this new volume, we still need to update
+the link travel times. Okay. So what are the travel times which are now based on these new
+volume that have been inserted onto the network? So now you calculate travel times again in the
+same manner that you have seen in the case of incremental assignment. So because it is now 100
+here, so you have 100 here multiplied by 0.01 plus one and you have 100 and 500 here, total 600.
+And then the time total is 9.1. Similarly, you need to calculate travel time for this particular
+route. And we have calculated it here 500 500 here. So this is why you see 500.
+And this is 100 and 500 that needs to be multiplied by 0.01 plus two. So this will
+give you the total value, which is 13.4. For this route, we have 9.1. For this route,
+we have 13.4. You also need to calculate it for this route because part of this route has
+been actually used. So we have calculated it 500 here, which gives you travel time
+plus zero here and 11.5 need to be added with this one. This is 13 now.
+Once you know for all routes, what are the travel time?
+Just put in that particular table 9.1, 13.4 and 13. So now you can clearly see that
+this becomes the shortest path now in the next iteration.
+And you see we have also calculated the value of delta. What is the formula of delta? If you
+look at the previous slides in the lecture sessions, there is a formula provided.
+It is basically at 100 needs to be multiplied by 9.1. 500 needs to be multiplied by 13.4 and 0
+needs to be multiplied by 13. So these multiplications need to be summed together
+and then you divide it by 100 plus 500 plus 0. This is how it is mentioned here.
+This formula has been used.
+Yeah, the important thing in this formula is that you are subtracting each value by each
+travel time value by 13 as well.
+Because if you consider these two routes, what is the shortest value of travel time that you have?
+13. If you consider this one, because it is just only 9.1, there is one route available,
+so 9.1 minus 9.1. For each path, for each origin destination,
+you need to find out what is the shortest one. This will be this value.
+Cij star. So this Cij, you can clearly see that it is for a particular origin destination.
+So for B to X, for that origin destination pair, you have the smallest cost is equals to 13.
+For this route, you have 13.4. For this route, you have 13. So 13 minus 13 multiplied by 0,
+because the volume is 0 here. 13.4 minus 13 multiplied by 500. For this origin destination
+pair, you have because you only have one path, so that is also equals to this one as well.
+So 9.1 minus 9.1. So in this way, you calculate this delta, the numerator and denominator is
+basically the product of the total volumes multiplied by the shortest cost. So the total
+volume for origin destination A to X is 100. That needs to be multiplied by 9.1.
+Total volume for origin destination, which is 500 and Cij is equals to 13. Please
+forget this one. This should not be the part here.
+In this way, when you calculate this indicator, this will actually give you a kind of an indication
+that how much you have away from your equilibrium condition. Right now, it is 0.027.
+Okay. So once you have done this first step, you need to do the second step.
+In the second step, what you need to find first do is assign again all traffic
+onto the network based on shortest path. So all traffic onto the network.
+100 vehicles want to move from A to X. 100 is assigned on one path, because this is the only
+path that is available. Similarly, which is the shortest path between B to X now
+is this one, because the travel time has been less this path compared to this one. So 500 needs to
+be assigned to this route now. So this is the value of F. Now you need to find out value of V.
+Which is using same equation.
+Now, first you need to calculate what is the value of Phi.
+1 divided by 2 because Phi is 1 over N or iteration number. Phi is now 1 by 2, which is 0.5.
+What is the previous value of the volume?
+On this path, 100. So 100 multiplied by 1 minus Phi, which is 0.5,
+plus the new value, which is 100 multiplied by 0.5, which is also equals to 100 as well.
+Okay. So this whole combination for this route is equals to 100.
+However, for these two, so the previous one is 500, the new one is 0.
+And both of these needs to be multiplied by 0.5. 500 multiplied by 0.5 will become 250,
+0 multiplied by 0.5 will become 0. So total is now 250. And here, because it is the reverse
+situation, it is also 250. This way you have performed the part of this step as calculating
+the values of volumes. Okay. And once you have calculated the value of volumes,
+you again need to calculate the travel times. So the travel time for the first route or A to X
+route is 100. And because now on this particular route, 250 will actually reach. Previously,
+it was 500. But because some traffic has been now going from this route,
+so the total value here is 100 plus 250.
+So this way, you calculate the link cost with a 6.6. And for this one, you have
+500 in total because 250 is for this path and 250 is for this path. So this link contains
+the total amount of traffic which is equals to 500. And here you have 250 only and here you have
+100 plus 250. Okay. So this path, which is this one is now have cost 10.65.
+And this path is 500 plus this 250 multiplied by the respective values in the travel time function
+that will give you 13.25. So again, you need to update your table in terms of travel times.
+So 6.6, 10.65, 13.25. And based on the same thing that you have seen, which one is the least
+cost now for this two, for combination of here, which is B2X, 10.65. Okay. So because this is now
+the shortest path. So previously, when we started, this one was the shortest path.
+And after the first iteration, this becomes the shortest path. And after the second iteration,
+this becomes again the shortest path. So there is a flip-flop situation for this particular
+ODPR. This ODPR, because it is just one path. So this is always the shortest one.
+So once you have completed this one, you again need to calculate this delta,
+which has been calculated. Now it has been slightly increased from the previous value,
+0.1086. So that means you still need to perform more iterations.
+So in a similar way, we have performed those iterations. Okay.
+So I'm not going to repeat all this again and again, because this is the same process that we
+are performing. You see, after the third iteration, we are able to control our delta value in a way
+that it is reduced from the previous one. We perform some more iterations. Okay, until six.
+And you see that after the sixth iteration, the value of volume that we have is now giving us a
+kind of an equilibrium condition. And the delta value is less than 0.01. So you see the travel
+time on these two routes, 13.08, 12.48, almost similar to each other. Okay.
+But still there is some difference exist. And if you perform more iterations,
+you can further decrease the difference between these two travel times, because
+actually equilibrium is basically based on the definitions of the travel times of these two
+routes. Because there are only one route available and all the traffic will actually assign to that
+route. This is the process which is known as method of excessive averages.
+Once thing you do, you may need to note that this particular slide that after the first iteration,
+the value of delta increase, but then after the second iteration, it keep on decreasing. Okay.
+This is the beauty of this method of successive averages. Okay. Because in the first few steps,
+the algorithm tries to stabilize themselves quickly. And then it keep going towards
+the direction where there is a converged solution possible. This is what is one property of this
+MSSO. Initial few steps are wavered. But after the initial steps, the algorithm knows where
+it needs to move so that it goes towards the convergence or convergence solutions.
+This is one property of the MSA, a method of successive averages.
+So if you have any questions, I'm here.
+No questions.
+If you're able to understand the incremental assignment method, I think method of successive
+averages is just only few differences. And all the steps are actually pretty much similar to that.
+Okay.
+If you have questions, please write it down to me. I will try to be as responsive as possible.
+And also these sessions are being recorded. So if you want to go back again,
+these recordings are available on the blackboard. And I hope you know how to retrieve those recordings.
+So if there are no more questions, we almost finished four stages of
+four step method or traditional transport modeling method.
+And in the next class, maybe I will see whether we can do some revision.
+Can you repeat how the cost of root bdx come at n equals 3?
+This is very much illustrated in the slide. And I can quickly go to that point.
+So we want to know how we have arrived to this particular iteration. Yeah, this one.
+So after the second step, we have
+this values of travel times. Obviously, this will be the shortest path for this one.
+So 100 has been assigned here. Shortest path for b to x is now this root.
+Okay. So all 500 are actually assigned here. So there is no value zero.
+And based on the definition of
+volume, I think, yes, you need to update the travel cost.
+You see, based on this definition of updating the volume, you need to update the volume first.
+So you have one by three now. Previous value is 250. Here, this is one by three. So one minus
+one by three will give you this value. And one by three to FA, which is 500 will give you actually
+this value 33, 323.33. And you have here,
+250, one minus one by three plus one by three times zero. And you will end up with 166.7.
+Once you have these volumes, you need to calculate travel times.
+Okay.
+So now on this link, you have total volume, which is equals to 166.6. On other links,
+you have 333.33.
+Then the same way, you need to update the value of the cost.
+Oh, you wanted in the previous method.
+At n equals three. So I suggest you just see the slides. The explanation is there.
+And these slides will actually be available on the blackboard. At the moment, I've just
+given you the slides, which are containing exercises, but their solutions is also provided
+as well. The slide that I just showed you in this, this work session.
+So you just see how it has been solved. And it is still there are questions,
+then you can come back to me. Okay.
+Don't hesitate to ask any question if you have. And if I see that your question is
+kind of like very important, I will put that question into the blackboard as well,
+along with it answer. So that every other individual or student may also be aware of,
+of a kind of a question as well as that answer.
+So you're not only helping yourself, you're helping other students as well.
+If you ask question.
+So with this, I'm
+up the recording of this.

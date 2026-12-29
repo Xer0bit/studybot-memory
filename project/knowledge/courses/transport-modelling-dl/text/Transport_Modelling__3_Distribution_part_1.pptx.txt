@@ -1,0 +1,755 @@
+
+--- slide 1 ---
+Transport modelling
+Trip distribution – part 1
+Prof. Dr. Muhammad Adnan
+
+--- slide 2 ---
+Trip distribution – part 1
+Previous exercise session
+: Production &amp;
+Attraction
+Production
+model:
+Number of
+trips
+produced
+in
+a
+zone
+as a function of individual and environmental
+properties (P)
+Independent of the destination!
+Attraction model:
+Number of trips
+attracted
+by a
+zone
+as a function of employment, land use, accessibility etc. (A)
+Independent of the origin!
+2
+
+--- slide 3 ---
+Trip distribution – part 1
+3
+P1
+P4
+A3
+A2
+a) Production
+b) Attraction
+Step 1
+
+--- slide 4 ---
+Trip distribution – part 1
+4
+P1
+P4
+A3
+A2
+a) Production
+b) Attraction
+c) Balancing
+Step 1
+
+--- slide 5 ---
+Trip distribution – part 1
+5
+P4
+A3
+A2
+P1
+a) Production
+b) Attraction
+c) Balancing
+a) Distribution ?
+Step 1
+Step 2
+
+--- slide 6 ---
+Trip distribution – part 1
+6
+P4
+A3
+A2
+P1
+a) Production
+b) Attraction
+c) Balancing
+Step 1
+a) Distribution ?
+Step 2
+
+--- slide 7 ---
+Newton's law of universal gravitation
+Trip distribution – part 1
+
+--- slide 8 ---
+Growth factor models
+Advantages and disadvantages of growth factor models
+Gravity models
+Advantages and disadvantages of gravity models
+Practical considerations
+Trip distribution – part 1
+
+--- slide 9 ---
+Growth Factor Models
+The advantages of this method are:
+Simple to understand.
+Preserve observed trip pattern.
+Useful in short term-planning.
+The limitations are:
+Depends heavily on the observed trip pattern.
+It cannot explain unobserved trips.
+Do not consider changes in travel cost.
+Not suitable for policy studies like introduction of a mode.
+
+--- slide 10 ---
+Trip distribution – part 1
+Prod.
+&amp;
+Attr
+. in an origin-destination matrix (OD matrix)
+Sum of row elements:
+total production
+of a zone
+Sum of column elements: total attraction of a zone
+10
+Attractions
+Zone
+1
+2
+…
+j
+…
+z
+Productions
+1
+…
+…
+2
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+i
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+z
+…
+…
+…
+…
+Attractions
+Zone
+1
+2
+…
+j
+…
+z
+Productions
+1
+…
+…
+2
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+i
+…
+…
+…
+…
+…
+…
+…
+…
+…
+…
+z
+…
+…
+…
+…
+
+--- slide 11 ---
+Trip distribution – part 1
+This session: Distribution
+How to determine
+from the OD matrix
+2 main types of distribution models
+Growth-factor models
+When (historic) information on distribution of trips is known
+Gravity models
+When no previous distribution is available
+Attention:
+?
+If not
+ balance
+In most cases the production model is most accurate  while balancing adjust (scale) the attraction
+11
+
+--- slide 12 ---
+Trip distribution – part 1
+Growth-factor models
+Uniform growth:
+with
+the ratio of
+new
+to
+old
+total number of trips
+Example:
+12
+
+--- slide 13 ---
+Trip distribution – part 1
+Growth-factor models
+Uniform growth:
+with
+the ratio of
+new
+to
+old
+total number of trips
+Example:
+13
+
+--- slide 14 ---
+Trip distribution – part 1
+Growth-factor models
+Singly constrained growth:
+: origin-specific growth factor
+: destination-specific growth factor
+Example origin constraint model:
+
+--- slide 15 ---
+Trip distribution – part 1
+Growth-factor models
+Singly constrained growth:
+: origin-specific growth factor
+: destination-specific growth factor
+Example origin constraint model:
+
+--- slide 16 ---
+Trip distribution – part 1
+Growth-factor models
+Singly constrained growth:
+: origin-specific growth factor
+: destination-specific growth factor
+Example origin constraint model:
+
+--- slide 17 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Both info on number of trips to and from a zone
+ 2 growth factors per zone:
+Needs to be solved
+iteratively
+Example:
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+546
+354
+98
+998
+Zone 2
+65
+215
+435
+715
+Zone 3
+123
+453
+354
+930
+Total
+734
+1022
+887
+2643
+Goal
+Production
+Attraction
+Zone 1
+900
+499
+Zone 2
+838
+766
+Zone 3
+550
+1023
+Old OD matrix
+New production and attraction
+
+--- slide 18 ---
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+546
+354
+98
+998
+900
+Zone 2
+65
+215
+435
+715
+838
+Zone 3
+123
+453
+354
+930
+550
+Total
+734
+1022
+887
+2643
+2288
+Goal
+499
+766
+1023
+2288
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Both info on number of trips to and from a zone
+ 2 growth factors per zone:
+Needs to be solved
+iteratively
+Example:
+Production
+Attraction
+Zone 1
+900
+499
+Zone 2
+838
+766
+Zone 3
+550
+1023
+No balancing needed
+Old OD matrix
+New production and attraction
+
+--- slide 19 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Repeated from previous slide:
+are set to 1 (simply not considered yet)
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+546
+354
+98
+998
+900
+Zone 2
+65
+215
+435
+715
+838
+Zone 3
+123
+453
+354
+930
+550
+Total
+734
+1022
+887
+2643
+2288
+Goal
+499
+766
+1023
+2288
+
+--- slide 20 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Iteration 1 (a)
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+491,4
+318,6
+88,2
+898,2
+900
+Zone 2
+76,05
+251,55
+508,95
+836,55
+838
+Zone 3
+72,57
+267,27
+208,86
+548,7
+550
+Total
+640,02
+837,42
+806,01
+2809
+2288
+Goal
+499
+766
+1023
+2288
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+546
+354
+98
+998
+900
+Zone 2
+65
+215
+435
+715
+838
+Zone 3
+123
+453
+354
+930
+550
+Total
+734
+1022
+887
+2643
+2288
+Goal
+499
+766
+1023
+2288
+a1
+a2
+a3
+0.90
+1.17
+0.59
+
+--- slide 21 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Iteration 1 (a)
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+491,4
+318,6
+88,2
+898,2
+900
+Zone 2
+76,05
+251,55
+508,95
+836,55
+838
+Zone 3
+72,57
+267,27
+208,86
+548,7
+550
+Total
+640,02
+837,42
+806,01
+2809
+2288
+Goal
+499
+766
+1023
+2288
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+546
+354
+98
+998
+900
+Zone 2
+65
+215
+435
+715
+838
+Zone 3
+123
+453
+354
+930
+550
+Total
+734
+1022
+887
+2643
+2288
+Goal
+499
+766
+1023
+2288
+a1
+a2
+a3
+0,9
+1,17
+0,59
+For iteration 1 (b)
+
+--- slide 22 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Iteration 1 (b)
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+491,4
+318,6
+88,2
+898,2
+900
+Zone 2
+76,05
+251,55
+508,95
+836,55
+838
+Zone 3
+72,57
+267,27
+208,86
+548,7
+550
+Total
+640,02
+837,42
+806,01
+2809
+2288
+Goal
+499
+766
+1023
+2288
+b1
+b2
+b3
+0.78
+0.91
+1.27
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+383,29
+289,93
+112,01
+785,23
+900
+Zone 2
+59,32
+228,91
+646,37
+934,6
+838
+Zone 3
+56,6
+243,22
+265,25
+565,07
+550
+Total
+499,21
+762,06
+1023,63
+2809
+2288
+Goal
+499
+766
+1023
+2288
+
+--- slide 23 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Iteration 1 (
+b
+)
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+491,4
+318,6
+88,2
+898,2
+900
+Zone 2
+76,05
+251,55
+508,95
+836,55
+838
+Zone 3
+72,57
+267,27
+208,86
+548,7
+550
+Total
+640,02
+837,42
+806,01
+2809
+2288
+Goal
+499
+766
+1023
+2288
+b1
+b2
+b3
+0.78
+0.91
+1.27
+Zone 1
+Zone 2
+Zone 3
+Total
+Goal
+Zone 1
+383,29
+289,93
+112,01
+785,23
+900
+Zone 2
+59,32
+228,91
+646,37
+934,6
+838
+Zone 3
+56,6
+243,22
+265,25
+565,07
+550
+Total
+499,21
+762,06
+1023,63
+2809
+2288
+Goal
+499
+766
+1023
+2288
+For iteration 2 (a)
+
+--- slide 24 ---
+Trip distribution – part 1
+Growth-factor models
+Doubly constrained growth:
+Iteration 2 (
+a
+)
+Iteration 2 (
+b
+)
+Iteration 3 (
+a
+)
+…
+Continue to iterate until the error between column (row) total and the goal is smaller than a certain threshold (e.g.
+5%)
+ALWAYS perform a complete iteration (a and b), even if the error is already sufficiently small after the ‘a’ half iteration
+
+--- slide 25 ---
+Questions ?

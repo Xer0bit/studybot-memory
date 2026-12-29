@@ -1,0 +1,37 @@
+{
+ "Behavioural Interventions_DL": {
+  "total": 19,
+  "completed": 14,
+  "open": {
+   "Assignment": "Started",
+   "Assignment instructions": "Started",
+   "Example: PPT & recording": "Started",
+   "Example: portfolio": "Started",
+   "Example: accompanying note": "Started"
+  }
+ },
+ "Sustainable Transportation Policy_DL": {
+  "total": 24,
+  "completed": 21,
+  "open": {
+   "Assignment": "Started",
+   "Example assignment": "Started",
+   "Guidelines assignment": "Started"
+  }
+ },
+ "Transport Modelling_DL": {
+  "total": 24,
+  "completed": 24,
+  "open": {}
+ },
+ "Transport Infrastructure_DL": {
+  "total": 29,
+  "completed": 29,
+  "open": {}
+ },
+ "Intelligent Solutions_DL": {
+  "total": 34,
+  "completed": 34,
+  "open": {}
+ }
+}

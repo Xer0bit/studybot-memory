@@ -1,0 +1,398 @@
+Okay, some practical information about exercises before we move on to doing some real problems.
+So exercise session we need to do right after the theory and because you need to concentrate
+more on these exercises because in the exams you will be actually solving these kind of
+problems. Because I already told you that in the exam there will be no theoretical questions.
+All the questions will be actually related to these exercises. So that's why it is
+very important that during this particular session you are actually involved in doing
+some calculations, some multiplications, some summations and everything which is actually
+quite a particular problem. And if there is anything that you have any question in relation
+to a particular problem, I am here, I can tell you what would be the solution for that.
+And also we will discuss the detailed solution for each exercise that we will solve. One
+more important point that you can see in this slide, it is important to understand how to solve
+the particular exercise, okay, the particular problem that we will try to discuss in the next
+few moments. So the approach is important, not the numerical results, okay. How you approach
+particular problem, what kind of formulas, what kind of calculations you are actually
+on. Actual numeric value is of least importance for me because there may be some mistakes in the
+calculations and that may lead you to the wrong result, okay. But try to see what is the approach
+that has been followed and that should be appropriate according to a particular question.
+And this is what you need to do in the exam as well. Okay, so we move on to the first exercise.
+And I want you to solve this exercise as well. So I can read out, there are two zones in the
+study area for which the data is available in a table, zone A and zone B. What data is available?
+The total number of inhabitants, total number of persons living in a zone A and living in zone B
+is also given, okay. In zone A, there are 1,000 persons or inhabitants. In zone B, there are 800
+inhabitants. Also, there is one, another variable given for a zone as well, which is the total
+number of environments available in zone A and zone B, so 240 and 160. And the trip rate
+is also given for production and attraction. And those trip rates are basically based on work
+related trips, which is 0.25 per inhabitants, okay. So production for each zone, either it is
+zone A or zone B, there is no definition here. For each zone, there is same number of, same
+value of the trip generation or trip production rate, which is 0.25 per inhabitants. Similarly,
+for attraction, for each zone, either zone A or zone B, for work related trips, there may be rate
+given as 1 per job. What you need to do is to calculate production and attraction of commuting
+trips. Commuting is the word which is normally used alternative to work related trips, okay.
+Because you are given with the work related trip rates. So that's why they are asking for
+production and attraction of commuting trips for both zones and verify whether balancing is needed.
+So it is very easy, you are given with a trip rate, you are given with a particular data to
+actually apply the trip rate in order to obtain production and attraction for zone A and zone B.
+Can someone tell me how to approach it, what to do, we need to calculate production and
+attraction.
+Yes.
+And the same process need to be done for zone B. And then we take the sum of productions,
+try to see whether they are equal to each other. Okay, I think there is someone who also,
+I wanted to answer the question, but she has answered. Okay. Okay. At least somebody can
+actually follow from the online session as well. So try to calculate total productions
+and attraction for both zones. First of all, you need to calculate for each zone. Okay,
+as she described. And then you need to sum the production and attraction of each zone.
+And then we will see whether they are equal to each other.
+What is the total production? 450. And total attractions? 400. So you see that the balancing
+is required. Both of the quantities are not equal to each other. They are inconsistent. And
+what do we need to do in order to balance? We take the ratio of both these summation quantities.
+Okay. So 450 divided by 400. And this will give you a ratio more than one. So that means for
+each zone, whatever is the attraction value, you need to multiply that factor in order to
+increase the attraction of each zone. Okay, zone A and zone B. And once you have increased,
+then if you take the sum, it will be equals to the production. Okay. So everyone with me,
+any question? This was the easy exercise to start. Okay. So we move on to the
+next slide. Okay. So someone didn't get it. Yeah. What we need to do, I am describing the
+solution in the next slide as well. So if you are not able to follow, you can just see the slide.
+And I hope that...
+...times this flat border.
+Okay. So this is what you see in this particular slide as well, the solution.
+Somebody told me 450. It was 250. So 0.25 needs to be multiplied by 1000. And it will become 250.
+And then 0.25 needs to be multiplied by 800 to get the value which is equals to 200.
+And the attraction is 240 jobs. Well, they are in zone A. You need to multiply it by one. So it
+will be equals 240. Similarly, zone B, which is 160 jobs are available. And there is the rate,
+which is one trip per job. So it is 160. And if you...
+Yeah. So total is 450 trips for production and 400 trips for attraction. Balancing required.
+Assume production model is most accurate, which is 450. So you take a ratio between
+to 450 divided by 400, which is 1.125. And for each attraction value for each zone,
+you need to multiply it by alpha, which is 1.125 to obtain
+a value of attraction, which is 270 and 180 for each zone.
+And that becomes equals to the production. Okay. So now we move on to the next question or next
+exercise. Yes.
+Sorry.
+Attraction. How to calculate attraction?
+Balancing. The balancing.
+So you understand how to calculate the attraction of zone A and zone B,
+okay, which is this simple calculation that you can see in the slide.
+Then what you need to do is to see whether the total productions and total attractions are
+equal to each other. If not, and in this case, it is not, then it means that the balancing is
+required. And what we need to do to balance is to calculate the value of alpha, which is the ratio
+of total productions divided by the total attractions. So what was the total production?
+450. Okay. And what was the total attraction? 400. So you divide both these quantities to each other.
+And then ratio that comes out is 1.125. And what you need to do with this ratio is to
+multiply with the attraction quantity of each zone. Okay. So that you are increasing the attraction.
+And once you will increase, if you take the sum now, it will be equals to the total production.
+Because this factor will actually make sure that the total production and
+attraction will equal to each other. Okay. So now we move on to the next exercise.
+So the question here is, right now in this slide, you don't see the question.
+You just see some data, which is available. So there is a zone with the following average
+household characteristics. Okay. So the first column says the type of household.
+So h, h here means household. Okay. So there is a particular area zone where some household
+exists. Okay. And these characteristics are basically for those households.
+And the type of households are actually described based on the car ownership values.
+The car ownership that these households have, which is zero cars,
+one cars and two cars. And the quantity of number of households that can fit into each
+category is also given, which is number of households in the second column.
+So the households that contain zero cars have the total value of those households
+in the zone is 180. Households that have cars are 80. And households that have two or more cars
+are equals to four. Along with the, this categorization, which is available in the form
+of car ownership, you are also given with another variable for these households. And this is
+average income value for these households per month. Okay.
+So the household that has zero cars have average income value equals to 4,000.
+So this is the data that is available. Okay. So a survey was done. And in a particular zone,
+we found out this, this information. Another data or another variable that is provided in the data
+is the inhabitants, which is the average value of the inhabitants again, because the total
+number of households are 180. So you take an average that how much is the household size
+for each, and then you try to represent this value. So households that have zero cars have
+an occupancy or the total number of members that are actually living in such households
+are four. And similarly, we have four, four, one as well. And we have six, four that have
+two or more cars. And they are much larger income as well per month.
+There is also trip rates provided for these type of households, which is six,
+eight, and 11. Okay. Number of trips that are actually produced by these households,
+which is zero cars, one car, and two or more. So there are various characteristics provided for
+each type of household. And also total number of households that have, that are actually
+following a particular category is also given.
+What you need to do, how many trips are generated in that zone? First of all, you need to calculate that.
+And then what you need to do is assume that income increases by 30%. And within five years,
+50% of the household without a car that has zero cars right now in this data will now own a car.
+So after five years, the information is given that the zero cars that are there,
+zero car households that are available in that zone will now own a car. Their income will increase
+by 30%. And within five years, 50% of the household without a car will now own a car.
+So they will actually shift their category to one car. So if this scenario occurs,
+then the question B is how many trips will be generated after five years?
+And the question C is, is this the best approach to tackle this type of a problem?
+So we first try to answer path A, how many trips are generated?
+So we move on to the data, where we just need to see how we calculate the total
+number of trips that are generated by households living in that zone.
+So you are given with tips per day. And also in the little box upward, you see per household.
+And you are also given with the second column, which is number of households.
+So is it easy to calculate total number of trips generated in the zone? Because you know,
+for households that have zero cars, they are actually producing six trips per day.
+And this is also per household as well. And households that have one car, they are also
+producing eight trips per day. And households which have two or more cars that are producing
+11 trips per day. So six multiplied by 180. And then eight multiplied by 80, 11 multiplied by 40,
+will give you the answer. And if you sum them, that will be the answer of the first question.
+Okay. Now in the second part,
+what you need to assume or what is the scenario that is actually presented
+is that the income increases by 30%. And within five years, 50% of the household
+without a car now own a car.
+So give these two things. We again move on to the dataset
+to see how or what changes you need to do in the dataset.
+You can increase the income value to 30% for each category of the household. Okay.
+4,000 multiplied by 1.3, 18,000 multiplied by 1.3, and 50,000 multiplied by 1.3.
+So that is the first condition that is provided.
+And the second condition is that within five years, or sorry, after five years,
+50% of the household that have zero cars that are without cars now own a car. Okay.
+So you have 180 household that contains zero cars.
+And if you take a 50% of it, which is 90. So 90 will actually shifted into this particular
+category. Okay. So here 90 will remain. And here it will become 80 plus 90, which equals to 170.
+And then you apply the same rates.
+And then you again calculate in the same manner as we have calculated previously.
+For example, six now multiplied by 90. Eight will multiply by 80 plus 90,
+which will be 170. And then 11 multiplied by 40.
+Okay.
+So I hope you have the answer for this part B as well. Yes.
+This is the condition it's given. Yeah. We need to
+give in a particular scenario that the income of the household increased by 30%.
+And what else, what other information which is provided that within five years,
+50% of the household without a car will now have a car. Okay.
+And we need to find out the total number of trips generated in this situation.
+Okay. So if you see the data.
+Okay.
+Okay.
+Okay.
+Here the PowerPoint keep stuck in the blackboard.
+Yeah. Okay.
+Okay. So what we have is
+income increased by 30%. So we just increase the income.
+And what other information that is provided that 50% of those households will actually
+shift to this category. Okay. There is no more information that is provided to us.
+So we just calculated how much will be the 50% of 180 which is 90.
+And then we shifted those two to this category. So now one car may have
+total household which is 80 plus 90. Okay. And then we just need to simply apply these rates
+6, 8 and 11 and find out how much total trips that are generated.
+And then question see what they have asked is it is the best approach to tackle this type of
+problem. So what do you see? Did you use income in any of your calculation? No. Okay.
+Okay. And what other information that has been provided? Inhabitants. Also with the passage
+of time they will increase as well. These average value may change as well. So there is no way you
+can incorporate changes in income and changes in inhabitants or even there may be this rate
+that has been changed as well. Okay. So because you cannot incorporate changes in income and
+changes in inhabitants into your calculation to actually see what will happen in future.
+So that is why it is not the best way to actually tackle this problem because there is some other
+data provided and you haven't used the data at all. Because the trip rates is for per household
+and you also given number of households. So that's it. You can actually able to calculate
+the total number of trips generated. But how income is actually affecting this? How
+inhabitants within a particular household they are affecting it? This
+this type of approach will not actually give you any kind of this interaction.
+So I would say it is not the best approach to actually tackle this problem. So in this slide
+you can see I have provided the solutions for part A, part B and part C.
+So in part A what we have done, 180 multiplied by 6, 80 multiplied by 8 and 40 multiplied by 11.
+That will give you around 2160 trips. In part B what we have done is
+reducing the total number of households in first category which is zero cars by 50 percent. So it
+is 90 multiplied by 6 and 70 multiplied by 8, 40 multiplied by 7 that will give you this amount
+of trips. Good approach? No, because of income change that cannot be taken into account.
+That is also giving the answer to one of the questions that has been raised in
+by the student attending the online session.
+Okay, so we now move on to the next exercise, next problem.
+Again, some data set is actually provided in the form of tables and there are three zones,
+zone one, zone two and zone three. What information is available?
+Inhabitants per household in zone one is given. So there are two individuals living
+in a household that is there in zone one, okay, on an average.
+Similarly, three individuals living in a household on an average in zone two
+and this 2.5 because the person cannot be in points or in decimal. However,
+because this is an average and it is possible here.
+So 2.5 individuals are actually living in a household that is there in zone three.
+Similarly, you are given with an average value of the number of individuals who are employed
+per household in zone one, zone two and zone three. They are actual workers.
+And of course, this should be lower than this value because number of individuals may be higher
+and the number of workers in the household may be low or should be equals to or low.
+So you also sometimes need to check whether the data is consistent or it is according to
+intuition as well. And what is the average income that has been given
+for each household in zone one, zone two and zone three which is 50,000, 70,000 and 100,000.
+There is no units provided so you don't need to bother about you can use your own units
+whether it is per year, per month.
+Another data that has been provided is the total population for each zone.
+So how many persons are living in zone one, zone two and zone three which is 20,000,
+60,000 and 100,000. That is very important that you try to
+interpret the data very well because if you don't able to understand this data,
+it is very difficult to actually go further with some more computation with the data.
+That is why I am taking some time in order to actually explain you each variable.
+Now there are two production models are actually estimated using the dataset
+and this is the estimation results that are provided to you.
+The first model is linear regression model
+and it says that y is equals to 0.2 plus 0.5 of x1 plus 1.1 times z1.
+And for each variable you are given with some explanation what it means,
+what is y, it is average number of trips per household during the rush hour.
+That can be predicted or calculated by using this linear regression expression.
+And what is x1, number of employed household members. So remember this data is already there
+in your dataset as well. x1 is number of employed household members.
+And what is z1 is it is equal to 1. So it is not used in the regression model as a numeric variable
+but it is used as a dummy variable. But it is used as an indicator variable.
+Both these words are used interchangeably when you describe a variable that has been converted
+into a category variable. So we have changed income variable into two categories.
+Higher income and lower income. So if income is higher than 70,000
+then we say that it is a high income and we will use the value one in this expression
+when that is the case. When applying that equation for a particular household.
+And zero otherwise. So if the income is less than 70,000
+you just use zero value in z1. So the last expression will become actually zero. So there is no
+effect of income. So income effects are only after when you have when a particular household is
+actually earning more than 70,000. How you can actually estimate such a model.
+This is not we are trying to discuss here but this model is actually given to us and we are
+trying to interpret trying to understand what it means.
+So any confusion in understanding this equation and understanding this linear regression model?
+Simple. It is simply known as multiple linear regression model because there are more than
+one variable involved.
+Okay the another model that is given in this slide is the is the category model
+which is based on two variables
+which are actually used regression model as well. So the same variable.
+Employed household members and we have two categories within that which is one or less
+okay and two or more.
+Similarly we have two categories of income as well low and high and what we mean by low
+which is based on this criteria okay. So income which is lower than 70,000 or equals to 70,000
+will be considered low and income value which is higher than 70,000 will be considered high
+category and for these kind of households which are actually fit in into one particular category
+our combination of categories we are actually provided with with the trip rates okay.
+What we mean by the sign value here?
+Average number of trips per household okay. So this is given in the category analysis model.
+So on average 0.8 trips per household in the rush hour are actually generated or produced
+when the income is low and employed members in the households are one or less.
+Okay you got this how we can interpret this category model.
+We are categorized household into based on various variables and also within that variable
+various categories of that variable okay. So we see here two variables which are actually
+providing the data as well. Employed household members what are the categories one or less
+or two or more okay. Similarly income again two categories low and high the definition of low is
+less than or equals to 70,000 definition of high is greater than 70,000 and what is the
+cell values indicate in the category model is the trip rate which is the number of trips per
+household that are actually produced when household is lying in this category having
+income low and the employed members are one or less. Similarly you apply this rate when the
+household is earning high but the employed household members are one or less which is equals to one
+and similarly you use different rates when the household is actually lying in another category.
+So you understand both of these models that are actually provided.
+So these models were estimated with some data that was given in the previous slide
+and what other information that is provided to you is the current production. You did a survey
+and you just measure how many trips are actually produced it is zone okay which is rush hour trips.
+Zone one they're actually producing 8,200 trips zone two producing 24,300 trips and zone three
+producing 92,500 trips. The question that has been asked after giving you all this information
+which is some data about the zones the two models linear regression model and category analysis model
+and this current observation. What they are actually asking you is which model perform best.
+Okay so what you need to do is to apply the data set that is given in the first slide
+using those models that are provided in the second slide and find out the total number of
+trips that are produced in rush hour and then you need to compare it with these numbers
+to see which model perform best. Okay so it is kind of like a validation problem
+of your estimated models.
+So I move on to the first slide where the data is provided.
+So if you can simply write down this table then we move on to the second slide
+where the models are actually presented because you need to apply models to this data set.
+Okay.
+Okay.
+Okay. So I move on to the models now.
+Okay.
+So when you apply the first model you need to remember that
+what is the units of wire. It is number of trips per household during rush hour.
+Okay.
+Okay.
+Okay.
+Okay.
+Okay.
+So for each bone you have a different value of X1 and all this is for Z1 and then you can
+write Y.
+The data slide.
+So X1 for the first zone is 1 and for the second zone is 2 and for the third zone is 2 as well
+and the value of Z for the first zone is 0 for the second zone is 0 and for the third zone is
+equals to 1 and this way you calculate Y which is number of trips reduced from a household.
+Yes. You need to calculate Y separately for each zone because the numbers are changing for each
+zone. The employed person in the household and average income.
+So did someone calculate Y for each zone? Okay. And once you have calculated Y what you need to do
+next.
+What is Y? It is number of trips per household during the rush hour. Okay.
+Number of trips per household and what you are given with? How you can calculate it for the whole
+zone? What is the number of trips produced from a zone? So you are given with population of each
+zone okay and you also given with the inhabitants, the number of persons in the household which is an
+average. So if you divide population figure for each zone with the inhabitants per household
+then you will actually get a number which is the total household in that zone. Okay. And once you
+have the total household in the zone then you can multiply the value of Y that you obtain for zone
+1 to obtain the total number of trips produced by zone 1. Okay.
+Because you are not provided with the total household which is there in zone 1. You are
+provided other data in order to actually get this value. Okay. So I am repeating this once again.
+The units of Y are number of trips per household. Okay. In order to use in order to what we need
+to find out. We need to compare the last table with the result that we obtained from linear
+regression and also category 1. So that means our number should be compatible with the last
+table. And what is the last table? It is the total number of trips produced from zone 1,
+zone 2 and zone 3. This is what we need to actually obtain from
+from our calculation.
+So if you apply linear regression model,
+the Y is number of trips per household during the rush hour.
+This per household thing is very important.
+But how many households are there in zone 1, zone 2, zone 3? You don't know.
+But you are given with some other data and you can actually obtain number of houses. How?
+Because total population of the zone is provided. And also how many persons
+living in a particular household on an average needs zone is also provided.
+So if you divide population by inhabitants per household, what you will get is total household
+in a particular zone. So if you get this total household, then you just multiply it by Y
+to obtain the total number of productions for zone 1, zone 2 and zone 3 separately.
+And this is the results that you obtain for from regression model.
+The same kind of analysis you need to do for category analysis model.
+So I hope you obtain the total productions for each zone using linear regression.
+Then you move on to
+the next model, which is category model or category analysis model.
+So again, what we need to find out?
+We need to find out households which are actually satisfying these conditions
+or any of these values that are residing in zone 1, zone 2 and zone 3.
+And then we just need to multiply these rates. So you already find out number of households
+from your previous calculation for each zone. So you know total number of households.
+Okay, so if you see the data again, in order to apply category analysis model,
+all households in zone 1 are lower income households because they have the average
+income which is lower than 70,000. So you identify the first category.
+Which is the income one. And all households in zone 1 are having employed person in the
+household which is equals to 1. Okay, so they are first category of the employed
+per household variable and also the first category of the income variable.
+So total number of households in the zone 1 need to be multiplied with what?
+0.8. Okay, in order to find out the production of zone 1.
+Okay, what about zone 2?
+The average income value is still low because the definition of the low
+is less than or equals to 70. So you are still in the first category of the income
+and now employed per household are equals to 2 for all households which are lying in zone 2.
+So which rate you will use from the category model now? 1.2. Okay, so all households in zone 2
+are actually lying in low income and they have the employed household members equals to 2.
+So therefore we will use 1.2 as a trip rate and then it multiplied by total number of households
+of zone 2 and this will give us the total productions from zone 2.
+Similarly, for zone 3 you see the data average income is in high category.
+Okay, which is 1000 and according to our definition it is high
+and the employed per household is also 2. So which value you will use?
+The last one here 2.3 that needs to be multiplied by total number of households in zone 3.
+So now you have the productions from the category analysis model as well
+for zone 1, zone 2 and zone 3.
+So you have these values for linear regression and these values for category analysis model.
+Once you have done this step then you need to compare the numbers with these numbers.
+So which one is the best?
+The best model is that one that has the least difference in the comparison.
+So Emmanuel, do you have a question?
+Okay, so the manual says that the category analysis model is the best.
+Yes. Okay, so what are you doing with this calculation?
+You found that the model is best.
+I think for multiple linear regression model I got a number of trips for zone 1 which is 7000
+and zone 2 I got 24000, zone 3 I got 92000 whereas for the category analysis model
+for zone 1 we got 8000, zone 2 24000 and zone 3 92000.
+So for the category analysis model it is where there is the least difference compared to
+the multiple linear regression model. So therefore it is the best one.
+Okay, thank you. Thank you very much Emmanuel for your illustration. You are welcome.
+So we can see the solutions now as well very quickly because I hope all of you have actually
+followed. This slide just repeating the data and based on linear regression what do you see is for
+zone 1, zone 2 and zone 3 y's are actually calculated okay and these y's need to multiply it by total
+households which are there in zone 1, zone 2 and zone 3.
+So first of all we work out how many households are there in each zones
+by dividing the total population with the number of persons inhibiting in a particular household
+and then we calculated that for zone 1, zone 2, zone 3 according to linear regression
+what is the total number of trips produced during the rush hour
+so which is 7000, 24000 and 92000.
+We then use the category analysis model for category analysis model you did the same process
+you just find out households according to which rate that needs to be applied
+and it comes out that for zone 1, zone 2 and zone 3 we are producing 8000, 24000 and 92000
+respectively and finally we reach this table and according to this table for zone 2 and zone 3
+both models are actually performing similarly okay there is no differences however for zone
+category analysis is producing 8000 trips and linear regression producing 7000 trips
+and if you see the observe the category analysis followed it better because of the zone 1 production.
+Yeah in this case category is actually is better compared to what we see from linear regression
+however you also know what are the limitations of the category analysis yeah
+so so by definition it is not the best approach but according to this condition this data
+you see that the category analysis is superseding the linear regression model
+okay so this is the end of this session

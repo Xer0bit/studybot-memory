@@ -1,0 +1,43 @@
+page 1/27: Option A 1 - Annoying .. Option G 7 - Enjoyable -> idx 5
+   picked -> continue
+page 2/27: Option A 1 - Not understandable .. Option G 7 - Understandable -> idx 5
+   picked -> continue
+page 9/27: Option A 1 - Fast .. Option G 7 - Slow -> idx 5
+   picked -> continue
+page 10/27: Option A 1 - Conventional .. Option G 7 - Inventive -> idx 5
+   picked -> continue
+page 11/27: Option A 1 - Obstructive .. Option G 7 - Supportive -> idx 5
+   picked -> continue
+page 12/27: Option A 1 - Good .. Option G 7 - Bad -> idx 1
+   picked -> continue
+page 13/27: Option A 1 - Complicated .. Option G 7 - Easy -> idx 5
+   picked -> continue
+page 14/27: Option A 1 - Unlikable .. Option G 7 - Pleasing -> idx 5
+   picked -> continue
+page 15/27: Option A 1 - Usual .. Option G 7 - Leading edge -> idx 5
+   picked -> continue
+page 16/27: Option A 1 - Unpleasant .. Option G 7 - Pleasant -> idx 5
+   picked -> continue
+page 17/27: Option A 1 - Secure .. Option G 7 - Not secure -> idx 5
+   picked -> continue
+page 18/27: Option A 1 - Motivating .. Option G 7 - Demotivating -> idx 5
+   picked -> continue
+page 19/27: Option A 1 - Meets expectations .. Option G 7 - Does not meet expectations -> idx 5
+   picked -> continue
+page 20/27: Option A 1 - Inefficient .. Option G 7 - Efficient -> idx 5
+   picked -> continue
+page 21/27: Option A 1 - Clear .. Option G 7 - Confusing -> idx 1
+   picked -> continue
+page 22/27: Option A 1 - Impractical .. Option G 7 - Practical -> idx 5
+   picked -> continue
+page 23/27: Option A 1 - Organized .. Option G 7 - Cluttered -> idx 5
+   picked -> continue
+page 24/27: Option A 1 - Attractive .. Option G 7 - Unattractive -> idx 5
+   picked -> continue
+page 25/27: Option A 1 - Friendly .. Option G 7 - Unfriendly -> idx 5
+   picked -> continue
+page 26/27: Option A 1 - Conservative .. Option G 7 - Innovative -> idx 5
+   picked -> continue
+page 27/27: Option A 1 .. Option B 2 -> idx 5
+   final: too few
+=== done, pages: 21

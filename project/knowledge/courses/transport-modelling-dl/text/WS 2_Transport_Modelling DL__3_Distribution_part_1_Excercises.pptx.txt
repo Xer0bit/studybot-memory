@@ -1,0 +1,114 @@
+
+--- slide 1 ---
+Transport modelling
+Trip distribution – part 1: Exercises
+Prof. Dr. Muhammad Adnan &amp;
+Dr. Wisal Khattak
+
+--- slide 2 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Given:
+1) Old OD matrix for zones A and B:
+2) New production &amp; attraction for zones A and B:
+Determine:
+Use a doubly constrained growth-factor model to
+determine future OD cell values
+(max. difference of 1%)
+2
+
+--- slide 3 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+3
+
+--- slide 4 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+4
+10 x 1,111 = 11,11
+
+--- slide 5 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+5
+80 x 1,111 = 88,89
+
+--- slide 6 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+6
+50 x 1,333 = 66,67
+
+--- slide 7 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+7
+10 x 1,333 = 13,33
+
+--- slide 8 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+8
+
+--- slide 9 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+9
+Continue !
+
+--- slide 10 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+10
+Continue !
+
+--- slide 11 ---
+Trip distribution – part 1: Exercises
+Growth factor: Exercise
+Solution:
+11
+Stop!
+
+--- slide 12 ---
+Exercise 2:
+An origin zone
+i
+with 20 base-year trips going to j, k and l numbering 4, 6 and 10, respectively, has growth rates of 2, 3, 4 and 5 for
+i
+, j, k and l, respectively in 25 years. Determine the future trips from
+i
+to j, k and l in the future year
+
+--- slide 13 ---
+Solution 2:
+i
+to j = 6
+i
+to k = 11
+i
+to l = 23
+
+--- slide 14 ---
+Exercise 3:
+A 3-by-3 trip table representing trips is shown in the following table, which is for the base year.
+
+--- slide 15 ---
+Excerice
+3:
+The next table indicates the origin and destination growth factors for the horizon year.
+Estimate the trip distribution matrix for the horizon year.
+
+--- slide 16 ---
+Solution:
+
+--- slide 17 ---
+Questions ?

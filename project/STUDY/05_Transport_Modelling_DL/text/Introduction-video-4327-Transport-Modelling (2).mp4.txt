@@ -1,0 +1,52 @@
+Welcome to the Transport Modeling Course. We, Professor Dr. Mohamed Adnan and Dr.
+Issaal Kotak will jointly teach this course and guide you through both theoretical and
+practical aspects of transport modeling. Professor Adnan has expertise in transport
+planning, activity-based models, discrete-choice analysis, and large-scale transport simulations.
+He will lead the theoretical components, introducing the fundamental concepts and frameworks behind
+traditional four-step trip-based transport models. Dr. Issaal Kotak, a transportation
+scientist with a background in road safety and travel demand modeling, will focus on the work
+sessions. He will help you apply theoretical knowledge to hands-on exercises, strengthening
+your analytical and modeling skills. Together, we aim to provide you with a balanced learning
+experience that integrates conceptual understanding with problem solving. The primary objective
+of this course is to help you understand and apply the traditional trip-based transport
+modeling framework, which forms the foundation of modern transport planning. This framework
+consists of four essential stages that work together to analyze and predict travel behavior.
+The first stage, trip generation, involves estimating the number of trips that are produced
+and attracted by different land users, taking into account factors such as population,
+employment, car ownership, and spatial characteristics. Once the total number of trips
+is determined, the process moves to trip distribution, where these trips are allocated
+to various destinations, allowing us to understand the spatial flow of travel within the study area.
+The third stage, mode choice, focuses on analyzing the factors that influence
+travelers' selection of different modes of transport, such as private cars, public transport,
+cycling, or walking. Finally, traffic assignment determines how these trips are allocated to the
+transport network, considering aspects like route capacity, congestion, and network performance.
+By mastering these stages, you will gain the skills to interpret, evaluate,
+and implement transport models effectively, which enables you to contribute to evidence-based planning
+and the development of sustainable mobility strategies. The course consists of six lectures
+and four work sessions, all provided in video format, which will be released according to the
+schedule in the study manual. To support your learning, we have also planned two dedicated Q
+slash Sessions conducted online via Blackboard Collaborate. These sessions provide an opportunity
+to discuss challenges, clarify doubts, and engage with instructors directly. All course materials,
+announcements, and deadlines will be shared through Blackboard Ultra, which serves as the
+central platform for course communication. We strongly encourage you to read the study manual
+at the start of the semester, as it contains key details about objectives, schedules,
+and assessment requirements. Assessment for this course is based on a written,
+closed book examination conducted at the end of the semester. The exam is designed to test
+both theoretical understanding and practical application of the concepts covered.
+You will be expected to solve numerical problems, interpret model results,
+and evaluate modeling approaches. The use of calculators will be allowed during the exam.
+More specific details regarding the medium, format, and structure of the exam will be
+announced via Blackboard Ultra closer to the date. Upon successful completion of this course,
+you will develop an understanding of the principles and applications of trip-based transport models
+and how they have been used in transport planning. You will develop hands-on skills
+to implement and analyze these models using various datasets, gaining experience in interpreting
+and evaluating modeling results. This knowledge will enable you to support decisions related to
+transport planning, infrastructure design, and policy development. In addition, the course will
+help you strengthen your critical thinking, analytical, and problem-solving abilities,
+equipping you to address complex real-world transportation challenges with confidence.
+You will also learn how to communicate modeling insights effectively, both to technical experts
+and non-technical stakeholders. By the end of the course, you will be prepared to apply
+transport modeling techniques across academic, professional, and policy contexts.
+Thank you for your attention. We look forward to working with you throughout this course
+and supporting your journey as you explore the fascinating field of transport modeling.
+On behalf of the teaching team, we wish you an engaging, successful, and inspiring learning experience.

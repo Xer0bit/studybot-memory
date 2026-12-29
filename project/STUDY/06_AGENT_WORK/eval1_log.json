@@ -1,0 +1,148 @@
+[
+ {
+  "page": "1/27",
+  "lo": "Option A 1 - Annoying",
+  "hi": "Option G 7 - Enjoyable",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "2/27",
+  "lo": "Option A 1 - Not understandable",
+  "hi": "Option G 7 - Understandable",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "9/27",
+  "lo": "Option A 1 - Fast",
+  "hi": "Option G 7 - Slow",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "10/27",
+  "lo": "Option A 1 - Conventional",
+  "hi": "Option G 7 - Inventive",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "11/27",
+  "lo": "Option A 1 - Obstructive",
+  "hi": "Option G 7 - Supportive",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "12/27",
+  "lo": "Option A 1 - Good",
+  "hi": "Option G 7 - Bad",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "13/27",
+  "lo": "Option A 1 - Complicated",
+  "hi": "Option G 7 - Easy",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "14/27",
+  "lo": "Option A 1 - Unlikable",
+  "hi": "Option G 7 - Pleasing",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "15/27",
+  "lo": "Option A 1 - Usual",
+  "hi": "Option G 7 - Leading edge",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "16/27",
+  "lo": "Option A 1 - Unpleasant",
+  "hi": "Option G 7 - Pleasant",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "17/27",
+  "lo": "Option A 1 - Secure",
+  "hi": "Option G 7 - Not secure",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "18/27",
+  "lo": "Option A 1 - Motivating",
+  "hi": "Option G 7 - Demotivating",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "19/27",
+  "lo": "Option A 1 - Meets expectations",
+  "hi": "Option G 7 - Does not meet expectations",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "20/27",
+  "lo": "Option A 1 - Inefficient",
+  "hi": "Option G 7 - Efficient",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "21/27",
+  "lo": "Option A 1 - Clear",
+  "hi": "Option G 7 - Confusing",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "22/27",
+  "lo": "Option A 1 - Impractical",
+  "hi": "Option G 7 - Practical",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "23/27",
+  "lo": "Option A 1 - Organized",
+  "hi": "Option G 7 - Cluttered",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "24/27",
+  "lo": "Option A 1 - Attractive",
+  "hi": "Option G 7 - Unattractive",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "25/27",
+  "lo": "Option A 1 - Friendly",
+  "hi": "Option G 7 - Unfriendly",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "26/27",
+  "lo": "Option A 1 - Conservative",
+  "hi": "Option G 7 - Innovative",
+  "pick": "picked",
+  "nav": "continue"
+ },
+ {
+  "page": "27/27",
+  "lo": "Option A 1",
+  "hi": "Option B 2",
+  "pick": "too few"
+ }
+]

@@ -1,0 +1,1182 @@
+Transport Infrastructure – 4326
+       Intersection design & discontinuities
+             Prof. Dr. Ir. Ali Pirdavani
+
+
+
+
+                                               1
+Content
+1.   Introduction
+2.   At-grade junctions
+     • Intersections
+     • Cyclist considerations
+     • Roundabouts
+     • Traffic signals
+3.   Grade-separated junctions
+     • Interchanges
+     • Connection complexes
+4.   Discontinuities
+     • Design parameters
+     • Entrance & exit ramps
+     • Merging & splitting
+     • Weaving
+     • Lane termination & addition
+
+                                     2
+Introduction
+• Intersections: most dangerous locations on public roads
+• Requirements for the design and layout of an intersection: at
+  the intersection itself and on the roads approaching the
+  intersection.
+
+
+
+
+                                                                  3
+Introduction
+Important for an intersection:
+• Visibility: intersection should be noticeable
+  from a distance.
+• Sight Distance: Keep a triangle free of
+  obstacles along the intersection
+   • 150 m along the main road and 50 m along the
+     side road
+   • may be reduced to 80 and 40 m, resp.
+   • Intersection sight distance depends on?
+• Comprehensibility: Self-explaining
+• Technical serviceability: Design Speed +
+  Radii -> maneuvers + optimal
+• Space
+
+                                                    4
+Introduction
+Two categories of junctions:
+• At grade junctions -> Intersection
+• Grade separated junctions -> Interchanges
+
+
+
+
+                                              5
+At-grade junctions
+Intersections
+At-grade junctions
+• Junctions without traffic lights
+• Junctions with traffic lights
+• Intersections without conductors
+• Intersections with conductors
+• Roundabout
+• Roundabout interchange (intersections with weaving
+• sections)
+
+
+                                                       7
+At-grade junctions
+All movements at the same level
+Elementary conflicts consist of conflict situations between two elementary traffic movements
+
+Elementary traffic movements:
+• turning right
+• through traffic
+• turning left
+
+Elementary conflicts:
+• crossing
+• convergence
+• divergence
+
+
+                                                                                           8
+Conflict points
+
+
+
+
+                  9
+Removing conflict points
+• Removal of some movements
+
+
+
+
+• Installation of traffic lights
+
+• Other solutions
+
+                                   10
+   Intersection safety
+
+
+
+
+https://www.youtube.com/watch?v=6B8gmCpMXMw&t=139s
+                                                     11
+Conductors
+Intersections without traffic lights ->
+improvement with conductors
+Better efficiency than traffic lights at lower
+traffic intensities
+
+Different types:
+• Central conductor (refuge island)
+    • Separates traffic flows (≠ median!)
+    • For crossing pedestrians
+    • For getting on/off at a public transport stop
+• Traffic controller (splitter island)
+    • Directs vehicular traffic
+    • Road marking, elevation on the carriageway,
+      or both
+
+
+                                                      12
+Traffic controller or traffic light?
+The access to the intersection
+• How many lanes?
+• Width?
+
+The intersection itself
+• Conflict points?
+               Traffic controller           Traffic light
+                Limited driveway           Wide driveway
+             Large intersection area   Small intersection area
+
+                                                                 13
+Choosing an intersection type
+                                                                                                        Potential measures:
+                                            Road safety analysis
+
+Road safety analysis (AVOC)                 AVOC methodology
+                                                                                                        - Modification (same intersection type)
+                                                                                                        - Other intersection type
+
+
+
+
+• Traffic planning context => solution
+                                                                          Table 2: Intersection types
+
+                                            Traffic planning context
+
+
+
+  types                                                                                                      Restriction amount of
+                                                                                                             potential solutions
+
+• Traffic engineering and physical          Traffic engineering and
+                                                                              •
+                                                                              •
+                                                                                    Capacity
+                                                                                    Physical
+
+  preconditions: capacity, physical         physical preconditions
+                                                                              •
+                                                                                    suitability
+                                                                                    Suitability
+                                                                                    on-site
+
+  suitability on site => optimal                                                                                Optimal
+                                                                                                                configurations
+
+
+  solutions                                Consideration between
+                                                                               Additional
+                                                                               objectives:
+                                                                               • Flow
+                                           remaining intersection types        • Creation of
+
+• Testing against critical factors: cost                                           gateway effect
+                                                                               • Capacity
+                                                                                   management
+
+  price, timing, (residual) risk, … =>
+                                                                                                                   Preferred
+                                                                               • …                                 solution
+                                            Necessary filter
+
+
+  preferred solution                        Potential step
+
+
+
+
+                                                                                                                                     14
+Road safety analysis
+ATC² method (Approach Traffic Crashes Concentrations) is
+broken down into seven steps:
+• Collecting data
+• Performing analysis
+• Drafting hypotheses
+• Testing hypotheses
+• Additional research
+• Establishing crash causes
+• Determining countermeasures
+
+                                                           15
+        Traffic planning context
+        • Intersection types
+        Road                       Inside/    Speed   Primary roads       On- and off ramps                           Secondary roads                                              Local roads
+        cate-                      outside    limit                                                                                              Local connector road            Region collector road                 Access road
+        gory                       built-up                                                                                                                                       Urban collector road
+                                   area
+                        Motorway
+
+
+                        Expressway
+
+
+
+ Primary roads
+                               Inside
+
+
+                               Outside
+
+
+                               Inside
+
+
+                               Outside
+
+
+
+
+Secondary roads
+                               Inside
+
+
+                               Outside
+
+
+                               Inside
+
+
+                               Outside
+
+
+                               Inside
+
+
+                               Outside
+
+                               Inside
+
+
+Local roads
+                  and
+
+                               Outside
+
+
+                               Inside
+
+
+                               Outside
+
+
+
+                                   Interchange                        Roundabout                         Priority rules                 Right in, right out                                   Close (do not connect)
+                                                                                                                                                                                                                                     16
+                              Diamond interchange                     Intersection with traffic lights   Give way to right              Crossroads in village center with design prioritizing livability, for example plateau
+Traffic engineering preconditions
+• Capacity
+• Qualitative & quantitative traffic counts
+• If important developments are planned in the future
+                                                Traffic intensity
+
+
+
+
+                               Traffic lights
+                                                                    Upper limit
+                                                                    Method “Bovy” ‘91
+                               Roundabout /
+                               Traffic lights
+                                                                    Lower limit
+                                                                    Service order A/266
+                               Roundabout
+
+
+
+                                                                            17
+Spatial adaptability
+Physical preconditions
+• Roundabout: large area
+• Traffic lights: wider access roads
+
+Surrounding’s preconditions
+• Must fit into the landscape
+   • Especially for grade separated solutions and roundabouts
+   • Example: Roundabout as a beacon, gateway to the built up area
+
+
+                                                                     18
+At-grade junctions
+Cyclist considerations
+Cyclists and intersection types
+• Influence/interaction with cyclists
+• Decisive in the choice of intersection typology
+
+Especially with:
+• Roundabout
+• YIELD sign controlled vs. STOP sign controlled vs. priority to
+  the right regulated (uncontrolled)
+
+
+
+                                                                   20
+Example 1: right priority
+regulated
+• Local collector road x local access road
+• With continuous cycle path (marking)
+• Car from the side street has the right of way over cars on the
+  main street, but not over cyclist
+• Unclear priority situation → DO NOT APPLY!
+
+
+
+
+                                                                   21
+Example 2: right priority
+regulated and cycle path
+• Two-way bike path
+• D7 (Mandatory cycle path) applies until the intersection → So
+  not at the intersection itself
+• Cyclists think they are riding on a cycle path, so have the
+  priority
+• But actually, don’t → DO NOT APPLY!
+
+
+
+
+                                                                  22
+At-grade junctions
+Roundabouts
+  Roundabouts
+  • Definition: road on which traffic is in one direction around a
+    constructed central island and signaled by traffic signs
+  • Traffic on the roundabout has priority.
+             Outer Radius                                  Cyclist
+Type                               # Lanes
+                 (m)                                    considerations
+Mini                                                     With or without
+               9 – 12.5               1
+roundabout                                            separate bicycle path
+Compact                                                   Cyclists on
+               12.5 – 20              1
+roundabout                                                roundabout
+                             Multiple lanes (on the
+Large                                                    Cyclists settled
+                 > 20       roundabout and/or the
+roundabout                                                 separately
+                                     ramps)
+                                                                              24
+     Roundabouts
+     • Type and location depend on the traffic load , the traffic
+       structure and the spatial structure
+
+                                                                Mini       Compact         Large
+Area type          Explanation
+                                                             roundabout   roundabout    roundabout
+                   residential function is dominant, e.g.,
+Residential area                                                YES          YES           NO
+                   central areas or residential areas.
+                   where a merger between residential
+Transition area    and traffic functions is sought, e.g.,       NO           YES       EXCEPTIONAL
+                   main streets or small ring roads.
+                   traffic function is dominant, e.g.,
+Traffic area                                                    NO           YES           YES
+                   regional roads outside built up areas.
+
+
+                                                                                             25
+Roundabout design
+A. The first phase: Is the roundabout desirable?
+• Is a roundabout the best solution, taking into account the
+  environment?
+• Where are we?
+• What capacity should the roundabout be able to handle?
+• Which roundabout type could possibly be the best?
+• What do we do with the cyclists?
+
+
+
+                                                               26
+Roundabout design
+B. The environment determines the shape:
+• In residential and transition areas
+   • transition from separation to mixing
+   • central island: noticeable and visible
+• In traffic areas
+   • must be eye catching
+   • highly raised central island in contrasting colors
+   • very large, planted, and very well lit central island
+   • traffic flow channelization and efficient signage
+
+
+                                                             27
+Roundabout design
+C. Criteria for the design elements:
+• Classification according to driving
+  behavior
+• radial roundabout
+   • increased safety for the VRUs
+   • allows a sufficiently pronounced speed
+     reduction
+• tangential roundabout
+   • typically take up more space than
+     radial, more dangerous
+• single or double lane
+
+                                              28
+Roundabout design
+D. Cycle path location:
+• Roundabouts are much safer for traffic; only multilane roundabouts are
+  more dangerous for cyclists.
+• Outside the built-up area: no priority for separated bicycle paths. Why?
+
+
+
+
+                                                                             29
+Pros & cons of roundabouts
+Advantages                                                Disadvantages
+
+Continuous traffic flow with little time loss             Roundabouts require a large area
+
+Safety: lower speeds -> fewer conflicts, fewer            Roundabouts only function with similar traffic (i.e.,
+crashes                                                   proportionally similar flow on all approaches)
+
+
+Turning left, turning right, driving straight ahead: it
+                                                          Roundabouts can sometimes be confusing
+all happens easily
+
+One way traffic is almost always smooth                   Not so safe for cyclists
+
+Less costly to construct                                  Not applicable for heavy traffic
+
+
+                                                                                                             30
+One-lane roundabout dimensions
+
+
+
+
+                                 31
+One-lane roundabout dimensions
+                                                Standard Values (m)
+Design Element
+                                 Within built-up area           Outside built-up area
+
+Rbu = outside radius                    16.00                          18.00
+
+Rbi = inside radius                     10.50                          12.75
+
+B = lane width                          5.50                            5.25
+
+Rt = entry radius                    8.00/12.00*                    8.00/12.00*
+
+Ra = exit radius                    12.00/15.00**                  12.00/15.00**
+
+Bt = entry width                    4.00 (3.50)***                 4.00 (3.50)***
+
+Ba = exit width                     4.50 (4.00)***                 4.50 (4.00)***
+
+
+Extra drivable segment                  1.50                            1.50
+
+
+*entry radius = 12m (8m is possible without splitter island)
+
+**exit radius = 15m (12m is possible without splitter island)
+
+***dependent on the presence of heavy vehicles
+                                                                                        32
+Two-lane roundabout dimensions
+
+
+
+
+                                 33
+    Two-lane roundabout dimensions
+Design Element                                               Standard Values (m)
+Rbu = outside radius            20.00              25.00              29.00          33.50        38.00
+Rbi = inside radius             10.00              16.00              20.00          25.00        30.00
+B = carriageway width           10.00              9.00               9.00           8.50         8.00
+Rt = entry radius               12.00              12.00              12.00          12.00        12.00
+Ra = exit radius                15.00              15.00              15.00          15.00        15.00
+Bt = entry width (single
+                              4.00/3.50*        4.00/3.50*          4.00/3.50*     4.00/3.50*   4.00/3.50*
+lane)
+Ba = exit width (single
+                              4.50/3.50*        4.50/3.50*          4.50/3.50*     4.50/3.50*   4.50/3.50*
+lane)
+Bt = entry width (double
+lanes)
+                           Dependent on the width of the approach
+Ba = exit width (double
+lanes)
+* Dependent on the presence of heavy vehicles
+                                                                                                         34
+At-grade junctions
+Traffic signals
+Desirability of traffic signals
+The following values play a role in the intensity criterion:
+• I = actual number of pce on the two main branches of the
+  intersection per hour
+• i = actual number of pce on the cross branch(es) of the
+  intersection per hour
+• If the number of pedestrians crossing the main road (P) per
+  hour is greater than half the number of cars from the side
+  road(s), then i = pce/2 + P; otherwise, i = pce
+
+
+                                                                36
+Desirability of traffic signals
+Within the built up area
+• If 𝑖 ≥ 120 × 𝑒 800/𝐼 applies for any random rush hour of four
+  consecutive quarters , then traffic lights are desirable.
+• In addition, if for each of the four busiest hours of the day 𝑖 ≥
+  100 × 𝑒 800/𝐼 , then traffic lights are usually present.
+Outside the built up area
+• If 𝑖 ≥ 100 × 𝑒 800/𝐼 is the case for any random rush hour of four
+  consecutive quarters , then traffic lights are desirable.
+• In addition, if for each of the four busiest hours of the day 𝑖 ≥
+  80 × 𝑒 800/𝐼 , then traffic lights are usually present.
+                                                                      37
+Grade-separated junctions
+Interchanges
+Interchanges
+• An interchange is a grade separated intersection of two different
+  motorways.
+• The intersecting motorways are interconnected by connecting
+  roads.
+
+
+
+
+                                                                  39
+Four-arm interchanges
+Junctions where two main motorways intersect
+Two types:
+• Standard configuration where the through main
+  runways have an angle of 45 to 90 with each
+  other
+   • Mainly with direct or semi-direct connecting roads
+• Incomplete configuration not allowing all
+  potential traffic movements (but: drawbacks!)
+   • Risk of cut through traffic on the underlying road
+     network
+   • Uncertainty for road users (the general
+     expectation is that an interchange is complete)
+   • Extra travel time on certain routes
+
+
+
+
+                                                          40
+                Four-arm interchanges
+                • Standard configuration      • Incomplete interchange form
+Importance of
+movements            Fitting configurations
+
+
+
+
+                      Cloverleaf
+
+
+
+
+                                                                              41
+Three-arm interchanges
+Junctions where the start/end of a motorway
+connects to the main motorway.
+Three types:
+• Standard configurations where the through
+  road is in an (almost) straight line
+• (Temporary) configurations to which a
+  fourth branch can be connected in the
+  future
+• Incomplete nodes where not all potential
+  traffic movements are facilitated
+   • Removes undesired connecting roads from the
+     standard configuration
+
+
+                                                   42
+Three-arm interchanges
+• Standard configuration   • Incomplete interchange form
+
+
+
+
+                                                           43
+Grade-separated junctions
+Connection complexes
+Connection complexes
+Connection or on and off ramp complexes are grade-separated
+intersections between a motorway and the underlying road
+network
+A standard connection complex is composed of:
+• entry and exit lanes
+• on and off ramps
+• at grade intersection(s)
+
+
+
+                                                              45
+Diamond interchange
+•Pros
+   Diamond connection
+              Cons                    Variant: dog-bone connection
+                   On- and off-ramp
+Small area
+                   construction       • Two (¾-)roundabouts
+Good drivability
+                   Sensitive to       • Safer than two intersections
+                   congestion
+Clear
+
+
+
+
+                                                                       46
+Half-cloverleaf connection
+≠ half-cloverleaf interchange!!
+Only when the diamond interchange is not feasible
+
+
+
+
+                                                    47
+Diverging diamond interchange
+• Used to connect a motorway to a local road.
+• Traffic on the viaduct has to drive on the “opposing side” (e.g.,
+  left in right-hand traffic)!!!
+• Advantage: the traffic lights only have 2 phases.
+
+
+
+
+                                                                      48
+Diverging diamond interchange
+
+
+
+
+  https://www.youtube.com/watch?v=Zd5AatLWvcg   49
+Roundabout
+intersection/interchange
+• A large roundabout, often with traffic lights
+
+
+
+
+                                                  50
+Coin (square) interchange
+• In the 1950s, many highway intersections were constructed as
+  single level roundabouts.
+• Higher capacity required -> to be replaced by grade separated
+  interchanges, usually a cloverleaf.
+• Traffic flow should have continued during the construction of the
+  cloverleaf.
+
+
+
+
+                                                                  51
+Other connections
+
+
+
+
+                    52
+Discontinuities
+Discontinuities
+A transition between two different road sections can occur:
+• where lanes converge (convergence) or diverge (divergence)
+• when increasing or decreasing the number of lanes
+
+Design parameters:
+• Gore
+• Acceleration length
+• Deceleration length
+• Gap
+• Turbulence distance
+
+                                                               54
+Types of discontinuities
+       Type of discontinuity   Convergence or divergence?
+
+       Entrance ramp                  Convergence
+
+       Exit ramp                       Divergence
+
+       Weaving area             Convergence & Divergence
+
+       Merging                        Convergence
+
+       Splitting                       Divergence
+
+       Lane termination               Convergence
+
+       Lane addition                   Divergence
+
+                                                            55
+Discontinuities
+Design parameters
+Gore (channelizing line)
+• A gore (channelizing line) is featured by a road marking (hatched
+  marking) to indicate a convergence or divergence point.
+• Gore at an exit ramp
+
+
+
+
+• Gore at an entrance ramp
+
+                                                                      57
+Gap
+• A gap is applied next to the gore for exit ramps.
+• This is a “rounding off” to make the divergence smooth.
+• Maximum extra width is 1 m.
+• The length is between 80 m and 150 m.
+• At splitting areas, the gap is executed on both sides.
+
+
+
+
+                                                            58
+Acceleration length &
+deceleration length
+Acceleration length = distance        Deceleration length = distance
+required to increase the speed to     required to reduce the speed to
+the desired level                     the desired level
+Depending on:                         Depending on:
+• Vehicle speed on the through        • Design speed of the major
+  lane                                  roadway
+• Vehicle speed at the start of the   • Design speed of the deflecting
+  acceleration length                   carriageway
+• Acceleration rate of the            • Deceleration of the decelerating
+  accelerating vehicle                  vehicle
+• Average slope of the                • Average gradient of the
+  approaching lane                      deflecting lane
+
+                                                                       59
+Acceleration length &
+deceleration length
+Acceleration length   Deceleration length (sufficient for 2
+                      scenarios):
+                      • Vehicle moves into exit lane in time
+                        and uses it for deceleration (Ld1)
+                      • Vehicle moves into exit lane just
+                        before the start point of the gore
+                        (and does not use the exit lane for
+                        deceleration) (Ld2)
+
+
+
+
+                                                          60
+Acceleration length &
+deceleration length
+Acceleration length formula                          Deceleration length formula
+         0.75×𝑉0 2 −𝑉𝑏 2                                        𝑉0 2 −𝑉𝑎 2
+• 𝐿𝑎 =          𝑎 𝑝                                  • 𝐿𝑑 =         𝑑    𝑝
+         254×    −                                            254× 𝑔+100
+                𝑔 100
+
+Where:                                               Where:
+• La: acceleration length (m)                        • Ld: deceleration length (m)
+• V0: design speed of the main road (km/h)           • V0: design speed of the major road (km/h)
+• Vb: design speed at the start of the               • Va: design speed of the leaving traffic (km/h)
+  acceleration length
+                                                     • d: deceleration of the vehicle (a comfortable
+• (km/h)                                               deceleration is 1,5 m/s², hard deceleration: 2,5
+                                                       m/s²)
+• a: acceleration of the vehicle (a comfortable
+  acceleration is 1.0 m/s²)                          • g: gravitational acceleration (9.81 m/s²)
+• g: gravitational acceleration (9.81 m/s²)          • p: average gradient of the road (in %), positive
+                                                       for ascent
+• p: average gradient of the road (in %), positive
+  for ascent
+
+
+                                                                                                     61
+Acceleration length
+Design speed
+                            Acceleration length (m) for different slopes
+(km/h)
+Major   Minor
+                -4%   -3%     -2%      -1%      0%       1%       2%       3%    4%
+road    road
+120     100                                     N/A
+120     90       0     0       0        0        0        0        0       0     0
+120     70      90    95      105      115      125      135      155      175   205
+120     50      155   165     180      195      215      240      270      305   355
+100     90                                      N/A
+100     70      20    20      25       25       30       30       35       40    45
+100     50      85    95      100      110      120      135      150      170   200
+90      70                                      N/A
+90      50      55    60      65       70       80       90       100      115   130
+70      50       5    10      10       10       10       10       10       15    15
+                                                                                       62
+     Deceleration length (scenario 1)
+Design speed (km/h)               Deceleration length Ld1 (m) for different slopes
+Major   Diverging
+                      -4%   -3%       -2%      -1%      0%       1%       2%         3%    4%
+road    road
+120     100           155   140       130      120      115      105      100        95    90
+120     90            220   200       185      175      160      150      145        135   130
+120     70            330   305       280      260      245      230      215        205   195
+120     50            415   380       355      330      305      290      270        255   245
+100     90            65    60        55       50       50       45       45         40    40
+100     70            180   165       150      140      130      125      115        110   105
+100     50            260   240       220      205      195      180      170        160   155
+90      70            110   105       95       90       80       75       75         70    65
+90      50            195   180       165      155      145      135      130        120   115
+70      50            85    75        70       65       60       60       55         50    50
+                                                                                            63
+     Deceleration length (scenario 2)
+Design speed (km/h)               Deceleration length Ld2 (m) for different slopes
+Major   Diverging
+                      -4%   -3%       -2%      -1%      0%       1%       2%         3%    4%
+road    road
+120     100           80    75        75       70       70       65       65         60    60
+120     90            115   110       105      100      95       95       90         85    85
+120     70            175   165       160      155      145      140      135        130   125
+120     50            220   210       200      190      185      175      170        165   160
+100     90            35    35        30       30       30       30       25         25    25
+100     70            95    90        85       80       80       75       75         70    70
+100     50            135   130       125      120      115      110      105        105   100
+90      70            60    55        55       50       50       50       45         45    45
+90      50            105   100       95       90       85       85       80         75    75
+70      50            45    40        40       40       35       35       35         35    30
+                                                                                            64
+Turbulence distance
+Turbulence in traffic is caused by:
+• Traffic getting ready to merge
+• Traffic preparing to pass a merging vehicle
+• Traffic that returns to its position after an entry or exit
+
+Turbulence occurs before and after a discontinuity.
+Based on the turbulence distances, the minimum distance between
+discontinuities is determined.
+• Convergence point: traffic flows converge
+• Divergence point: traffic flows diverge
+                                                                  65
+(Combined) turbulence length
+The required length?
+• Looking downstream from a discontinuity
+• Looking upstream from a discontinuity
+• Both distances can be combined
+
+
+
+
+                                            66
+Turbulence length
+                                            Turbulence length (m)
+Position                                                                               Measuring point
+                              120 km/h   100 km/h   90 km/h   70 km/h    50 km/h
+
+Upstream of entrance ramp       150        130        110           90    N/A           End of the gore
+
+Downstream of entrance ramp     750        600        550       450       N/A           End of the gore
+
+Upstream of merging             150        120        110           90    N/A           End of the gore
+
+Downstream of merging           375        300        275       225       N/A           End of the gore
+
+Upstream of exit ramp           750        600        550       450       N/A          Start of the gore
+
+Downstream of exit ramp         150        120        110           90    N/A          Start of the gore
+
+Upstream of splitting           150        120        110           90    N/A          Start of the gore
+
+Downstream of splitting         150        120        110           90    N/A          Start of the gore
+
+Upstream of lane closure        375        300        275       225       N/A      Start of the wedge section
+
+Downstream of lane closure      150        120        110           90    N/A      End of the wedge section
+
+                                                                                                                67
+Discontinuities
+Entrance & exit ramps
+Entrance ramps
+An entrance ramp consists of a convergence point
+where a merging carriageway , through a converging
+lane, connects to the right hand side of the through
+carriageway
+Components:
+• Entrance lane
+• Gore
+• Converging lane                                      Design speed
+                                                                          Length L1 (m)
+                                                                         converging lane   Length L2 (m)
+                                                       (km/h)              excl. wedge     wedge section
+                                                                             section
+                                                       120                    250              100
+                                                       100                    200              100
+                                                       90                     190              100
+                                                       70                     150              100
+                                                       50                     N/A              N/A
+                                                       2% ≤ tan α ≤ 3%
+                                                                                              69
+Exit ramps
+An exit ramp is a divergence point at which the
+exiting traffic separates from the through lane by
+means of one or two exit lanes on the right hand
+side of the through carriageway
+Components:
+• Diverging lane
+• Gore
+• Exit lane                                          Design speed
+                                                                    Length L1 (m)
+                                                                    diverging lane   Length L2 (m)
+                                                     (km/h)          excl. wedge     wedge section
+                                                                       section
+                                                     120                 150             100
+                                                     100                 110             100
+                                                     90                  110             100
+                                                     70                  90              100
+                                                     50                  60                  50
+
+
+                                                                                        70
+Double lane exit ramp
+
+
+
+
+                              Length L1 (m)
+                                                  Length L2 (m) wedge   Length L3 (m) taper
+     Design speed (km/h)   diverging lane excl.
+                                                        section              section
+                              wedge section
+
+     120                           150                   100                   150
+     100                           110                   100                   150
+     90                            110                   100                   150
+     70                            90                    100                   150
+     50                            N/A                   N/A                   N/A
+                                                                                              71
+Discontinuities
+Merging & splitting
+Merging
+A merging is a point of convergence of two roads with at least one lane of each of the
+merging lanes continuing.
+• Merging with the same number of lanes
+    • The sum of the number of lanes before and after the convergence point is equal.
+• Merging with decreasing number of lanes
+    • Lane termination on one of the carriageways upstream of the convergence point
+    • Lane termination on the merged carriageway downstream of the convergence point
+
+
+
+
+                                                                                         73
+Merging
+• Merging with the same number of lanes
+
+
+
+
+                      Length L1 (m) upstream of the   Length L2 (m) upstream of the
+                                                                                        Angle between the two merging
+Design Speed (km/h)   endpoint of the gore where      endpoint of the gore where both
+                                                                                        roads
+                      speed is similar                roads are almost straight
+120
+100
+90                                 200                             100                            tan α≤ 3%
+70
+50
+                                                                                                                  74
+Merging
+• Merging with decreasing number of lanes
+
+
+
+
+• Note: The design requirements (L1, L2, and tan α) are the same as
+  for merging with a similar number of lanes.
+                                                                      75
+Splitting
+A divergence point where a road is divided into
+two separate roads with similar design speeds
+Both carriageways contain at least one lane of
+the original carriageway.
+The sum of the number of lanes after the
+divergence point is at least the same as before
+the divergence point.
+Splitting possibilities:
+• Splitting with a similar number of lanes
+• Splitting with an increasing number of lanes
+                                                  76
+     Splitting
+     • Splitting with a similar
+       number of lanes
+
+
+                       Length L1 (m) upstream of the
+                                                          Length L2 (m) downstream of
+                        start point of the gore where                                       Angle between the two
+Design Speed (km/h)                                     the start point of the gore where
+                         the splitting road is almost                                          splitting roads
+                                                         both roads are at similar levels
+                                    straight
+120                                 200                               200                      3% ≤ tan α≤ 4%
+
+100                                 175                               175                      3% ≤ tan α≤ 5%
+
+90                                  150                               150                      3% ≤ tan α≤ 6%
+
+70                                  120                               120                      3% ≤ tan α≤ 8%
+
+50                                  100                               100                      3% ≤ tan α≤ 10%
+                                                                                                            77
+      Splitting
+      • Splitting with an
+        increasing number of
+        lanes
+
+                          Length L1 (m)            Length L2 (m)
+                       upstream of the start    upstream of the start                                                   Length L4 (m) of the
+                                                                        Angle between the two   Length L3 (m) of the                           Length L5 (m) of the
+Design Speed (km/h)      point of the gore        point of the gore                                                    added lane excluding
+                                                                           splitting roads        wedge section                                   taper section
+                        where the splitting     where both roads are                                                     the wedge section
+                      road is almost straight     at similar levels
+
+120                            200                      200                3% ≤ tan α≤ 4%               100                    450                     200
+
+100                            175                      175                3% ≤ tan α≤ 5%               100                    370                     170
+
+90                             150                      150                3% ≤ tan α≤ 6%               100                    330                     150
+
+70                             120                      120                3% ≤ tan α≤ 8%               100                    270                     120
+
+50                             100                      100                3% ≤ tan α≤ 10%              N/A                    N/A                     N/A
+
+                                                                                                                                                          78
+Discontinuities
+Weaving
+Weaving Section
+A weaving section is a road section of limited length between a convergence and divergence point
+intended for weaving
+Two types:
+• Weaving areas for equal traffic flows
+• Weaving areas for uneven traffic flows
+
+Length of the weaving area is affected by:
+• Signage distances
+• Maneuvering length
+• Traffic flow
+
+Standard solutions:
+• Symmetrical weaving sections
+• Asymmetrical weaving sections
+
+                                                                                                   80
+Weaving Section
+
+
+
+
+                  81
+        Symmetrical weaving section
+        • The total number of lanes of the merging lanes is equal to that of the dividing
+          lanes.
+        • The convergence and divergence points align with the same marking line.
+                         No. of lanes                                                   Minimum weaving length (m)
+    Entering roads        Weaving               Exiting roads
+                                                                     120 km/h   100 km/h         90 km/h        70 km/h    50 km/h
+ Left           Right     section        Left               Right
+1-lane          1-lane     2-lanes      1-lane              1-lane     N/A        N/A              250               200     N/A
+2-lanes         1-lane     3-lanes      2-lanes             1-lane     500        500              500               400     N/A
+3-lanes         1-lane     4-lanes      3-lanes             1-lane     600        600              600               N/A     N/A
+4-lanes         1-lane     5-lanes      4-lanes             1-lane     600        600              600               N/A     N/A
+5-lanes         1-lane     6-lanes      5-lanes             1-lane     650        650              650               N/A     N/A
+1-lane         2-lanes     3-lanes      1-lane             2-lanes     N/A        N/A              600               450     N/A
+2-lanes        2-lanes     4-lanes      2-lanes            2-lanes     650        600              650               500     N/A
+3-lanes        2-lanes     5-lanes      3-lanes            2-lanes     700        700              700               N/A     N/A
+4-lanes        2-lanes     6-lanes      4-lanes            2-lanes     800        800              800               N/A     N/A
+5-lanes        2-lanes     7-lanes      5-lanes            2-lanes     850        850              850               N/A     N/A
+3-lanes        3-lanes     6-lanes      3-lanes            3-lanes     800        800              800               N/A   82N/A
+Asymmetrical weaving section
+• Weaving sections where the convergence and divergence
+  points are not along the same marking line. Also includes
+  weaving sections with a lane increase
+
+
+
+
+                                                              83
+        Asymmetrical Weaving Section
+                                    No. of lanes                                                               Minimum weaving length (m)
+         Entering roads                                        Exiting roads
+                                   Weaving section                                       120 km/h   100 km/h            90 km/h             70 km/h    50 km/h
+ Left                     Right                       Left                      Right
+1-lane                2-lanes          3-lanes       2-lanes                   1-lane      700        585                 525                400           N/A
+2-lanes                   1-lane       3-lanes       1-lane                    2-lanes    1000        825                 750                600           N/A
+2-lanes                   1-lane       3-lanes       2-lanes                   2-lanes     750        635                 575                450           N/A
+2-lanes               2-lanes          4-lanes       3-lanes                   1-lane      750        635                 575                N/A           N/A
+2-lanes               2-lanes          4-lanes       3-lanes                   2-lanes    1000        825                 750                N/A           N/A
+3-lanes                   1-lane       4-lanes       2-lanes                   2-lanes    1000        825                 750                N/A           N/A
+3-lanes                   1-lane       4-lanes       3-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+3-lanes               2-lanes          5-lanes       4-lanes                   1-lane     1000        825                 750                N/A           N/A
+3-lanes               2-lanes          5-lanes       4-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+4-lanes                   1-lane       5-lanes       3-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+4-lanes                   1-lane       5-lanes       4-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+4-lanes               2-lanes          6-lanes       5-lanes                   1-lanes    1300       1085                 975                N/A           N/A
+4-lanes               2-lanes          6-lanes       5-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+4-lanes               2-lanes          6-lanes       3-lanes                   3-lanes    1300       1085                 975                N/A           N/A
+5-lanes                   1-lane       6-lanes       4-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+5-lanes                   1-lane       6-lanes       5-lanes                   2-lanes    1300       1085                 975                N/A           N/A
+
+                                                                                                                                                      84
+Discontinuities
+Lane termination & addition
+Lane termination
+A lane termination is the
+reduction in the number of
+lanes by forcing the leftmost
+lane to end.
+Design by:
+• Road signs
+• Lane decrease arrows
+• Hatch markings
+• Lane reduction
+
+
+                                                         Length of hatched
+                                   Length of lane
+          Design speed (km/h)                           marking area on its full
+                                reduction section (m)
+                                                              width (m)
+          120, 100, 90, 70              100                       50
+          50                             55                       50
+                                                                                   86
+Lane addition
+A lane addition is the
+expansion of the
+number of lanes.
+On motorways, these
+are always added to
+the left.
+
+                                       Length of the wedge-
+                 Design speed (km/h)
+                                        shaped section (m)
+                 120, 100, 90, 70              100
+                 50                            55
+
+
+
+
+                                                              87
+Questions?
+

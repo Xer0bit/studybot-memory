@@ -1,0 +1,11 @@
+StudyBot: your study agent for the UHasselt courses
+
+Opening Mozilla Firefox. Log in to the portal when it asks; StudyBot takes over once you are in.
+
+session plan: act - 1 stage(s) still to do. Next: Sustainable Transportation Policy_DL / videos: Play the lectures not covered yet (4 left): AI in academics; CATWOE-Model; Principle of Induced Demand; STEEP-analysis
+step failed (attempt 1 of 5): Firefox (process 1036802) is already open on the StudyBot profile. Close that Firefox window, or run `studybot stop` if it is a leftover from the bot, then start again.. Retrying from the saved position.
+session plan: act - 1 stage(s) still to do. Next: Sustainable Transportation Policy_DL / videos: Play the lectures not covered yet (4 left): AI in academics; CATWOE-Model; Principle of Induced Demand; STEEP-analysis
+resuming at step 1018 on https://bb.uhasselt.be/ultra/courses/_21007_1/outline
+step failed (attempt 2 of 5): http://127.0.0.1:4444/session/388504ca-ec5c-4100-8159-c6738ba35bfc/url: Connection Failed: Connect error: Connection refused (os error 111). Retrying from the saved position.
+session plan: act - 1 stage(s) still to do. Next: Sustainable Transportation Policy_DL / videos: Play the lectures not covered yet (4 left): AI in academics; CATWOE-Model; Principle of Induced Demand; STEEP-analysis
+resuming at step 1018 on https://bb.uhasselt.be/ultra/courses/_21007_1/outline

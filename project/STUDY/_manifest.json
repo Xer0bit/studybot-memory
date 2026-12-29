@@ -1,0 +1,53 @@
+{
+ "copied": 0,
+ "linked": 0,
+ "bytes": 0,
+ "courses": {
+  "01_Behavioural_Interventions_DL": {
+   "notes": 47,
+   "text": 17,
+   "materials": 12,
+   "transcripts": 1,
+   "audio": 4,
+   "files": 5,
+   "assignment": 8
+  },
+  "02_Intelligent_Solutions_in_Transportation_DL": {
+   "notes": 22,
+   "text": 26,
+   "materials": 27,
+   "transcripts": 3,
+   "audio": 0,
+   "files": 8,
+   "assignment": 0
+  },
+  "03_Sustainable_Transportation_Policy_DL": {
+   "notes": 35,
+   "text": 11,
+   "materials": 17,
+   "transcripts": 0,
+   "audio": 7,
+   "files": 3,
+   "assignment": 5
+  },
+  "04_Transport_Infrastructure_DL": {
+   "notes": 9,
+   "text": 8,
+   "materials": 7,
+   "transcripts": 1,
+   "audio": 1,
+   "files": 3,
+   "assignment": 0
+  },
+  "05_Transport_Modelling_DL": {
+   "notes": 14,
+   "text": 17,
+   "materials": 18,
+   "transcripts": 1,
+   "audio": 0,
+   "files": 0,
+   "assignment": 0
+  }
+ },
+ "dest_files": 342
+}

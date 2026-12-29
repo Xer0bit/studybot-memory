@@ -1,0 +1,251 @@
+
+--- slide 1 ---
+Production and attraction
+
+--- slide 2 ---
+Overview
+Definitions
+What influences production and attraction ?
+Linear regression models
+Category models
+Balancing production and attraction
+
+--- slide 3 ---
+Definitions
+Goal
+:
+Prediction of total number of trips produced / attracted for each zone of the study area
+2 models
+: Production model and attraction model
+It is useful to make a classification according to movements → different classification options
+Trip
+:
+arises when a person moves from the place where he performs a certain activity to another place where he performs a new activity
+Origin
+:
+starting point of the trip
+Destination
+:
+end point of the trip
+Intrazonal trip
+: trip origin = trip destination
+Interzonal trip
+: trip origin ≠ trip destination
+
+--- slide 4 ---
+Definitions
+Home-based trip
+: trip to or from the home location
+Non-home based trip
+: All other trips
+Trip motive
+: goal of the trip
+Tour
+:
+Number of trips of which the first one starts at home and the last one also ends there. (remark: sometimes also work-based tour)
+
+--- slide 5 ---
+Definitions
+Home
+Sports hall
+Work
+Shopping mall
+1
+2
+3
+4
+5
+HBW
+NHB
+HBO
+HBO
+HBO
+Zone A
+Zone D
+Zone B
+Zone C
+
+--- slide 6 ---
+Definitions
+Home
+Sports hall
+Work
+Shopping mall
+1
+2
+3
+4
+5
+HBW
+NHB
+HBO
+HBO
+HBO
+Tour 1
+Tour 2
+
+--- slide 7 ---
+What influences P and A ?
+Production
+:
+Characteristics of the
+HH
+(income, composition, …), of the
+person
+(age, gender, work status, car posession, …)
+Characteristics of the
+zone
+(land-use, land price, urban density, …)
+Accessibility
+(scope and quality of the transport modes from the zone)
+Accessibility is rarely used!
+This implies that the production and attraction of a zone are insensitive to changes in the transportation system.
+Major shortcoming
+!
+
+--- slide 8 ---
+What influences P and A ?
+Attraction
+:
+# jobs
+land-use
+(industry, education, shops, services, recreation, urban density, …)
+Accessibility
+(
+scope and quality of transport options to the zone
+)
+
+--- slide 9 ---
+What influences P and A ?
+Freight transport
+: (previous slides concerned person transport)
+♯ employers
+of a company
+Revenue
+of a company
+Type of company
+Built surface
+Accessibility
+of a company
+The above influencing factors apply to both production and attraction
+Freight transport plays an important role in traffic and transport policy
+Freight transport accounts for around 15% on the main road network, while on the urban road network it is 2 to 20%
+
+--- slide 10 ---
+Linear regression model
+Calculation of productions and attractions is done by using
+regression models
+Y = β
+0
++ β
+1
+X
+1
++ β
+2
+X
+2
++ β
+3
+X
+3
++ . . .
+X: influencing factors; β
+j
+: parameters; Y: ♯
+trips produced or attracted, usually subdivided by motive (and usually during peak periods)
+Production: aggregated (at zone level) or disaggregated (at HH level)
+Attraction: only aggregated
+
+--- slide 11 ---
+Category model
+Late 60s: new method in addition to regression
+Mainly for production, not for attraction
+Assumption: average number of trips
+are relatively stable over time for certain household stratifications
+Idea:                                         , with
+:collection HH’s of type
+h
+containing persons of type
+n
+:number of HH of type
+h
+in zone
+i
+:average number of trips with motive
+p
+performed by member of a HH of type
+h
+
+--- slide 12 ---
+Category model
+Looks complicated, but it is not
+Example:
+3 x 3 = 9
+groups of HH
+Trip production =                                          = 212 trips
+Household size
+0 cars
+1 car
+2
+or more cars
+1 person
+40
+0.0
+25
+0.4
+2
+1.1
+2 persons
+15
+0.5
+60
+0.9
+15
+1.6
+3
+or more persons
+11
+0.9
+50
+1.4
+15
+2.3
+
+--- slide 13 ---
+Category model
+Advantages
+:
+Grouping of HH is independent of the zoning system
+No assumptions about the form of the relationship between response and explanatory variables (must not be linear)
+
+--- slide 14 ---
+Category model
+Disadvantages
+:
+No extrapolation possible outside the chosen stratification
+Very large samples needed (at least 50 observations needed per stratum &amp; eg. 108 strata → minimum sample size of 5400, probably more due to skewed distribution)
+No effective way to choose stratification variables
+Suppose you want to increase the number of stratification variables, the sample size must increase enormously! Eg. suppose there is 1 extra variable with 3 levels that "play along" (324 strata): from at least 5400 to 16200 observations)
+
+--- slide 15 ---
+Balancing
+
+--- slide 16 ---
+Balancing
+Over time, all generated and all attracted trips must be the same over all zones, that is
+This is a requirement for the following model (distribution)
+Problem
+:
+This is often not the case
+Solution
+: Balancing;
+BEWARE
+production model often is more accurate than attraction model (because of HH characteristics)
+Define:
+and multiply all attractions with the following factor:
+The sum of all attractions will now acount to T as well
+
+--- slide 17 ---
+Questions
+?

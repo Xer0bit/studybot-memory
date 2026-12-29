@@ -1,0 +1,101 @@
+
+--- slide 1 ---
+Transport modelling
+Transport mode choice: Exercises
+Prof. Dr. Muhammad Adnan &amp;
+Dr. Wisal Khattak
+
+--- slide 2 ---
+Transport mode choice: Exercises
+Exercise 1: Simultaneous distribution-modal split
+Consider 2 zones A and B
+Travel times for modes car and bike (in minutes):
+Cost functions:
+
+--- slide 3 ---
+Transport mode choice: Exercises
+Suppose that the productions and attractions are as follows:
+P
+A
+= 120
+P
+B
+=   30
+A
+A
+=   80
+A
+B
+=   70
+Now, determine the origin-destination matrix for car and bike based on a simultaneous distribution-modal split model (max. difference = 1 %)
+
+--- slide 4 ---
+Transport mode choice: Exercises
+Solution:
+1) Determine the cost function values for each zone pair and mode
+
+--- slide 5 ---
+Transport mode choice: Exercises
+Solution:
+2) Determine the summed cost function values
+
+--- slide 6 ---
+Transport mode choice: Exercises
+Solution:
+3)
+Apply
+a uniform
+growth
+factor model
+with
+factor 150/3,904
+to
+get a base OD matrix:
+
+--- slide 7 ---
+Transport mode choice: Exercises
+Solution:
+4) Apply a doubly constrained growth factor model:
+
+--- slide 8 ---
+Transport mode choice: Exercises
+Solution:
+4) Apply a doubly constrained growth factor model (continued):
+
+--- slide 9 ---
+Transport mode choice: Exercises
+Solution:
+5) Determine the car and bike OD matrix:
+Example Cell AA: 71,05*0,81873/(0,81873+0,44933)=45,87
+
+--- slide 10 ---
+Transport mode choice: Exercises
+Exercise 2: Sequential distribution-modal split
+Consider Consider the following utility functions for transport modes car, taxi and bus
+Assume the following values for alpha’s and beta’s
+
+--- slide 11 ---
+Transport mode choice: Exercises
+Variables:
+parking = 0 (not available) or 1 (available)
+tt = travel time in minutes
+Consider a person that would like to perform a trip to a city center. He has three options: his car, a taxi and the bus. If we assume the travel times by car and taxi to be both 15 minutes, and that the person can park his car nearby the city center, what are the chances that he will consider his car, a taxi or the bus ?
+Let’s now consider the same scenario, but the only difference is that there is no parking lot available in the city center. Determine the new probabilities for the series of alternatives.
+
+--- slide 12 ---
+Transport mode choice: Exercises
+Solution:
+Parking is
+available
+:
+
+--- slide 13 ---
+Transport mode choice: Exercises
+Solution:
+Parking is
+NOT
+available
+:
+
+--- slide 14 ---
+Questions ?

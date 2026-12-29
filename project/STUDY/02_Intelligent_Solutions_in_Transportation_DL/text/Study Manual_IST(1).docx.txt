@@ -1,0 +1,143 @@
+
+Study manual 
+Intelligent Solutions in Transportation (4200) 
+& 
+Intelligent Solutions in Transportation _ DL (4329)
+1. Introduction to the course
+Course details
+This course enables transportation sciences students from various backgrounds to intelligent and smart transportation solutions that influence technological advancements. Traditional methods such as advanced traveler information and dynamic message signs are now part of a broader landscape that features deployments of connected, automated, and autonomous vehicle technologies with infinite possibilities. The effective utilization of current emerging technologies requires an interdisciplinary approach with focus on the benefits, operating characteristics, deployment considerations, and potential shortcomings of the deployed solutions in various transport scenarios. Some of the key topics will focus on hands-on case studies that encourage critical thinking to assess opportunities for the continuous improvement of deployed and new solutions, tailored to the local context.
+Content
+Traveler information and advisory systems (such as dynamic signage, onboard equipment, CCTV, smartphone applications)
+Traffic flow control (including adaptive signalling, ramp metering, variable speed limits/warnings, transit priority
+Automatic electronic payments (such as toll tags, transit cards, RFID, smartphones)
+Pre-clearance systems (including vehicle classification, high-speed weigh-in-motion, roadside inspection, freight scanners)
+Technologies for managed facilities (such as HOV and other dedicated lanes)
+Smart parking solutions (occupancy sensors, parking reservation systems, metering technologies, etc.)
+Security and privacy impacts of technology deployments
+Connected vehicles technologies and architectures
+Major applications of connected vehicle technologies (information, ride sharing, crash avoidance, driver assist, platoons, etc.)
+Automated and autonomous vehicles
+Cloud computing (advisory systems: security threats, weather, work zones, incidents, detours, traffic)
+Big Data (travel time forecasting, maintenance decision-support, flow optimization, parking availability)
+Remote sensing (surveillance, satellites, UAV technology, emergency response incident management)
+Smart solutions in transportation for improving environment
+Sustainable mobility solutions in a cross-sectoral context (e.g. tourism)
+1.3 Learning tracks
+This course provides a strong insight to various learning tracks including, but not limited to, professionals, scientist, manager and generalist. 
+1.4 Prerequisites
+No specific starting competences are applicable for this course.
+1.5 Objectives 
+The end-competences of this course include (but not limited to): 
+A conceptual understanding of the most common intelligent solutions in transportation with their anticipated benefits, and their shortcomings.
+A basic understanding of how emerging technological developments would transform the transportation system in the near future.
+Knowledge to plan for the practical deployment of such solutions.
+Insights into the vast potential of possible approaches to apply current technologies in ways that would facilitate useful interactions between transportation supply and demand, performance measures, planning, and policy making.
+Experience with SUMO (Simulation of Urban Mobility) during the self-learning tasks. Will be discussed during the class!
+1.6 Learning outcomes
+Learning outcome targeted in this course are as follows:
+The holder of the degree is able to apply knowledge in an autonomous and self-managing manner. He/she is able to plan, guard, manage and evaluate his/her own learning processes and to take care of his/her own (quality) control.
+The holder of the degree is able to identify relevant traffic safety and transportation problems in the field of transportation sciences.
+Students are able to analyse a clear problem taken from real-life from a theoretical framework. 
+The student is familiar with the concepts time-space diagrams and cumulative count functions and can apply them when analyzing a traffic situation.
+The holder of the degree has an advanced level of knowledge and understanding, typical of scientific work in the field of transportation sciences.
+The holder of the degree is able to autonomously carry out research in transportation sciences, formulate recommendations and show their practical applicability in daily life, whilst keeping to the deontological codes of research.
+2. Course material
+2.1 Compulsory course material and handbooks
+There are no compulsory courses or manuals for this course
+2.2 Recommended course material
+Compulsory study material or recommended literature and documentation will be determined and supplied online. There is only one recommended reading for the course below apart from the supplied material:
+ | Intelligent Transport Systems in Europe: Opportunities for Future Research,Mike Mcdonald; Hartmut Keller; Job Klijnhout; Vito Mauro; Richard Hall; Angela Spence; Christoph Hecht; Oliver Fakler,World Scientific Publishing Company.
+ | 
+3. Evaluation
+3.1 Guidelines
+A. First chance exam opportunity
+REGULAR STUDENTS
+For this course, the evaluation is organized as follows for the 1st exam chance:
+Oral evaluation during the teaching period (30%):
+Class Interaction and Feedback (10%)
+Presentation (20%)
+Practical Evaluation during teaching period (10%)
+Self Study (practical) work
+Creativity
+Written Exam (60%)
+Closed book 
+DISTANCE LEARNING
+For this course, the evaluation is organized as follows for the 1st exam chance:
+Written evaluation during the teaching period (50%):
+Written Exam (50%) - Closed book
+More detailed explanation of the evaluation & evaluation form for this course is provided in the introductory lecture.
+B. Second chance exam opportunity
+The second exam opportunity only involves the repeating the written exam. The rest of the scores will be kept from first chance.
+C. Evaluation conditions (participation and/or pass)
+Not applicable
+D. Tools during examination/evaluation
+Not Applicable for this course.
+Tools during examination/evaluation
+If applicable, provide an overview of the tools that students may use during the exam.
+E. Guidelines regarding the use of AI tools 
+In this course, the use of AI tools is allowed to a limited extent, with clear guidelines to ensure that students' own knowledge and effort are reflected in their assignments. The following rules apply to all assignments:
+Permitted Uses of AI Tools:
+Grammar and Spelling: AI tools may be used to correct grammar, spelling, and punctuation errors. However, the original ideas, structure, and arguments must be the student’s own work.
+Idea Generation: AI tools can be used for brainstorming or generating ideas, but students must expand upon those ideas independently and critically.
+Code Debugging: For coding assignments, students may use AI tools to check for errors or improve syntax. However, all code must be written by the student, and the logic and functionality of the code must be fully understood by them.
+Restricted Uses of AI Tools:
+Content Creation: AI tools must not be used to generate complete or large sections of text, code, or solutions. The core of the work must come from the student’s personal understanding and effort.
+Unacknowledged AI Assistance: Any use of AI tools must be disclosed in a note at the end of the assignment, specifying how and where the tool was used.
+AI in Exams and Quizzes: AI tools are strictly prohibited in any form during exams or quizzes.
+Plagiarism and Academic Integrity:
+Any content that is significantly generated by AI or borrowed from AI sources without acknowledgment will be treated as plagiarism.
+Misrepresentation of AI-generated content as one’s own original work is a violation of academic integrity.
+Penalty for Misuse:
+Misuse will be reported to the exam commission for further action. 
+Assignment-Specific Instructions: 
+Research papers: AI can only be used for grammar checks and idea generation, not for writing.
+Coding projects: AI may assist with debugging, but the final code must be original.
+Group projects: AI tool usage must be disclosed by all group members.
+3.2 Feedback exam results
+In the week following the publication of grades
+Partial grades via Grade Center (shortly after grade publication)
+4. Course organisation
+4.1 Staff
+Prof. dr. ir. Ansar Yasar
+Course Coordinator & Teaching Lead 
+4.2 Contact
+Prof. dr. ir. Ansar Yasar
+e-mail: Ansar.yasar@uhasselt.be 
+Office: WK 1.12 (only by appointment)
+4.3 Course set-up
+Majority of classes are setup on campus except a few online sessions for Q&A. Please consult the schedule for more details. 
+The Distance Learning students follow everything online and work individually on the tasks. The evaluation and the course content in the same as for the Regular students. Although the deadlines for the DL students may differ from the regular students which will be communicated via blackboard.
+All other contact moments in group are organized online (via Blackboard collaborate).
+Self-management is essential for this course. This means, among other things, that students:
+Being active and independent for the choice of case (assignment)
+Communication intended for the entire group that emanates from the coordinating person, is always placed as an "announcement" on Blackboard.
+4.4 Practicalities
+If you are lawfully absent during a mandatory contact or evaluation moment (e.g., due to illness), you must inform the teaching staff on time with a supporting document.
+In case of absence, it is expected that you go through the course material independently (without a recording) and contact the lecturer if you have any questions.
+If you attend a feedback session or Q&A session, we expect you to come prepared. This means you should send your specific questions in advance.
+Arrive on time for all lectures/work sessions, Q&A sessions and feedback moments. If you are repeatedly late (without a valid reason), you will no longer be allowed to join the class.
+Do not leave the classroom during the lectures/work sessions, Q&A sessions and feedback moments, do not walk around, and do not start making phone calls during the lesson. Sufficient breaks are provided to go to the restroom in between
+4.5 Teaching methods
+The following group moments are provided for this course:
+On Campus for regular students
+Via Blackboard live/recorded streaming for DL students
+ 4.6 Course updates
+Some course update has been provided below. 
+Strong points
+ | 
+Point 1
+ | Explanation
+ | 
+Strong content and international focus
+ | Topics are chosen nicely to have a broad spread.
+ | 
+Improvement points
+ | 
+Point 2
+ | Explanation
+ | 
+Coherence is at times unclear
+ | Extra explanation provided for the students.
+ | 
+5. Overview of the study activities
+See Timetable online.

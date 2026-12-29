@@ -1,0 +1,1065 @@
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar    February 24, 2011   11:2   Printer Name: Yet to Come
+
+
+
+
+               6
+               Modal Split and Direct
+               Demand Models
+
+               6.1     Introduction
+               In this chapter we shall discuss firstly mode choice as an aggregate problem. It is interesting to see how far
+               we can get using similar approaches to those pursued in deriving and using trip distribution models. We
+               will also examine methods to estimate generation, distribution and modal split simultaneously, the
+               so-called direct demand models. Finally, we will examine the need for consistency between the
+               parameters and structure of distribution and mode choice models, a topic often disregarded by prac-
+               titioners at their peril.
+                   The choice of transport mode is probably one of the most important classic model stages in transport
+               planning. This is because of the key role played by public transport in policy making. Almost without
+               exception travelling in public transport modes uses road space more efficiently and produce fewer
+               accidents and emissions than using a private car. Furthermore, underground and other rail-based modes
+               do not require additional road space (although they may require a reserve of some kind) and therefore do
+               not contribute to road congestion. Moreover, if some drivers could be persuaded to use public transport
+               instead of cars the rest of the car users would benefit from improved levels of service. It is unlikely that
+               all car owners wishing to use their cars could be accommodated in urban areas without sacrificing large
+               parts of the fabric to roads and parking space.
+                   The issue of mode choice, therefore, is probably the single most important element in transport
+               planning and policy making. It affects the general efficiency with which we can travel in urban areas,
+               the amount of urban space devoted to transport functions, and whether a range of choices is available to
+               travellers. The issue is equally important in inter-urban transport as again rail modes can provide a more
+               efficient mode of transport (in terms of resources consumed, including space), but there is also a trend to
+               increase travel by road.
+                   It is important then to develop and use models which are sensitive to those attributes of travel that
+               influence individual choices of mode. We will see how far this necessity can be satisfied using aggregate
+               approaches, where alternative policies need to be expressed as modifications to useful if rather inflexible
+               functions like the generalised cost of travel.
+
+
+
+
+               Modelling Transport, Fourth Edition. Juan de Dios Ortúzar and Luis G. Willumsen.
+               © 2011 John Wiley & Sons, Ltd. Published 2011 by John Wiley & Sons, Ltd.
+
+
+
+
+                                                                     207
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011   11:2    Printer Name: Yet to Come
+
+
+
+
+              208                                                                                     Modelling Transport
+
+
+              6.2     Factors Influencing the Choice of Mode
+              The factors influencing mode choice may be classified into three groups:
+
+
+              1. Characteristics of the trip maker. The following features are generally believed to be important:
+                  r car availability and/or ownership;
+                  r possession of a driving licence;
+                  r household structure (young couple, couple with children, retired, singles, etc.);
+                  r income;
+                  r decisions made elsewhere, for example the need to use a car at work, take children to school, etc;
+                  r residential density.
+              2. Characteristics of the journey. Mode choice is strongly influenced by:
+                  r the trip purpose; for example, the journey to work is normally easier to undertake by public transport
+                    than other journeys because of its regularity and the adjustment possible in the long run;
+                  r time of the day, when the journey is undertaken; late trips are more difficult to accommodate by
+                    public transport;
+                  r whether the trip is undertaken alone or with others.
+              3. Characteristics of the transport facility. These can be divided into two categories. Firstly, quantitative
+                 factors such as:
+                  r components of travel time: in-vehicle, waiting and walking times by each mode;
+                  r components of monetary costs (fares, tolls, fuel and other operating costs);
+                  r availability and cost of parking;
+                  r reliability of travel time and regularity of service.
+                 Secondly, qualitative factors which are less easy (or impossible) to measure in practice, such as:
+                  r comfort and convenience;
+                  r safety, protection, security;
+                  r the demands of the driving task;
+                  r opportunities to undertake other activities during travel (use the phone, read, etc.).
+
+                 Note that we have described these in terms of journeys or trips. A richer concept is that of tours
+              with trips as their components. It is clear that the choice of mode is made more on a tour basis (that is
+              considering the requirements of all trips) than on a single trip. If one chooses the car for the first leg of a
+              tour this is likely to remain the choice for the other legs. A good mode choice model would be based at
+              least on simple tours (from home and back) and should include the most important of these factors. It is
+              easy to visualise how the concept of generalised cost can be used to represent several of the quantitative
+              factors included under 3.
+                 Mode choice models can be aggregate if they are based on zonal (and inter-zonal) information. We
+              can also have disaggregate models if they are based on household and/or individual data (see Chapter 7).
+                 A simplistic but useful way to think about mode choice is as follows. Given that somebody knows
+              where it is going (Destination) this person has many alternative ‘routes’ to get there; some involve just
+              driving the car whereas others may require to walk to a subway station, take the train, alight at some
+              other station and, say, walk to the final destination (plus many other combinations of modes and routes).
+              This person can then choose the lowest generalised cost option, among all of these, and in doing so the
+              physical route and the combination of modes would be found. If all people think the same we would
+              have an ‘all or nothing’ route and mode choice model. Alas, life is not so simple for a number of reasons:
+
+              r Some people do not have a car available so their choice set will be more limited; this would be the
+                minimum segmentation required.
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011   11:2   Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                     209
+
+
+                r As we will see, congestion, both on roads and in public transport, make the choice of more than one
+                  route a necessity.
+                r Generalised costs cannot hope to capture all the relevant elements that determine mode choice; this is
+                  particularly relevant in the case of the choice between car and public transport that focus on parameters
+                  additional to those relevant for route choice.
+                r Different people would perceive costs in different ways and would seek to minimise a different
+                  ‘version’ of generalised costs (time versus money minimisers, for example); we must allow, therefore,
+                  for a degree of dispersion in choices to consider other factors, not fully visible to the analyst, in
+                  mode preferences.
+                r The modelled costs in a zonal based model are only centroid-to-centroid averages of the costs (time,
+                  money) actually perceived by individuals; for example, some may live closer to a rail station and
+                  therefore be more inclined to use public transport.
+
+                 The combined effect of these influences is dispersion in the choices of mode made at each Origin-
+               Destination pair. The nature of this dispersion is influenced by the three groups of factors and conditions
+               mentioned above.
+
+
+
+               6.3     Trip-end Modal-split Models
+               In the past, in particular in the USA, personal characteristics were thought to be the most important
+               determinants of mode choice and therefore attempts were made to apply modal-split models immediately
+               after trip generation. In this way the different characteristics of the individuals could be preserved and
+               used to estimate modal split: for example, the different groups after a category analysis model. As at that
+               level there was no indication to where those trips might go the characteristics of the journey and modes
+               were omitted from these models.
+                  This was consistent with a general planning view that as income grew most people would acquire cars
+               and would want to use them. The objective of transport planning was to forecast this growth in demand
+               for car trips so that investment could be planned to satisfy it. This was characterised as the ‘predict and
+               provide’ approach to transport planning, today considered a blind and dangerous alley. The modal-split
+               models of that time related the choice of mode only to features like income, residential density and car
+               ownership. In some cases the availability of reasonable public transport was included in the form of an
+               accessibility index.
+                  In the short run these models could be very accurate, in particular if public transport was available in
+               a similar way throughout the study area and there was little congestion. However, this type of model is,
+               to a large extent, defeatist in the sense of being insensitive to policy decisions; it appears that there is
+               nothing the decision maker can do to influence the choice of mode. Improving public transport, restricting
+               parking, charging for the use of roads, none of these would have any effect on modal split according
+               to these trip-end models. What was missing was a way to incorporate the aggregate characteristics of
+               alternative modes to make choice more policy sensitive.
+
+
+
+               6.4     Trip Interchange Heuristics Modal-split Models
+               Modal-split modelling in Europe was dominated, almost from the beginning, by post-distribution models;
+               that is, models applied after the gravity or other distribution model. This has the advantage of facilitating
+               the inclusion of the characteristics of the journey and that of the alternative modes available to undertake
+               them. However, they make it more difficult to include the characteristics of the trip maker as they may
+               have already been aggregated in the trip matrix (or matrices).
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011   11:2       Printer Name: Yet to Come
+
+
+
+
+              210                                                                                  Modelling Transport
+
+
+                 The first models included only one or two characteristics of the journey, typically (in-vehicle) travel
+              time. It was observed that an S-shaped curve seemed to represent
+                                                                                   this kind of behaviour better, as in
+              Figure 6.1, showing the proportion of trips by mode 1 (Tij1 Tij ) against the cost or time difference.
+
+
+
+
+                                                  Figure 6.1     Empirical Modal-split curve
+
+
+                 These were empirical curves, obtained directly from the data and following a similar approach to the
+              curves used to estimate what proportion of travellers would be diverted to use a (longer but faster) bypass
+              route: hence their name of diversion curves. For example, the London Transportation Study (Phase III)
+              used diversion curves for trips to the central area and non- central trips (the former more likely to be
+              made by public transport) and for different trip purposes.
+                 Another approach has been to use, by analogy, a version of Kirchhoff formulation in electricity. The
+              proportion of trip makers between origin i and destination j that chooses model k as a function of the
+              respective generalised costs by model k, Cijk is given by:
+
+                                                                        (Cijk )−n
+                                                               Pijk =                                               (6.1)
+                                                                        
+                                                                        k
+                                                                            (Cijk )−n
+                                                                        1
+
+              where n is a parameter to be calibrated or transferred from another location or time (values for n between
+              4 and 9 have been suggested for both mode and route choice models of this nature). With a judicious
+              choice of n this formulation produces a curve not too dissimilar from the Logit equation. Kirchhoff’s
+              model can be derived from entropy maximisation principles assuming that the generalised costs are
+              perceived in a logarithmic fashion as in equation (5.37) and (5.38). The interested reader can also verify
+              that this formulation is consistent with the Box-Cox transformation on the utility function of a Logit
+              model when τ = 0 (see section 8.3).
+                 Model (6.1) is sometimes considered attractive because the choice of mode (or route) depends on the
+              ratio of costs (to a power) and not on their difference. As we will see, one of the issues with most Logit
+              models is that a 5 minute difference in a 30 minute journey has the same effect as a 5 minute difference
+              in a 6 hour trip.
+                 One normal limitation of these models is that they can only be used for trip matrices of travellers with
+              a choice available to them. This often means the matrix of car-available persons, although modal split
+              can also be applied to the choice between different public-transport modes.
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011      11:2          Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                       211
+
+
+                 The above models have limited theoretical basis and therefore their interpretation and forecasting
+               ability must be in doubt. Further, as these models are aggregate they are unlikely to model in full the
+               constraints and characteristics of the modes available to individual households.
+
+
+               6.5     Synthetic Models
+               6.5.1    Distribution and Modal-split Models
+               The entropy-maximising approach can be used to generate models of distribution and mode choice
+               simultaneously. In order to do this we need to cast the entropy-maximising problem in terms of, for
+               example, two modes as follows:
+                                                                                            
+                                         Maximise log W {Tijk } = −      Tijk log Tijk − Tijk                (6.2)
+                                                                                        ijk
+
+               subject to
+                                                                     
+                                                                               Tijk − Oi = 0                             (6.3)
+                                                                         jk
+                                                                     
+                                                                              Tijk − D j = 0                             (6.4)
+                                                                         ik
+                                                                     
+                                                                              Tijk Cijk − C = 0                          (6.5)
+                                                                     ijk
+
+                  It is easy to see that this problem leads to the solution:
+                                                             Tijk = Ai Oi B j D j exp (−βCijk )                          (6.6)
+                                                              Tij1                   exp (−βC ij1 )
+                                                    Pij1 =           =                                                   (6.7)
+                                                              Tij          exp (−βCij1 ) + exp (−βC ij2 )
+
+               where Pij1 is the proportion of trips travelling from i to j via mode 1. The functional form in (6.7) is
+               known as Logit and it is discussed in greater detail in the next chapter. However, it is useful to reflect
+               here on some of its properties:
+
+                r it generates an S-shaped curve, similar to some of the empirical diversion curves of Figure 6.1;
+                r if C1 = C2 , then P1 = P2 = 0.5;
+                r if C2 is much greater than C1 , then P1 tends to 1.0;
+                r the model can easily be extended to multiple modes.
+                                                                        exp (−βCij1 )
+                                                                Pij1 =                                                  (6.8)
+                                                                          exp (−βCijk )
+                                                                                 k
+
+                  It is obvious that in this formulation β plays a double role. It acts as the parameter controlling dispersion
+               in mode choice and also in the choice between destinations at different distances from the origin. This
+               is probably asking too much of a single parameter, even if underpinned by a known theoretical basis.
+               Therefore a more practical joint distribution/modal-split model has been used in many studies. This has
+               the form (Wilson 1974):
+                                                                                    exp(−λn C ijk )
+                                           Tijkn = Ain Oin B j D j exp(−βn K ijn )                 
+                                                                                                                         (6.9)
+                                                                                      exp(−λn Cijk )
+                                                                                                  k
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar       February 24, 2011       11:2         Printer Name: Yet to Come
+
+
+
+
+              212                                                                                                       Modelling Transport
+
+
+              where K ijn is the composite cost of travelling between i and j as perceived by person type n. In principle
+              this composite cost may be specified in different ways; for example, it could be taken to be the minimum
+              of the two costs or, perhaps better, the weighted average of these:
+                                                   
+                                             K =           PkCk       (i, j and n omitted for simplicity)
+                                                       k
+
+
+                 However, it is interesting to note that some of the formulations used in many early studies are, in fact,
+              inappropriate. The mode choice or mode split component of this is a binary choice model of the form:
+
+                                                           exp (−λC ij1 )                            1
+                                       Pij1 =                                          =
+                                                exp (−λCij1 ) + exp (−λC ij2 )              1 + exp(−λ(C ij2 − Cij1 )
+
+              The right hand side of the equation shows clearly that the proportion choosing one mode depends only
+              on the differences in generalised costs. This property suggests, in some cases, segmenting the demand
+              by trip length so that, say, a 5 minute saving is more important in a short trip than in a long one. There
+              are, however, other ways of compensating for this.
+                 The proportion of trips using one mode, say 1, is shown in Figure 6.2 as a function of the scaling
+              parameter λ and the differences in costs between the two modes. The figure also includes the plot of the
+              Kirchhoff model (solid line) with the power value of −8. Note that in this case, it is important that the cost
+              range for each of the modes is 5 to 120 generalised min. Note that the greater the value of λ the closer is
+              the Logit model to an ‘all or nothing’ allocation of trips to the cheapest mode.
+
+
+                                                Proporon using mode 1 for diﬀerent λs
+                                                                                                                                     1.0
+                                                                                                                                           P1
+                                                                                                                                     0.9
+
+                                                                                                                                     0.8
+
+                                                                                                                                     0.7
+
+                                                                                                                                     0.6
+
+                                                                                                                                     0.5
+
+                                                                                                                                     0.4
+
+                                                                                                                                     0.3
+
+                                                                                                                                     0.2
+
+                                                                                                                                     0.1
+
+                                                                                                                                     0.0
+              -110 -100 -90 -80 -70 -60 -50 -40 -30 -20 -10                 0   10   20     30   40 50   60     70 80   90 100 110
+
+                                                                 Cost 2 - Cost 1
+
+
+                                  λ             0.25                 0.1                  0.05           0.02              Kirchhoﬀ 8
+
+
+                    Figure 6.2   Proportion selecting mode 1 for Logit model with different λ and Kirchhoff with power of −8
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011   11:2    Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                    213
+
+
+               Example 6.1 Consider the weighted average form above and examine what happens when a new, more
+               expensive mode (C2 > C1 ) is added to an existing unimodal system. In the initial state we would have:
+                                                            
+                                                       K =       PkCk = C1
+                                                                  k
+
+               and in the final state, i.e. after the introduction of mode 2:
+                                                           K ∗ = P 1C 1 + P 2C 2
+                  However, by definition P1 + P2 = 1 and therefore:
+                                            K ∗ = (1 − P 2 )C 1 + P 2 C 2 = C 1 + P 2 (C 2 − C 1 )
+                                            K ∗ = K + P 2 (C 2 − C 1 )
+                  Now, as both P2 and (C 2 − C1 ) are greater than zero, we conclude that K ∗ > K, which is nonsensical
+               as the introduction of a new option, even if it is more expensive, should not increase the composite
+               costs; at worst they should remain the same. The use of the wrong composite costs will lead to mis-
+               specified models.
+
+
+               6.5.2    Distribution and Modal-split Structures
+               Williams (1977) has shown that the only correct specification, consistent with the prevailing theory of
+               rational choice behaviour (see section 7.2), is:
+                                                            −1      
+                                                    K ijn =     log   exp (−λn C ijk )                          (6.10)
+                                                            λn      k
+
+               where the following restriction must be satisfied:
+                                                                  βn ≤ λn                                           (6.11)
+                  We will come back to this restriction in Chapter 7. Intuitively, it means that the importance of costs
+               is more critical in the choice of mode than in the choice of destination. If this is not the case, the model
+               structure in (6.9), simultaneous or sequential, would be inappropriate. The composite cost measure (6.10)
+               has the following properties:
+
+                r K ≤ Mink {Ck }
+                r Lim K = Mink {Ck }, that is ‘all-or-nothing’ mode choice
+                  λ→∞
+
+                r d Kk = P k
+                  dC
+
+
+                  The first of these properties means that when a new alternative is added, even if it is very unattractive
+               in principle, the composite costs will either reduce (somebody must like it) or at most remain the same.
+               The second property highlights the importance of λn as a weight attached in the choice to generalised
+               costs. For a very large λn the model will predict an ‘all-or-nothing’ choice of the least generalised
+               cost alternative.
+                  The model ((6.9)–(6.11)) is frequently found in practice in aggregate applications, in particular in
+               urban areas. One of the problems in practice, however, is that modellers sometimes fail to check whether
+               the restriction (6.11) is satisfied. As the destination and mode choice models may have been calibrated
+               independently, it is quite possible that the restriction is not satisfied. If this is the case, the combined
+               models (gravity and then mode choice) will produce pathological results. This structure, often described
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011    11:2      Printer Name: Yet to Come
+
+
+
+
+              214                                                                                  Modelling Transport
+
+
+              as G/D/MS/A (Generation, Distribution, Mode Split and Assignment), would be wrong if β > λ; in that
+              case the structure G/MS/D/A would be probably the correct one.
+                 It has been found in practice that the structure itself may be different for different journey purposes.
+              Typically, the correct structure would be G/D/MS/A for journey to work and G/MS/D/A for other
+              purposes. This would reflect a condition where it is easier to change destination for, say, a shopping trip
+              than to change mode.
+                 Note that in the case of the G/MS/D/A structure one starts by calculating the composite cost by mode
+              n of reaching all destinations from each origin i:
+                                                                 ⎛                  ⎞
+                                                         −1         
+                                                  K in =     log ⎝      exp(−βCijn )⎠                              (6.12)
+                                                          β          j
+
+                Then, this composite costs are used to obtain mode splits by origin i.
+                                                                        1
+                                                       Pi1 =                                                      (6.13)
+                                                               1 + exp(−λ(K i2 − K i1 ))
+                 Separate gravity models are developed using the costs of each mode with mode-specific trip generations
+              but sharing the attraction trip ends. Although this is a generation based mode choice model it takes into
+              account fully the costs of reaching each destination by each mode.
+                 For many applications these aggregate models remain valid and in use. However, for a more refined
+              handling of personal characteristics and preferences we now have disaggregate models which respond
+              better to the key elements in mode choice and make a more efficient use of data collection efforts; these
+              are discussed in Chapters 7 to 9.
+
+
+              6.5.3   Multimodal-split Models
+              Figure 6.3 depicts possible model structures for choices involving more than two modes. The N-way
+              structure which became very popular in disaggregate modelling work, as we will see in Chapter 7, is the
+              simplest; however, because it assumes that all alternatives have equal ‘weight’, it can lead to problems
+              when some of the options are more similar than others (i.e. they are correlated), as demonstrated by the
+              famous blue bus-red bus example (Mayberry 1973).
+
+              Example 6.2 Consider a city where 50% of travellers choose car (C) and 50% choose bus (B). In terms
+              of model (6.8), which is an N-way structure, this means that CC = CB . Let us now assume that the
+              manager of the bus company, in a stroke of marketing genius, decides to paint half the buses red (RB)
+              and half of them blue (BB), but manages to maintain the same level of service as before. This means that
+              CRB = CBB , and as the car mode has not changed this value is still equal to CC . It is interesting to note
+              that model (6.8) now predicts:
+                                                            exp (−βC C )
+                                     PC =                                              = 0.33
+                                            exp (−βC C ) + exp (−βCRB ) + exp (−βCBB )
+              when one would expect PC to remain 0.5, and the buses to share the other half of the market equally
+              between red and blue buses. The example is, of course, exaggerated but serves well to show the problems
+              of the N-way structure in the presence of correlated options (in this case completely correlated). We will
+              come back to this in Chapter 7.
+                 The ‘added-mode’ structure, depicted in Figure 6.3b, was used by many ‘pragmatic’ practitioners in
+              the later 1960s and early 1970s; however, it has been shown to give different results depending on which
+              mode is taken as the added one (Langdon 1976). Also, work using Monte Carlo simulation has shown
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar    February 24, 2011    11:2    Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                           215
+
+
+
+
+                Figure 6.3   Multimodal model structures: (a) N-way structure, (b) added-mode structure, (c) hierarchical structure
+
+
+               that the added mode form with better performance in the base year is not necessarily the one to perform
+               best in the future under certain policy changes (Ortúzar 1980a).
+                  The third possibility, depicted in Figure 6.3c, is the hierarchical or nested structure. Here the options
+               which have common elements (i.e. are more similar than others or correlated) are taken together in a
+               primary split (i.e. public transport). After they have been ‘separated’ from the uncorrelated option, they
+               are subdivided in a secondary split. In fact, this was the standard practice in the 1960s and early 1970s,
+               but with the short-coming that the composite costs for the ‘public-transport’ mode were normally taken
+               as the minimum of costs of the bus and rail modes for each zone pair and that the secondary split was
+               achieved through a minimum-cost ‘all-or-nothing’ assignment. This ‘pragmatic’ procedure essentially
+               implies an infinite value for the dispersion parameter of the submodal-split function, whereas it has
+               normally been found that it has a value of the same order as the dispersion parameter in the primary split,
+               but satisfying (6.11).
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011        11:2   Printer Name: Yet to Come
+
+
+
+
+              216                                                                                     Modelling Transport
+
+
+              Example 6.3 A hierarchical structure model for the red bus/blue bus problem of Example 6.2 would
+              have the following expression:
+                                                                 1
+                                            PC =                                ;       PB = 1 − PC
+                                                       1 + exp{−λ1 (C B − CC )}
+                                                                  1
+                                          PR/B =
+                                                       1 + exp{−λ2 (C BB − CRB )}
+                                          PB/B = 1 − PR/B
+
+              with
+                                                       −1
+                                            CB =          log[exp (−λ2 CRB ) + exp (−λ2 CBB )]
+                                                       λ2
+              where PC is the probability of choosing car, as before, (1 − PC ) PR/B the probability of selecting red
+              bus and (1 − PC ) PB/B the probability of selecting blue bus; the λs are the primary and secondary split
+              parameters. It is easy to see that, if CB = CC , this model correctly assigns a probability of 0.5 to the car
+              option and 0.25 to each of the bus modes. However, the value of the composite bus cost CB is not the
+              same as the cost of the red or blue buses (CRB and CBB ). The former depends on the value of λ2 and for
+              the red bus/blue bus problem it would be:
+                                                                             1
+                                                               C B = CBB −      log 2
+                                                                             λ2
+              Therefore the composite cost of bus will always be cheaper than the cost of the blue or red buses. The
+              dispersion parameter λ2 allows users to choose options that do not minimise the observed part of the
+              generalised cost function, because of other variables not included in the model.
+                 Consider an O–D pair where the costs of travelling by bus (red or blue) and car are all the same and
+              equal to 50 generalised minutes. Assume also that λ2 is 0.9. In this case the value of the composite cost
+              CB is not 50 but 49.23 and the proportion choosing car will depend on the value of λ1 as shown in the
+              following table.
+
+
+                                                       λ1                                PC
+
+                                                       0.001                            0.500
+                                                       0.005                            0.499
+                                                       0.010                            0.498
+                                                       0.050                            0.490
+                                                       0.100                            0.481
+                                                       0.500                            0.405
+                                                       0.600                            0.386
+                                                       0.700                            0.368
+                                                       0.800                            0.351
+                                                       0.900                            0.333
+
+
+                 It can be seen that if λ1 = λ2 then PC = 1/3, the same result as in a trinomial Logit model; this is
+              expected because the nested structure collapses to the simple Logit model (section 7.4). However, for
+              small values, say λ1 = 0.1, the hierarchical or nested structure predicts proportions choosing car (48%)
+              closer to the expected 50%. Is this 2% loss due to travellers with a strong colour preference or those
+              influenced by any change (new paint) in the supply of a service?
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar    February 24, 2011     11:2     Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                     217
+
+
+               6.5.4    Calibration of Binary Logit Models
+               Consider a model of choice between car and public transport with generalised costs of travel, C ijk , given
+               by an expression such as (5.2). As discussed in Chapter 5, the weights a attached to each element of
+               cost are considered given and calibration only involves finding the ‘best-fit’ values for the dispersion
+               parameter λ and modal penalty δ (assumed associated with the second mode).
+                 Let us assume that we have C ij1 and C ij2 as the ‘known’ part of the generalised cost for each mode and
+                                                                                                                        ∗
+               O–D pair. If we also have information about the proportions choosing each mode for each (i, j) pair, Pijk  ,
+               we can estimate the values of λ and δ using linear regression as follows. The modelled proportions P for
+               each (i, j) pair, dropping the (i, j) indices for convenience, are:
+
+                                                                     1
+                                                P1 =
+                                                         1 + exp {−λ(C 2 + δ − C1 )}
+                                                                                                                     (6.14)
+                                                                exp {−λ(C2 + δ − C1 )}
+                                                P2 = 1 − P1 =
+                                                              1 + exp {−λ(C 2 + δ − C1 )}
+
+                   Therefore, taking the ratio of both proportions yields:
+
+                                   P1 /(1 − P1 ) = 1/ exp {−λ(C 2 + δ − C1 )} = exp {λ(C2 + δ − C1 )}
+
+               and taking logarithms of both sides and rearranging, we get:
+
+                                                     log[P1 /(1 − P1 )] = λ(C2 − C1 ) + λδ                           (6.15)
+
+               where we have observed data for P and C, and therefore the only unknowns are λ and δ (this is well
+               known as the Berkson-Theil transformation). These values could be calibrated by linear regression with
+               the left-hand side of (6.15) acting as the dependent variable and (C2 − C1 ) as the independent one; then
+               λ is the slope of the line and λδ is the intercept. Note that if we assume the weights a in the generalised
+               cost function to be unknown, we can still calibrate the model using (6.15) and multiple linear regression.
+               In this case the calibrated weights would include the dispersion coefficient λ. Other and often better
+               calibration methods are discussed in the next section.
+
+
+               Example 6.4 Data about aggregate mode choice between five zone pairs is presented in the first four
+               columns of Table 6.1; the last two columns of the table give the values needed for the left-hand side of
+               equation (6.15).
+                 This information can be plotted following (6.15) as in Figure 6.4, where it can be deduced that
+               λ ≈ 0.72 and δ ≈ 3.15.
+
+
+               Table 6.1   Aggregate binary split data
+
+               Zone pair              P1 (%)                  P2 (%)              C1         C2           log [P1 /(1 − P1 )]
+
+               1                       51.0                    49.0              21.0        18.0                0.04
+               2                       57.0                    43.0              15.8        13.1                0.29
+               3                       80.0                    20.0              15.9        14.7                1.39
+               4                       71.0                    29.0              18.2        16.4                0.90
+               5                       63.0                    37.0              11.0         8.5                0.53
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011   11:2     Printer Name: Yet to Come
+
+
+
+
+              218                                                                                    Modelling Transport
+
+
+
+
+                                              Figure 6.4   Best-fit line for the data in Table 6.1
+
+
+              6.5.5   Calibration of Hierarchical Modal-split Models
+              This is usually performed in a heuristic or recursive fashion, starting with the submodal split and pro-
+              ceeding upwards to the primary split. A general discussion on the merits of this approach in comparison
+              with the theoretically better simultaneous estimation is postponed until Chapter 7. Within this general
+              approach there are several possible calibration procedures. It has been shown (see Domencich and
+              McFadden 1975) that maximum likelihood estimates are preferable to least squares estimates, both on
+              theoretical and practical grounds. This is particularly true when working with large data sets. However,
+              when dealing with aggregate data sources it is usually convenient to group the information into suitable
+              classes for analysis (i.e. cost-difference bins). More importantly, the normally available ‘factored-up’
+              data are, by definition, raw sampled data which have been manipulated and multiplied by some empiri-
+              cally derived factors. This can cause discrepancies when several data sources with different factors are
+              employed, but the important point at this stage is that the real data set is very small. Hartley and Ortúzar
+              (1980) compared various procedures, and found that maximum likelihood produced not only the most
+              accurate calibration results but also the more efficient ones in terms of computer time.
+                 Let us consider a trinomial problem involving choice between, for example, car, bus and rail. Let us
+              also assume that the last two modes are suspected of being correlated due to their ‘public-transport’
+              nature. The heuristic calibration proceeds as follows. First λ2 is found for the submodal split (bus vs.
+              rail) as explained in Example 6.4 and its value is used to calculate the public-transport composite costs
+              needed for the primary split using an expression such as that for Example 6.3.
+                 For zone pairs where there is a choice of mode (e.g. trips by both modes are possible), trips are
+              classified into cost- difference bins of a certain minimum size. Those trips with no choice of mode are
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011   11:2     Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                    219
+
+
+               excluded from the calibration. Between cost bins with trips allocated to them, there can be cost bins
+               without any trips; therefore, bins are aggregated into bigger bins until each bin contains some trips.
+               Finally, a weighted representative cost is calculated for each bin.
+                  Then, if N is the total number of bins, nk the observed number of trips in cost-difference interval k, rk
+               the observed number of trips by the first mode in the interval, and
+                                                           Pk = 1/[1 + exp (−Yk )]
+               the probability of choosing the first mode in interval k, with Yk = axk + b, xk the representative cost of
+               bin k, and a and b parameters to be estimated (i.e. λ = a and the modal penalty δ = b/a), the logarithm
+               of the likelihood function (see Chapter 8 for more details) can be written as:
+                                                        
+                                        L = Constant +       [(n k − rk ) log (1 − Pk ) + rk log Pk ]              (6.16)
+                                                             k
+
+                  The maximisation procedure makes use of the first and second derivatives of (6.16) with respect to
+               the parameters, which in this simple case have straightforward analytical expressions:
+                                                     ∂L     
+                                                          =      (rk − n k Pk )x k
+                                                     ∂a      k
+                                                     ∂L     
+                                                          =      (rk − n k Pk )
+                                                     ∂b      k
+
+                                                      ∂2 L    
+                                                           =−   n k Pk (1 − Pk )xk2
+                                                      ∂a 2    k
+
+                                                      ∂2L     
+                                                           =−   n k Pk (1 − Pk )
+                                                      ∂b 2
+                                                              k
+
+                                                      ∂2 L    
+                                                           =−   n k Pk (1 − Pk )xk
+                                                     ∂a∂b     k
+
+                  Knowing the values of the derivatives, any search algorithm will find the maximum without difficulty.
+               Maximisation routines require starting values for the parameters, together with an indication of how far
+               they are from the optimum. The efficiency of calibration typically depends strongly upon the accuracy
+               of these estimates. One procedure for generating close first estimates is to find the equi-probability cost
+               (see Bates et al. 1978), where the probability of choosing either mode is 0.5.
+                  Before closing this chapter, one must consider an alternative approach offering to consolidate in a
+               single model the features of two or three of the classic sub-models.
+
+
+               6.6     Direct Demand Models
+               6.6.1    Introduction
+               The conventional sequential methodology requires the estimation of relatively well-defined sub-models.
+               An alternative approach is to develop directly a model subsuming trip generation, distribution and mode
+               choice. This is, of course very attractive in itself as it avoids some of the pitfalls of the sequential
+               approach. For example, it has been claimed that gravity models suffer from the problem of having
+               to cope with the errors in trip-end totals and those generated by poorly estimated intra-zonal trips. A
+               direct demand model, as it is calibrated simultaneously for the three sub-models, would not suffer from
+               this drawback.
+                  Direct demand models can be of two types: purely direct, which use a single estimated equation to
+               relate travel demand directly to mode, journey and person attributes; and a quasi-direct approach which
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011     11:2       Printer Name: Yet to Come
+
+
+
+
+              220                                                                                                   Modelling Transport
+
+
+              employs a form of separation between mode split and total (O–D) travel demand. Direct demand models
+              are closely related to general econometric models of demand and have long been inspired by research in
+              that area.
+
+
+              6.6.2   Direct Demand Models
+              The earliest forms of direct demand models were of the multiplicative kind. The SARC (Kraft 1968)
+              model, for example, estimates demand as a multiplicative function of activity and socioeconomic vari-
+              ables for each zone pair and level-of-service attributes of the modes serving them:
+
+                                             Tijk = φ(Pi P j )θk1 (Ii I j )θk2           [(tijm )αkm (cijm )αkm ]
+                                                                                                  1         2
+                                                                                                                                 (6.17)
+                                                                                     m
+
+              where P is population, I income, t and c travel time and cost of travel between i and j by mode k, and φ,
+              θ and α parameters of the model. This complex expression may be rewritten in simpler form, defining
+              the following composite variables (Manheim 1979):
+
+                                                            L ijm = (tijm )αkm (cijm )αkm
+                                                                             1              2
+
+
+                                                                         θ       θ
+                                                                Yik = Pi k1 Ii k2
+                                                                         θ       θ
+                                                             Z jk = P j k1 I j k2
+
+              With these changes of variables (6.17) becomes:
+
+                                                           Tijk = φYik Z jk              L ijm
+                                                                                     m
+
+              and this transformation eases the interpretation of the model parameters. For example, φ is just a scale
+              parameter which depends on the purpose of the trips examined. θ k1 and θ k2 are elasticities of demand
+              with respect to population and income respectively; we would expect them to be of positive sign. αkm   1
+                                                                                                                       and
+              αkm
+                2
+                   are demand elasticities with respect to time and cost of travelling; the direct elasticities (i.e. when
+              k equals m) should be negative and the cross-elasticities of positive sign.
+                  The model is very attractive in principle as it handles generation, distribution and modal split simul-
+              taneously, including attributes of competing modes and a wide range of level of service and activity
+              variables. Its main problem is the large number of parameters needed to cash in on these advantages.
+              Alternative forms, containing linear and exponential terms in addition to multiplicative ones, have been
+              suggested by Domencich et al. (1968).
+
+              Example 6.5 Consider the following demand function:
+                                                                         α β μ
+                                                            T12 = 10 000t12 c12 q12
+
+              where time t is measured in hours, the fare c in dollars and the service frequency q in trips/day. The
+              estimated parameter values are α = −2, β = −1 and μ = 0.8 (note that all the signs are correct according
+              to intuition). The operator wants to increase the fares by 20%; what changes should he make to the level
+              of service in order to keep the same volume of trips if all other things remain equal?
+                 Let us define L12 = L = t−2 c−1 q0.8 ; we know that if L remains constant the total volume T 12 will
+              not vary (ceteris paribus). We also know that the elasticities E (L, x) of the level of service (and hence
+              demand) with respect to each attribute x (time, cost and frequency) are respectively −2, −1 and 0.8.
+                 Now, if only c varies, we have that L = k/c, where k is a constant; therefore, a 20% increase in c means
+              a new level of service L = k/1.2c or L /L = 0.833. That is, a decrease of 16.67% in L. In order to offset
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011    11:2      Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                 221
+
+
+               this, the operator must introduce changes to the travel time, frequency of service or both. Now, from the
+               definition of elasticity (see Chapter 2) we have that:
+                                                    L (c) ≈ E(L , c)L c/c ≈ −L c/c
+                                                    L (t) ≈ E(L , t)L t/t ≈ −2L t/t
+                                                    L (q) ≈ E(L , q)L q/q ≈ 0.8L q/q
+                  Therefore if we want      L(c) to be equal to −       L(q) , we require:
+                                                            −L c/c ≈ −0.8L q/q
+               that is:
+                                              q/q ≈ 1.25 c/c ≈ 1.25 × 0.20 = 0.25 or 25%
+                  If we are prepared to vary both frequency and travel time, we would require:
+                                                             L (c) = −( L (q) +      L (t) )
+               that is
+                                                            2 t/t = 0.8 q/q − 0.20
+               a straight line of feasible solutions which is shown in Figure 6.5.
+
+
+
+
+                                                Figure 6.5     Feasible solutions for Example 6.5
+
+                  Many different variants of direct demand models have been attempted on a heuristic basis. Its use has
+               been mainly in the inter-urban context with very few applications in urban areas. Usually the logarithms
+               of the number of trips and explanatory variables are taken to make the direct demand model log-linear
+               and therefore estimable using generalised linear model software like GLIM.
+                  Direct demand models are certainly an attractive proposition, in particular in areas where the zones
+               are large, for example inter-urban studies. Timberlake (1988) has discussed the use of direct demand
+               models in developing countries and found them better than conventional approaches. For example, in
+               the Karthoum-Wad Medani Corridor in Sudan, the direct demand model gave a better fit than a gravity
+               model because of the unique traffic characteristics exhibited by Karthoum and Port Sudan in comparison
+               with the rest of the country. The direct demand model was able to accommodate these differences better
+               than the gravity model.
+
+
+               6.6.3      An Update on Direct Demand Modelling
+               Recent versions of the direct demand model brings them closer to the demand component of the clas-
+               sic transport model, albeit still in an interurban context and uses the choice paradigm explained in
+               Chapter 7 to a full extent. Data, coming typically from an intercept origin-destination survey (supple-
+               mented by any household data available) are used to estimate a combined frequency-mode-destination
+               choice model where the structure is of Nested Logit form. In particular, a disaggregate version of the
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar    February 24, 2011   11:2   Printer Name: Yet to Come
+
+
+
+
+              222                                                                                    Modelling Transport
+
+
+              combined distribution-modal split model of section 6.5.1 is coupled, through a composite ‘accessibility’
+              variable, to the choice of frequency (or trip generation). This has allowed to successfully incorporating
+              a measure of accessibility (i.e. related to the ease or difficulty of travelling from a given zone to the
+              rest of the study area) at the trip generation stage, solving the problem of inelastic demand discussed in
+              section 1.5 (see RAND 2004).
+
+              Example 6.6 A direct demand model for the North of Chile macro zone (i.e. 117 zones corresponding
+              to local authorities in a territory of some 1,800 km length housing 67% of the country’s population) was
+              estimated using intercept data (Iglesias et al., 2008). The model structure is shown in Figure 6.6; the
+              composite accessibility measure in the trip frequency choice component was the log-sum (see section
+              7.4) of the destination-mode choice component, and estimation yield correct coefficients (i.e. greater than
+              zero and less than 1.0) for this variable in all user classes. A distinction was made between home-based
+              and non-home based trips as well as between trips of three different class lengths: short trips (less than
+              150 km), medium (between 150 and 500 km) and long trips (greater than 500 km); the probability of
+              belonging to a length of trip class was modelled as a trinomial Logit with utilities depending on the zone
+              characteristics and its accessibility.
+                 The destination-mode choice component (where eight modes were considered: four types of buses,
+              car, shared taxi, train and airplane) was a Nested Logit model with the following general utility form:
+                                                                                                     
+                                           VM∗ z j = VMz j + log S1 j + y2 S2 j + . . . + y117 S117 j
+                                                      g,a,l
+                                                                                                                   (6.18)
+
+              where VM∗ z j stands for the utility of travelling by mode M (M = 1, . . . , 8) from origin z to destina-
+              tion j ( j = 1, . . . , 117). The first term on the right includes individual characteristics (size of group
+              g, possession of car in the household a, and possession of driving license l) and the level-of-service
+              variables for each destination-mode combination (measured at the zone level). The second term intro-
+              duces size variables S related to the destination attractiveness as a weighted sum inside a logarithm
+              (Daly 1982a).
+                 Based on (6.18) the representative accessibility for a given zone (Z) and trip length (L) by user class
+              (g, a, l) was defined as shown in (6.19) following Williams (1977). The zones included in the summation
+              over j were exclusively those corresponding to the length of trip considered (i.e. the set JL ) for each given
+
+
+
+
+                                                                             Frequency Choice
+                                                                                by User Class
+              No trips              One or more
+                                       trips
+
+
+
+                           Short trips            … Long trips
+
+
+
+                                                                                                       Destination-Mode
+                 Destination 1 Destination 2                         Destination 117                        Choice
+
+
+                                                          Mode 1     Mode 2           ... Mode 8
+
+                                             Figure 6.6   Contemporary Direct Demand Model
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011      11:2    Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                           223
+
+
+               origin; the structural parameter ϕ has to be greater than zero and less than or equal to one (the reason for
+               this is discussed in section 7.4):
+                                                               ⎛                             UM∗
+                                                                                                 ⎞
+                                                       1                       ϕ log       e Zj
+                                            Acc Z ,L = · log ⎝                                   ⎠
+                                                g,a,l
+                                                                              e       M=1,8
+                                                                                                                     (6.19)
+                                                       ϕ         ∀ j∈J ; j =Z
+                                                                         L
+
+
+                  As the application was made using aggregate data, the accessibility measure for each zone and length
+               of trip was calculated as the weighted sum of representative accessibilities, as follows:
+
+                                                      
+                                                      9  2 
+                                                        2                                            
+                                                                                              g,a,l
+                                         Acc Z ,L =                   PG=g · PA=a · PLic=l · Acc Z ,L                     (6.20)
+                                                      g=1 a=1 l=1
+
+               where PG is the probability of having a given group size (1 to 9 people), which was calculated on the
+               basis of the observed distribution of group sizes by time of year (normal and summer) and type of trip
+               (to work and other); PA is the probability of having a car in the household and PLic the probability of
+               having a driving license. The model was applied successfully and details may be consulted in Iglesias
+               et al. (2008).
+
+
+
+
+               Exercises
+               6.1 A mode choice survey has been undertaken on a corridor connecting four residential areas A, B, C
+                   and D with three employment areas U, V and W. The corridor is served by a good rail link and a
+                   reasonable road network. The three employment zones are in a heavily congested area and therefore
+                   journeys by rail there are often faster than by car. The information collected during the survey is
+                   summarised below:
+
+
+                                                    By car                            By rail
+                     O–D pair       X1        X2          X3        X4       X1        X2       X3        Proportion by car
+
+                     A–U            23         3         120        40        19           10    72             0.82
+                     B–U            20         3          96        40        17            8    64             0.80
+                     C–U            18         3          80        40        14           10    28             0.88
+                     D–U            15         3          68        40        14           12    20             0.95
+                     A–V            26         4         152        60        23           10   104             0.72
+                     B–V            19         4          96        60        18            9    72             0.90
+                     C–V            14         4          60        60        11            9    36             0.76
+                     D–V            12         4          56        60        12           11    28             0.93
+                     A–W            30         5         160        80        25           10   120             0.51
+                     B–W            20         5         100        80        16            8    92             0.56
+                     C–W            15         5          64        80        12            9    36             0.58
+                     D–W            10         5          52        80         8            9    24             0.64
+
+
+                    where the costs per trip per passenger are as follows:
+
+                      X 1 = in-vehicle travel time in minutes (line haul plus feeder mode, if any)
+                      X 2 = excess time (walking plus waiting) in minutes
+                      X 3 = out-of-pocket travel costs (petrol or fares), in pence
+                      X 4 = parking costs associated with a one way trip, in pence.
+P1: TIX/XYZ      P2: ABC
+JWST054-06      JWST054-Ortuzar     February 24, 2011      11:2    Printer Name: Yet to Come
+
+
+
+
+              224                                                                                                  Modelling Transport
+
+
+                  (a) Calibrate a Logit modal-split model assuming that the value of travel time is 8 pence per minute
+                      and that the value of excess time is twice as much.
+                  (b) Estimate the impact on modal split on each O–D pair of an increase in petrol prices which
+                      doubles the perceived cost of running a car (X 3 ).
+                  (c) Estimate the shift in modal split which could be obtained if no fares were charged on the
+                      rail system.
+              6.2 An inter-urban mode choice study is being undertaken for people with a choice between car and rail.
+                  The figures below were obtained as a result of a survey on five origin-destination pairs A to E:
+
+
+                                             Elements of cost by each mode
+                                           Car                                 Rail
+                    O–D            X1               X2               X1                    X2               Proportion choosing car
+
+                    A             3.05             9.90             2.50                  9.70                       0.80
+                    B             4.05            13.10             2.02                 14.00                       0.51
+                    C             3.25             9.30             2.25                  8.60                       0.57
+                    D             3.50            11.20             2.75                 10.30                       0.71
+                    E             2.45             6.10             2.04                  4.70                       0.63
+
+
+                  where X 1 is the travel time (in hours) and X 2 the out-of-pocket cost (in pounds sterling). Assume
+                  that the ‘value of time’ coefficient is 2.00 per hour and calculate the generalised cost of travelling
+                  by each mode.
+                  (a) Calibrate a binary Logit modal-split model with these data including the mode specific penalty.
+                  (b) An improved rail service is to be introduced which will reduce travel times by 0.20 of an hour
+                      in every journey; by how much could the rail mode increase its fares without losing customers
+                      at each O–D pair?
+                  (c) How would you model the introduction of an express coach service between these cities?
+              6.3 Consider the following trip distribution/modal-split model:
+                                                           Vijn = Ai Oi B j D j exp(−β Mijn )
+                    where
+                                                                               
+                                                        Mijn = −(1/τ n ) log             exp(−τ n C ijk )
+                                                                                     k
+
+                  and n = 1 stands for persons with access to car, n = 2, persons without access to car, k = 1 stands
+                  for car and k = 2 for public transport.
+                     If the total number of trips between zones i and j is Vij = 1000, compute how many will use car
+                  and how many public transport according to the model. The estimated parameter values were found
+                  to be: τ 1 = 0.10, τ 2 = 0.05 and β = 0.04; also, for trips between i and j the modal costs were
+                  calculated as: C ij1 = 30 and C ij2 = 40.
+              6.4 Consider the following modal-split model:
+                                                                          
+                                                      Pk = exp(−τ C ijk )    exp (−τ C ijm )
+                                                                                 m
+
+                    with generalised costs given by the following expression:
+                                                                     
+                                                             C ijk =   θkp xkp
+                                                                           p
+
+                    where θ are parameters weighing the model explanatory variables (time, cost, etc).
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar    February 24, 2011   11:2    Printer Name: Yet to Come
+
+
+
+
+               Modal Split and Direct Demand Models                                                                      225
+
+
+                    (a) Write an expression for the elasticity of Pk with respect to xkp .
+                    (b) Consider now a binary choice situation where the generalised costs have the following concrete
+                        expressions:
+                                                     C car = 0.2ttcar + 0.1ccar + 0.3etcar
+                                                     Cbus = 0.2ttbus + 0.1cbus + 0.3etbus + 0.3
+                    where tt is in-vehicle travel time (min), c is travel cost ($) and et is access time (walking and waiting,
+                    min). Assume we know the following average data for the modes:
+
+
+                                                                               Variable
+                                             Mode                 tt                c                et
+
+                                             Car                 20                 50               0
+                                             Bus                 30                 20               5
+
+
+                     Calculate the proportion of people choosing car if τ = 0.4.
+               6.5 The railway between the towns of A and B spans 800 km through mountainous terrain. The total
+                   one-way travel time, tr , is 20 hrs and currently the fare, cr , is 600$/ton. As the service is used at low
+                   capacity tr is a constant, independent of the traffic volume V r .
+                     There is a lorry service competing with the railway in an approximately parallel route; its average
+                   speed is 50 km/hr and it charges a fare of 950$/ton. There is a project to build a highway in order to
+                   replace the present road; it is expected that most of its traffic will continue to be heavy trucks.
+                     The level-of-service function of the new highway has been estimated as:
+                                                             tt = 7 + 0.08Vt (hours)
+                    where V t is the total flow of trucks per hour.
+                      On the other hand the railway has estimated its demand function as follows:
+                                                       (Vr /Vt ) = 0.83(tr /tt )−0.8 (cr /ct )−1.6
+                    and it is expected that the total volume transported between the two towns, V r + V t , will remain
+                    constant and equal to 200 truck loads/hr in the medium term.
+                    (a) Estimate the current modal split (i.e. volumes transported by rail and lorry).
+                    (b) Estimate modal split if the highway is built.
+                    (c) What would be the modal split if:
+                        – the railway decreases its fare to 450$/ton?
+                        – the lorries were charged a toll of 4$/ton in order to finance the highway?
+                        – both changes are simultaneous?
+P1: TIX/XYZ    P2: ABC
+JWST054-06    JWST054-Ortuzar   February 24, 2011   11:2   Printer Name: Yet to Come
+

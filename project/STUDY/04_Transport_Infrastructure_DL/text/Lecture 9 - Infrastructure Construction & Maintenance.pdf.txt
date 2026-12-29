@@ -1,0 +1,758 @@
+Transport Infrastructure – 4326
+       Road construction & maintenance
+           Prof. Dr. Ir. Ali Pirdavani
+
+
+
+
+                                         1
+Content
+1. Road construction
+  • Construction class
+  • Traffic load
+  • Standard structures
+  • Asphalt roads
+  • Concrete roads
+  • Paver roads
+2. Road maintenance
+  • Embankment management
+  • Water management
+  • Road furniture
+
+                            2
+Road construction
+Construction class
+Construction class
+• The determination of the construction class is based on the
+  traffic load:
+  • the load by trucks; vehicles heavier than 3.5 tons
+
+
+• The total number of trucks is converted to an equivalent number
+  of standard axles of 100 kN (in some standards, 80 kN).
+
+• This amount equals the number of axles the road will endure
+  during its lifetime.
+
+                                                                4
+Construction class
+                      Construction Class   # 100 kN standard axles
+B1 - B2: motorways;          B1                 < 128 million
+B3 – B5: primary             B2                  < 64 million
+roads;                       B3                  < 32 million
+                             B4                  < 16 million
+B6 - B9: secondary
+                             B5                  < 8 million
+roads;
+                             B6                  < 4 million
+BF: bike paths               B7                  < 2 million
+                             B8                  < 1 million
+                             B9                  < 500,000
+                             B10                 < 250,000
+                             BF                     N.A.
+
+                                                                     5
+Road structure calculation in
+practice
+
+
+
+
+                                6
+Design life-time
+
+Pavement Type                                                  Design Life-time (L)
+Asphalt pavements                                                   20 years
+Asphalt pavements with increased stiffness asphalt underlays        30 years
+Concrete pavements                                                  30 years
+Tile pavements                                                      15 years
+
+
+                     Design life-time ≠ Maintenance-free period!!
+
+
+
+
+                                                                                      7
+Road construction
+Traffic load
+Traffic load
+• NVV = number of trucks over the full design life
+• V0-24 (AADT) = average annual daily traffic per direction
+• VVwd = percentage of working day truck traffic
+• WDj = total working days
+• i = annual traffic growth in %
+• L = design life-time
+
+                                       1 + 𝑖𝑖 𝐿𝐿 − 1
+ 𝑁𝑁𝑉𝑉𝑉𝑉 = 𝑉𝑉0−24 × 𝑉𝑉𝑉𝑉𝑤𝑤𝑤𝑤 × 𝑊𝑊𝑊𝑊𝑗𝑗 ×
+                                            𝑖𝑖
+
+
+                                                              9
+Guide values of traffic data
+• No data available -> use the following values
+
+                                                    % wide-based
+Network level       Speed      VVwd           i
+                                                        tires
+Main road network   90 km/h    20%           1.5%       50%
+Supporting road
+                    70 km/h    15%           1.0%       20%
+network
+Local road
+                    50 km/h    10%           0.5%       10%
+network
+
+
+
+
+                                                                   10
+     Equivalent single axle load of
+     100 kN (roads)
+
+
+
+ Road network        Nas
+Main road network    4.0
+ Supporting road     3.0
+    network
+Local road network   2.5
+     SPEC = 0.2597
+
+                           𝑁𝑁100𝑘𝑘𝑘𝑘 = 𝑆𝑆𝑆𝑆𝑆𝑆𝑆𝑆 × 𝑁𝑁𝑎𝑎𝑎𝑎 × 𝑁𝑁𝑉𝑉𝑉𝑉 × 𝛱𝛱𝐶𝐶𝑖𝑖
+                                                                             11
+Correction factors
+Several parameters influence the load on the road structure and
+require corrections:
+• Geometric properties of the road
+   • Number of lanes
+   • Width of the lane, carriageway, or bus stop
+• Traffic characteristics:
+   • Speed limit
+   • Percentage of trucks with wide-based tires
+   • Twisting traffic
+• Depending on the influence (positive or negative), the load is
+  fictitiously reduced or increased by multiplying it by a correction
+  factor.
+                                                                        12
+Correction factors: number of
+lanes
+• 2 or more lanes: truck traffic mostly drives on rightmost lane,
+  though sometimes on other lanes
+• Correction factor:
+           Lanes per direction (Nr)          Correction factor for # lanes (Cr)
+                      1               1.00 (always if trucks are not allowed to overtake)
+                      2                                      0.93
+                      3                                      0.86
+                 4 and more                                  0.80
+
+
+
+
+                                                                                            13
+Correction factors: lane width
+• Wider roads -> vehicles can utilize more space on their lane ->
+  road is less prone to rutting
+• Correction factor:
+                   Wide roads                    Narrow roads (single-lane roads)
+                         Correction factor for                    Correction factor for
+      Lane width                                 Road width
+                              width Cb                                 width Cb
+        3.75m                    0.75              5.00m                  0.50
+        3.50m                    0.85              4.50m                  0.55
+        3.25m                    0.95              4.00m                  0.65
+     3.00m or less               1.00              3.50m                  0.85
+                                                   3.00m                  1.00
+
+                                                                                          14
+Correction factors: speed limit
+• Default road structures are made for 90 km/h
+• Slower speeds -> faster deterioration of road
+• Correction factor
+                                 Correction factor for speed, Cs
+       Speed
+                   Asphalt pavement    Concrete pavement           Tile pavement
+       10 km/h           1.55                 1.00                     1.20
+       30 km/h           1.35                 1.00                     1.15
+       50 km/h           1.17                 1.00                     1.10
+       70 km/h           1.07                 1.00                     1.05
+
+
+
+                                                                                   15
+Correction factors: wide-based
+tires
+• Trucks may have wide-based tires which cause more strain on
+  the road
+• Correction factor
+               % trucks with wide-based tires   Correction factor Cbb
+                            0%                          1.00
+                           10%                          1.09
+                           20%                          1.18
+                           30%                          1.27
+                           40%                          1.36
+                           50%                          1.45
+                           60%                          1.54
+
+                                                                        16
+Correction factors: twisting
+traffic
+Twisting traffic = traffic at locations which require turning, such as
+intersections, roundabouts, bus stops, and chicanes
+Especially, tile pavements and some types of asphalt pavements
+are sensitive to this
+
+Correction factors
+• Cwr = 1.5
+
+
+
+                                                                     17
+Road construction
+Standard structures
+Standard structure: subbase
+• Subbase requires a carrying capacity of 35 MPa
+• Depends on water content
+
+• Thickness of frost-free structure = frost penetration = f(I = frost index,
+  differs from region to region):
+• D𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓 𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝 = 5 × 𝐼𝐼
+
+• Thickness of subbase (HSB ):
+• HSB = D𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓𝑓 𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝 − Hpavement+base
+• HSB needs to be at least 20cm.
+
+                                                                          19
+Standard structure: base
+Seven types of bases:
+1. Crushed stone base
+     • With continuous granulate distribution
+     • With non-continuous granulate distribution
+2.   Treated crushed stone base
+     • Treated with additives, with continuous granulate distribution, types IB and IIB
+     • base of ternary mixture
+3.   Stabilized crushed stone base
+     • Treated with additives, with continuous granulate distribution, types IA and IIA
+     • Sand concrete base (only for BF)
+     • base by stabilizing the extant pavement with concrete
+4.   Dry concrete base
+     • base of dry concrete
+     • base of draining dry concrete
+5.   Roller compacted concrete base
+6.   Lean asphalt base
+7.   Water permeable crushed stone base
+                                                                                          20
+Standard structure
+• Standard structure = Pavement + base
+
+
+
+
+                                         21
+Standard structure
+• Asphalt pavement + stabilized crushed stone base:
+
+
+
+
+                                                      22
+Standard structure
+• Continuous reinforced concrete pavement + stabilized crushed
+  stone base:
+
+
+
+
+                                                                 23
+Standard structure
+• Tiles + crushed stone base:
+
+
+
+
+                                24
+Construction class calculation
+
+
+
+     Calculation Module (Dutch)
+
+
+
+
+                                  25
+      Pavement materials
+      Generally, 3 “main”
+      types of pavement:                                    Asphalt    Concrete
+                                                                                      Tiles
+
+
+
+
+      1. Asphalt pavement                                                Base
+
+
+
+
+      2. Concrete pavement                                             Subbase
+
+
+
+                                                                      Existing soil
+
+
+      3. Tile pavement
+
+https://brrc.be/sites/default/files/2021-03/a102_nl_0.pdf
+                                                                                      26
+Road construction
+Asphalt roads
+Asphalt roads
+• Asphalt = (mixture of crushed stone
+  + sand + fine-grained filler) +
+  bitumen
+• Dependent on application:
+   • Liquid-tight
+   • Water-permeable
+   • Noise-reducing
+   • …
+• “Category 1” construction material:
+   • No issues for the environmental
+     quality of soil, groundwater, and
+     surface water
+                                         28
+      Asphalt roads
+
+      Bitumen                                               Mineral skeleton
+      • Oil-based viscous fluid                             • Crushed stone
+      • Very sticky                                            • High stone content
+                                                               • Used in e.g., water-permeable
+      • Non-toxic and insoluble in water                         porous asphalt, suitable for heavy-
+      • Almost water-impermeable                                 duty roads
+                                                            • Sand
+                                                               • Classic asphalt types
+                                                            • Filler
+                                                               • Very dense mixtures
+                                                               • Suitable for bridges, parking roofs,
+                                                                 water-impermeable floors
+
+https://brrc.be/sites/default/files/2021-03/a102_nl_0.pdf
+                                                                                                    29
+      Asphalt roads
+      Additives
+      • Mineral (e.g., glass
+        fibers)
+      • Organic (e.g., cellulose
+        fibers)
+      • Steel (steel fibers)
+      Function?
+      • Prevent dripping of
+        bitumen
+      • Improve bonding
+      • Change the mechanical
+        properties of the mixture
+
+https://brrc.be/sites/default/files/2021-03/a102_nl_0.pdf
+                                                            30
+Road construction
+Concrete roads
+Concrete roads
+Generally two types:
+• Concrete slabs
+  • Application of joints
+  • Not reinforced, sometimes with steel mesh or steel fibers
+• Continuous reinforced concrete
+  • Generally, no joints, but crack initiations
+  • Transversal and longitudinal reinforcement
+
+
+
+
+                                                                32
+Concrete slab roads
+Joints:
+• Control where (unavoidable) cracks
+  will form due to shrinkage of
+  concrete (e.g., due to changes in
+  temperature, humidity, …)
+
+• Dowels (used to transfer loads
+  across transversal joints)
+• Tie bars (used for longitudinal
+  joints)
+
+                                       33
+Continuous reinforced concrete
+roads
+Reinforcement:
+• Transversal and longitudinal
+  reinforcement leading to controlled
+  cracking
+Crack initiations:
+• 40cm long cut in the pavement
+  edge
+• Prevents, e.g., grouped cracks,
+  cracks with fraying, …
+
+                                        34
+Road construction
+Paver roads
+Paver roads
+• Small elements that together form a paved surface
+• Subdivision in:
+   • Natural stone pavement
+   • Brick pavement
+   • Concrete stone pavement
+   • Tile pavement
+
+
+• Not suitable for fast traffic!
+
+
+                                                      36
+Paver roads
+• Easily broken up and repaired
+  again
+• Minimal damage -> preferred
+  choice above utility lines
+• Easy to work with height
+  differences
+• Elements are reusable:
+  relatively high residual value
+• Various patterns are possible,
+  with different materials and
+  colors
+
+                                   37
+      Paver roads
+
+
+
+
+                             1 Pavers                   5 Drainage
+                             2 Street layer             6 Curb
+                             3 Base                     7 Foundation and support in lean concrete
+                             4 Subbase                  8 Geotextile between subbase and
+                                                        roadbed (subgrade)
+https://brrc.be/sites/default/files/2019-10/a8009.pdf
+                                                                                                    38
+Road maintenance
+Natural engineering measures
+     Why natural engineering
+     measures?
+                                                     Road as a
+                                                                                                             Disturbance due to smell,
+                                                     direct barrier
+                  Fauna victims (=roadkill)                                                                  noise, particles and NOX
+                                                     for animals
+
+                                                                                  Road
+                                                                                  pavement
+                                                                                  increases
+                                                                                  water run-off
+
+
+                      Loss of habitat where the
+                      road is constructed
+
+
+                                                                                                  Road pavement decreases
+                                                                                                  water permeability
+
+                                                                      Mitigated with buffers, ecological roadsides and ecological
+                                                                      stepping stones
+
+                                                                 Animals avoid the road
+                                                                 surroundings, shrinking their
+                                                                 habitat
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                                                                                         40
+     General natural engineering
+     measures
+     General natural engineering measures are divided into three
+     categories:
+     1. Embankment management
+     2. Water management
+     3. Roadside furniture
+
+
+
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                   41
+Road maintenance
+Natural engineering measures: Embankment management
+     Embankment management?
+     Embankments serve various purposes, not just traffic-wise:
+     • Road engineering: supports the road, keeps it dry
+     • Traffic engineering: safety strip, location for road furniture
+     • Landscaping:
+           • Flowery embankment: aesthetically pleasing for road users
+           • Can provide a vista of the surrounding landscape
+     • Biological: habitat and corridor for animals and plants
+     • Ecological:
+           • Storage of carbon
+           • Capture of pollutants
+           • Refuge for pollinators and pest controllers
+           • Infiltration of water
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                         43
+     Design of embankments
+     Embankment design from a natural engineering perspective:
+     1. Steepness:
+           • Slope = extra surface for habitats (2D vs 3D)
+           • Slope = warmer microclimates (e.g., sun shining on tree bark at sunrise/sunset)
+     2. Direction:
+           • Southward slopes (northside of road): generally warm
+           • Northward slopes (southside of road): generally cool
+     3. Soil type:
+           • Dry soil: temperature fluctuations
+           • Wet soil: stable temperature due to, for example, evaporation
+     4. Plant type:
+           • Grassy embankment: management focused on biodiversity benefits for insect species
+           • Woody embankment: habitats and corridors for species, traffic safety benefits due to
+             the shadow and attention benefits
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                                               44
+     Mowing management of
+     embankments
+     • = Necessary for a maximum ecological
+       result
+     • Mowing is possible:
+     • From a distance (mower on an arm)
+     • On top of the embankment
+           • Damages the soil
+           • Risk of tipping over
+
+     • Alternative: grazing management with
+       sheep
+     • Fencing is necessary!
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                     45
+     De-icing salt
+     De-icing salt (wet salt or brine) is used to:
+     • Remove snow or ice from roads
+     • Keep snow or ice from forming on roads
+     • Prevent formation of black ice on roads
+
+     Note: roadside vegetation can be sensitive
+     to salt! 1m next to the road is impacted.
+     • Deciduous trees are more salt-resistant
+       than coniferous trees
+     • Woody vegetation is more salt-resistant
+       than herb-like vegetation
+     • Perennial plants are more salt-resistant
+       than annual plants
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                     46
+     Soil compaction
+     Occurs when heavy machinery for
+     roadworks drives over (vulnerable,
+     wet) soils
+     • Harder infiltration of rain
+     • Worse exchange of gases, like
+       oxygen
+
+     Max. soil compaction = 1.5 MPa
+     Prevent soil compaction with road
+     plates
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                     47
+     Invasive species
+     = Species that appears in a habitat where it does not occur naturally due to human
+     intervention
+     • Can be harmful for native species
+     • Can be harmful for humans
+     • Maintenance concerns due to biomass production
+     • Traffic safety concerns due to branches, …
+
+     For roadworks and maintenance:
+     • Soil from outside the site may not contain (seeds, parts, … of) invasive species
+     • Infected soil is separately treated and contained to the same location
+     • No reuse possible? Dispose as biowaste
+     • Earthmover must be able to recognize invasive species
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                                          48
+     Invasive species: examples
+     In Flanders
+     • Japanese knotweed
+           • Requires digging as deep as 3-5m
+           • Requires immediate transport to a certified
+             incinerator
+     • Giant hogweed
+           • Plant remains need to be composted
+           • Prevent contact with sap: protective clothing
+             and goggles are necessary
+
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                             49
+Road maintenance
+Natural engineering measures: Water management
+     Water management?
+     1. Climate change in Flanders…
+           • Less rain showers -> drought
+           • Intense rain showers -> floods
+     2. Traffic safety
+           • Splashes
+           • Aquaplaning
+           • Ice
+           • Infrastructural damage
+
+
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                     51
+     Water management
+     • Treatment of water by order of priority at road construction: the
+       ladder of Lansink
+                                            Prevent run-off
+
+                                            Re-use rainwater
+
+                                            Infiltration
+
+                                            Buffer and slowed run-off
+
+                                            Discharge in rainwater drainage
+
+                                            Discharge in mixed sewerage
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                              52
+     “Depaving”
+     • Flanders = 16% is paved (including buildings, roads, …) -> heat islands, flood risks,
+       drought and less biodiversity
+     • Depaving = Removing pavement or making it water permeable
+     • How?
+     • Considerations for new constructions
+           • What pavement is absolutely necessary?
+           • Where can water-permeable pavement be used?
+           • Where is no pavement needed?
+     • Depaving existing roads
+           •   Narrow lanes
+           •   Removing unused pavement, parking lanes, …
+           •   Unpaved parking spots
+           •   …
+     • Infiltrating infrastructure (porous concrete, grass tiles, gravel)
+           • Apply only where there is little traffic intensity, e.g., parking lanes
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                                               53
+     Ditches
+     • Catches water from embankments
+           • Keeps road surface dry
+           • Allows water to infiltrate
+           • Surplus flows to a stream or body of water
+     • Ditch should also be a buffer
+           • Catches surplus of water
+           • Prevents peak flows to streams
+     • Ditch shores should be gentle,
+       vegetated slopes
+     • Not too deep
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                          54
+     Water Storage
+     • Embankment infiltration, wading basins, buffer basins, …
+     • Prevent floods by storing (“buffering”) water, letting it infiltrate or
+       drain slowly
+     • Capacity to store other water as well (e.g., pumped water to
+       keep tunnels dry)
+     • Available to water crops
+
+
+
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                             55
+Road maintenance
+Natural engineering measures: Road furniture
+     Road furniture?
+     Negative impacts on nature due to:
+     1. Lighting
+     2. Noise
+     3. Curbs and drainage features
+
+     Solutions to limit this impact exist, in addition to warning and
+     deterrence measures
+
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                        57
+     Lighting
+     Lighting: + traffic safety, but – ecological impact
+     Adhere to the hierarchy:
+     1. Avoid lighting
+           • Consider: Is lighting absolutely necessary?
+     2. Dynamic lighting: only light parts of the night
+           • Lighting only when it is needed (e.g., motion sensors)
+     3. Dynamic lighting: restrict the light intensity
+           • When unneeded, light only dims, never turns off
+     4. Avoid light scattering
+           • Only light the road surface (not the surroundings)
+     5. Adjusted color spectrum
+           • Use colors (e.g., amber) that animals are less
+             sensitive to
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                      58
+     Noise prevention
+     Different types of noise prevention:
+     • Forests
+           • Limited noise cancelling: effect is mostly subjective
+           • Extra noise cancelling effect -> 100m forest with mixed plants
+     • Noise barrier
+           • Very efficient, but very dominant -> use plants    Diffraction point is much farther
+
+           • Note: plants may hinder the noise reduction
+           • Avoid glass if possible
+     • Ground dam
+           • Trapezoid hill of sand, soil, and stones
+           • Needs more space than a noise barrier
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                                                    59
+     Curbs and drainage features
+     From an ecological standpoint:
+     • Measures to block animals from falling into drainage features
+           • Sloped curb
+           • Walking space between the edge and the drainage
+     • Measures to allow animals to climb out of drainage features
+           • Amphibian stairs, bird boards, climbing mats, …
+
+
+
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                       60
+     Warning systems
+     • Warning signs: highlight areas with wildlife crossing
+       the road -> road users slow down -> fewer animal
+       crashes
+           • Sign A27 (jumping deer) or unofficial signs with other
+             animals
+           • But… frequently ignored
+     • Wildlife detection: the sign only activates when
+       animals are present
+           • Use of infrared sensors
+           • Effective!
+
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                      61
+     Deterrence systems
+     Keeps deer and other (large) mammals away from the road to
+     prevent crashes
+     • Wildlife mirror
+           • Reflects the light of cars
+           • Ineffective due to habituation and poor maintenance
+     • Acoustic measures
+           • Ineffective due to habituation and traffic noise
+     • Olfactory measures
+           • New attempt: a mixture of human and predator (wolves, …) scent is
+             applied
+           • But: also habituation… Only use at critical periods, e.g., migration
+https://wegenenverkeer.be/vademecum-natuurtechniek
+                                                                                    62
+Questions?
+

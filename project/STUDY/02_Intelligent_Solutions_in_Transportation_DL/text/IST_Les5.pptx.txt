@@ -1,0 +1,648 @@
+
+--- slide 1 ---
+Intelligent
+transport
+systems
+How
+various
+technologies works
+Prof.
+d
+r.
+ir.
+Ansar Yasar
+IMOB, Hasselt University
+
+--- slide 2 ---
+Five parts of an intelligent transport system
+01
+AVI
+Identify and charge
+02
+MaaS
+Connect a journey
+03
+V2I
+Connect to the road
+04
+V2V
+Connect vehicles
+05
+UAVs
+Observe from above
+
+--- slide 3 ---
+01
+AVI and
+road charging
+A vehicle passage becomes a charging record
+
+--- slide 4 ---
+Detection, classification, identification
+01
+DETECT
+A vehicle is present.
+02
+CLASSIFY
+It is a car, bus or truck.
+03
+IDENTIFY
+It carries this plate or tag.
+
+--- slide 5 ---
+Reading a number plate
+Capture
+A clear image
+Read
+Plate characters
+Match
+The correct account
+
+--- slide 6 ---
+ANPR image capture at speed
+
+--- slide 7 ---
+One passage, several checks
+
+--- slide 8 ---
+Electronic tag and roadside reader
+TAG / OBU
+Carries the identifier
+READER
+Exchanges data at the roadside
+ACCOUNT
+Receives a validated passage
+
+--- slide 9 ---
+Charging models change what must be measured
+Point charge
+Did the vehicle pass this point?
+Entry–exit charge
+Where did it enter and leave?
+Cordon charge
+Did it cross the zone boundary?
+Road-segment charge
+Which chargeable roads did it use?
+
+--- slide 10 ---
+Three ways to collect tolling evidence
+ANPR
+EVIDENCE
+Observed points and zones
+MAIN UNCERTAINTY
+Plate visibility and matching
+Tag / DSRC
+BEST SUITED TO
+Regular users at toll points
+MAIN UNCERTAINTY
+Equipment and compatibility
+GNSS +
+mobile data
+EVIDENCE
+Distance and road segments
+MAIN UNCERTAINTY
+Correct road assignment
+
+--- slide 11 ---
+GNSS positions must match the right road
+Locate the vehicle. Match the road. Apply the tariff.
+
+--- slide 12 ---
+Evidence makes a charge reviewable
+WHEN
+Correct time
+WHERE
+Correct location
+WHICH
+Identifier and vehicle class
+PAID?
+Account and payment status
+
+--- slide 13 ---
+Two current charging policies
+£18
+London Congestion Charge
+Standard daily charge
+During the published charging hours
+CO₂
+Flanders truck charge
+Emissions surcharge
+In force since 1 July 2026
+
+--- slide 14 ---
+European Electronic Toll Service
+01
+USER
+Chooses a participating provider
+02
+EETS PROVIDER
+Manages the account and settlement
+03
+TOLL CHARGER
+Applies the local charging scheme
+
+--- slide 15 ---
+One character, a different account
+AB12 CDE
+AB12 GDE
+Should the system issue a penalty automatically?
+Review the image, confidence, time, location and payment record.
+
+--- slide 16 ---
+02
+Mobility as
+a Service
+The connection between the modes matters
+
+--- slide 17 ---
+A complete journey crosses several services
+Home. Walking. Public transport. A shared vehicle. Destination.
+
+--- slide 18 ---
+The MaaS service
+01
+PLAN
+A feasible route
+02
+BOOK
+An available service
+03
+PAY
+A valid ticket
+04
+ADAPT
+Help after disruption
+
+--- slide 19 ---
+Waiting can change the whole journey
+
+--- slide 20 ---
+Degrees of integration
+01
+Information
+Several modes in one planner
+02
+Transactions
+Booking and payment
+03
+Service offer
+Bundles or consolidated accounts
+04
+Public goals
+Incentives aligned with mobility policy
+
+--- slide 21 ---
+MaaS requires agreements between actors
+MaaS
+PLATFORM
+OPERATORS
+Transport and availability
+AUTHORITY
+Public goals and access rules
+TRAVELLER
+Needs and preferences
+PAYMENT / SUPPORT
+Settlement and disruption handling
+
+--- slide 22 ---
+Three ways to pay for mobility
+01
+PER TRIP
+Pay as you go
+02
+PER MONTH
+A subscription or bundle
+03
+WORK BUDGET
+An employer mobility account
+
+--- slide 23 ---
+Example mobility packages
+Pay as you go
+€0
+/ month
+City transit
+€2.50 / trip
+Train
+€4.00 / trip
+Bike/scooter
+€0.20 / min
+Shared car
+€0.40 / min
+City
+€90
+/ month
+City transit
+Unlimited
+Train
+€4.00 / trip
+Bike/scooter
+120 min
+Shared car
+€0.40 / min
+Connect
+€150
+/ month
+City transit
+Unlimited
+Train
+Unlimited
+Bike/scooter
+240 min
+Shared car
+€0.40 / min
+Complete
+€210
+/ month
+City transit
+Unlimited
+Train
+Unlimited
+Bike/scooter
+240 min
+Shared car
+200 min
+
+--- slide 24 ---
+Multimodal journeys to campus
+Time / PAYG fare
+A
+Walk
+5 min
+Bus
+15 min
+Tram
+18 min
+Walk
+7 min
+45 min
+€2.50
+B
+Bike
+10 min
+Train
+18 min
+Walk
+4 min
+32 min
+€6.00
+C
+Shared car
+15 min
+Train
+18 min
+Walk
+4 min
+37 min
+€10.00
+D
+Metro
+20 min
+Scooter
+8 min
+Walk
+5 min
+33 min
+€4.10
+
+--- slide 25 ---
+Journey choice with the Connect package
+
+--- slide 26 ---
+Floya: integration and operating costs
+31.12.2026
+Announced end of the Brussels Floya app
+
+--- slide 27 ---
+Downloads or transport outcomes?
+10,000
+downloads
+What would prove that the service improved mobility?
+Travel time, reliable connections, fair access, car kilometres and operating cost.
+
+--- slide 28 ---
+03
+Vehicle-to-
+infrastructure
+The road can send useful information to a vehicle
+
+--- slide 29 ---
+The connected intersection
+Roadside unit. Signal controller. Vehicles. Trusted messages.
+
+--- slide 30 ---
+Direct and network links
+DIRECT
+Vehicle ↔ roadside unit
+Nearby exchange on a compatible radio link
+NETWORK
+Vehicle ↔ network ↔ service
+Wider-area exchange through an operator network
+
+--- slide 31 ---
+Messages carry different information
+CAM
+The sending station’s state
+DENM
+An event or hazardous condition
+SPATEM + MAPEM
+Signal timing and intersection geometry
+CPM
+Objects perceived by another station
+
+--- slide 32 ---
+A signal message must match the right lane
+INTERSECTION + LANE
+MAPEM identifies the geometry and allowed connections
+SIGNAL GROUP
+The lane connection points to the relevant movement
+STATE + TIMING
+SPATEM describes that movement, with timing uncertainty
+VALIDITY
+Check age, position and intended turn before using it
+
+--- slide 33 ---
+Arriving during green
+
+--- slide 34 ---
+Signal advice: arrival relative to green
+150 m to the stop line
+0
+5
+10
+15
+18
+20
+25
+Time (s)
+RED
+GREEN
+from 18 s
+36 km/h
+10 m/s
+150 ÷ 10 = 15 s
+15 s
+Before green
+27 km/h
+7.5 m/s
+150 ÷ 7.5 = 20 s
+20 s
+Green
+
+--- slide 35 ---
+A bus can request signal priority
+01
+REQUEST
+A permitted vehicle asks for priority
+02
+EVALUATE
+The controller checks the rules
+03
+GRANT OR REFUSE
+Conflicting movements remain protected
+
+--- slide 36 ---
+Operational C-ITS in Europe
+525
+Operational roadside units on the Austrian motorway network
+at the end of 2025
+
+--- slide 37 ---
+The mobile network disappears
+NO
+COVERAGE
+Which functions might still work through a direct local link?
+Suitable direct links may still exchange local messages. Network services may be unavailable.
+
+--- slide 38 ---
+04
+Vehicle-to-
+vehicle
+Vehicles can share what another driver cannot see
+
+--- slide 39 ---
+Awareness beyond direct sight
+A building can block sight while a suitable radio link still carries a warning.
+
+--- slide 40 ---
+Information, warning and control
+01
+SHARE
+A station reports its state or event
+02
+CHECK
+Freshness, plausibility and relevance
+03
+ACT
+Warn the driver or support a validated function
+
+--- slide 41 ---
+Braking: the value of earlier response
+
+--- slide 42 ---
+Cooperative adaptive cruise control
+Local sensors measure gaps. Shared motion information can support coordinated following.
+
+--- slide 43 ---
+Neighbours keep changing
+Sparse traffic can break links. Dense traffic can load the radio channel.
+
+--- slide 44 ---
+Radio families are not automatically compatible
+ITS-G5
+DIRECT LINK
+IEEE 802.11-based access
+KEY DISTINCTION
+A deployed European access family
+LTE-V2X
+DIRECT LINK
+LTE sidelink / PC5
+KEY DISTINCTION
+Direct V2X began in Release 14
+NR-V2X
+DIRECT LINK
+New Radio sidelink
+KEY DISTINCTION
+NR sidelink began in Release 16
+
+--- slide 45 ---
+The name DSRC needs context
+5.8
+GHz: European tolling
+CEN DSRC
+Tolling OBU and roadside reader
+5.9
+GHz band: cooperative ITS
+ITS-G5 / safety communication context
+Terminology varies by region
+
+--- slide 46 ---
+Distance travelled at 25 m/s
+
+--- slide 47 ---
+Message age rises between updates
+
+--- slide 48 ---
+A valid signature can carry wrong data
+01
+AUTHENTIC?
+Who is authorised to send it?
+02
+PLAUSIBLE?
+Does it agree with other evidence?
+03
+PRIVATE?
+How much tracking does it enable?
+
+--- slide 49 ---
+05
+UAVs in
+transportation
+An aerial view becomes useful evidence
+
+--- slide 50 ---
+The aerial view
+Traffic monitoring, incident response and inspection use different mission designs.
+
+--- slide 51 ---
+Video needs calibration before measurement
+STABILISE
+Correct camera motion
+TRACK
+Link vehicle observations
+GEOREFERENCE
+Map pixels to metres
+VALIDATE
+Check reference measurements
+
+--- slide 52 ---
+Road measurements after image calibration
+600 px = 30 m
+t = 0 s
+t = 2 s
+2400 px = 120 m
+1  SCALE
+120 m ÷ 2400 px
+0.05 m/px
+2  DISTANCE
+600 px × 0.05
+30 m
+3  SPEED
+30 m ÷ 2 s
+15 m/s × 3.6
+54 km/h
+
+--- slide 53 ---
+Observations become trajectories
+
+--- slide 54 ---
+A speed estimate with visible units
+30 m ÷ 2 s
+15 m/s = 54 km/h
+Reference: 52 km/h
+Absolute error: 2 km/h
+
+--- slide 55 ---
+Short intervals amplify position error
+Speed-error bound at ±0.5 m position error (km/h)
+
+--- slide 56 ---
+Crash scene documentation
+Capture the scene. Establish scale. Combine the evidence.
+
+--- slide 57 ---
+Infrastructure inspection
+A visible anomaly needs an engineering interpretation.
+
+--- slide 58 ---
+Several drones need a coordinated mission
+01
+TASK
+Area, timing and image quality
+02
+ASSIGN
+Payload, battery and availability
+03
+HAND OVER
+Continuity and overlap
+04
+ADAPT
+Lost link, low energy or new restriction
+
+--- slide 59 ---
+EU operations follow the mission risk
+01
+OPEN
+Within open-category limits
+VLOS, normally within 120 m
+02
+SPECIFIC
+Outside open-category limits
+An appropriate authorisation route
+03
+CERTIFIED
+Highest-risk operations
+Certification and licensing as required
+
+--- slide 60 ---
+The mission must remain feasible
+01
+AIRCRAFT
+Energy reserve and weather limits
+02
+OPERATION
+Airspace, people and contingencies
+03
+EVIDENCE
+Calibration, privacy and data security
+
+--- slide 61 ---
+UAVs for human transport and their challenges
+Passenger UAV: no pilot on board. Piloted eVTOL air taxis are a separate case.
+SAFE FLIGHT
+Redundancy and safe landing
+ENERGY
+Payload, reserve and weather
+OPERATIONS
+Vertiports, charging, airspace
+ACCEPTANCE
+Noise, cost and public trust
+
+--- slide 62 ---
+An incident near campus
+A CRASH.
+A BLOCKED BUS ROUTE.
+What should each system do next?
+Observe and verify. Warn approaching traffic. Update travel options. Reconcile any charging dispute.
+
+--- slide 63 ---
+Five technologies, different outputs
+Useful output
+Next decision
+AVI / tolling
+Validated passage
+Apply or review a charge
+MaaS
+Feasible journey
+Choose and support travel
+V2I
+Road / signal information
+Advise or prioritise
+V2V
+Vehicle state or event
+Warn or support control
+UAV
+Scene / trajectory evidence
+Assess the transport problem
+
+--- slide 64 ---
+Questions to retain
+01
+IDENTITY
+Which identifier is this?
+02
+JOURNEY
+Can the traveller complete the trip?
+03
+COOPERATION
+Who needs this information now?

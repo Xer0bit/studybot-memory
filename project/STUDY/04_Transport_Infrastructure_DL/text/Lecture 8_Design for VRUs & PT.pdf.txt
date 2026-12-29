@@ -1,0 +1,1189 @@
+Transport Infrastructure – 4326
+   Design for vulnerable road users and public transport
+                     Mr. Brent Peters
+
+
+
+
+                                                           1
+Content
+1. Vulnerable road users (VRUs)
+2. Infrastructure for pedestrians and persons with reduced
+   mobility/orientation
+3. Infrastructure for cyclists
+4. Infrastructure for PTWs
+5. Infrastructure for public transport
+  • Bus stop types
+  • Bus stop dimensions
+  • Pedestrian & cyclist facilities at bus stops
+  • Appearance of bus stops
+
+                                                             2
+Vulnerable road users (VRUs)
+Vulnerable road users
+• VRUs = “Non-motorized road users, such as pedestrians and cyclists as well as
+  motorcyclists and persons with disabilities or reduced mobility and orientation”.
+
+They are characterized by:
+• Unprotected state
+   • No protective shell (as in cars)
+   • Large mass difference (between them and cars)
+
+• (Restricted) task capability:
+   • Due to inexperience (children)
+   • Due to declining task capability (elderly)
+   • Due to physical vulnerability (elderly)
+   • Due to disabilities (vision-impaired people, wheelchair users, …)
+
+
+                                                                                      4
+Infrastructure for pedestrians and persons
+with reduced mobility/orientation
+                      Free space for pedestrians
+                      • Free space > 1.80 m width
+                                   • Not possible? At least 1.50 m width
+                                   • Depends on intensity: higher intensities ->
+                                     wider free space
+
+                      • Height > 2.10 m
+
+                      • Local narrow sections
+                                   • Point narrowing (= at most 1,20 meters in
+                                     length): minimal free space > 1 m width
+                                   • Line narrowing (= at most 10 meters in length):
+                                     minimal free space > 1,20 m width
+                                   • Measure the usable width
+
+                                                                                                                                               6
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Obstacles
+                      Priority rules for placement of obstacles:
+                      • Never on the walking routes
+                      • Column-shaped, vertical up until the ground
+                      • “Hanging” obstacles: provide border of 15-20cm of similar size to the obstacle
+                      • Mark obstacles with strip of different pavement 60cm around the obstacle
+
+                      > 80cm in height
+
+                      Contrasting colors (at least at eye height (1.60 m) and hip height (0.80 m)
+
+                      Ensure a continuous walking route
+
+                      Pay attention to “semi-permanent” and “loose” obstacles!
+                      • Confusing for vision-restricted pedestrians
+                                                                                                                                            7
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica.
+                      Walking surface
+                      Characteristics of walking surfaces:
+                      • Flat/Smooth
+                      • Continuous
+                      • Grates outside of the walking route
+                                   • Otherwise: max width of slit = 2 cm
+                                   • Slit perpendicular to walking route
+                                   • Mesh max. 2x2 cm
+                      • Solid and durable surface
+                      • Rough in all circumstances, even wet/icy weather
+                      • Recommended: walking surface in light colors
+                                                                                                                                               8
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Route guidance: natural
+                      guidelines
+                      • Natural guidelines:
+                                   • Obstacle free
+                                   • Straight and continuous
+                                   • Interruptions <3m crossed with training
+                                   • Continuous route + artificial guidelines
+                                     if necessary)
+                                   • Follows most simple trajectory with as
+                                     few conflict points as possible
+
+
+
+
+                                                                                                                                               9
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Route guidance: artificial
+                      guidelines
+                      3 types:
+                      • Guidelines
+                                   •     Ridge profile
+                                   •     Point the way
+                                   •     Perpendicular to each other
+                                   •     Never across road, bike path, tracks
+                                   •     Present when interruption >3m, overlap of 1,2m with natural guideline
+                      • Warning markings
+                                   •     Studded profile
+                                   •     Warns for danger (crossings, staircases, …)
+                                   •     Perpendicular to guideline
+                                   •     As wide as the danger zone, minimally 1,8m
+                      • Information markings
+                                   • Rubbery texture
+                                   • Indicates change of direction or branching of guidelines
+                                   • Indicate entrance of bus, building
+
+                                                                                                                                               10
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Height differences
+                      • As few as possible!
+                      • Avoid thresholds!
+                                   • Max. threshold = 2 cm in height, slope of 45°
+                      • Unavoidable?
+                                   • Height difference 2 – 18 cm: provide a slope
+                                   • > 18 cm: combine slope and stairs OR an elevator and stairs
+                      • Slopes:
+                                   • Allowed slope percentage depends on height difference (preferably <
+                                     5%)
+                                   • Cant < 2%
+                      • Curb ramps:
+                                   • Width > 1.20 m
+                                   • Avoid obstacles at curb ramps
+                                   • Avoid drainage features at curb ramps
+                      • Access to buildings should avoid thresholds
+
+                                                                                                                                               11
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Staircases
+                      Form:
+                      •      Dimensions:
+                                • Max. 18 cm tall steps
+                                • Min. 23 cm deep steps
+                      •      After 16 steps -> horizontal plane of >90 cm deep
+                      •      No turns
+                      •      No gaps or overhang in the steps
+                      •      Step angle: 15°                                                                                                   Warning markings
+
+                      Markings:
+                                                                                                                                                                  Small wall
+                      •      Warnings across the entire width of the stairs
+                                                                                                                                                                  Handrail
+                      •      Contrasting strips on first and last step:                                                                                           Staircase
+                               • Horizontally and vertically
+                               • Also on horizontal ‘resting’ planes
+                               • Continuous and consistent coloring, but no fluorescent or red!
+                      Handrails:
+                      •      On both sides of the staircase, from top to bottom
+                      •      >1m width between handrails
+
+
+                      + mirrors if oversight on top/bottom of staircase is bad
+
+                                                                                                                                                                               12
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Slopes
+                      Max. 10 m long
+                      Free rotation space at the bottom and top
+                      • 1,5 m x 1,5 m
+                      Join slopes with resting spaces of 1,5 m long
+                      Height difference > 10 cm -> provide 5 cm borders
+                      Height difference > 25 cm -> provide handrails
+                      Free space between handrails > 1,2 m          Height Difference                                                                       Max Slope %
+                                                                                                                                               < 10 cm      10%
+                      Contrasting strips:
+                                                                                                                                               10 – 25 cm   8,3%
+                      • At top and bottom
+                                                                                                                                               25 – 35 cm   7%
+                      • > 7 cm wide
+                                                                                                                                               35 – 50 cm   6,25%
+                      • Also at resting spaces
+                                                                                                                                               > 50 cm      5%
+                                                                                                                                                                          13
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Handrails
+                      Applied at both sides of staircase/slope!
+                      Preferably two sets (double handrails)
+                      Heights:
+                      •      At staircases:
+                                   •     Upper handrail at 90 cm height
+                                   •     Lower handrail at 65 cm height
+                      •      At slopes:
+                                   •     Upper handrail at 100 cm height
+                                   •     Lower handrail at 70-75 cm height
+                      Shape:
+                      •      Round, 4-5 cm diameter
+                      •      6 cm between handrail and wall
+                      •      Attachment points should not interrupt a hand following along the handrail
+                      •      Continues at resting spaces and 40 cm before/after staircase/slope
+                      •      Always bends towards the ground/wall
+                      Contrasting color
+                      Length ensures nobody can fall next to the guardrail
+
+
+
+                                                                                                                                               14
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Pedestrian crossing placement
+                      Follows logical walking routes (e.g., as close to the intersection
+                      as possible)
+                      EXCEPT (for safety reasons):
+                      • If the crossing can be shorter
+                      • At consecutive branches with a crossing, to provide space for
+                        raised sidewalk (prevents vehicles from driving onto it)
+                      • If an appropriate speed bump/local median is present
+                      • If placement would prevent a vehicle to see oncoming traffic
+                      • At schools
+                      Perpendicular to the carriageway
+                      Ensure visibility for motorized traffic and pedestrians
+                      Max. distance: 7m
+
+
+
+                                                                                                                                               15
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Unmarked pedestrian crossings
+                      Curb ramps at logical walking routes
+                      Why? Zone 30!
+                      Presence of VRUs by definition
+                      • Marked crossing is obligatory to use -> only
+                        use them sparingly (e.g., school zones)
+
+                      Types:
+                                   • Crossable median
+                                   • Sidewalk protrusion
+                                   • Carriageway narrowing
+                                   • Exit construction
+                                   • Speed breaker
+                                   • Other material strip
+
+                                                                                                                                               16
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Marked (“zebra”) pedestrian
+                      crossings
+                      Decision to use based on…
+                      • Sight
+                      • Waiting time
+                      • # pedestrians
+
+                      <2m space between carriageway and bike path ->
+                      pedestrian crossing across bike path
+
+                      At tram tracks…
+                      • If track on carriageway: always protect with traffic
+                        lights
+                      • Avoid if tracks are separate from carriageway
+                      • Always warn pedestrians for the presence of a tram
+
+                                                                                                                                               17
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Pedestrian crossings with traffic
+                      lights
+                      Avoid conflicts between crossing pedestrians and turning traffic
+                      Green for pedestrians:
+                      • Automatic green for pedestrians in the built-up area
+                      • Green on request for pedestrians outside of the built-up area
+                      (Conduits for) crossing rattles:
+                      • At automatic green:
+                                   • Continuous sound
+                                   • No confusion with other sounds
+                                   • Noise complaints? Adapt sound to environment or use a crossing rattle on
+                                     request
+                      • At green on request:
+                                   • Combine rattle and green on request in 1 button
+                      • At rattle on request:
+                                   • Activates at light touch
+                                   • At height 0,90 – 1,20 m
+                                   • Accessible at warning markings
+
+
+                                                                                                                                               18
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Grade-separated pedestrian
+                      crossings
+                      • Grade-separated crossing physically separates pedestrians and
+                        motorized traffic
+                      • Follow all previous guidelines
+                      • Ensure grade-separated crossings follow the logical walking
+                        route
+                      • Avoid strong light contrasts
+                      • Ensure in a tunnel proper oversight on the other side
+
+
+
+                                                                                                                                               19
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Guidance for vision-impaired
+                      people at pedestrian crossings
+                      Warning markings:
+                      • Perpendicular to crossing axis
+                      • 35-45 cm from sidewalk border
+                      • >1,80 m, across entire width of crossing
+                                   • Alternative: curb ramp next to warning marking
+                                   • When crossing a bike path: warning marking = 60 x 60
+                                     cm
+                      • Prefab curb ramp -> warning markings directly
+                        behind it
+                      Guidelines:
+                      • 60 cm wide
+                      • Perpendicular to warning marking
+                      • Parallel to crossing axis
+                                   • Exceptions possible for safety reasons
+                      • Perpendicular or parallel to nearby natural
+                        guidelines
+
+                                                                                                                                               20
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Guidance for vision-impaired
+                      people at pedestrian crossings
+
+
+
+
+                                                                                                                                               21
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Street furniture: resting points
+                      Placement:
+                      • <500 m between resting points
+                                   • At pedestrian hot spots: <100 m
+                                   • Also after >5% slops
+                      • Outside of walking route
+                      • Directly accessible
+                      Form:
+                      • Armrests
+                      • Seating height at 50 cm
+                      • Straight seat
+                      • No rough material or sharp corners
+
+                                                                                                                                               22
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Street furniture: operable
+                      furniture
+                      = trash cans, ATMs, parking meters, …
+                      • Always outside of walking route and
+                        natural guideline
+                      • Directly accessible without thresholds
+                      • Visible from a distance
+                      • Function immediately clear
+                      • Free space (1,5m x 1,5m) in front
+                      • 50 cm from inner corner or sidewalk
+                        edge
+                      • Control panel at height 90-120cm
+                      • “Reaching” elements at height 40-
+                        140cm
+
+
+                                                                                                                                               23
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Street furniture: information
+                      provision
+                      Placement
+                      • Logical place
+                      • Clearly visible
+                      • Accessible without thresholds
+
+                      Readability
+                      • Contrast between characters and background
+                      • Non-transparent, matte surface, no photos as background
+
+                      Message
+                      • Only most important information
+                      • Clear, concise, without technical language
+                      • Identical information available via other means
+
+
+                                                                                                                                               24
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+                      Street furniture: lighting
+                      • Difference in lighting level < factor 3
+                      • Avoid reflections and shadow spots
+                      • Avoid blinding
+                      Preferred lighting strength depends on
+                      usage
+                      • Orientation in public space: > 10 lux
+                        on walking surface
+                      • Marker lighting in public space: > 50
+                        lux on walking surface
+
+                                                                                                                                               25
+Agentschap Wegen en Verkeer. (2010, mei). Vademecum: Toegankelijk publiek domein [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica   .
+Infrastructure for cyclists
+                       Dimensions of the cyclist
+                                                                                                                                                       Note: exceptions exist!
+                                                                                                                                                       • Longer (e.g. cargo bikes)
+                                                                                                                                                       • Wider (e.g. bicycles pulling trailers)
+                                                                                                                                                       • Faster (e.g. electric bikes, speed pedelecs)
+                                                                                                                                                       • Heavier (e.g. speed pedelecs, mopeds)
+                                                                                                    Eye Height
+
+
+
+
+                                                                                                                                                       Seating Height
+
+
+
+
+                                                                                                                                                                                                        27
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Decision table for cycling
+                       infrastructure
+     Speed                                      Default                                                                                                Recommended alternative if…
+     ≤30 km/h                                   Mixed traffic                                                                                          •   Street is part of an important cycling   Cycle street
+                                                                                                                                                           route
+                                                                                                                                                       •   Bicycle intensity ≥ 500/day
+                                                                                                                                                       •   Motorized traffic ≤ 1000 pce/day
+                                                                                                                                                       •   No through traffic
+
+
+                                                                                                                                                       Motorized traffic:                           Raised adjacent one-directional cycle
+                                                                                                                                                       • ≥ 3500 pce/day                             path
+                                                                                                                                                       • OR < 2500-3500 pce/day where share
+                                                                                                                                                         of truck and bus traffic > 10%
+
+
+     50 km/h                                    Raised adjacent one-directional cycle path                                                             Motorized traffic:                           Mixed traffic
+                                                                                                                                                       • < 2500-3500 pce/day where share of
+                                                                                                                                                         truck and bus traffic < 10%
+
+
+
+     70 km/h                                    Separate one- or two-directional cycle path                                                            N/A
+
+
+
+                                                                                                                                                                                                                               28
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Decision table for intersections
+                                                                                      Access road                                                 Collector road       Interlocal road       Regional road
+                         Local cycling route                                          Priority rule                                               Priority rule        Priority rule
+
+                                                                                                                                                                       High bicycle/motorized traffic intensities
+                                                                                                                                                                       -> other solutions are possible
+                         Main cycling route                                           Priority rule                                               Priority rule        In order of preference:
+                                                                                                                                                                       1. Traffic signals
+                                                                                                                                                                       2. Crossing with center island
+                                                                                                                                                                       3. Priority rule
+
+                                                                                                                                                                       High bicycle/motorized traffic intensities
+                                                                                                                                                                       -> grade-separated
+                         Cycling highway                                              Priority rule                                               Grade-separated      Grade-separated or traffic signals
+                                                                                                                                                  or traffic signals
+
+
+                                                                                                                                                                                                              29
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+Widths
+Type                         Expected amount of cyclists   Default width (m)
+                             at the busiest hour
+One-directional cycle path   0-250                         ≥ 2.00
+                             >250                          ≥ 3.00
+Two-directional cycle path   0-250                         ≥ 3.00
+                             >250                          ≥ 4.00
+Cycling highway              0-500                         ≥ 4.00
+                             >500                          ≥ 6.00
+
+
+
+
+                                                                               30
+                       Shy distance
+                       = Distance a cyclist keeps to obstacles, edges, hedges, …
+                       Measured from the cycle path’s edge: should not overlap with the
+                       cycle path!
+                       • 25cm to edges & small height differences
+                       • 50cm to singular objects (traffic signs, lighting poles, …)
+                       • 50cm to greenery (trees, hedges)
+                                    • Keep in mind that plants may become wider as they grow/bloom!
+                       • 75cm to walls, deep ditches or vehicles
+
+
+                                                                                                                                                       31
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Curve radii and curve widening
+                       Type of curve radius (depending on the situation)                                                                               Cant
+                                                                                                                                                       2%          5%
+                       Default curve radius                                                                                                            15.00m      13.00m
+                       • At local obstacles (e.g.                                                                                                      2 x 0.15m   2 x 0.18m
+                         at public transport
+                         stops)
+                       • At connections to a
+                         cycling highway
+                       Curve widening
+                       Comfort curve radius                                                                                                            33.00m      29.00m
+                       • At cycling highways                                                                                                           2 x 0.08m   2 x 0.10m
+                       Curve widening
+                       (min.) Radius at                                                                                                                ≥ 4.00m     N/A
+                       intersections and                                                                                                               2 x 0.45m
+                       crossings
+                       Curve widening
+
+                                                                                                                                                                               32
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Slopes
+                       Natural slopes:
+                       • Slope percentage ≤ slope percentage for motorized traffic
+                       • Raise/lower cycle path if necessary
+
+                       Artificial slopes:
+                       • Avoid as much as possible
+                       • Clearance height = 2.50m
+
+
+                                                                                                                                                       33
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Slopes
+                       Additional concerns:
+                       • Steep slope across
+                         short distance is more
+                         acceptable
+
+
+
+
+                                                                                                                            Average slope percentage (%)
+                                                                                                                                                                                           Do not use
+                       • Don’t use long slopes
+                         (put flat “resting”
+                         surfaces in between)
+                                                                                                                                                                              Useable
+                       • Cyclists swerve more
+                         when going uphill ->
+                         wider cycle path                                                                                                                              Good
+
+                       • Curves in downward                                                                                                                Excellent
+                         slopes need to be
+                         wider (higher speeds)
+                                                                                                                                                                                        Height difference
+
+
+                                                                                                                                                                                                            34
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Materials
+                                                               Asphalt                                                 Cement-concrete                 Concrete prefab           Tile elements                Semi-pavement
+                                                                                                                                                       elements
+                                         Flatness              Recommended                                             Seams after some time           Seams between elements    Local sagging possible       Local sagging possible
+
+                                         Lifespan              20 years                                                30 years                        Generally long            10-15 years                  <10 years
+
+                                 Maintenance                   Easy, often only top                                    Repairs need to happen          Elements can be removed   Attention for street layer   Intensive, sensitive to
+                                                               layer needs replacement                                 across entire length and        for maintenance                                        motorized traffic and rain
+                                                                                                                       thickness
+                        Carrying capacity                      Improved with concrete                                                                                            Concrete tiles: improved     Use stone chipping
+                                                               stone chipping                                                                                                    with lean concrete           foundation
+                                                               foundation                                                                                                        foundation
+                                 Construction                  With machines                                           With machines, though           With machines
+                                                                                                                       more sensitive to damage
+                                                                                                                       since it takes longer to
+                                                                                                                       harden
+                                  Vibration                    8.05 – 6.34 depending                                   6.12 – 3.81 depending on                                  4.25 – 3.70 depending on
+                              comfort (0-10)                   on age                                                  age                                                       age
+                                               Color           Can be colored                                          Can be colored, but             Can be colored            Restricted by choice of      Restricted due to choice
+                                                                                                                       across entire length and                                  granulates                   of material
+                                                                                                                       thickness
+
+
+                                                                                                                                                                                                                           35
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+                       Color
+                       • Usage depends on type of infrastructure
+                    Infrastructure                                                                         Color
+                    Raised adjacent cycle path                                                             Red for increased recognizability
+
+                    Separate cycle path                                                                    Red if increased recognizability is
+                                                                                                           needed
+                    Cycling highways & cycle streets                                                       Not needed. Red in local situations
+                                                                                                           to increase recognizability
+                    Suggested bicycle lanes                                                                Ochre yellow (never red!!)
+
+                    Reserved access roads and towing                                                       No red
+                    paths
+
+
+                       • Cyclist has priority -> continue color
+                       • Cyclist does not have priority -> interrupt color
+
+                                                                                                                                                       36
+Agentschap Wegen en Verkeer. (2022, september). Vademecum Fietsvoorzieningen: Leidraad voor kwalitatieve fietsinfrastructuur [Leidraad]. Vlaanderen.
+Infrastructure for PTWs
+                      Differences between PTWs and
+                      cars
+                      • Taking a corner: motorcyclist needs to “lean” -> risk of falling
+                        when infrastructure is damaged, wet, …
+                      • Braking distance is NOT smaller than that of cars
+                      • Field of view (FoV) is different:
+                      • Smaller FoV because of helmet
+                      • Motorcyclist tends to look downwards
+
+                                                                                                                                                                Difference in field of view between a car driver and a motorcyclist
+
+
+
+
+                                                                                                                                                                                                                       38
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Dimensions of PTWs
+                                                                                                                                                                                                      Safety margin
+                                                                                                                                                                                                      +0,2 m
+                                                        Motorcycle                                                                                                                                    Helmet
+                                                        Weight (including rider): +/- 375 kg                                                                                                          +0,1m
+                                                        Length: 2,53 m
+
+
+
+
+                                                                                                                                                                     Total height   Seating
+                                                                                                                                                                                    height
+
+
+
+
+                                                                                                                                                                                     Vehicle height
+
+
+
+                                                                                           Safety margin                  Vehicle width                     Safety margin
+
+
+
+
+                                                                                                                                                                                                                      39
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Considerations for motorcyclists
+                      in road design
+                      • Do not use interrupted curb
+                        stones or “piggybacks”: very
+                        dangerous for motorcyclists
+
+
+
+
+                      • Instead, opt for “grazing” blocks
+
+
+                                                                                                                                                                40
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Considerations for motorcyclists
+                      in road design
+                      • Use motorcyclist-friendly guardrails
+                      • Equipped with an extra shield in front of
+                        the poles of the guardrail
+                      • No shield?
+                                   • Motorcyclist can slide underneath the guardrail
+                                   • Motorcyclist can hit the poles
+
+
+
+
+                                                                                                                                                                41
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Considerations for motorcyclists
+                      in road design
+                      Poles are often used in road design, but for motorcyclists, none are safe:
+                      • Fixed pole (dangerous if too close to the carriageway and/or not visible)
+                      • Removable pole (only removed if necessary)
+                      • Breaking pole
+                                   • Breaks in a crash -> safer for car drivers
+                                   • No benefits for motorcyclists
+                      • Disappearing pole (slides into the ground)
+                                   • As solid as a fixed pole
+                                   • Slippery when slid into the ground
+                      • Spring-loaded pole (bends when hit, springs back in place)
+                                   • Can lead to injury when springing back
+                      • Illuminated pole (safer due to lighting)
+
+                                                                                                                                                                42
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Considerations for motorcyclists
+                      in road design
+                      Consider:
+                      • Use the absolute minimum of poles on main roads, regional
+                        roads and interlocal roads
+                      • Choose soft and crushable materials
+                      • Where possible, in this order:
+                                   • Strive for multifunctionality
+                                   • Protect rigid constructions
+                                   • Prefer rounded corners
+                                   • Prefer smooth finishing
+
+
+                                                                                                                                                                43
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Considerations for motorcyclists
+                      in road design
+                      Ensure the road is rough for adequate grip!
+                      • Material of the road influences grip
+                      • Permeable surfaces avoid formation of puddles
+                      • Wet/icy weather leads to slippery roads
+                      • Higher driving speed -> less grip
+                      • Tire profile (tire can also drain water)
+
+
+                      Keep in mind: all road surfaces need to be rough enough
+                      • Road markings
+                      • Bike paths and other colored areas
+                      • Sewer covers and drainage elements
+                      • Rails
+                      • Speed bumps
+                      • Wooden elements (bridges, …)
+
+
+
+                                                                                                                                                                44
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+                      Considerations for motorcyclists
+                      in road design
+                      Ensure the road is smooth! Uneven sections -> motorcyclists can lose control
+                      • Damaged road surfaces
+                      • Damage to fixed road surfaces
+                      • Damage to road edges
+                      • Swelling of foundations
+                      • Damage due to greenery
+                      • Fraying (granulates come loose)
+                      • Rutting
+                      • Rippling (where braking happens)
+                      • Potholes
+                      • Sagging
+                      • Settlement cracks
+                      • Punch-out (= crumbling of reinforced concrete at edges and seams)
+                      • Staircasing
+
+
+
+                                                                                                                                                                45
+Agentschap Wegen en Verkeer. (2008, augustus). Vademecum motorrijdersvoorzieningen [Leidraad]. Afdeling Verkeer, Wegsystemen en Telematica. Vlaamse overheid.
+Infrastructure for public transport
+Bus Stop Types
+                    Accessible stops
+                    Accessible stop = bus stop where passengers
+                    can independently get on and off a vehicle
+                    Including people with vision or mobility
+                    problems!
+                    Adheres to six principles:
+                    1. Raised platform with mountable curb
+                    2. Obstacle-free and wide platform
+                    3. Smooth, flat and slip-resistant surface
+                    4. No curbs to reach the platform, at most a
+                         slight slope
+                    5. Boarding area in rubber tiles, including
+                         guiding lines to natural guiding lines for
+                         people with vision problems
+                    6. Prevent disturbance between cyclists and
+                         waiting passengers
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 47
+toegankelijke-haltes
+                    Location of bus stops
+                    Decided based on:
+                    • Available space
+                    • Technical possibilities
+                    • Time necessary to service the stop
+                    • Service frequency
+                    • Vicinity of an intersection/roundabout
+                    • Presence of pedestrian crossings
+                    • Presence of cycling paths
+                    • Angle of stopping
+                    • Regulations
+                    • Accessibility concerns
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 48
+toegankelijke-haltes
+                    Types of bus stops
+                    Driveway stop                                                                                                                                                Bus stop bay
+                    • Bus stops on the driveway                                                                                                                                  • Bus stops in a trapezoid-shaped bay
+                    • May stop at a protruding sidewalk
+
+
+
+
+                                                                                                                    Stop
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 49
+toegankelijke-haltes
+                    Driveway stop
+                    Ideal bus stop, but only possible when
+                    speed limit is 30 km/h or 50 km/h
+                    Several advantages:
+                    • Safe stopping on the driveway
+                    • Traffic behind the bus has to slow down
+                      and stop
+                    • No issues with merging into live traffic
+                      after stopping (by definition, the bus has
+                      a free road ahead after stopping)
+                    • No illegal parking
+                    • Needs less space than a stopping bay
+                    • Protruding sidewalk provides space for
+                      bus stop infrastructure
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 50
+toegankelijke-haltes
+                    Stopping bay
+                    Only if 1 of the following is true:
+                    • Speed limit is 70 km/h or higher
+                    • Bus stop is an end- or starting point
+
+                    Disadvantages:
+                    • Bus needs to perform maneuvers
+                                 • Difficult (and potentially dangerous) in e.g. curves
+                    • Needs more space than a driveway stop
+                    • Bigger loss of potential parking spaces
+                    • Merging in busy traffic is difficult
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 51
+toegankelijke-haltes
+Infrastructure for public transport
+Bus stop dimensions
+                    Bus stop length
+                    • Normal bus (12m)                                                                                                                                           • Articulated bus (18.5m)
+
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 53
+toegankelijke-haltes
+                    Driveway stop length
+                    Dimensions:
+                    • Platform length = 1m + desired bus length + 1m
+                                 • Recommended: 1m + 18m + 1m = 20m (for articulated buses)
+                                 • 1m + 12m + 1m = 14m (for normal buses)
+                                 • 1m + 9m + 1m = 11m (for city buses)
+                    • If multiple buses stop at the same time: platform length is increased depending
+                      on the type and amount of buses
+                                                                                                                                                        Driving Direction
+
+                                                                                                                                                         Platform length
+
+
+
+                                                                                                                                                                Platform
+
+
+
+                                                                                                                                                               Sidewalk
+
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 54
+toegankelijke-haltes
+                    Stopping bay length
+                    Dimensions:
+                    • Min platform length: 12m + 25m + 8m = 45m
+                                 • Angle of entering: 13° max across 12m min
+                                 • Platform length: 25m min
+                                 • Angle of exiting: 19° max across 8m min
+                    • If multiple buses stop at the same time: platform length is increased
+                      depending on the type and amount of buses
+                                                                                                                                                             Driving direction
+
+                                                                                                                                                              Bus stop length
+                                                   Entry length                                                                                                                                                                                                Exit length
+                                                                                                                                                                       Platform length
+
+                                                              Entry angle                                                                                                                                                                        Exit angle
+                                                                                                                                  Minimal bus stop width
+
+                                                                                                                                                                                                                                                                 Minimal
+                                                                                                                                                                            Platform                                                                          platform width
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                                               55
+toegankelijke-haltes
+                    Platform height
+                    Mind the gap and the step
+                    • Gap = vertical distance between platform and bus floor
+                    • Step = horizontal distance between platform and bus floor
+
+                    Distances:
+                    • ≤2cm: Ideal
+                    • ≤5cm: Acceptable
+                    • 5cm-10cm: To be avoided
+                    • ≥10cm: Unacceptable
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 56
+toegankelijke-haltes
+                    Platform height
+                    Based on floor height of a “kneeled” bus
+                    For a driveway stop:
+                    • 18cm
+                    • Not possible? Min. 15cm
+                    For a stopping bay:
+                    • 15-16cm
+                    • Why not 18 cm? Bus bodywork would scrape across platform
+                      during maneuver
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 57
+toegankelijke-haltes
+                    Widths
+                    Width of the stopping bay itself:
+                    • Bus requires a width of at least 2.8m (not including markings,
+                      drainage, …)
+
+                    Width of the platform depends on:
+                    • Position of the ride-on plate (=retractable plate on the bus for
+                      wheelchair users)
+                    • Space taken up by the ride-on plate when folded out
+                                 • Dimensions of ride-on plate: 1.1m x 0.9m, measured from the platform edge
+                    • Maneuvering space behind the ride-on plate (min: 1.5m x 1.5m)
+                    • -> Min. platform width of 2.5m (do not place accommodation such as
+                      trash cans within this width!)
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 58
+toegankelijke-haltes
+                    Obstacles
+                    = objects NOT part of the bus stop infrastructure (traffic signs,
+                    trees, …)
+                    For a driveway stop:
+                    • No obstacles up to 4m height across the entire length of the
+                      platform in a strip of 90cm, measured from the driveway
+
+                    For a stopping bay:
+                    • No obstacles up to 4m height across the entire stopping length
+                      of the platform (=25m) in a strip of 90cm, measured from the
+                      driveway
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 59
+toegankelijke-haltes
+Infrastructure for public transport
+Pedestrian & cyclist facilities at bus stops
+                    Pedestrian crossings at driveway
+                    stops
+                           No crossing behind the bus!                                                                                                                                                     Pedestrian crossing in front of the
+                                                                                                                                                                                                           bus (overtaking the bus should be
+                    Pedestrian is invisible for opposing                                                                                                                                                              prohibited!!)
+                                   traffic
+                                                                                                                                                                                                              Pedestrian can easily see traffic
+                                                                                                                                                                                                             from the right, traffic from the left
+                                                                                                                         Driving Direction
+                                                                                                                                                                                                                has to stop behind the bus
+
+
+
+                                                                                                                                 Platform
+
+
+
+                                                                                                                                 Sidewalk
+
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                     61
+toegankelijke-haltes
+                    Pedestrian crossings at stopping
+                    bays
+                                                          Position depends on pedestrian routes
+
+                                                        No protruding sidewalk possible and no
+                                                          clear routes -> pedestrian crossing
+                                                        behind the stopping bay, as visibility for
+                                                            traffic from the left is best here
+
+
+
+
+                                                                                               Entering angle                                                                                                                                    Exiting angle
+                                                                                                                                                                                                Driving Direction
+
+
+                                                                            Sidewalk
+                                                                                                                                                                                                          Platform                                         Sidewalk
+
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                                 62
+toegankelijke-haltes
+                    Cycle paths and bus stops
+                    • Buses cannot stop on cycle paths!
+                                                                                                                                              Cycle path
+
+
+
+                                                                                                                                                Platform
+
+
+                                                                                                                                                Sidewalk
+
+
+                    • No stopping bays behind a cycle path!
+                                                                                                                                                        Cycle path
+
+
+
+
+                                                                                                                                                          Platform
+
+
+                                                                                                                                                         Sidewalk
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 63
+toegankelijke-haltes
+                    Cycle paths and bus stops
+                    • Buses can stop on suggested bicycle lanes (= not real cycle paths)
+                    • Pay attention to safety!
+
+                                                                                                          Suggested bicycle lane
+
+
+                                                                                                                        Platform
+
+                                                                                                                        Sidewalk
+
+
+                                                                                                           Suggested bicycle lane
+
+
+
+
+                                                                                                                      Platform
+
+                                                                                                                      Sidewalk
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 64
+toegankelijke-haltes
+                    Cycle paths and bus stops
+                    • Cycle path behind the bus stop:
+
+            Cycle path                                                                                                                                                                                                                           Cycle path
+                                                                                                                                    Platform
+
+                                                                                                                                  Cycle path
+
+                                                                                                                                   Sidewalk
+
+
+
+
+                                                                                                                                    Platform
+
+                                                                                                                                  Cycle path
+
+                                                                                                                                   Sidewalk
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                              65
+toegankelijke-haltes
+                    Cycle paths and bus stops
+                    • Separate cycle paths and bus stops:
+
+
+                                                                                                                                       Platform
+
+
+                                                                                                                                     Cycle path
+
+                                                                                                                                       Sidewalk
+
+
+
+
+                                                                                                                                      Platform
+
+                                                                                                                                    Cycle path
+
+                                                                                                                                     Sidewalk
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 66
+toegankelijke-haltes
+Infrastructure for public transport
+Appearance of bus stops
+                    Paving
+                    For the bus stop:
+                    • Identical to the road surface
+                    • Ideally cement-concrete (more durable than asphalt)
+                    • Asphalt: easier to repair (but: prone to rutting)
+
+                    For the platform:
+                    • Ideally continuous (a little impurity collection as possible)
+                    • Easy to modify
+                    • Differentiation by means of color use
+                    • Preference for concrete tiles (22cm x 22cm)
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 68
+toegankelijke-haltes
+                    Mountable curbs
+                    = Curb that guides the bus
+                    when stopping and departing
+                    • Bus can safely drive against
+                      the curb without damaging the
+                      wheel
+                    • Minimizes gap between bus
+                      and platform
+
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 69
+toegankelijke-haltes
+                    Tactile guidance
+                    = Guidance necessary for vision-                                                                                                                                                                                                          <- Information tile
+                    impaired people                                                                                                                                                                                                               Platform
+                    4 different types:
+                    • Natural guiding lines (buildings,                                                                                                                                                                                                        <- Warning tile
+
+                      drainage, …)
+                    • Artificial guiding lines                                                                                                                                                                                                   Cycle path
+
+                                 • Guides a person to a point of interest
+                                   (crossing, bus entry, …)
+                                                                                                                                                                                                                                                 Sidewalk
+                    • Warning tiles
+                                                                                                                                                                                                                                                                 <- Artificial
+                                                                                                                                                                                                                                                                 guiding line
+                                 • Warns a person at a dangerous point
+                                   (crossing, cycle path, …)
+                    • Information tiles
+                                 • Indicates information to a person (bus
+                                   entry, split in guiding lines, …)
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                                 70
+toegankelijke-haltes
+                    Drainage
+                    • Drainage channel: ideally not next to the curb (bus will drive
+                      onto it and splash water on waiting passengers)
+                    • Different types:
+
+
+
+
+                                                        Line drainage                                                                                       Trench drain                                                                         Integrated drain
+                                                         with grates
+
+
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                                    71
+toegankelijke-haltes
+                    Bus stop accommodation
+                    • Bus stop pole with sign
+                    • Bus stop shelter (with bus
+                      stop name)
+                    • Bench
+                    • Trash can
+                    • Bicycle parking
+                    • Lighting
+                    • Information for travelers
+                      (maps, timetable)
+                                 • Real-time?
+
+Agentschap Mobiliteit en Openbare Werken, De Lijn, & Inter – Toegankelijk Vlaanderen. (2022, October). Richtlijnen toegankelijke haltes. Vlaanderen. Retrieved from https://www.vlaanderen.be/kennisplatform-toegankelijke-haltes/richtlijnen-
+                                                                                                                                                                                                                                                 72
+toegankelijke-haltes
+Questions?
+

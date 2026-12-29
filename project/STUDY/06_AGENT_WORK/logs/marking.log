@@ -1,0 +1,45 @@
+12:43:41 === Behavioural Interventions_DL (_21005_1) — 20 folder rows known
+12:45:07     visible items: 6 | completed=5
+12:45:07     open leaves to finish: []
+12:45:11     [folder] Assignment                                    Started -> Status for Assignment: Started
+12:45:13     final: completed=5/6
+12:45:13 DONE — 1 mark attempts
+12:48:20 probe _21354_1: 29 status buttons
+12:48:20 probe target: 'Lectures' (Started)
+12:48:24 probe written; labels now: ['Status for Introduction to the course: Completed', 'Status for Lectures: Started', 'Status for Lecture 1: Introduction to transport infrastructure & road classification: Completed', 'Status for Slides: Completed', 'Status for Lecture 1_Intro to TI and Road Classification_part 1: Completed', 'Status for Lecture 1_Intro to TI and Road Classification_part 2: Completed', 'Status for Lecture 2: Alignment design & design speed: Completed', 'Status for Slides: Completed', 'Status for Lecture 2_Alignment Design & Design Speed_part 1: Completed', 'Status for Lecture 2_Alignment Design & Design Speed_part 2: Completed', 'Status for Lecture 3: Cross-section design: Completed', 'Status for Slides: Completed', 'Status for Lecture 3_Cross-section Design_part 1: Completed', 'Status for Lecture 3_Cross-section Design_part 2: Completed', 'Status for Lecture 4: Intersection design & discontinuities: Completed', 'Status for Slides: Completed', 'Status for Lecture 4_Intersection Design & Discontinuities_part 1: Completed', 'Status for Lecture 4_Intersection Design & Discontinuities_part 2: Completed', 'Status for Lecture 5: Safe infrastructure design: Completed', 'Status for Slides: Completed', 'Status for Lecture 5_Safe Infrastructure Design_part 1: Completed', 'Status for Lecture 5_Safe Infrastructure Design_part 2: Completed', 'Status for Lecture 6: Road safety analysis: Not started', 'Status for Slides: Not started', 'Status for Lecture 6_Road safety analysis: Not started', 'Status for Lecture 7: Speed management: Not started', 'Status for Slides: Not started', 'Status for Lecture 7_Speed Management_part 1: Not started', 'Status for Lecture 7_Speed Management_part 2: Not started']
+12:50:09 === Transport Infrastructure_DL
+12:50:46     visible 29 | completed 22 | to do 7: ['Lectures', 'Lecture 6: Road safety analysis', 'Slides', 'Lecture 7: Speed management', 'Slides', 'Lecture 7_Speed Management_part 1', 'Lecture 7_Speed Management_part 2']
+12:50:47     open Lectures                                       [Lectures] state=Started
+12:51:45     mark Lectures                                       Started     -> Started
+12:51:46     open Lecture 6: Road safety analysis                [Lecture 6: Road safety analysis] state=Started
+12:52:43 === Behavioural Interventions_DL
+12:53:24     visible 19 | completed 14 | to do 3: ['Example: PPT & recording', 'Example: portfolio', 'Example: accompanying note']
+12:53:24     skip container Example: PPT & recording (Ultra completes it from its children)
+12:53:24     skip container Example: portfolio (Ultra completes it from its children)
+12:53:24     skip container Example: accompanying note (Ultra completes it from its children)
+12:53:24     completed now: 0/3 attempted
+12:53:24 === Transport Infrastructure_DL
+12:54:01     visible 29 | completed 22 | to do 7: ['Lectures', 'Lecture 6: Road safety analysis', 'Slides', 'Lecture 7: Speed management', 'Slides', 'Lecture 7_Speed Management_part 1', 'Lecture 7_Speed Management_part 2']
+12:54:01     skip container Lectures (Ultra completes it from its children)
+12:54:01     skip container Lecture 6: Road safety analysis (Ultra completes it from its children)
+12:54:01     skip container Slides (Ultra completes it from its children)
+12:54:01     skip container Lecture 7: Speed management (Ultra completes it from its children)
+12:54:01     skip container Slides (Ultra completes it from its children)
+12:54:02     open Lecture 7_Speed Management_part 1              [Lecture 7_Speed Management_part 1] state=Not started
+12:55:00     mark Lecture 7_Speed Management_part 1              Not started -> Completed
+12:55:01     open Lecture 7_Speed Management_part 2              [Lecture 7_Speed Management_part 2] state=Not started
+12:55:59     mark Lecture 7_Speed Management_part 2              Not started -> Completed
+12:55:59     completed now: 2/7 attempted
+12:55:59 === Sustainable Transportation Policy_DL
+12:56:34     visible 24 | completed 21 | to do 0: []
+12:56:34     completed now: 0/0 attempted
+12:56:34 === Intelligent Solutions in Transportation_DL
+12:57:09     visible 31 | completed 29 | to do 2: ['IST_Les5', 'Work Session 4']
+12:57:10     open IST_Les5                                       [IST_Les5] state=Not started
+12:57:57     MISS IST_Les5 — row not found after open
+12:57:57     skip container Work Session 4 (Ultra completes it from its children)
+12:57:57     completed now: 0/2 attempted
+12:57:57 === Transport Modelling_DL
+12:58:42     visible 24 | completed 24 | to do 0: []
+12:58:42     completed now: 0/0 attempted
+12:58:42 DONE — 3 attempts, 2 completed

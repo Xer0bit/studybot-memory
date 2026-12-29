@@ -1,0 +1,296 @@
+Okay, so now we are talking about the next stage, which is transport mode twice, okay,
+also known as model split or trip mode twice, okay.
+So there are different names for the same thing. So whenever you see transport mode twice, trip
+mode twice or model split, that means you're talking about the third stage in the transport
+model. And obviously as the name indicates transport mode twice, what we are trying to do here is to
+find out which vehicle, which type of vehicles individuals have been actually selected in
+order to perform their trips from zone I to zone G. This is the idea of this particular stage.
+Okay, so I move on to the next slide. There are two types of model split model.
+The first one is actually known as simultaneous distribution model split, okay.
+What we mean by this simultaneous distribution model split that you are performing the two
+steps together. The distribution and model is split together in one go. So you're not talking
+about second and third stage, but you are talking about second and third stage in a combined middle,
+in a simultaneous manner. So you are distributing the trips as well as you are talking about
+in which vehicle that have been used in order to move from zone I to zone J, okay.
+So this is what we mean by simultaneous distribution model split.
+However, there is an approach which is known as a sequential distribution model split.
+And in this sequential distribution model split, what we do is we first distribute
+and then we do a model split. And for this, we have another approach which is actually as
+which is known as discrete choice model approach. To the first, we will look at what we mean by
+simultaneous distribution model split. It is the similar thing that you have studies in the
+distribution models, but how you will introduce the notion of the model split there, we will try to see
+in this set of slide. And we will also see what we mean by discrete choice model
+when we're talking about sequential distribution model split.
+Okay, so now we are actually discussing this simultaneous distribution model split.
+What we mean by the cost function in the gravity model is basically that if the travel time increases,
+the cost function values decrease, okay. But how you have actually measured this travel time,
+in the trip distribution stage, in the gravity model that we have discussed just
+before this set of slide, we have considered that it is the function which will be
+accounted for all modes that are actually traveling in the study area or will be used
+are used in the study area, okay. However, you know that for each mode, you may have a different
+travel time in order to reach from one zone to another zone. So when we are talking about
+travel time here, you are basically using an average value of all modes that are combined
+together in your in your survey area. But instead of using for all modes, you can
+for different modes as well. For example, you have in your study area,
+just two modes that are being used, okay. So the travel time for the car increases,
+the cost function value will increase or decrease differently compared to what you see in the case
+of bike. For example, for a very high value of the travel time for bike, the cost function value
+is actually giving you a very low value. That means when the travel time between the two zones is
+around 60, 70, 80 or more than those missed. And the cost function is actually giving you a very
+low value. And that is actually reflecting that very low values of the trips will be distributed
+in your gravity model between the two zones when they're actually using a bike.
+However, in case of car, you see that
+it is not that steep as compared to bike, okay. So the cost value are not decreasing
+as they are actually decreased in the case of of bike. So there is
+the cost function value are more or are greater than what you can see in the case of bike.
+So instead of using one blue curve that you can see in this particular graph, you are using
+various curves, okay. One for car, one for bike, one for bus, and then another one for any other
+mode. And then using those cost function in your trip distribution model, and then within your
+trip distribution model, you are trying to distribute trips based on each mode of which is
+you have actually considered in your study area. So in this way, this distribution and model split
+are actually modeled in a combined manner, in a simultaneous manner. We will see how.
+Okay, so this is the remark, each mode is on travel time.
+So you see here, we have, if we are actually considering two modes, car and bike,
+trip from A to B, car contains just 10 minutes, bike contains 10, 30 minutes, the cost function
+values 0.64 car and 0.10 for bike. And in this way, you may have a share as well,
+which is 85.7% for car and for 14.3% of bike. So
+okay. And in the same way, you have a bike function as well, which is different beta values.
+Okay, here it is minus 0.178 and there is one particular, another, you can say, constant that
+is actually involved in the cost function equation. Okay, so previously in the trip distribution
+slide, you have seen the cost function as exponential minus beta times the Cij. Okay,
+so this Cij is actually replaced here as travel time, so Ttij. Okay, and the beta values for
+car is 0.05, beta value for bike is 0.178 and instead of one here, which was the case in,
+that you have seen in the previous example, for car you are using 0.8 and for bike you are using
+1.5. Okay, and how you have actually made, how you have actually come across this particular
+cost function. This is based on the values of the shares. Okay, and in this way you have,
+you have tried to find out what is the, how the curve value is actually being reflected for,
+for bike and how this is actually reflected for, for car. So we will go, we will not go into the
+discussion on how we have derived this equation, but this is something in relation to the shares
+of the more that you, that you see in the, in the case of, in the, in your stability area that you
+see that how the, how many number of trips that are actually using car and how many number of trips
+that are using bike. Okay, so these values are actually being used in order to estimate
+these cost functions. Okay.
+So once the cost function for each transport mode, mode are known, we can just apply the
+classic doubly constrained updating technique in order to determine the origin destination
+matrix. Okay, so previously you have just one cost matrix, cost function matrix. Okay, now you have
+two cost function matrix because you are talking about two types of, of, of modes. Okay, and you
+apply the same procedure for, for the, for distribution. And then you will end up with
+two matrices. And it is basically representing the, the, the simultaneous application of
+distribution of, of model split. So we try to discuss one example here so that you can understand it
+more. So we have the cost function value available for car and for bike. Suppose that interzonal
+travel times equals five minutes for cars and 10 minutes for bike. Suppose further mode at the
+travel time from A to B and B to A are equal for both transport mode. So based on this assumption,
+we find out for interzonal trips, what are the cost function values because five minutes,
+we just take a look into this particular curve and find out what is the cost function value
+or use this five minute here to obtain the cost function value for car and for bike for interzonal
+trips. And what other things that are actually provided to us, which is production and attractions,
+which you can see here is the productions are hundred for zone A and the production for zone B
+is equals to 80. Attraction for A is 75 and attraction for B is 105. And what we need to
+find out is to determine the origin destination matrix for car and bike based on simultaneous
+distribution model split model. Maximum difference should be one percent.
+So what is the first step that you need to do? Okay, determine the cost function value for each
+zone pair and mode. Okay, so now you have zone A, zone B as a destination zone, zone A and zone B
+as an origin zone. But for zone A, now you have two rows, one for car, another one for bike.
+And similarly, you have car and bike here as well. Okay.
+And how you have actually find out these cost function values based on, sorry, based on this
+you know that trips from A to B is 10 minutes and it will give you the cost function values 0.62.
+And for bike it is 30 minutes and it will give you 0.10387.
+This is what is given to us that trip from A to B is the cost function values 0.623.
+And for trip to A to B from bike it is 30 minutes and it is 0.1038. So that is what you can see
+here is trip from A to B is 0.62 and trip from A to B from bike is 0.10387. So in this way you
+have find out these values. This is actually given. And this is that it is provided to you that for
+intrazonal time for zone A is five minutes and based on those five minutes you have
+find what is the value of the cost function. It is 0.7059 and 0.615984 bike. And because
+it was also mentioned in the problem that the travel times from A to B and B to
+A are equal for both transport mode. So because of this condition you just use the same values
+as you have seen here in this part of the matrix. And same value here for this part of the matrix.
+Okay so once you have developed your cost function values based on car and bike
+determine the summed cost function values. So you basically sum between car and bike.
+It will give you the another matrix in which you have just added what is the cost of car
+and what is the cost of bike. Okay add together here. And similarly you have done it this for all
+cells. You have got the summed cost function values which is whatever similar to what you
+have seen in the case of trip distribution gravity model. Okay and based on this you have
+obtained the total sum value which is 4.079. And what was your target? Total value of your
+target is 180. So what you will do 180 divided by this 4.097 as you have seen in the gravity model
+application. Last time we have in the previous slide we have just used the ratio between 180 and
+4.097 to obtain the per unit to obtain the number of trips per unit cost. And then you applied it by
+multiplying whatever is the cost value of a particular cell. Okay so 180 divided by 4.097
+multiplied by 1.32197 will give you the value for the for A. Okay you can see 180 divided by 4.09
+to get the base OD matrix. And then you multiply it by 1.3. So in this way you have actually obtained
+this this matrix base OD matrix. And this base OD matrix you see it is not giving you whatever is
+the target value so you need to perform certain iterations. So apply a doubly constrained growth
+factor model. You first find out what are the ratios AIs. PJs are equals to 1. So in the same manner
+you have performed the same iterations. And in the iteration 2 step 2 the final matrix that you
+obtain after the application of the gravity model is having a difference of 0.41 and minus 0.51.
+Okay and it is acceptable because your target was to actually read as
+one person differences. So this is the distribution matrix. Okay but at the moment it is not
+based on car and bike. So you need to perform another step.
+So your OD matrix is now this one. You also know that what is the value of the cost
+for car A2A and bike A2A. So what you need to do is apply this calculation which you can see that
+the 53.88 which is the number of trips that you have find out after the application of the gravity
+model 53.88 multiplied by 0.7059. Okay and then you divide by 0.7059 plus 0.61598.
+So you just take whatever is the ratio of the car and find out what is the value of the trips
+that are being performed between A2A by car. Okay so you use the your final OD matrix you
+use the cost function values to determine for car and for bike. So this is what it means by
+simultaneous distribution models. So what you have seen what is the difference with the gravity
+model application with just one cost matrix and the gravity model application with two cost matrix.
+So for different types of model you combine the cost you apply the same method
+that you've seen in the case of gravity model you come up with a final you can say the trip
+distribution matrix and once you have arrived at the final trip distribution matrix you again
+use the same disaggregate cost matrix based on different modes that you have conceded
+and then try to distribute for each mode. Okay so in this way you can actually perform
+this simultaneous distribution model split kind of method.
+Are there any questions in relation to to this?
+If not we move on to the next method
+which is the sequential distribution model split.
+So in the sequential distribution model split
+we use the random utility theory which provide us a kind of a family of model that are known as
+discrete choice models and these models are actually derived under the premise of a utility
+maximizing consumer theory and therefore they actually use this random utility theory.
+So in random utility theory it is assumed that an individual will drive utility from
+alternatives. So you have different sort of alternatives and you drive a particular utility
+from those alternatives by choosing an individual will choose the alternative that he or she will
+drive the highest utility from. Okay so for example if you want to travel between the two zone
+you have available with let's suppose car you are available with bus as well you are available
+with bike okay and for each different alternative that you have there is a different utility
+associated to it and which alternative will actually provide you the highest utility the
+individual will actually choose that alternative in a particular circumstances. So this is what
+it means and it is kind of like a very rational theory based on which the this discrete choice
+models are actually developed. So this is the same thing that has been actually explained here
+consider a person taking into account three alternatives for a specific trick bike bus
+and car this person car bus and bike have certain utilities you can say utility as a profit that
+the person is actually obtaining by selecting a particular alternative and this person will
+choose the alternative which gives you the highest profit or highest utility the question is how to
+compute those utilities and the the the potential of utility is basically based on different factors
+okay so it involves some person related characteristics it involves some alternative
+specific characteristics and it involves some trip related characteristics okay and what are
+the person related characteristics for example age gender income driving license okay education
+and it could be whether the individual is actually working full time or it's part time
+or a student okay so whatever the person related characteristics you can imagine
+and if you have the data available you can use those factors similarly alternative specific
+characteristics for example it is car it is very flexible mode of transport okay but if it is bus
+it is not very flexible you need to actually perform a particular trip in order to reach
+a bus stop okay so this is this is known as access part of your trip and then the bus stop
+will not reach you directly at your destination as car so again you need to alight from the bus
+at a specific point and then from that onwards to your final destination you need to walk or
+you need to use maybe bike or some other option that is available okay and also in
+in bus related trips or in public transport related trips there are there can be transfer
+points as well okay you need to change two bus in order to arrive at your destination
+and i know maybe majority of you when you are actually reaching at university you may switch
+your bus at at dosar station okay in order to reach university or you are switching your buses
+at the station point which is actually as a hub so one bus is actually there and then you
+select another bus and then you actually reach at your university so how many transfer points
+are there in your routes so this is extra time or extra cost because you need to switch between
+between the two buses so these are all alternative specific characteristics okay
+so travel time for car travel time for bus travel time for for for the for bike these these are all
+alternative specific characteristics and also the cost involved for example for bike if if you own
+a bike for a particular trip it is no cost involved but for car because you are actually consuming
+oil gasoline or for some some sort of like fuel so so that particular cost need to be included
+similarly for bus you need to pay fare okay so you also need to consider that sort of like
+specific characteristics so these are all accounted as alternative specific characteristics
+and also some of the the trip some of the characteristics are actually related to
+to trips for example the distance okay or it could be the kind of a trip that you are actually
+performing you are performing a trip for the work you are performing a trip for a shopping
+purpose you are performing a trip for for any other kind of work that is also a trip related
+characteristics okay so all these three factors person related characteristics alternative specific
+characteristics and trip related collection is part of the utility
+that you obtain from a particular alternative
+so here you can see some example of how these utility functions are actually specified for each
+mode you see here the utility of car is basically based on a constant which is
+which is actually known as alternative specific constant alpha car okay
+and then you have a coefficient that you need to estimate similar to regression analysis
+which is need to be multiplied by income variable okay and then you have
+travel time for car which is sort of like a alternative specific characteristics
+and then you have a beta of that particular variable for bus you have number of transfers
+for which you have a coefficient and also the travel time for bus so you all
+in the utility of bus you just only included the alternative specific characteristics
+and you assume that one particular utility as your reference utility okay or as your reference
+mode and you assume that the alternative specific constant is equals to zero okay
+why you need to consider for one particular alternative zero because
+because only the difference is in the utility's matter here in order to find out the probability
+that the individual will choose a particular alternative so it you do not need to measure
+the absolute values of utilities for each mode but you obtained the the relative utility for each
+mode by making one particular alternative as a reference mode okay and then this these differences
+are actually matter in order to compute the probabilities and you will see in the next
+next slide and that is why you need to consider one as a as your reference one particular
+alternative as your reference alternative okay and why it is called random utility theory because
+this is how you specify the utility of a particular alternative okay so there may be some other
+sources from which individual drives a utility and as a modular you do not know what are those other
+factors so so instead of having this utility specification you add an error term okay so
+this error term for car similarly you have an error term for bus and you have an error term for
+bike and that is known as a random component and that is why this this this this this utility is
+known as the random utility and you assume that how for for all individuals in your study area you
+assume a certain distribution of this random term and that distribution is a Gumbel distribution
+again we are not going into very detail of why we need to use this Gumbel distribution and and why
+not other sort of like distribution but this Gumbel distribution the advantage of using this
+Gumbel distribution that it will lead you any towards a formula through which you can easily
+apply this theory in order to find out the probabilities so this is how this the Gumbel
+distribution look like and for each error term you actually use this distribution okay
+so it is sort of like a probability density function if you have
+done already some statistics course you know what we mean by the probability density function so we
+assume that this error terms are distributed randomly and distributed at the Gumbel distribution
+across all individuals okay and if you assume go that particular assumption about the error term
+you can use these formula in order to find out the probability and whichever alternative will have
+we have a highest probability you the individual will actually choose that alternative okay
+so now you are just using for example if you want to calculate the probability of car
+so you have the exponential of utility of car divided by exponential of utility of car plus
+exponential utility of bus plus exponential of utility of bike in similar way if you want to
+find out the probability of bus you can use the same formula but the the utility of bus exponential
+of utility of bus will be in the numerator and all other terms in the denominator will
+remain same okay so only the numerator will change the denominator is is almost the same
+so that is why this is based on a particular case and if you want to use a j number of
+alternatives you can actually write this formula like this okay so probability that has achieved
+from alternative i is equal to the exponential of the utility of alternative i okay and the
+summation of all the exponential of utilities for your alternatives for your number of
+alternative which is going from j one to total number of your alternatives
+so the denominator will actually the same only the numerator part will will be changed
+depending on for which alternative you need to find out and this model or this equation you
+can see in the in the box is actually known as the discrete choice model but it is defined as
+a type of a discrete choice model known as multinomial logic model okay
+so there are various functional forms of the discrete choice model and the one functional
+form that you can see in this box is known as the multinomial logic model okay so
+so we now assume that this model is actually having this utility specification okay so
+we will not discuss how you can actually estimate those betas but those betas and the constants
+are actually provided to you the first thing again you need to see whether the signs are appropriate
+for example for travel time and for travel cost always the betas will come as negative because
+if the travel time increase the utility of a particular alternative will actually decrease
+income increase it may have a positive sign it may have a negative sign
+but number of transfers increase okay for example you are reaching to your university
+and there are like four or five number of transfers if you are just using a bus
+obviously you will not select that particular model because there is too much cost involved
+in transfers okay there is which is too much bundles on so that is why you have the negative
+coefficient again the travel time increase it should have a negative sign so the same theory
+applies as you have seen in the regression case that the intuition follows according to what
+sign that you see for for the betas so we have for example uh income as zero or high
+zero or one value we will use for transfer we will use no transfer which means zero
+and one transfer which is one and travel time is always in minutes say for person a has a
+high income and there is a bus transfer point on the way from origin to destination and assume
+travel times 15 minutes and 30 minutes for car and bus respectively then you can use these in the
+in the number of form to actually calculate the utilities and once you calculate the utilities
+you can calculate the probabilities according to this formula and you can clearly see that
+having a highest probability compared to any other alternatives okay
+let's add a fixed value positive or negative to all utility function in the previous example
+okay so you just add one particular fixed value five five and five you will see that
+the utilities will actually change which is seven four point five and
+and uh oops
+yes you will see that the utility has actually changed seven four point five and five
+okay but the probabilities are not changing it is the same as what you have seen in the previous
+case point six to eight point two three one and point one four zero so what does it mean
+that the probabilities do not change that means if you assume that the one alternative is zero
+the probability will and the probabilities that you obtain is is not changing the the
+the thing is that you need to understand from this is that the difference between the utility is
+important okay and this difference in the utility will actually being reflected in calculating the
+probability of car and that is what was actually mentioned here this is the reason why we can assume
+that the utility function of one alternative equals zero and this alternative is the reference
+alternative so we have finished our lecture here and we will continue doing some exercise in
+relation to that I think we have not enough time to get any questions regarding this lecture today
+but we tried to finish step distribution and part two which is the gravity model
+okay sequential distribution model is not clear what we will do is we will do one example in the
+in the exercise session and I will try to explain it further
+and and also for the transport mode choice when we discuss exercises we will try to
+to clear more concept in relation to that but you have the the lecture slide now you also go
+through that maybe it can help you further and also you have the recording available for this
+session so so you can listen to me what I have explained okay so we have already two
+minutes over for our time so I think we should close our session now and we will meet night
+thing in the next work session so thank you all for joining
+and we will the next session I am stopping the recording now

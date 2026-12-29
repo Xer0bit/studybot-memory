@@ -1,0 +1,1439 @@
+Okay, guys, we'll talk, so by the way, just the session that has been missed last week
+will be rescheduled.
+So this is a work session, it will be rescheduled for this week, somewhere this week or next
+week.
+So we'll be covering up that part as well.
+We'll try to keep the sessions interactive for the work session.
+So please make sure that you guys already have your groups.
+And I see that most of you use laptops, which is good.
+Can you see the screen like this, maybe another angle would be nicer for you.
+And we have some new comers in the class as well.
+So I think I've been notified there's a few late joiners, and they have been welcome to
+the class.
+I and I hope that you can also come in, you haven't missed much, but you will of course
+today will talk to the public transport, the public transportation system, and we'll talk
+more about it.
+So this is the first official lecture with a lot of content.
+I don't know how this will disappear, but okay.
+Good.
+So for the last session, was everything clear?
+I have seen few emails, one email from Glory, I think for the group related questions is
+everything else clear for you, how to form the groups, have you already formulated the
+groups yet?
+So I would prefer that next time when you sit in the class, especially in the work session,
+try to sit in your groups.
+And that would be very nice to also discuss today's slides a little bit text-heavy, and
+I apologize for that in advance, but we'll try to make them as I don't know, what is
+this annoying thing, if I can close it.
+Okay, so I'll try to make it as interactive as possible, but again, basic principle of
+my class is always be interactive.
+And again, there are no wrong answers, so don't be scared to say a few words, and there are
+no incorrect answers.
+Of course, I will be the judge of that, and I'll try to guide you a little bit.
+And I'll also try to help you and support you rather than making it a problem.
+So the first big question that we'll try to cover today in the today's lecture is around
+the challenges we find in public transportation.
+So public transit, I think most of us or some of us have been using quite heavily.
+Is the screen clear, is the light too much or so?
+No.
+Okay.
+So the point is how intelligent transportation systems or solutions help in improving public
+transportation.
+But the point is, as you already have defined our precursors in the last lecture, what is
+intelligent?
+It is just subjective.
+It is really application-dependent, context-dependent, city-dependent, whatever.
+In order to solve the problems with public transportation, first of all, we need to see
+what are the problems with public transportation.
+And first of all, the most important things that we have to address or we have to look
+for are the people that are the users of that mode of transportation, so passengers.
+And for passengers, there are a number of level of service parameters, variables here.
+And most important thing is cost.
+Like I can make the best public transit in the world, but if I'm charging you $20 a ride,
+maybe many people will not be happy because of course you have students, you have people
+from all classes, all social backgrounds, so it is difficult.
+Then we have travel time.
+Of course, this is important.
+If I know I cannot reach my destination at least at the same time as my own car or faster,
+I have no real motivation to take this.
+And this next to the total journey time is also important because public transit is always
+between a point A and a point B. But your house, an excuse me for my drawing might be
+looking very weird, could be very far away.
+So what is this called?
+And this could be your office space.
+What are these two points called?
+Anybody knows?
+Office.
+This is the last mile or this is the last mile?
+It depends how we are looking at it, right?
+If I'm leaving my office, this could be the first mile and this could be the last mile
+problem, right?
+So your first mile, last mile and this could be by any mode of transport.
+This makes the total journey time from my home, from my origin to my destination, which
+is the OD, this time is very, very important.
+And if the origin and destination time is already too high, higher than my car or with
+another mode of transportation, I may not take public transportation, right?
+Reliability.
+By the way, this order can change.
+This order can be based on the preferences of the individuals, the cities, the authorities.
+The context will change all of this.
+Reliability is also important.
+If I have to take a bus at 9 o'clock, the bus is there at 9 o'clock, right?
+Comfort.
+Again, this is, I guess the seats are nice and clean, they're also nice.
+Safety and security, right?
+So safety and security, safety is a broader context.
+This could be in terms of the bus itself, could be in terms of the environment itself.
+And security is in general principle of security that you should not feel endangered while
+you're inside the bus or inside the transit station.
+Do you all agree with this or you want to add on something else that you think personally
+is important for you as a user of public transit?
+Because these parameters we have to define now in order to define the countermeasures.
+So from an ITS perspective, these are data points that we will look into.
+So anything that is generated here, of course, there could be more variables as well.
+There are important data points that we need to define systems around to collect.
+Because if I don't understand your problem, I don't know how to improve it.
+In general, let alone ITS.
+So anything else you would like to add, yes?
+I think I understand that this could be your making a decision to use.
+Sometimes I find that I won't do something to confuse anyone.
+Accessibility could also be a factor, right?
+As you know, I was about to write on the widespread screen.
+But let's say accessibility is also a problem, right?
+So accessibility is also a factor that we need to focus on.
+And that could be accessibility in terms of usage.
+Accessibility in terms of ease of going to the platform.
+Accessibility in terms of easier users.
+So people who are mobility impaired, I don't like to call them disability people
+because they are, for me, mobility impaired people with the modern day technologies
+we have provided to such kind of people, they are accessed, they can go anywhere.
+But if the bus stop is not accessible, also from a utility standpoint,
+it's useless for me to use it.
+Excellent point.
+Anything else?
+I'm sure there are more factors.
+When I go next in my slide, that's the reason I don't upload the slide before the lecture.
+Because then you start reading from the slide.
+And I'm going to upload them right after the lecture.
+So anything else?
+He also mentioned the same thing.
+But I understand journey information that that could be also in one of the other factors.
+Accessibility can also cover that point.
+Nothing else, let's just move forward and we'll see what else comes in.
+So the issues with public transportation, this is not for a specific country.
+This goes for developing, developed, rich, poor, all kind of countries, cities.
+These are inherently financially cash poor.
+So they have always problems with fiscal situations.
+And usually they are subsidized from the government just to make them run from point A to point B.
+Right?
+That's why many private services came.
+They tried to compete.
+Either they died or they succeeded very well.
+And we'll talk about those factors later.
+And they're not known for innovation.
+And I put this point especially for Belgium's Delan, so Flemish bus company Delan.
+They are not known for innovation, although they have very smart people working for them or around them.
+But they are not easily adopting technology.
+And I'll give you some examples.
+Public sector dominated, of course.
+This was common.
+And just to political pressure, I like to make my votes count.
+I'm going to make sure there's an extra line.
+And of course, always strikes, poor labor relationships.
+So if you're into Belgium, if you have lived here long enough, you will learn the word Dutch word,
+talking, which means strikes.
+This is very common thing in public transit.
+On 9th of October, we have another one.
+So these things are affecting public transportation.
+But of course, the issues are not limited to this.
+Could also be poor infrastructure, poor road quality, poor whatever.
+So please think beyond what is on the slide.
+So normally, in my historical days, and this is one of the slides from the historical days,
+I used to put a lot of text.
+Now I'm trying to replace those texts with more visualization.
+So this lecture is not one of those, but you will see them in the coming days,
+where I'll put basically almost nothing and let you think and we'll talk about in the class.
+Then other, which is I nobody said to me in the briefs factor, poor public image.
+How many of you in your home country think or even in Belgium?
+Because it's not a service for me.
+And why?
+Come on guys, I'm sure.
+Do you all trust public transit?
+You always take it?
+Who said no?
+You?
+Okay, why no?
+Just to give you an understanding, there are a lot of problems.
+I'm not going to take some part in this.
+No, but this is not a right answer.
+I cannot say because I don't like it because it's not perfect for me.
+I will give you my reasons, but I want to hear from you your reasons.
+Why is it not for you?
+It could be very much different for you than for you.
+Omar, let's once again.
+Please don't blow the glass.
+Exactly.
+Societal issues, social demographic issues.
+In some parts of the world, you can have a perfect public transit service or a train
+or a tram, but you will say guys, this is for poor people, right?
+Although it's not a right word to say, but what about you?
+What do you want to say extra for your head, raise your hand as well?
+Yes, you in the pink.
+You're the only one in the pink shirt, tell me.
+In my country, for instance, we are for poor services.
+So you don't want to take it because you think it's poor service, reliability.
+Anything else?
+Yes, it's too crowded again.
+So comfort sector is the same, but yes, Gloria.
+Okay, good mental information.
+Yes, so again, service, reliability.
+Yes.
+I've seen it also, the more I go towards Far East, the more, not for me, service comes
+in, although it's very brilliant public transit services as well, of course, with few exceptions.
+So safety security, I already told those mentioned those factors as well.
+But there are some people, unfortunately, there's one person from Morocco, but that's
+also Africa.
+There were some people from Middle East and one of the previous class.
+First, my life, this is also a very interesting point, I already mentioned it here, sometimes
+you have a brilliant bus service, but to go from my home to my bus stop, I have to play
+with my life.
+So I would never take it, right?
+This is also very important, and this is a problem of mine.
+I live in Belgium, I've been living here for more than 20 years.
+For me, the biggest problem is I live in a very nice neighborhood between two big cities.
+So I live in between Luzon and this, and somewhere in order to come to Hussles, I have to, the
+first mile and the last mile connectivity is terrible.
+So the rest is perfect, but if I had to challenge that, fix that, I would never be taking a
+bus or just for the sake of reliability.
+And then this is also not market oriented, so they don't want to captivate riders, they
+don't want to capture more new users, the information to the travelers that we also
+mentioned last time, it's not on time, and this is also very important, intermodal connections,
+right?
+So if I have to go from my home, I don't know to go to A to B, maybe the A to B goes like
+this and then goes like this, right?
+So there are different transit points, transit point here, transit point here, I don't know
+how to connect, maybe I have to change the bus, maybe I have to go from a bus to a train
+to a tram.
+So the intermodality factor connections are sometimes not obvious, even if they are there.
+And then of course, marginalized by parole and low density land use patterns, so some
+areas are underutilized, undercovered, some areas are utilized and covered more, safety
+concerns, security concerns, and so on and so forth.
+So there are more and more and more things that we've been focusing on.
+So the challenge is we need to create more efficient cost oriented and effective service
+oriented transit system, this is in the perfect world, but how can we use ITS to say do this
+and by doing this also to save money and improve service.
+Any general ideas, and we discussed this in the first class as well, we will learn about
+them a little bit, these ideas could range from improved in payment, improved in sharing
+information or getting information, improved in accessibility, improvement in whatever.
+So, and nobody mentioned this to me the first time.
+So what the biggest problem I feel when we consider the bus service, especially because
+now we're talking about bus, let's take example of Hussle, a tram will be coming here soon.
+But there are other things could apply for a city with transit systems like metro and
+trams, but let's take bus for now.
+So the biggest problem that I had or still have in many parts of the public transportation
+system for buses is where are my buses, where is the bus right now, right?
+So in the early days, if you have use, as you can think about your own country as well,
+you have a schedule that says 9 a.m.
+there will be a bus, but where is the bus right now?
+Is it five minutes away?
+Is it 10 minutes away?
+Is it 20 minutes away?
+Is it never going to come because there has a broken something?
+So this decision is important to leave from your origin.
+Let's say this is the origin to your destination or widespread zone.
+So this decision will depend on if I have to leave an hour before to catch my bus or
+I have to leave three minutes before the bus is about to reach and I'm walking this is
+one minute, right?
+You optimize your time.
+Then somebody said too many people.
+And I think it's a good point.
+How many people are riding the bus?
+Then are they, where are they getting on the bus and getting off the bus?
+So boarding and alighting.
+This is very important information to know, right?
+If I know this, I can, and in the early days of travelling from station of Hussle to
+Kippenbeek campus, could mean or vice versa, could mean getting squished in between.
+And I'm a big guy, getting squished in between a lot of students.
+I mean, literally a lot.
+So it was very uncomfortable.
+By switching my schedule to five minutes later, I could be in a sitting in a
+comfortable chair with nobody around me.
+So these things will make your decisions different.
+And then also the traffic conditions.
+If the traffic conditions are bad, okay, I don't need to take the bus now.
+Maybe I have to take a train or a taxi because maybe something happened on the
+road network.
+We don't know, right?
+So to improve this, all of this I'm looking at as a piece of information that I can
+look into, to current, to study the current situation, to see what is right now in
+the situation, and what can I do to improve that?
+So bus companies are also coping over the two stages and there are few basic
+operations of a bus company.
+Anybody knows about what is headway keeping?
+This is an anti-door to bus bunching.
+I already gave you some examples.
+Bus bunching is a lot of buses together.
+What is headway keeping?
+Yes.
+So it means you keep, maintain a certain time or interval between two buses, going
+from the same origin to the same destination.
+Because if there are 20 buses at a point, there was only five users and there were
+only one bus at a time when there was 20 users makes a big difference, right?
+So this was the basic operation to help improve the level of service and then provide
+arrival, all-time arrival information, so arrival information time to the passengers
+and provide routing information to the passengers.
+So how do you get it?
+I mean, basically information like how do you get from here to there based on the
+system, information provided to the system?
+So this is the basic principle.
+How did they did that or how they do that in many parts of the world really varies?
+Sometimes this information is real time, static, offline, online, and combination.
+So to enhance that, to improve that, what we need to do is to first of all, enhance
+operational efficiency, what we just discussed, when to dispatch a bus, what kind
+of bus, and so on and so forth, and reduce my operation cost by not having to serve
+big buses on an empty lane or small buses on a busy route.
+So what we need to do is to enhance fleet productivity, to use my fleet, the number
+of buses I have very effectively, to enhance labor productivity, to reduce
+labor productivity, to make sure that we assign the best number of hours, work hours
+to a bus driver to operate on a certain route and try to do this effectively and
+effectively as possible.
+Route planning is very important.
+I need to serve routes that are interesting, that are important, and make sure my fleet
+is well maintained and preemptively maintained.
+So before my engine is oil is going to expire, I need to send a bus to the depot
+to get the oil change or something fixed before it happens.
+And nowadays, systems are there inside vehicles that can tell you to do this.
+So what we do also to improve the level of service in terms of customers, in terms
+of utility, is to improve travel time, travel time reliability, both things, to
+reduce the travel time or optimize the travel time and make sure that the travel
+time I give you is more or less within a certain threshold, accurate.
+I cannot say my travel time from A to B is 10 minutes, but it always is 15 minutes
+up and down, right?
+I have to make sure there's always 10 minutes or 11 minutes or nine and a half
+minutes, but not 15 minutes.
+So we need to control the headway, so we need to make sure the intervals of the
+buses are properly managed.
+We have to also work with green light.
+We'll work with traffic signal priority.
+We'll talk about it in a bit.
+We have to focus on connections to give information about connections, about
+intra model or internal model, so within the same mode and within different
+modes, improve security, enhance information, either static or dynamic.
+So static information is information on a piece of paper on a screen that is fixed
+will never change, but dynamic information will change based on real time changes
+in the environment.
+And, of course, electronic fare payment.
+For me, fare payment is a very important example, and I will tell you why.
+How many of you think it's important for you to use a public transit anywhere in
+the world that the fare payment should be easy?
+How many of you think like that?
+All of you?
+Any examples to share with me?
+Yes.
+You have to go with a smart car, so it's very comfortable to drive.
+You have to go with a two-station remote, so you have to go out and feature
+on your own cash and enhance payment.
+I use the bus.
+I know you must walk 15 minutes to buy a car.
+Put money on it.
+Not using it.
+But I have a reverse example.
+Really, I was for a conference in Toronto.
+I don't know if somebody has been to Toronto.
+They have already used their favourite subway or underground, and when I went there
+and you have this concept of loonies and toonies like dollars and two dollars,
+and you have to exactly have these two and a half dollars that you have to
+enter specific domination of currency, the cash will not, the notes will not even
+count, the credit card will not even count.
+They have to put it in a box that is a weighing system, a very old system
+that will open the barrier to access the subway.
+So, sometimes a very developed country, I mean, I'm talking about Canada,
+I'm talking about something else.
+To do this makes it very difficult, because first of all, who has that cash?
+And if you're a tourist, you have basically no small change.
+And then if you, there is no machine to do it, there is no way to pay.
+So, if electronically, if the system is not developed enough, electronic or not electronic,
+but fare payment has to be so easy that everybody should be able to access it.
+If somebody likes to pay with cash, should be able to pay with cash.
+Somebody likes to pay with card, with phone, with eye trackings, retina scans,
+whatever should be able to do it.
+And should be trust based.
+So, fare payment is something very interesting in.
+So, what is the best way to, when we face a fare payment, okay, paying is a problem.
+What else is a problem?
+Fare dodging is a problem as well.
+People not paying an access in the system, right?
+So, how many of you think it's an important factor and how do you want to solve it?
+What is your experience in your part of the world where you try to solve fare dodges?
+Because the payment system, yes, Filaria.
+In Uganda, we managed to do that in the stream.
+So, you managed to like go to the service desk and then you have to pay 2,000 shillings.
+But if you don't have it, the time you take to get the change on everything, it took a lot of time.
+And now they have changed the change system to have like a card.
+So, everybody has, you can get a card, you can use the mobile phone and learn it, which is now easy.
+So, all you have to do is listen.
+I'm talking about fare dodges.
+I know you're talking about fare payment.
+No one can enter inside.
+Okay.
+So, your mechanism is, guys, listen, if you want to talk to each other, you talk to me, don't talk to each other.
+Or stay silent.
+So, I'm talking about fare dodging.
+So, you want to really enforce it by a closed barrier or whatever.
+You can put a steel gate or in New York, there's big metal gates that look like a prison gate to enter the parking.
+So, what is the problem with that?
+Is the problem is going to extract more people?
+Of course, it will be a very big problem for people who are to fare the fare.
+But it would also be a problem for people who are who want an easy access to the system.
+So, I'm not going to say pros and cons of one to another, but another way is that you trust everyone to pay unless you do random checks for checks.
+And if somebody hasn't paid, you get a fine.
+So, there are different deterrents in different societies.
+And I think people from psychological background can help you a little bit more because human behavior is very different from different points to different points.
+If you're in Japan in a society where people are very trustworthy, all the stations are always open unless you're not paying, the gates will not close.
+Because also gates open, gates close, gates open, gates close.
+It requires a lot of mechanical maintenance and a lot of parts moving.
+Also creates extra cost.
+So, when I say cost with this previous slide, also include cost of all the infrastructure around the public transit, right?
+We'll talk a little bit more about it.
+So, fleet management, what is the most important thing in fleet management is automated vehicle location systems.
+Then there are factors to manage the transit, where to deploy the bus, which bus driver to dispatch, communication system, GIS system, mapping system basically.
+Then automatic passenger counters.
+We'll talk, have a discussion on these things and traffic signal priority.
+But we'll talk about fleet management.
+I showed this picture last time as well and I apologize for this nice picture.
+But the fleet management system itself is the combination of a number of subsystems, right?
+So, to manage a fleet, we need to know where is my fleet.
+So, meaning I need to have information about how to locate it using a GPS tracker, location tracker.
+Then I need to or beacons or old school systems beacons.
+Then there are other things inside the buses to count the number of passengers coming in and off.
+The buses using either ticketing, card readings, whatever other systems.
+For safety and silence alarm, if somebody is threatening the bus driver or misbehaving in the bus.
+And there are other panels for drivers and mankind as communication to talk to the control center in case something is wrong and so on and so forth.
+We'll talk about them one by one.
+So, the vehicle location system is basically computer-aided or computer-based vehicle tracking system using one of the technologies available in the world.
+Could be more advanced. These days we use GPS.
+Sometimes in the old times, we used to use signposts and automators interpolation.
+So, there are some point to point beacons that used to talk to the bus and used to say,
+and near this signpost number 1, 2, 3, 4, 5 and there was some translation from signpost 1, 2, 3, 4, 5 to a mapping-based system.
+Or ground-based radios, very old system, using this for last and see, but not going to be important for you to learn about this.
+Dead reckoning, because sometimes you are in a tunnel or in a closed space.
+You would really estimate or guesstimate the place or location and direction of the bus.
+Because, of course, mobility is very defined, well-defined.
+You're not going to enter a tunnel from this point and appear somewhere here because there are six roads that you follow, right?
+Each technology has some advantages or disadvantages from cost to whatever.
+And the main idea itself is the transmission of data from the vehicle to a control center or a track center.
+And also give feedback back to the driver using a mobile data terminal.
+Could be screen, could be whatever, back to the driver as well or to the dispatch center.
+So, some examples.
+If any questions, please stop here.
+But some old school examples just for the sake of explanations.
+In the early days, we used the GPS satellite connected to, that was talking to the transceivers inside the bus.
+Automator with a gyroscopic sensor, talking about the direction and direction of the movement.
+Talking to maybe some radio communication systems, wireless towers and so on and so forth.
+Connected to other communication centers and other systems for other kind of analysis.
+So, all in all, this is all about connectivity and sharing data between the bus, which is part of a fleet with the rest of course, control centers and everything else.
+This is just an example.
+And again, other examples of the terminals.
+For example, the bus drivers have used to have these old school terminals.
+They used to have press some buttons from F1, F2, F3, F4 based on the place they have been reached.
+For example, they have reached a certain bus stop.
+They will click it here just to log in that I'm here right now or with some troubleshooting codes and some other things.
+And then mobile data terminal also similar.
+Now you don't see them anymore because they used to track the buses.
+Now there are much more microscopic or embedded aside the onboard unit of a bus.
+You don't see these big old ugly terminals anymore.
+Of course, the dispatch center is not as simple as this where sometimes there are a pile of screens and screens and screens.
+Where you also see like a traffic control center where all my sleep is, where is it, is it getting late, is it broken down and so on and so forth.
+And then all those systems are controlling the dispatching of new buses, repair services and other light services.
+So the big challenge with any kind of AVL system is very expensive.
+Of course cost is changing with new emerging technologies, right?
+So this could be a challenge, but also a nice challenge to tackle.
+But also time consuming in terms of all these customizations and if you have to embed all this technology into the whole control center situation.
+And also the biggest problem that we have so far was acceptability from the driver side because they think that this is a big brother's approach, meaning I am being monitored.
+In the early days, in the old days, the bus drivers used to be the king, right?
+And they can do whatever inside the bus.
+They can stop for a sandwich.
+They can stop for a coffee.
+They can stop for whatever, for without caring much about the scheduling, the passengers, the accessibility of passengers.
+So this is a big challenge where we have to nudge them carefully, slowly and nicely.
+This is still a point where they accept it.
+So out of this, for me, cost itself is going to improve every year.
+You see with smartphones when where is the GPS, I don't know how many of you have seen in real old GPS tracker,
+literally size bigger than the size of my laptop or anybody's laptop to literally, literally two centimeters now.
+So we have all this shift in technology.
+Of course it will become better and better and better and easier and easier from a technology standpoint.
+For me, the most difficult challenge is to handle the human than to handle the technology itself,
+because all this can be managed by cost by something else, but this cannot be done.
+Okay, then the software as well.
+I'm going to go quickly over it because I need to discuss something with you.
+Of course there are software, transfer operation software that will help with route planning,
+where to deploy my buses, run cutting, how to optimize my daily utility of a bus,
+meaning if I have to go from point A to point B, our day is 24 hours,
+if I have to run my transit for 24 hours, just as an example,
+I need to divide it by the number of drivers because the human driver has a limitation in terms of work hours, right?
+Humanly speaking, you are just coming from your house to here and you're half of you are yawning and sleepy and tired.
+The bus hours also get tired after a few hours.
+You have to divide those shifts and optimize those and those transit points where the new bus driver will take over this and so on and so forth.
+This is also related to driver scheduling and which vehicle has to be assigned to what kind of driver.
+This also has to do with the training of those drivers as well.
+And this now used to be done on a very big piece of paper with a lot of effort manual thinking.
+Now it is done with all kind of computer-related systems,
+which helps you control everything in real-time and plan everything in almost real-time and schedule everything in real-time.
+And then for a bus operation, what also is very important from a transit for operation standpoint is to have this transfer connection protection.
+What does it mean? It's very easy.
+If I have to go from this point to this point and I have transit point one and transit point two,
+I make sure if the bus reaches here, bleeds here nine o'clock and reaches here nine o'five.
+The next bus here is nine o'seven, nine o'eight, whatever.
+It has to have a guaranteed connection for me.
+I need to make sure the possibilities to reach those connections from this point and then from this point to be able to reach to my end destination.
+Let's say my wish list is here to be here at nine forty-five.
+And in order to do that, I need to make sure that all of the intermediate connection points are possible.
+And this is very much similar to an airplane.
+When you have a transit connection in an airplane, and some of you, if you're flying unfortunately through, for example, some of these massive airports,
+for example, like Istanbul, and you have a transit time of one hour, 99.99% guaranteed that you will miss your connection.
+So this is the same thing, take it to the buses.
+And then system for service situation, you have to make sure you collect enough data about problems, whatever, disruption, breakdowns, whatever,
+and convert that into improved decisions.
+So improved in terms of bus bunching or overcrowding and some problems on one route, maybe it could be also related to connection,
+could be related to safety, security, anything.
+I need to improve.
+I need to collect data for that from the profit patch and give it back as well as an output.
+And then we need to do itinerary planning systems.
+So best connections to the customer from original destination.
+Same thing as I explained you.
+I mean, if you leave at nine, take disconnection and not disconnection because it is too short to be able to reach here.
+Things like that based on the personal choices of a customer.
+And using and spread this information using internet worldwide web and provide all kind of detailed text based and nowadays visual directions,
+detailed mapping information from overall transit point of view and for directions to make a transfer.
+Like if you get off here, you have to go one level up because the road is one level up and so on and so forth and take this connection change.
+This has to be clearly defined for the people.
+So far, are you with me or another planet?
+Oh, okay.
+And then service based.
+Also, one of the most important things is service based applications.
+We have to analyze the efficacy efficiency or efficacy of a fixed start operation.
+It's a huge, huge, huge, huge problem.
+Forget what is written on the slide.
+I'm going to explain you this in a very simple way to run a line between a fixed line between a point A.
+Let's say it's a bus and B could cost a city from a couple of 100,000 to millions.
+Because this is regardless of the utilization of this route or the level of service.
+Again, this is based on the level of service, but even the utilities, like every time the bus I operate between A and B,
+fixed route is 30% full.
+So 70% is empty, meaning you're losing money, right?
+You have to still run it because this is the key factor for a public transit operation.
+So we need to collect this data for being buses or routes that are overutilized or underutilized.
+And make sure that we can change things.
+Some things that you will learn during the course of your master's hopefully will be to see, work with,
+improving as a transit specially traffic control center manager or a planner.
+You need to remove those redundant lines and fix and replace them with flexible modes of transport or para transit lines, right?
+So an example, and I'm sorry for this one here, finally back.
+So an example here, which I normally always give.
+This was a project where we were busy with a project on the European level, where we were trying to say,
+and this is a simple example.
+So this is, let's say, losing, and this is half up.
+And there are a lot of small cities in between.
+So in the old times, if the buses used to go, and this is an example, they used to go from here and here and here and here
+and then all the way from here, then here, then here, and then come back here.
+But by the way, this is just an example.
+So between this occupancy could be 80%.
+Because people don't want to go and this could be 70%.
+This could be 70%.
+And this could be only 20%.
+So you're losing money between this point and this point, you're losing the dollar value, you're losing the money.
+It goes down.
+So what we did, we tried to look at this, analyze this in a very simplistic situation.
+What was the plan?
+Guys, remove everything here, because this is underutilized.
+So remove, remove, remove, remove, only keep the lines.
+And I'm giving you a basic example that are operationally like this.
+This could be a plane in between Hassan and Nugent, which always go for 90% of occupancy.
+So what we did, create smaller paratransit lines between this point and this point.
+Sorry.
+This point, this point, or this point, or this point.
+So what we did, we created this smaller lines going between a smaller hawk and a major transit line.
+This was paratransit lines or flexible lines.
+Meaning, this could be operated by a private user, by Uber like services, by people, private people trying to share their vehicles or vans,
+or Bell bus concept buses that are only operated through pre-booking.
+So we know that there is enough capacity to ask this bus to remove this.
+Profit losing is not a nice word, but of course, this is important also to remove these lines and replace them with more profitable lines.
+You will do this, you will learn a little bit more about this in one of the work sessions.
+We'll talk about it.
+So then, communication system is important.
+So far, this is okay, right?
+So communication system itself is very important to utilize and utilize in sync with the telecommunication infrastructure.
+Based on modern and very latest vehicle-based communication technologies to be able to transmit voice and data between vehicles and operation centers.
+This is also very important for future, for example, for signal preemption.
+To tell the traffic signal control center, I'm coming near to this traffic light, please turn green.
+This was something related to traffic signal priority for buses.
+We'll see this in a little bit.
+And this could also be short range or long range, depending on preemption.
+Or only I'm looking at localized operation, we'll see the difference.
+And also to have this train control, to control the fleet of buses more efficiently, I need to make sure that this is done with proper communication.
+Also, one of the important issues costs, visibility of spectrums, different technologies do not work with different countries because of standardization issues.
+So that's why we need to come up with normal standards or international updates standards for this.
+Policy change for frequency spectrum use, sometimes some frequencies are easily used.
+I know you're not from the technology background, from those of you who are from technology background, they will understand communication spectrum like airwaves, bands.
+So if you listen to radios or FM, you have this 80.5 to whatever 100 and to 105, these are frequencies.
+So you block some frequencies for specific systems, for example, emergency use for police use, for fire services use, military use.
+Some are publicly open space for you to develop technologies for civilian applications and so on.
+And then sometimes you have third parties of services, like you're using the information provided by a private company about people getting on and off the bus.
+Just give you a simple example.
+Maybe this is not accurate.
+You need to be able to communicate it, update it and make sure that this is more and more accurate.
+So GIS is a very, very important piece of system inside speech management.
+And it's very, very important to assist planning and information processing because we need to know who needs what from where to where and when.
+Right?
+So who needs what?
+For example, if I have to go from my home to my office, I need to know maybe as a bus company, I cannot provide them with a bus because it's only Gloria or Artuba or somebody else who just wants to take the bus in the morning at seven o'clock.
+But eight o'clock, there are 100 more people.
+So what I want to do, maybe the trip is not that long, this last mile or first mile.
+What I will do is maybe give them with a publicly acceptable bike or an e-scooter or a stepper or an autonomous pod.
+Right?
+That can be more cost efficient and serve the purpose.
+So I can connect them from wherever to wherever.
+Then this information also has to be provided special information has to be more interactive.
+So this information, but where I am right now has to be also visually represented in a nice way to the transit system, to the whole users of the transit system.
+And you also should be able to make queries and selections on database in terms of transport planning and modeling and demographic analysis.
+Like who is getting what kind of gender, age, population, group, whatever, whatever is using the bus from point A to point B to help out with the route planning.
+Also in other inventories and bus stops and accident reporting analysis.
+Why is this important?
+Because I gave you the example in the beginning of the class.
+So people with accessibility needs, with wheelchair users.
+If I do not know that there are no, there are, if I know from social demographics or from population census that there are certain kind of people who are active in the work, contribution of the society, but have some physical limitations.
+So those need to be catered for.
+So I have to cater them using demographic analysis in combination with the GIS system.
+So I can make those bus stops more accessible.
+I can make, if I know that there are a lot of children, young children going to school in the morning from a certain bus stop.
+I can make bus stop more children friendly, more lighten up, even putting nice characters so they don't feel scared.
+This is also about the mental comfort of human persons, human beings, especially children to be on a certain place and so on and so forth.
+So this is also a very important factor that we use.
+Now this is a challenge point where I will take a little bit more time in explaining you.
+So there are passenger counters along the routes.
+We need to count the number of passengers getting on the bus, getting off the bus, right?
+So, and this is very important to have it equipped with location information.
+I need to know where, which bus stop or transit point is this for.
+The main advantage is to reduce cost to collect ridership information.
+We need to reduce because it's also very excessive if I have to put a person there and saying to mail once the person 567, 810 and counting every day.
+And by doing this, we need to also, by putting it more automated, we are removing the human error.
+The improved quality of information is there or more automation.
+And there is no need of manual checking.
+So only randomly few percentage of the trips can be forced checks to make sure that this is valid.
+The data being counted is valid.
+So we also studied how many of you studied the slides from last time about in the use case of Oyster card in London.
+So difference in UK was that we discussed, I'm going to recap a little bit.
+With Oyster card or whatever now, there is a tap in and tap out system.
+Meaning when you get on any mode of public transit, you tap in with whatever tag reader and you tap out when you get off.
+There was one obvious reason that we discussed that they want to, they want to count the number of people getting on and off at a certain point, right?
+But as compared to Belgium, let's take Hassel example.
+What do you do here?
+All tap in only, right?
+No tap out.
+Why?
+Think guys.
+No, no.
+One second.
+Raise your hands first.
+Yes.
+Use of behaviors?
+Use of behaviors?
+What?
+Explain a little bit more.
+Example, I know that in the Netherlands, you've got to do the check screen and tap out.
+Here maybe the people are not willing to do that.
+That can also be a problem of exposure.
+You're again thinking too complicated.
+Maybe it's called the cultural, but it's maybe also laziness of the line.
+I don't know, right?
+We still did not define it yet.
+What else?
+Who, what were you trying to say?
+It means travel fare is fixed.
+So one of the answers is because there is fixed fare versus variable fare, right?
+So this is one example.
+Because in London, they want to check where you just got on and got off to compute your fare that you have to pay for your journey.
+But in Belgium, it's more or less fixed.
+For not fixed, it's zonal, right?
+And this is another way of computing.
+If you create this fare zone that anywhere you travel, and this is within this zone, you pay a fixed price.
+There are advantages and disadvantages of each system.
+You can argue about it for hours and hours and hours.
+It's very difficult to reach a conclusion which one is better than the other.
+But what else we are missing?
+Because now this is a valid point.
+I agree.
+But because London is doing this, or many other countries is doing this, the Netherlands is also doing this.
+We are getting information about people getting on and getting off the bus at each bus stop, each transit point.
+But in Belgium, we are not doing it because of whatever reason.
+What are we missing?
+And how can we compensate for that?
+Yes.
+Off?
+Getting off, stepping out of the bus or train on a tram.
+Yes.
+So, if you want to return.
+If I elaborate a little bit, I understand where you are going to elaborate this a little bit more.
+Okay.
+It's likely that the next to get to return, it's likely to get off on the same bus stop.
+So then we get the data for aligning, but then inferred as by inferred data.
+You are going in the right direction and you are looking at this problem from your perspective.
+As you, as you as a user that you got off that bus stop.
+I am most likely you will take the bus back from the same bus stop.
+But we are talking about different set of problems now.
+Right?
+What we are trying to do is seek management.
+What was the problem that we discussed or what was the problem that we saw before?
+One of them was overcrowding.
+Right?
+So, one way to control or send the right type of bus is to know who got in and got off at
+which bus stop.
+Right?
+So, one way to control or send the right type of bus is to know who got in and got off at
+which bus stop.
+So, to see what I gave you an example before, if there is a, this, this, this right now
+the bus is 20% occupied or 30% occupied or 70% occupied.
+In order to know that we need to have detailed data.
+Right?
+We are somehow inferring it in Belgium, so you are right.
+But how?
+That's what I want to think.
+I mean, many of you are transcode planners or transcode background people.
+Yes.
+Because this is, you can get like the live data.
+Live data you get from onboarding, touching in and tapping in and tapping out.
+Because for each moment you can have the data of that age.
+Why don't you put cameras and scouts and other people coming in and coming going out?
+Yes.
+Why?
+Cost a lot of money.
+Cost a lot of money?
+No.
+The cost is not a problem.
+Yes.
+Privacy.
+Guys, you are in Europe.
+Everything here is about privacy.
+I cannot video film you just because of privacy without your consent.
+Right?
+Or I have to at least tell you that you are being recorded and you have to say yes or
+no, I would opt out.
+So this is very important.
+That's why cameras are very cheap.
+They're cheaper to put one time and there are smart cameras and AI cameras that you can
+count number of people right now.
+See the bus capacity.
+Of course you can put cameras controlled by for a certain reason, which one of them is
+safety.
+I don't know if you have, but they cannot be used for counting other things.
+So what else?
+Maybe they have the old data or they do like a research before and they just like compare
+the old top-end data with the new top-end data and that's it.
+Maybe.
+I'm not going to say yes or no because I'm going to tell you the reason.
+So it could be a train.
+It could be any public transit.
+This is a good example.
+So some trains, they do mail airplanes also mailways.
+So sometimes if there are too little number of, there are very little number of passengers
+on an airplane, especially on a smaller airplane, they ask you to go from one point of the airplane
+to another point of the airplane, just to balance the airplane for because of center
+point of gravity of an airplane is a certain place and the whole physics behind it.
+Buses may or may not do it, right?
+Trains, yes, buses may or may not do it, but they do it for another reason.
+First, again, this was a habit in Belgium.
+There was only a machine in the old days where you put your ticket, a paper ticket and they
+used to come back and they, it was not possible to put the ticket again for another point
+to read it.
+It was just too expensive to do that.
+But nowadays it's also a similar system to a tap and tap out just in a sea base.
+They are not doing it.
+They're inferring it by, by looking into the bus capacity saying, okay, if this is my nice
+bus, I'm going to draw a bus and please don't laugh at my bus.
+And, and this is a bus.
+Let me write bus to understand.
+And this has 100 people capacity.
+Okay.
+They stink by tapping in, but this is never true, especially not in peak hours.
+They, by getting on a bus stop, if 20 people got in the bus, they assume that at least
+20 people or 18 people or 15 people got out.
+So they are estimating.
+Let me put it like this.
+But this, by doing this, they are missing a lot of utility data as well.
+They are not 100% sure.
+They are sure because number of people in are still being counted.
+So they're still not 100% sure if the bus is super saturated.
+There is no, even not even place for oxygen to move around.
+You don't, you don't know that still.
+There are other reasons I want you to think until the work session on Wednesday, but really
+think from human factors, from technology factors, from laziness factors, from infrastructure
+factors, and so on and so forth.
+Right.
+Think about it.
+The best point is we need to improve, improve the quality of collected information.
+We don't have good information.
+I am, I cannot provide you with anything.
+Right.
+I could be as bad as a guest by a random number.
+If I say, okay, maybe there are 50 people on the bus.
+I'm not 100% sure.
+And so by doing this, they're also selecting talk about it during later part of the thing
+is simplifying the fair collection process.
+So let's talk about the traffic signal priority.
+And a traffic signal priority is not only for public transit.
+It's for a specific set of vehicles that are giving, are given preferences at traffic signals.
+Buses are one of them.
+Trams are one of them.
+Emergency vehicles, fire services vehicles, police vehicles are one of them.
+Why?
+I don't need to explain you why because this is important.
+Right.
+For a, for a, for a police car or a fire service or for an ambulance, it's important to reach
+A to B and discuss it in the first class.
+What happens in many parts of the world where some of you also are from that ambulances or
+fire services are stuck in the same traffic as anybody else.
+Right.
+A minute delay or a second delay could mean a life or a death situation.
+For buses, we do this for improving the level of service.
+Why it's important to improve the level of service for who are we doing this?
+For the passengers, right?
+So if you know, I am more likely to reach my destination faster than my bus than my car.
+This is also going to nudge something else.
+We're going to push, we're going to slowly by gentle nudging.
+Who are we nudging?
+Who are we nudging and for what?
+Yes, but what is the other reason?
+I'm not, I'm not an angel saying everybody should take a public transit.
+There is another hidden reason behind.
+No, also too, but yes, economical situation.
+Yes.
+To reduce the number of other modes of transport.
+So if I can take off.
+So every day if you observe, do some observation when you're walking or cycling from your
+spot or from your student room to the campus.
+See how many number of vehicles are single person vehicles.
+Meaning a vehicle, a big vehicle with only one person, the driver inside and not even
+other people.
+So meaning that there are, there are a lot of vehicles on the road taking space.
+They have volume, volume and size and dimension, space, time, everything, all the environmental
+repercussions.
+But if you can remove certain number of them, let's take this my beautiful bus again.
+You will have, you can accommodate 100 people, meaning you can at least remove 50 cars.
+If I assume there are two people per vehicle, right off road.
+What will help with congestion?
+So it's not only the public transit.
+I want to make profit.
+Yes, but because I already said this is subsidized, operated by government.
+Profits there are not so important as important as to make my road network lighter.
+The one other approach was approach, I discussed create new road, but this is also different.
+So when I improve the reliability factor, I need to make sure there are more people attracted
+towards it.
+So at the right conditions either every time they arrive at an intersection, the intersection
+turns green for them and they go further or under certain conditions we discuss them.
+So however, priority is not same as emergency vehicles.
+I already explained you for buses, it's not vital that you have a specific kind of priority,
+signal preemption, turning green as compared to emergency vehicles.
+For emergency vehicles, people have to even open the space for them to pass through if
+there is a blockage and so on and so forth.
+So there are two priority rules, signal priority and signal preemption.
+Priority is simple thing, it's really normal operation.
+What happens is when a bus arrives at a signal, immediately it turns green.
+As the first one to turn green, you let them go and preemption, it's what is basically doing.
+So I'm going to go back to the signal priority as well one more time.
+But to explain you the preemption, it interrupts the normal signal operation.
+So if it is green for all directions, they will turn red in all directions except for the access
+required for that particular type of emergency vehicle, especially for emergency vehicles.
+For signal priority can also mean I can do it in advance by talking to the traffic control center.
+And I know that even one kilometer before I arrive to my traffic signal by the use of technology,
+by use of GPS, I already can predict the time of arrival to a particular signal point.
+I can turn it green few seconds before it comes, the bus even doesn't have to stop.
+Then some other classical approaches, the bus has to reach and the bus system or the controller
+on the bus from a few hundred meters talk to the say traffic signal that I'm coming to make sure that you do this.
+And by doing all of this, are we not creating some problems by modifying signal operations?
+Or do you think it's very good to do that? Who else is suffering?
+Think, guys, same people are applying. You know, class interaction, I very much appreciate.
+And there is a very important part of my lecture to be active.
+Even if you don't understand, say professor, I do not understand. Please repeat 20 times.
+I don't mind, but I really want you to be active.
+So think about it. Who else is suffering? New guys who haven't answered so far.
+I keep already answered. Somebody else.
+I'm trying to remember names by you answering with your name in advance.
+Otherwise, I will not remember your name.
+You wanted to call somebody who was late in my last class, maybe Nilo sir.
+Yes. What do you think? Who else is suffering here in the transport network?
+No, you already answered. Just hold on a second.
+No. Anyone who can answer because Nilo sir is not feeling comfortable enough?
+Who else is suffering? Guys, simple mathematics.
+The bus is going from A to B.
+Okay, let me make my beautiful diagram again. This is an intersection. Let's make it simple.
+So the bus is going in this direction.
+The traffic signal is here. Here.
+Other side. Here. Here. Here.
+So if I make it green, what happens now?
+No. Guys. Also, don't you think these guys are suffering as well?
+Yeah.
+Because they have to be stopped, right?
+So what happens? I want you to tell me the phenomena that will happen because of traffic signal priority.
+What? Why are you so shy?
+Yes, congestion. So what are we trying to do?
+We are trying to remove congestion from here, maybe, and increase congestion here.
+Here. Here. Right?
+Sometimes if there are 20 buses coming to different...
+Imagine this route is the main route for buses.
+Poor guys on the other side of the road network will never have the ability to pass by.
+This is also a problem, right?
+Guys, your technology people also think, how can we solve it?
+This is...
+What?
+Man. Old school. I am trying to teach you.
+ITS is trying to not pay money for construction.
+You are telling me to construct more things.
+No. It may be a solution, but not for my course.
+Yes.
+We are changing it already real-time.
+So how do you want to change it?
+Let me take you from your comments and go further.
+Right?
+So the road network is bigger. There is not only four lanes and intersections.
+The city is big. Imagine the city and the country.
+But okay, for a bus, you don't need to do it on a country level, but city level for sure.
+So this impact could be an impact on a longer scale on the other parts of the transport network also.
+What do we do?
+How do you know that?
+Yes, what do you think?
+It defines only bus lanes.
+But again, even if you define bus lanes, they are still using the same network.
+They are on the same elevation.
+You have to still stop and go, right?
+You are going in the right direction, but you are not going right enough.
+Who is in my class who used to be or is still a transport planner?
+Okay, Mr. Planner, what is your name?
+Look, what do you think? What should we do here?
+From a planning perspective, not to make a right decision.
+How ITS, how my core course can help you to make a right decision in terms of planning?
+No, congestion is already there. It will create more congestion maybe on the lower, maybe.
+So as a planner, you should have answered me or other guys.
+I can also try to say this and some other people.
+What are we trying to do is to collect in order to make this decision,
+how frequently we should change the traffic signals, when should we change the traffic signal light.
+The decision should be based on global data collection.
+The collection of all this information, how many vehicles are using this at what time of the day.
+So maybe during a certain hour of the day, we reduce the signal green time to few seconds
+and in the evening when there is no traffic, we change it to a longer.
+Whatever decision we need to make, we need to make it based on the data we get
+because your microscopic decision may impact the rest of the traffic network.
+A planner's job is to learn, study, study, study different iterations, different iterations, different iterations
+to be able to make the right planning level decision that will come back to the systematic level
+to say the signals should be this much interruption, this much interruption.
+All we really, really need is underpass because all the simulations I have done will still cause congestion.
+So to do that, ITS will supply you with data and tools to be able to do that.
+But you need to learn, study and then see the global impact.
+One way is to do this experiment on the road.
+The second way is to do it in a simulation level where you can have a digital twin of the city
+with real data, real users, real whatever and try to mimic reality on a simulator
+and say what would be the best decision to do that.
+The concept is easy. Yes, you want to say something?
+For example, we can say that at 8 am, for example, the bus is going to the school,
+like the diocese and so we can give him the private decision.
+This is one of the decisions that will come, a policy decision that will come,
+this is a travel demand measure basically that will come out of the data I am providing to the transport planners.
+So ITS job also gives this data to get the reaction back.
+How do I configure my system on the ground level, on the technology level?
+It's based on utility of the system and utility is not the job of ITS.
+It's the job of other things.
+If that is clear, we go further, right? Is it okay?
+Or lost, sleeping, still not sleeping?
+Okay, I already explained this.
+So a local intersection is a communication directly between the bus and a traffic signal.
+There is a controller inside the signal that is talking to the bus driver,
+priority signal and communicate it directly and gets the signal going green just for the priority.
+Or a street level where you have this system automated vehicle location system.
+So you have the location information of the bus, you know the trajectory of the bus.
+You can already predict when it has to be green and transmitted to all the signals in my network based on the predicted arrival time.
+So this is street level optimization of traffic signal priority.
+But the traffic signal priority can be done on a network level much bigger than this also.
+And this is a gain subjective.
+For you, what is important to understand, what is the concept?
+The concept is very simple.
+The rest is our optimization techniques that you need to learn in simulation part.
+Basic rule, okay?
+At the moment, which I already explained, try to do is maximize the number of people per hour rather than vehicle per hour.
+If you follow a certain rule, it makes it easier for you to make this decision who gets the priority and when and how.
+So the benefit itself is to reduce travel time and improve casual inheritance to the buses and street pass.
+And the negative impact would be cross street traffic delays, right?
+There will be a lot of traffic created in the cross streets made possibly based on the time of the day usage.
+I don't know.
+So coming back to the traveler, which is one of the, which is the second last but one of the most critical things in the city.
+So a utility of a public transit system is as good as the information it has provided to the potential users that the traveler.
+So what are the information?
+We provide specific information sometimes maps, scheduling information, shares and some dynamic information about delays, real time traffic and so on and so forth.
+But this data about the freeways, flow controls, all those things has to be constantly provided to a central system where an analysis is being made on a global level on a helicopter view level.
+And then passed on to the travelers, to the control centers, to the bus, the fleets and all of this to improve on my decision making process.
+And this data can be provided by websites, e-mails, television broadcasting in the old school.
+In my time in YouTube, listen to this alert, I explain you into also in the first time, first lecture, where you used to have trust message channels on FM and we used to get those messages.
+And hand-hand devices and mobile phones and all those systems can keep this information.
+What is the idea of making the traveler more aware?
+If the traveler knows how to operate public transit system, any public transit system, you will have a higher degree of trust between the users or potential users and the system itself.
+So we have to give this information, three different categories, pre-trip, because before you leave your house.
+So who is coming from another city to Hassel?
+Okay, so three people, who should have four people.
+What are you, that's because you did not say anything now.
+What do you think, what do you do in the morning when you leave?
+When you leave, first of all, you are ready to tell me exact city, but you can tell not you, who is Hassel?
+Not a big, but where do you live?
+I live in Gang.
+Okay, Gang.
+So what do you do in the morning to check?
+How do you make the journey to Hassel?
+I want to understand.
+What?
+To ride a bicycle.
+To ride a bicycle?
+Okay, I am going to skip you.
+Who else?
+You.
+Yes, tell me where you live.
+Okay, how do you travel from Lebanon to Hassel?
+By train.
+And what do you do just to take the trip?
+Explain us your day, travel day.
+Just train time?
+Okay.
+How do you check your train time?
+To the app, so from your phone, okay.
+And then what do you do?
+To be there all the time.
+How do you go from your home to train station?
+To walk.
+Okay, I want to skip you also for a bit.
+I want to have people who are still inter-modernity.
+Okay, you are also like, you gave us very good information, you checked this on the phone.
+Yes, you are really, really trying to say, yes, I want to say something.
+Say, what is your name again?
+I forgot.
+Rehan.
+Yes.
+Where do you live?
+Also not a good example.
+I want to look for, I am looking for somebody who takes bus and train together.
+Okay.
+Okay, this is also interesting.
+And how do you decide when to leave your room for the bus or the bike?
+Okay, so you see when the bus is coming and leave five minutes before.
+Okay.
+Who else?
+Take it, yes.
+Where?
+Leave him.
+Okay.
+What makes you make this journey every day?
+Very good.
+So, sorry for the joke, but okay, I am surprised.
+For Belgium, deep and big hospitals are already going to another country.
+We are coming from Denmark.
+Yes.
+It is another planet.
+So, what do you do?
+What do you decide?
+What is your pre-tube information?
+How do you leave your houses?
+I think I check and leave before.
+So, your pre-tube information starts from a day or night before.
+You check online apps, whatever, which bus to take to be able to catch the train.
+And you check if the train is on time.
+Hopefully, and the bus is on time.
+Hopefully.
+Yes.
+How much gap, how much gap you keep between the modal shift, modal shift, the intermodality,
+the shift between two points?
+From your train departure time.
+Okay, risky.
+Good.
+So, for people, this pre-tube information, especially for people who have multimodal journey,
+is much more important than people who are just taking a single modal.
+And so, pre-tube information is important.
+We gave some examples in the class.
+Then, in terminal wayside information, can anybody give me an example of this?
+And the last one, in vehicle transit information, what type of information are these two?
+Two and three.
+So, just take the same people, what information you get at the terminal or wayside, or a bus
+stop, or a train stop, train station.
+Arriving time of the bus.
+Okay.
+Arriving time of the train, departure time of the train, departure time of the bus.
+What about in vehicle?
+Anybody else?
+No, no, no.
+Wait, let me serve.
+Somebody else has to say.
+Yes.
+Voila.
+Also, inside the terminal, inside the building you need to, which platform?
+And in vehicle information?
+First class, second class?
+Okay, poor people.
+Second class is already good enough.
+But okay, first class, second class?
+Yes.
+No, no.
+In vehicle, already inside the vehicle?
+Yes.
+Yes, about your journey, information about your journey, but also maybe information
+about which seats to take.
+Okay, Belgium, if the train system may choose any seat, but in some countries you have to
+choose a specific, you are assigned to a specific seat.
+Right?
+So, all this information is important.
+So, all this information makes, what does it do?
+Increase the level of trust and comfort of our users using the system.
+So, make it predictable.
+So, I mean, all of you, almost all of you are from outside of Belgium.
+Right?
+Very few people who maybe lived here for a little bit, but you came at the first time
+and had to come to Hassel the first time or whatever city the first time.
+What was your biggest challenge in terms of travel information?
+Anybody?
+Yes.
+Also, Luke, right?
+Two Luke's in the class.
+Yes, Luke.
+Yes, because it is a Belgium bus, it is not shown by the Dutch journey planners.
+Yeah.
+So, I didn't know that the bus existed.
+So, Luke, a Dutch speaker, a wonderful fellow, user of the system in Europe.
+And Math Master with Hassel is not so different from each other, maybe.
+So, he already challenged, faced the challenge of interconnectivity between trans-European
+or inter-between two different countries in Europe, the bus systems.
+So, the timings or availability is not there.
+So, he doesn't know how to maybe predict as a manually computed between two different systems.
+Right?
+Well, who else?
+I want to hear from somebody else who came from the airplane.
+Yes.
+Where did you come from, Luke?
+Oh, nice place.
+Okay.
+You can just tap the bank card if you need to get a call.
+The payment was your problem.
+Okay.
+Yes, Gloria?
+Math Master, you don't always find out that something would be easy when it's asked.
+You often end up with problems.
+All of you are telling your easy problems.
+Anybody else?
+Yes.
+Math Master, when I wanted to meet the bus, I had to scrape on the top button.
+Yeah.
+So, utilization of the bus system, not ease of explanation.
+All of you are telling about easy things, yes?
+So, I want to know, what is the major problem?
+You're amazing people.
+The first time when I came to where I was in Sweden, and I came from an airplane from
+Sweden, also a European country, landed in Belgium, I was clueless at the public transportation.
+Every single announcement was in another language, Dutch, French.
+Well, okay.
+Luke is from Netherlands.
+He's not Dutch.
+He's not abroad for him.
+Luke is from South Africa.
+Africa is also a little bit close to Dutch.
+So, two people, they don't have this impairment.
+People from another part of the world, let alone going to that part of the platform.
+If they say, Perron, today feels less, we don't know what that means.
+What is the Perron?
+What is this in French?
+So, in Belgium, I was living in a city called Antwerp in the first seven or eight months
+when I came to Belgium, because I had no place in Louven to stay in Louven.
+So, I landed.
+I took an airport in the train.
+There was no train direct to Louven at that time.
+I don't know what would happen.
+I don't train direct to Antwerp, sorry, at that time.
+So, I took a train.
+I had to go to Brussels.
+Brussels is another...
+And then when I was in Brussels, I said, am I in Brussels?
+Because it says Brussels.
+It's from another language.
+And to go to Antwerp, it says Antwerp.
+Is this the same city?
+I had to ask 20 people and I missed my train.
+And nobody spoke English, let alone Dutch.
+So, language impairment.
+This is very big, negative for traveller information.
+Literally.
+Antwerp has two names, one in French, one in Dutch.
+Louven has two names, one in Dutch, one in French.
+Gange has two names.
+Leage has two names.
+Naman, Namur, craziness, language.
+So, all of this, the idea of technology,
+and with the efficacy and gain in technology,
+what we need to focus on is also using technology
+to help people with this kind of impairment.
+Now, stations at least at the airport
+or international train stations in Belgium,
+they try to announce in three languages.
+Yeah, English, French, Dutch.
+Imagine in the past, no way.
+And then don't know how to press a button inside the bus
+to get off the bus.
+Or to do shout at a bus driver, they have no clue.
+So, this is very important.
+You may laugh at it, but this is a lesson learned
+from our utility of public transit.
+Ease of communication.
+There is no global language.
+Every country has its own identity, has its own structure.
+That is still close to English.
+You have to read it and try to guess what it says.
+Imagine another script with another kind of wording.
+So, in the old days, it was difficult.
+With modern days, you can make it easier for the travelers
+to make it more attractive.
+So, I'd like to say that I already said this,
+but we don't need to explain this.
+But pre-trip, you need to make a decision about the culture,
+what motor transport would take, and this and that.
+And for pre-trip information,
+we have generally service information.
+We are running on time, date, and this itinerary,
+which platform to take, which bus stop to take.
+Then you are interested in real-time information,
+multimodal information about different transit points,
+and so on.
+We already discussed it.
+So, in the AA, also the interminable or base site,
+we also discussed it.
+We need to know about the stops, the number of passengers waiting,
+when is the bus coming, and so on and so forth.
+And this information is normally displayed on video monitors
+with variable message signs, these nice electronic signs.
+And they are connected to normally information databases
+to make them real-time or update all the time.
+In vehicle, we need to know all stops and stations
+must be announced, because if I cannot read the language,
+or I am eyesight impaired, I am visually impaired,
+I need to know where the bus stops are.
+I want to make the system inclusive for everyone,
+not for me, for everyone with all kind of problems.
+We need to make it automated in terms of stops,
+transfer of possibilities, point of interest,
+and information should be displayed on the monitors in the vehicle,
+maybe on my smartphone, maybe on a tablet, or so on.
+And this is really important to provide.
+Basically, all this information is important
+to provide support for disabled people,
+and for those who are unfamiliar with the routes.
+Including people with language unfamiliarity,
+each area unfamiliarity.
+And during crowded bus hours, when outside view is blocked,
+and you cannot see which bus stop is it,
+it's important to see and hear which bus stop is coming to practice,
+but otherwise you'll be taking the tour of the whole city.
+This happened with me in the first few months,
+for the first few weeks of me living here.
+So this is very important, all of this.
+Now we're going to talk about the payment system.
+So far, is it clear?
+Okay.
+So types of fare systems, of course, cash and tokens,
+we talked about, paper passes and tickets,
+magnetic trip cards and smart cards.
+Nowadays, an example of a smart card,
+what is a good example of a smart card?
+Do we need all of these systems?
+I'm especially talking about this smart card.
+Do we need to create a separate bus card for,
+no, what can we do?
+What can we do?
+No.
+Just use your bank card.
+Brilliant idea.
+Same concept.
+Bank cards are also NFC enabled.
+Nowadays in London, the oyster cards are gone.
+Just use any master visa, MX, whatever.
+Tap and tap out.
+Card has to be NFC enabled,
+because a credit card or a debit card is linked to a unique identity.
+But what does it have to do with fare?
+You tap in, you can take the same amount of money from your debit card,
+or when you tap in and tap out and tap out,
+they can take the same amount of money as for an oyster card.
+You don't need to top up.
+That's another story that your debit card or a master card
+doesn't have enough money inside of it,
+but there are security measures on a level of contractual agreements
+between visa companies and service providers
+that in case somebody doesn't have the money,
+the bank will deal with you,
+and the bank will pay the mobility operator.
+If you still think about it,
+think if you want to challenge me, challenge me.
+No, no, no problem.
+I like when you say this.
+So the advantage is this advantage is cash gains,
+simplest fall, most widely used.
+Difficulty is most expenses to process,
+and fraud, fake notes, fake coins, whatever,
+exposure to fraud, maybe bus drivers and other places
+are not safe to pay players.
+Instead of the cash and token collection systems
+have to be installed in a bus or a bus station, complex,
+also difficult to manage.
+There has to be a bank service coming to pick the cash
+and leave the cash complications.
+Papers.
+In the old time, I don't have an example anymore,
+ill expenses, but there were a lot of magnetic strips attached.
+I don't know how many of you have ever used a paper and magnetic ticket,
+a paper ticket, not NFC ticket,
+with a small, thin layer of magnetic layer on top,
+like an old-day credit card.
+Now the credit cards are all touchless,
+but let me see if I have one example with me.
+Like this debit card, it has a black strip,
+it has a magnetic strip.
+Nowadays, these strips are going away from the cards,
+because cards are touchless, tap-oriented or chip-oriented.
+So these strips, they used to have an inherent problem.
+First of all, you need to have whole facilities
+printing those tickets, labor intensive.
+Pre-printed stocks need to be treated like currency
+because they were pre-loaded with money.
+And again, a lot of fraud because missing tickets,
+this and that, but another problem was,
+these were, they were also disrupted with,
+if you put them in a phone, put them in a magnetic,
+high magnetic resonance areas, the strips were deleted,
+wiped off because of magnetic interference.
+Again, same thing, magnetic fraud card,
+proven technology inexpensive,
+but a lot of same problems that we have,
+that we discussed this time before.
+Smart cards, a lot of advantages,
+secure data transfer, no physical connection required
+for contactless applications,
+you don't need to put it in a machine.
+In many times, in the old times,
+the card used to stuck in the machine
+because this mechanical mechanism
+of quick-giving card in and out was difficult.
+A lot of memory can perform a lot of validation,
+processing points to less fraud,
+risk, high reliability and so on and so forth.
+Think this, it is disadvantages for single users.
+If you go to the old times of London,
+you have to buy an oyster card to use the ticket.
+You just have to pay another five pounds for an oyster card,
+maybe you just need to do one trip, right?
+Imagine, so there is extra cost,
+but it might be a problem, it might not be a problem,
+but of course, this also gives us the ability
+to think about other solutions that we just discussed,
+like using your bank card and so on.
+So the goals of our payment system is overall,
+let alone which technology we use
+to lower operational costs for failure collection,
+increase revenues and customers
+by having them sum into the system,
+increased automation, more security
+and data containment capabilities.
+Are these the only reasons?
+We just discussed some other reasons before.
+So the reason hidden behind all of this is collecting data
+and data about passengers, data about people
+and what is the difference, what companies like to do
+is to actually get you hooked to a subscription based cell service
+or to a service where they can get more customized data
+about a passenger.
+They don't care if you buy a ticket,
+an automated ticket from a kiosk.
+They are interested if you give your ID card
+and take your photo, they know your gender,
+they know your age, they know all about you, why?
+They can do a lot of data as gold,
+there's a new oil, I don't need to justify this,
+but itself they can use that data to do a lot more optimization.
+They can even sell this data to marketing companies
+to sell you the right monster drink or Coca-Cola or whatever
+because they know what type of people,
+what age demographics is in using my system,
+from which part to which part.
+It's 100% legal behind those.
+To sell your data anonymized, yes.
+They cannot say it's Mr, what's your name?
+Malik?
+You cannot say it's Mr. Malik,
+Mr. X, age group, this and this and this.
+Why do you think I talk about,
+you talk about something to your telephone next to you
+and tomorrow you see advertisements about that cheap ticket
+to whatever destination you're going to.
+They don't sell your name and data,
+they just sell your interest to the data,
+to the marketing company.
+Again, this is all we have discussed,
+ridership grows and discount schemes you can put inside those cards
+for people to increase the ridership.
+This has also reduced the handling of cash.
+When you have less cash operations,
+you are less prone to problems that we just discussed
+and you automate the whole process that was very labor intensive.
+Most importantly, it is custom convenience.
+It simplified way of repayment
+and simplifies the balance protection, auto load functions
+and of course safety in terms of theft.
+It's also automatically you can drop the card,
+go to the authorities, get the credit back.
+But more importantly, if you use your bank card,
+this even reduces or eliminates much more things
+that are in the smart card utility factor here.
+So there are multiple cards now,
+contact cards that we talked about,
+that has a physical connection between the ship
+and the contact card reader, that's old school cards,
+then contact cards, NFC cards, touch and go,
+hybrid cards that are all in one and multi application cards.
+So nowadays, even some governments in Europe
+are thinking about making your ID card everything, right?
+Your ID card is a ship, ID card has an NFC reader.
+You can put it in an azim machine, it becomes a debit card.
+You go to a payment terminal pay, it becomes a payment card.
+You go to the government office, it becomes your identity.
+Simplifying all of this, combining all of this,
+is simplifying the processes, reducing cost,
+but also having more control as authorities over you
+to see your patterns, to see who is doing what, what, what, what, what.
+So this is also all about data.
+So what did we learn?
+What, sorry?
+Nothing, you said nothing, you learned nothing?
+Okay.
+Important parameters, we learned about important parameters
+that define level of service for the customer.
+We talked about current public transit issues
+that can be addressed by ITS.
+And of course, what we see that advanced public transportation
+system is a collection of advanced systems.
+So many systems, not only advanced but smart, I would say
+that would make this more public transit use more reliable,
+convenient and provide you with a higher level of service
+and higher efficiency to have the system,
+the trust built between the users of the systems
+and the providers of these services,
+like operation of a public transit operator.
+So that is all for this part.
+Is this clear?
+And because I want to finish it a little bit,
+I need 15 minutes with some of you.
+I'm going to stop recording, I'm going to talk to the first group.
+Whoever is ready about this topic, I want to help you
+because I'm receiving a lot of emails from groups saying
+we don't know what topic, what is the real assignment.
+So I'm going to stop the lecture here
+and whoever has already a group ready, one or two or three,
+you can come to me, we can discuss for a few minutes.
+I'll give you some ideas and some guidance.
+I'm going to stop recording now and I will come to you
+and we will discuss this further.
+Thank you.

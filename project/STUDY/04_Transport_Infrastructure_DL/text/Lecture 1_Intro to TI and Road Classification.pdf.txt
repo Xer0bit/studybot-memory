@@ -1,0 +1,696 @@
+Transport Infrastructure – 4326
+   Intro to transport infrastructure & road classification
+                  Prof. Dr. Ir. Ali Pirdavani
+
+
+
+
+                                                             1
+Content
+1. Road users
+2. Road networks
+3. Road functions
+4. Road types
+5. Road capacity
+6. Design principles of a new road
+  • Necessity analysis
+  • Pre-preliminary design
+  • Preliminary design
+  • Design
+
+                                     2
+Road users
+Road users
+• The road should be appropriate for all types of road users.
+• The provided space?
+• Nature of traffic:
+   • Width of the lane or path
+   • Nature of the road surface
+   • Road alignment
+   • Radius of curves
+   • Length of tangents
+   • Speed
+   • Slopes
+• Behavior of road users
+
+                                                                4
+Road users
+Vulnerable road users (VRUs):
+• Pedestrians
+• Cyclists
+• Moped riders
+• Motorcyclists
+
+
+
+
+                                5
+Road users
+Motorized non-VRUs:
+• Car drivers and passengers
+• Bus and truck drivers
+• Special road users (e.g., agricultural or construction vehicles)
+
+
+
+
+                                                                     6
+Road networks
+Network characteristics
+• Nodes, connection nodes, and connections
+
+• Access density: # nodes where the user can access or leave the
+  network (in space and time)
+
+• Network density: # or length of connections between nodes of a
+  network per surface unit (e.g., km²)
+
+• Hierarchy: network is “layered”:
+   • Parts for long distances at high speed
+   • Parts for short distances at low speed
+   • Connections between the two
+
+                                                                   8
+Optimal networks
+Generally: trade-off between:
+• Costs for the manager
+• Costs for the user
+
+
+
+
+                                9
+Optimal networks
+Minimum spanning tree vs. Steiner network
+
+
+
+
+                                            10
+Optimal networks
+                                     Steiner network for 1000 points
+
+Steiner Network for 1000 points:
+• Minimal building costs, but high
+  user costs
+
+
+
+
+                                                                       11
+Optimal networks
+Trade-off between building costs and user costs
+
+
+
+                                          Building costs
+                                          User costs
+                                          Total costs
+
+
+
+              Costs
+                      Optimal
+
+
+
+
+                                Km road
+
+
+
+
+                                                           12
+Network types
+Open network structures: (1),   Closed network structures: (3),
+(2)                             (4), (5)
+• End points are not directly   • End points are directly
+  connected                       connected
+• Used where transport is       • Used where there are multiple
+  directed at a central point     centers
+• Relatively high speeds        • Relatively low speeds
+
+
+
+                                                              13
+Road functions
+Road network classification
+
+Based on legal status                      Based on road number
+• Motorway                                 • E roads: European connector
+   • 120 km/h                                roads
+   • Separate-grade junctions              • A roads: Motorways
+• Limited-access road                      • N roads: Regional & Provincial
+   • 120 km/h                                roads
+   • At-grade intersections with traffic
+     lights                                • R roads: Ring roads
+• Road outside built-up area               • B roads: Access roads to
+   • 90/70 km/h                              motorways
+• Road inside built-up area                • Roads without a number
+   • 50/30 km/h
+
+
+                                                                              15
+Road network classification
+Main roads (motorways):
+• Connect as main function at
+  European level and connect
+  as additional function at
+  Flemish level
+• Examples:
+  • A13 (E313) from R1
+    (Wijnegem) to Liège
+  • A2 (E314) from A3 (Bertem) to
+    Dutch border
+
+                                    16
+Functional classification
+• Access Control and Mobility
+
+
+
+
+                                17
+Functional classification
+• Hierarchy of Movement
+
+
+
+
+                            18
+Road functions
+
+
+
+
+                 19
+Road functions
+• Categorization of an urban network
+                                 District collector road
+
+                                              Living street
+                               Neighborhood
+                               road
+
+
+
+              Neighborhood
+              collector road
+
+
+                                                       Living street
+
+
+
+
+                                                                  Urban motorway   20
+Road functions
+Road system with direct connections to the centers (Buchanan,
+1963)
+-> over time leads to through traffic in city centers
+
+
+
+
+                                                                21
+Road functions
+Ring roads around centers (Buchanan, 1963)
+
+
+
+
+                                             22
+Road functions
+Tangential network structure (Buchanan, 1963)
+
+
+
+
+                                                23
+Lane types
+Lane types on motorways
+
+
+
+
+                          24
+Connecting lanes
+• Direct connecting lanes
+• Semi-direct connecting lanes
+• Indirect (loop-shaped) connecting lanes
+
+
+
+
+                                            25
+Road types
+Case: Flanders
+Road classification
+     Before                          New classification
+     Main roads                      European main roads
+     Primary roads I                 Flemish main roads
+
+     Primary roads II
+     Secondary roads                 Regional roads
+     I: Connector                    Interlocal roads
+     II: Collector
+     III: Public transport/cycling
+
+
+
+     Local roads                     Local collector road
+     I: Connector                    Local access road
+     II: Collector
+     III: Access
+
+
+
+                                                            27
+Hierarchical structure
+   Network levels      Road categories               Road authorities
+
+                            Name             Decision level       Advisory level
+
+ Main road network    European main road         Europe             Flanders
+
+
+                      Flemish main road         Flanders         Transport region
+
+
+ Supporting network     Regional road           Flanders         Transport region
+
+                        Interlocal road      Transport region      Municipality
+
+   Local network      Local collector road     Municipality      Transport region
+
+                      Local access road        Municipality      Transport region
+                                                                                    28
+Road types: European main roads
+Function:
+• Raster of motorways
+• Carry international traffic
+• Connect harbors, airports and
+  1st order cities (with HST
+  stations) to foreign countries
+• Part of the European TEN-T
+  network
+
+
+                                   29
+Road types: European main roads
+Form:
+• Wide raster of roads
+• Independent network for
+  international transport
+  between neighboring
+  countries
+
+• Abbreviation: “EHW”
+  (“Europese Hoofdweg”)
+
+                              30
+Road types: Flemish main roads
+Function:
+• Connect European main roads
+• Can be part of the TEN-T
+  network
+• Connect 2nd order cities with
+  each other and with 1st order
+  cities
+• Connect international nodes to
+  European main roads
+
+                                   31
+Road types: Flemish main roads
+Form:
+• Wide raster of roads,
+  together with European
+  main roads
+• Not an independent network
+• Connect regional economic
+  centers with European main
+  roads
+• Abbreviation: “VHW”
+  (“Vlaamse Hoofdweg”)
+
+                                 32
+Road types: regional roads &
+interlocal roads
+Function regional roads:
+• Connect municipalities with each
+  other and the main road network
+• Connect main road network with
+  regional logistic nodes
+
+Function interlocal roads:
+• Connect non-bordering
+  municipalities
+• Collect traffic to/from important
+  recreational and economical
+  nodes
+
+                                      33
+Road types: regional roads
+Form:
+• Regional grids
+• Connect larger city centers
+  with smaller city centers
+• Mostly carry regional traffic
+• And/or 10% cargo traffic or
+  +500 vehicles/day
+• Abbreviation: “RW”
+  (“Regionale Weg”)
+
+                                  34
+Road types: interlocal roads
+Form:
+• Finely meshed grids
+• Partially independent
+• Connect smaller city centers
+  with higher road network
+• Less cargo traffic, can
+  connect to main roads
+• Abbreviation: “IW”
+  (“Interlokale Weg”)
+
+                                 35
+Road types: local collector roads
+Function:
+• Connect local centers
+• Collect traffic from local
+  centers
+
+
+
+
+                                    36
+Road types: local access roads
+Function:
+• Interlocal mesh
+• NO connector roads
+• Direct access to properties
+  (residencies, companies,
+  institutions)
+
+
+
+
+                                 37
+Road types: local (collect &
+access) roads
+Form:
+• Tree structures with dead
+  ends
+• Local collectors and access
+  roads
+• Abbreviation local collector
+  road: “OW”
+  (“Ontsluitingsweg”)
+• Abbreviation local access
+  road: “EW”
+  (“Erftoegangsweg”)
+
+                                 38
+Road types: summary of
+hierarchical structure
+              Sparse network, directed at European main roads
+              Cutting through raster is possible
+
+              Interlocal grids forming dense networks
+              Not penetrable
+
+
+
+
+                                                                39
+Road types: multiple regimes
+
+
+
+
+                               40
+Road types: multiple regimes
+
+
+
+
+                               41
+Road types: multimodality
+                        Pedestrian Routes
+                        Segregated or Mixed
+                        Pedestrian Area
+
+
+                        Cycling Highway
+                        Regional Functional Cycling Network
+                        Local Cycling Route
+                        Mixed Street
+
+
+                           HST Rail Network
+                           IC Network/Express Buses
+                           Core Network Tram and Bus:
+                              A: 15 min frequency
+                              B: 30 min frequency
+                              C: 1 hour frequency
+                           Supplementary Network
+                           Customized Transport
+
+
+
+
+                                                              42
+Road capacity
+Road capacity
+= The maximum traffic volume that a road can handle.
+
+Capacity quantities:
+• Intensity
+• Capacity
+• Passenger car equivalent (PCE)
+• Intensity/capacity ratio (I/C ratio)
+
+
+                                                       44
+Intensity and capacity
+• The intensity is the number of vehicles that pass a certain road
+  section per hour or day.
+• Capacity is the maximum intensity that can be handled.
+• Under optimal conditions, a standard capacity value of 2200
+  PCE/lane/hour is assumed for a motorway.
+  • Optimal conditions?
+
+
+
+
+                                                                     45
+Intensity and capacity
+The main assumptions here are:
+• Road section with an undisturbed traffic flow
+• Working day traffic (regular road users)
+• Design in accordance with the guidelines
+• Lane widths of 3.50 m
+• No disturbances in the vertical alignment (slopes)
+• No capacity restrictions upstream or downstream
+• Good weather conditions
+• Good condition of the road surface
+• Daylight
+• Absence of traffic management measures (with the exception of signaling)
+
+                                                                         46
+Passenger car equivalent (PCE)
+
+
+
+Where:
+• Cmvt: capacity in motor vehicles per hour (mv/h)
+• Cpae: capacity in passenger car equivalent per hour (pce/h)
+• fpae: pce factor
+• avv: share of freight traffic (%)
+• e.g., trucks L>12m -> fpae= 2
+• Light trucks 9m<L<12m -> fpae= 1.5
+
+                                                                47
+I/C ratio
+An indicator for the quality of traffic flow:
+• I/C ratio well below 1, no traffic jam problem is to be expected.
+• Below 0.8 -> there is virtually no congestion.
+• When the I/C ratio approaches 1, congestion occurs under
+  unfavorable conditions.
+• Above 1 the congestion is structural.
+
+
+
+
+                                                                      48
+Design principles of a new road
+Necessity analysis
+Necessity analysis
+Usually, a thorough study will be done.
+This study includes:
+• analysis of the existing traffic situation
+• traffic counts
+• research into the origin and destination of road users
+  (separation of local traffic and through traffic)
+• determining the nature of the traffic
+
+
+
+                                                           50
+Necessity analysis
+Based on this study, a new road can be designed:
+• direction of the new road (from….to….)
+• assumed traffic intensity and nature
+• status of the road and the associated design speed
+• the number of lanes, cycle path, footpath, parking…
+With this information, we can then start the pre-preliminary
+design.
+
+
+
+                                                               51
+Design principles of a new road
+Pre-preliminary design
+Pre-preliminary design
+Several possible routes of the road to be designed are recorded.
+Evaluating these routes -> existing information (documents,
+maps, and plans).
+
+
+
+
+                                                                   53
+Pre-preliminary design
+Topographic Maps
+
+
+
+
+                         54
+Pre-preliminary design
+Cadaster plan:
+• Ownership and boundaries
+  of plots
+• Buildings
+
+
+
+
+                             55
+Pre-preliminary design
+Regional plan:
+• Land use
+• https://www.geopunt.be
+
+
+
+
+                           56
+Pre-preliminary design
+Geological maps:
+• Information about
+  subsurface
+• Gives an idea of the
+  bearing capacity,
+  settlement, and
+  stability
+
+
+
+
+                         57
+Pre-preliminary design
+Soil maps:
+• Shows distribution of
+  soil types across
+  Flanders:
+  • Includes sand, sandy
+    loam, loam, clay, peat,
+    etc.
+  • Relevant for agriculture,
+    construction, and water
+    management (i.e.,
+    drainage capacity).
+
+                                58
+Pre-preliminary design
+• Aerial photos – Google Earth
+
+
+
+
+                                 59
+Design principles of a new road
+Preliminary design
+Preliminary design
+We take a wide strip along the route. A ground plan and elevation
+map are drawn for this strip.
+The knowledge of the underground:
+• determining the groundwater level
+• determining the soil types
+• determining the bearing capacity
+• drawing up a drainage scheme for the road itself and for the
+  adjacent plots
+
+
+                                                                61
+Preliminary design: guidelines
+Guidelines:
+• Guideline for Road Infrastructure (VWI) European motorways
+  section
+• Guideline for Safe Roads and Intersections
+•…
+
+• ROA provides guidelines for the design of motorways.
+
+• RONA provides guidelines for the design of non-motorways.
+
+                                                               62
+Preliminary design: norms
+Economical design:
+• Keep construction costs low
+• Low-maintenance -free surfacing as much as possible
+• Operating costs remain low for the user (i.e., as short and flat as
+  possible connection between the places).
+
+Plan-based design:
+• The road will be designed and constructed near economic activity.
+• As much traffic as possible can be attracted to the designed road,
+  especially from the smaller and often congested roads.
+
+                                                                        63
+Preliminary design: norms
+Environmentally friendly design:
+• Noise disturbance
+• Damage to land use and nature
+
+Aesthetic design:
+• Only the alignment can be nicely executed, but the technical parts
+  are functional (e.g., rather a gently curved road than a straight one).
+
+Traffic engineering-based design:
+• A safe and smooth flow of traffic
+• Sufficient lanes and width per lane
+                                                                            64
+Preliminary design: example
+
+
+
+
+                              65
+Design principles of a new road
+Design
+Design
+Finalizing road design:
+• Ground plan of the route
+• Longitudinal profile of the road axis
+• Cross-sections at regular intervals (the existing condition)
+• Groundwork
+• Expropriation plan (if necessary)
+
+
+
+
+                                                                 67
+Questions?
+

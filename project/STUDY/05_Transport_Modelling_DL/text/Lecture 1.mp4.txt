@@ -1,0 +1,748 @@
+So overview of the content that we will learn throughout this course first of all the introduction
+which is this lecture what is transportation system analysis and structure of traditional
+four step model so this four step model has various name it is also known as four stage
+model four step model, traditional transport model and what are those names, trip based
+model as well so there are various names you can find in the books which is about transport
+modeling mostly you will see that because there are four steps involved so that is why
+it is known as four step or four stage model but it is also known as trip based model as well
+okay in contrast to that there is another approach or another modeling process which is
+known as activity based modeling system which is not following the notion that the trip based
+model is actually following but it is following another you can say notion which means that the
+trips are actually a drive participation in activity okay so you have to participate in
+this activity which is to take a class and that is why you have actually performed a trip from
+your home to the university okay the trip are basically a drive demand drive from the participation
+of the trip and that notion this activity based model is actually developed which is slightly
+advanced transport modeling phenomena however it is in mostly the consultants and even most
+of the developed countries are actually using this traditional trip based model so that is why
+we focus on that approach first okay so as we said there are four steps involved that is why
+you can see the four titles beneath it the first one is known as trip generation which is a
+combination of production and attraction okay mostly linear regression type of models are
+developed in order to address the phenomena of production and attraction we will go into more
+details of these four stages okay and then you have distribution then you have transport more
+twice which is also known as model split in various books and the last stage is traffic assignment
+okay so the first stage is trip generation second stage is trip distribution third stage is model
+split or transport more twice and the last stage is trip assignment or traffic assignment okay so
+these are the four stages that we will cover in this course and also perform various exercises
+in relation to these four stages and we will also let you know that how these four stages are
+connected together so we start from one and then we move on to the next one and then we move on
+to the next one and then we move on to the next one so achieve the final result of a particular
+transport model so in this course we will mostly talking about four stage model or four step model
+okay so in relation to this integrated transportation case course there are other courses as well
+along with this transport modeling that you need to follow in the first semester and that will
+actually help you in order to apply those content or those skills that you will learn using the
+content of that particular course and other courses as well so in integrated transport course you
+can apply some concept tools method that you will learn and where you have to actually solve a
+particular big case study so you can use those tools method that you will learn in this course
+and also in the course because that is the course is one year long so in the first semester you
+will learn some tools and then you can work on these tools to apply in this integrated transport
+case please bear in mind that you also need to apply these concepts that you will learn into
+another course so you need to be very careful in attending and learning these concepts
+okay so the first topic that we need to understand is transportation system analysis
+I'm not going into the details of this particular topic however I can provide you a PDF file that
+you can also see in the blackboard so there is additional material folder in the blackboard
+that you can see where this PDF file is actually provided and it will give you a bit of introduction
+of what is transportation system and what we mean by transportation system analysis okay so
+within the transportation system you have traffic loads and you have certain activities and you need
+to actually combine these two things together in a modeling framework and this PDF file is
+actually talking about those things or those notions so it will be very interesting read it is a
+chapter which is actually taken from this book fundamental of transportation system analysis
+that is the first chapter and I will encourage you to read this this PDF file you get more
+understanding of what transport system and their analysis and it will eventually lead you to this
+four step modeling process as well that you will learn in this class and also in the further
+chapter okay there is another book that I have already told you we just got to learn in Williamson
+modeling transport and this kind of like very detailed book on modeling transport okay so
+this is a complete slip if someone wants to learn modeling transport then I think this
+book is enough for him to actually understand all the different things and concepts and models
+about how to model a particular transport phenomenon okay so we move on to understand
+some basic features of traditional transport models I hope you can actually see this particular
+slide okay so the first box contains the zones network base year data future planning data and
+then all the three boxes combined together to form a database that you will actually use in
+a modeling process and then you have a box which is a presenting trip generation and here the second
+box is trip distribution and then we have model split the assignment and finally we have an
+output which needs to be evaluated and then if required you need to iterate among these stages
+as well okay so this four boxes which are in sequence representing a four stages of the modeling
+process okay starting from trip generation which is composed of trip production and trip
+attraction and then we have trip distribution model split which is also known as transport
+twice and then we have a trip assignment so these are the key four steps and then you will need to
+learn and we will do all these four stages from the next class onwards over today we mostly discuss
+about the input data that you need to understand so input data contains three different types
+of data as well which is zones and networks I will tell you in a minute what we mean by
+zones and networks okay and then what is base year data and what is future planning okay so base
+year data is it's kind of a data which is collected at the current year where you have developed
+your model system okay and then you may have a future planning data as well so that data you
+need to apply these model systems that you develop and based on this application you can infer
+something about future how the transport system will be will be in future based on these four
+steps okay so one more thing that I would like to say about this particular slide is is you have
+your input data and that input data is born into the first stage with the trip generation and whatever
+the trip generation is actually produced that is actually used as an input data for the trip
+distribution and that is why you see an arrow and whatever the trip distribution stage is
+actually producing as an output you actually use that particular output in as an input to the
+third stage which is transport mode twice or model and similarly the the data that will
+produce after application of business goes into assignment and that will actually lead you to
+some sort of like output which is actually known as traffic on the road network okay so you have
+your zones through which you create your demand and and you based on whatever the supply services
+that you are actually providing in your network it will eventually provide you an output in the
+form of traffic on the road network okay so we start with with the population data which
+is a type of a base data okay a particular individual which is residing at a particular
+location and that location could be considered as a zone so on what basis they actually perform
+trips okay what are the different ways that he actually performed trips that is addressed in
+the first few stages okay and because of the participation in various activities or because
+of he is performing a trip he is generating a traffic disorder okay so the final output will
+be after the trip assembly stage will be trust which is an aggregate number yeah all the population
+all the individuals which are residing there they are performing trips and their trips are
+actually resulting in the traffic on this road network that will be made as vehicle
+for hours okay you take a particular link on your road network and see what is the volume that is
+flowing on that link which is in vehicles for hours so you start with an individual and then
+gather all the individuals together in the zone and you come up with a final output as traffic
+on the road so the question is why we need to actually develop this model and that is actually
+being answered through this this box which is future plan okay for example in your network
+you want to create a new link a new road okay which is connecting point eight point and because
+you don't know how many lanes or whether this road needs to be very you or not how much traffic
+that that link will actually produce so you run all these four stages and the traffic assignment
+will actually give you a final output in terms of vehicles per hour on that particular new link
+which is an habit okay but right now it is just in the computer framework or a computer modeling
+framework but based on this morning system you will actually know that in this new link this much
+traffic volume will come and if it is a kind of like a normal road this will amount of all will
+be generated as well based on the construction of this new so then in that way you can make a
+decision about whether this road is actually useful or it is not very useful so this is just one
+example of using this transport model there are various examples as well and I hope when you read
+this transportation system analysis five you understand more about the usefulness of this
+particular modeling system okay so the first three stages are also known as the demand stages
+okay you produce a particular demand so in trip generation you produce a demand just
+at the level of zone okay how many trips are produced on a ground how many trips are attracted
+with particular zone in trip distribution stage you further refine that particular demand and then
+you allocate two zones origin and destination to a particular trip as well and in third stage
+which is also a demand stage where you have a particular trip a transport mode as well and
+that is why it is known as transport mode choice stages right so we will start with generation
+of trips and you end up with at the demand stage allocating a particular transport mode
+to a respective okay and this data will be actually used into a trip assignment stage
+which is a supply stage you should have you know and is that demand is actually distributed
+over the entire network and this way you know that how much is the volume of of traffic that
+is flowing on a particular road and vehicles for our
+okay so we now talk about mode in terms of input data so so in this figure you can actually
+the the whole of Belgium
+and what do you have here is a Belgium is divided into different small pieces okay
+and those pieces or those geographical you can say areas in the transportation terms
+is known as zones okay in some book you will see the traffic analysis zones
+in other books you will just see the term zone okay both are similar to each other so they are
+not many differences but usually these the whole you can say countries are divided into small
+you can say areas the one division in terms of the administrative boundary okay so the
+mutuality is that we have in the whole family for example the mutuality of parcel the mutuality
+of another city which is different being just close to parcel okay so these administrative
+boundaries are already there for these division of the geographical area of particular land is
+already there so if in a particular area transport analysis zones or p is that are not existing
+you can use the mutual boundaries as a starting point of defining a particular zone as well
+okay so hassle could be one particular zone they can be could be another zone and then so on
+so zoning system could be based on several things and one of the bases that you can use
+as an example is the municipalities okay or at least or whatever the boundaries which are
+actually existing in a particular you can say country or particularly study area
+so one more thing that you need to understand is the study area definition as well for example
+your study area is just hassle and so you will not be talking about the entire value of as your
+study area your study area is just hassle and within hassle there is still several you can say
+areas exist that can be actually divided into geographical area and that could be actually
+serve as zone as well okay so we have a city center or center of in the hustle that would be
+created as one zone okay and then all along these radial routes you can create other geographical
+areas as well that could serve as zone as well so depending upon your study area you need to
+divide your study area into small geographical units and those units could be useful boundaries
+okay those units could be some other boundaries if your study area is is small
+so those geographical units in transportation language is is known as zones
+for example in America you have various states okay so if you want to develop a national
+model which is for entire American region or USA region then the state could be serve as one
+particular zone okay and if you are talking about just a particular state then different cities which
+are exist in that state could be considered as a zone boundaries okay similarly if you are talking
+about a particular city then that city needs to be divided into different areas as well
+so it's it's dependent upon what is your study area and in that motion you need to create your
+zonal boundaries as well so zoning system is is usually dependent on various other things as well
+for example the population number of jobs degree of organization and all these three things are
+basically related to one particular that is defined as language okay so you create your zone
+in that notion that it is homogeneous in one particular aspect okay for example
+if you if you know the population of a particular area and you want to divide that area into the
+population then population density could be serve as one particular criteria to actually
+divide your your land into a geographical unit and that could be serve as one particular zone
+and number of jobs or degree of organization for example there is one particular region which
+is just an industry all industries are actually being located there so that could be actually
+served as one particular zone so the idea is that the land or the geographical unit
+should be homogeneous in terms of its language okay so that is there are various other criteria
+as well and this criteria is also used to define a particular zone
+however if you do not have such kind of data available you can use whatever the administrative
+boundaries as as your zone and then you can proceed with with the further stages of your
+transport model so the first thing is you define the area and your city area needs to be divided
+into zones okay and you can use various criteria listed to define your zone that could be a land
+use which should be homogeneous within that particular geographical units
+and that could be uh an available uh you can say administrative boundaries as well for particular
+land okay so why do we use zones how large should a zone be or all zones similar inside
+okay so there are various relevant questions in relation to defining your zone so first of all
+question is why do we use the zone the first thing is that this traditional trip based
+modeling approach which is also known as the full stage modeling approach is is an aggregated
+approach okay it is not based on single entity which could be a person or which could be a house
+so we try to aggregate individuals and households together and and basically predicting behavior
+of collective units in this approach okay which could be based on individuals and which should
+be based on households so that is why we need a much bigger kind of like uh kind of like a
+geographical unit to define a particular area within a study area and if you are defining a
+particular dividing a particular area it is small geographical units that contains many houses
+that contains other land uses as well so these are all categorized as zone okay
+so the answer to this question why do we use zone is because it is an aggregated approach okay
+where we need to collect individuals and households together okay and that is why we
+need a bigger kind of like a youth a geographical unit a bigger than the house and the bigger than
+a household means several households so if you if you if in your study area there are several
+household exists in a particular piece of land that could actually serve as zone
+and sometimes this modeling approach is also known as zonal based modeling approach okay
+and as I told you earlier that there is another modeling approach exists which is known as
+activity based modeling approach where we are actually targeting each individual in the population
+okay so that is why it is known as more sort of like this aggregated approach the activity based
+modeling approach and just the best modeling approach is basically an aggregated approach
+and zones are just used to introduce a notion of aggregation into this approach okay so otherwise
+you are just treating each household separately which is the actually the criteria of activity
+based approach for each individual separately this is also another criteria of activity based
+modeling approach but in two ways approach because it is an aggregate so we try to aggregate
+population into a small group and that is known as zone okay so how large should a zone be and all
+are all zones similar in size
+so the answer is this these two questions is basically based on the type of study area you
+are actually examining okay so if it is a household city okay so within a household city you at least
+have few amount of zone so then you can actually perform this particular
+four stage of modeling process and if you are talking about a national level model
+which is comprising the entire value then musicalities would also work as well
+and how large should a zone be usually it says that
+it should have a population of around
+a few hundred individuals okay and these few hundred could be 100, 200, 300 depending upon
+the size of the study area so there is no fixed answer for how large a zone should be okay
+however depending on the population density of a particular geographical unit you develop a
+zoning system in which you may have small zones in the city okay which is because the population
+is very high within the center of those cities as well and then as you move outside that central
+area the population density is very low so you may have a larger zone okay so for example here in
+this case we have a very small zone which is near the city center okay and as you are actually
+moving from the central point your zone size could be larger as well so clearly it is representing
+that someone use a population as a criteria for defining a zone okay
+and the aim is to actually have zones that have equal amount of population
+so these zones also have the same amount of individuals
+similar to this particular zone which you can see in the in the very middle of the hassle fee
+also
+the kind of objective that you have through your modeling approach how much the detail
+that you want to go into the transport modeling process that is also
+answer that in in what way you need to define your zoning system as well okay
+whether it should be large zones or whether it should be a very small zone for example
+if you are interested in in finding out how much parking spaces are actually required within the
+city center of the hassle city okay so this is very specific question that you have asked
+that you need to answer through your modeling process and you're also very specific to the
+city center as well within the city center so you need to divide your city center into
+various zones as well however if you are just interested that how much on a particular highway
+the the traffic volume is actually contributed by the hassle people okay then the question is
+that it is not very specific to hassle city however there are several highways that are
+actually passing through the hassle okay and if you need to answer that question you may have
+your zoning system which could be like this so sometimes the objective of your modeling
+process can also lead you in order to define your zoning boundaries
+so by the way here the term subzones has been actually used so for example if you're talking
+about Belgium all municipalities are actually described as zones okay and then there is subzones
+within the municipalities as well which is for example this is just a map of hassle
+that you can see and it is divided into various areas so that is why they have called it as subzones
+okay zones which is just a hassle and within hassle if you are further dividing the areas
+then it is subzones and if you are further dividing these zones into
+more zones then the term that has been used is known as building blocks
+building blocks and I know one particular modeling system that has been developed in the US
+that is based on each building that was okay so zone is divided as one particular building
+in a particular region okay so if there is another building that is considered as a zone if there is
+another building besides that there is another one however you need to know a very detailed
+information about those zones as well so sometimes the data available to you is also
+kind of like a factor in terms of defining your zoning boundaries
+so there are no fixed or you can say a hard and fast rules but there are various guidelines
+available based on which you can define your old study area and within the study area you can define
+your zone okay for example you can see this is the map of all those zones in the planters region
+of well here and then you have subzones as well which is like this
+and then you have the building blocks okay dividing the area further into a small unit of building
+so is for most of the countries for most of the advanced countries the zoning system is already
+available okay so you always work with a particular zoning system and that is usually available in
+all the data for a particular zone is also available as well so you don't need to worry about too much
+on on that particular aspect okay because this is considered as an input data for your transport
+model so there are particular municipalities department within the municipalities they are
+actually taking care of these sort of like data okay another type of input data which you have seen
+in the in that particular structure diagram which is
+known as networks okay so apart from zones you also require an information about
+information about that the the transport network that is there in that particular area
+so so there are various different types of transport networks for example for each different
+mode of transport you have a separate network okay for car you have a road network which is a
+usual network okay public transport network is is a different than a car road network
+however public transport is actually usually traveled with
+within the same roads however they actually have a different kind of like network as well
+all buses stops are completed as a node point however all intersections in the car road network
+is considered as a road point okay so network is basically composed of a point and a link
+usually those those points are considered as nodes whenever the two road means
+there is a node and then there is a link and in this way you connect link and node together
+to create a network okay so in road transport network mostly the intersection points are
+considered as nodes where you may have signalized intersection you may have a roundabout you may
+have just a kind of like a a giveaway kind of you can say kind of like dimension then all these
+kind of like different you can say controlling mechanism of traffic are considered as different
+nodes in the in the network and then a road which is just connecting these two points these
+okay which is considered as links so in this diagram you can also see that there are certain
+you can say lines and there are certain dots or or points which are actually connecting those lines
+similar to the road network you have another type of network as well which is known as public
+transport network where you have bus stops that are actually considered as nodes okay
+and bus stops have a very important aspect that needs to play in a in a public transport network
+because these are the points where individuals are boarding and alighting from the bus okay
+so the bus stops are considered as a very important or very specialized nodes in the
+in the public transport network and the routes of the buses okay so for example you came here from
+a certain bus okay and that is had their own routes as well which is connecting various
+you can say road links so that bus stops and the connecting links are actually representing
+a public transport network okay so links in the public transport networks are basically the route
+that the bus stop bus are actually called and in another way similarly bicycle which is another
+mode of transport that has its own network as well okay sometimes you have seen that the
+bicycles are actually following a different route all together with respect to the car
+road network okay so they are not allowed to enter for example if you if you are coming from
+ourselves to different beach so they have several patches where you are actually being
+not following the same road or same amount of kind of like displacement that you are actually
+calling to car okay so car is going following another route and the bicycles are actually
+following another route as well so in this way you have a different network for bicycle instruction
+so why we have to have these different networks because you need to create a route between point
+A to point B for each type of transport mode okay so if you just have a car road network
+you cannot create a route for bicycle using that particular network okay that's why you have a
+bicycle road network as well similarly if you have to create a public transport network
+there is certain hub points and there are various bus stops and there are various links
+that are actually connecting those points as well so in order to create a direct route between
+point A to point B for example there could be a possibility that you need to change two buses
+in order to reach a different B from certain area okay so the bus stops are a very important point
+because there could be a bus stop where you can find another bus which is following a different
+route okay so in this way you develop a route between point A to point B following a public
+transport route so this is just the key things about why we have different types of network
+mostly in this particular course we will deal with only car type of road network not with public
+transport and bicycle okay so if you know how a particular road network is being used within
+the transport modeling system then you can similarly follow the same notion for public
+transport and also for bicycle road okay so for car road network we have certain attributes
+that should be available as well and what are those attributes for each link you need to know
+what is the speed that the vehicle can actually flow okay so what is the speed limit what is the
+maximum speed it could be 70 equal to 50 it could be 120 it could be 90 similarly what is the length
+of that particular segment or link what is the capacity which is a function of number of lanes
+that are available in that particular lane okay so it is a two-lane road this is a one-lane road
+okay and there's even not divided okay just one lane where it is serving the two way traffic
+and sometimes it is just serving one way traffic so so another attribute that you can add here
+is whether that road is one way or it is two it is also for food
+along with the network attributes you also need to have another input data
+which is known as level of service data okay
+usually in the transport recruiter you will find that term as LOS which means level of service
+so what level of service the road is provided okay what we mean by level of service is basically
+the travel times and the cost okay so if you want to go from point A to point B where there are
+several links okay so how much travel time it may consume
+so from one origin to one destination and how much cost it is involved at one for example
+if you are traveling by car if you are traveling by bus so this is another sort of like data which
+is required as an input data for the study area okay so we basically understand here
+three things about input data the first is your state which needs to be divided into zone okay
+and there is a lot of discussion about zone as well but let's suppose you are available
+with a particular zoning system and you want to work with it so what sort of information you
+should have for each zone okay population number of jobs and what other and next line users that
+it may have or degree of urbanization on top of this zoning system and zoning base data
+you should have transport networks and also transport network attributes as well which is
+maximum speed land capacity okay usually and if you go to pin map source
+yeah open map that is this kind of data is usually downloaded from there as well
+okay there are a lot of data which is available open source in open maps where you have transport
+network and also the link that you do about the transport network as well so there are many cities
+in the world for which
+sometimes the authorities can also provide you the level of service metrics here as well
+okay which is composed of travel times and travel calls
+okay so one very important thing that your zoning system and your network they also need to be
+connected together as well okay and how to connect them
+so what was the basis for these boxes
+population it doesn't represent a kind of like a road surface
+within this particular box okay and where you have a network as well which is representing roads
+and nodes and intersections and dedunctions so you overlay both these layers to each other
+okay and then for each zone you need to have a centroid point okay for each zone so for this
+boxes I have a centroidal point as well another box I have another centroidal point as well
+and that point needs to be connected with any node in this particular network okay so that
+connection is known as dummy link it is not existing in real world but you are connecting
+your zone with your network through that dummy link okay and sometimes for each centroid you
+create various dummy links and these dummy links are kind of like connecting your zone
+into network okay so this is a kind of like simplification that has been used in order
+to connect the zoning system with with a network so for example if you we go back to the slide
+where we presented this network so why this central point that you see in this zone
+this all reflecting a centroidal point okay these red points
+so these are reflecting a centroidal point of a zone and that centroidal point if you overlay
+the road network on that and if you want to connect any node with this centroidal point
+that is known as dummy so in the first three stages which is a demand stage
+of transportation of four step modeling process you are just working with you don't talk about
+network okay in the last stage which is a trip assignment then you talk about network and that
+is the point where you need to connect your zones into the network and you are creating
+a dummy link in order to connect your zones into network
+okay so this slide is actually explaining more about it for example the HR Solicity zones are
+a layer and also the transport network layer is actually
+overlaid on top of each other okay and then you develop a centroidal point and through
+this centroidal point you create various you create various dummy links okay
+so from each centroid you either create just one dummy link or you create several dummy
+links okay depending upon the the nature of the zone as well and this is very important
+because I just told you that for all the three stages of your transport modeling process
+you are just working with zone and the centroidal point contains all the trips
+that are actually generating from the zone and attracted towards the zone and if you want to
+transfer those trips on to the load network how you can actually transfer them through these
+dummy and if you just have one dummy link for that much bigger zone then you are
+loading that particular road link of the road network with very heavy amount of traffic
+so you need to distribute evenly as well okay so you may create more dummy links in order to
+distribute evenly among different links of the road network
+so this is one another process that you need to do so that you can connect your zones and do
+with the network
+this is the example of the study area of Antwerp that you can see here so we have
+I think one bridge somewhere here that is connecting the other part of the Antwerp
+so you have one zone or two zones here and then you have several zones here
+and blue dots that you can see here it is representing a centroidal point
+of a zone and and the green zone green line that you can see is basically a connecting line
+which means the road network and your centroid
+point
+okay so the blue is your zone centroid green is your connected to network
+sometimes you will see three or four green lines which are actually going from one centroidal point
+okay
+so this slide is basically giving you an example of a trip generation
+remember trip generation is basically based on two things production and attraction the basic
+definition of this trip generation stage is that the amount of trip produced from a particular
+zone and amount of trips attracted towards a particular zone both these things are actually
+dealt in this trip generation stage okay amount of trips produced from a particular zone and
+amount of trips attracted towards a particular zone okay so there are various zones in your system
+in your study area and for each zone you need to know what is the total amount of production
+which is the amount of trips produced from this zone which is going somewhere else in your study
+area okay in another zone and from all of the study area zone there is some amount of trips
+that is attracted by this zone as well okay so for each zone you need to know about production
+and about attraction so the basic definition of trip generation is that it is a stage or it is
+a kind of line process that deals with amount of trips or number of trips produced by a particular
+zone and number of trips attracted by the same zone okay both these things you need to
+cycle and in the trip generation stage
+how you can model that so there are various factors a particular zone would have based on
+which this trip production is actually dependent okay so if I ask you that what could be the various
+factors on which the trip production of a particular zone is dependent what is the first thing in your
+mind so there is a zone where several individuals are actually living they have several households
+there okay and we are talking about amount of trips produced by that zone
+what is the first thing in a mind is dependent on on which factor of the zone
+land use population okay because individuals are living or residing in a particular area
+households are there okay and they are living beings okay they are actually need to move somewhere else
+so so the population of a particular area could be one factor to give you an idea about number of
+trips produced so last time we were discussing the four stages of transport modeling and the
+first stage is trip generation
+within the trip generation stage we also need to there are two things that we mostly need to talk
+about one is the production model and then another one is the attraction model so this
+stage which is known as trip generation deals with both production and attraction okay so we
+separately need to define what we mean by production and what we mean by attraction
+so the production means here that the number of trips that are generated in a zone as a
+functional of personal and environmental characteristics okay it is the it is also
+defined as the number of trips that are actually generated from a particular zone that are produced
+from a particular zone and they are going somewhere else in this study area okay and there is a model
+for production that how we can model that phenomena which is based on the personal
+characteristics some household characteristics and also some environmental characteristics
+we discussed more on how to model what are the different specification of those models what are
+the different types of models in very detail in the next set of slides where we focus mostly on
+trip generation okay in the similar way there is another phenomena that is happening within the
+zone as well apart from production that is attraction so a zone can also attract number of
+trips as well okay so this is also these deals in in trip generation stages as well
+so what we mean by attraction is number of trips that are attracted by a zone
+okay and it could be based on various characteristics of that particular zone for example zone is
+offering more employment there is more retail space there is more shopping space there okay and
+because of that the trips are actually attracted from all over the study area to that particular
+zone okay so this is what we need to do in trip generation stage and
+there is one more phenomena that is described within this generation which is actually known
+as the balancing of production and attraction okay so
+what we mean by the balancing here is that the total number of departures and arrivals must be
+the same across all zones okay we will discuss this in more detail total number of departures
+that means total number of production from all zones in the study area okay so for example we
+are talking about a study area that contains let's suppose five zones so how many trips are
+actually produced from those five zones which are actually going to some other zones as well okay
+within this study area your study area consists of five zones and
+and if you're talking about just a one particular zone for example zone number one
+so it is producing some trips okay so so the number of trips that is produced by zone number one
+is going to zone number one itself or it is actually going to some other zones for example
+zone number two three four and five similarly zone number one is also attracting trips from
+other zones which is trips attracted from zone number two zone number three zone number four
+and zone number five towards zone one okay so here we are talking about total number of productions
+produced by all or total number of trips that is actually produced by all zones in your study area
+and total number of trips that are practiced to all zones they need to be consistent with each other
+they need to be equal okay for a sufficiently long period of time and this is what we mean by
+total number of departures and arrival must be the same across all zones if it is not balanced
+then it will create some inconsistencies in the the stage which is after the trip generation
+stage which is trip distribution so the idea is to actually balance your productions and attraction
+which means total number of trips that are produced by all zones and total number of
+trips that are attracted by all zones should be consistent to each other should be equal to each
+other and this is what we mean by balancing we will do some more exercises in relation to that
+for example if the results are not balanced how we can balance them what are the ways through which
+we can actually produce balance outputs so that it can be used in the later stage
+okay so trip distribution in the figure you can see an example which is of united
+state and here i think state is considered as one particular zone and you see in the middle
+of a particular state a point which is representing a certain droid of that particular state
+and then there are different lines which are actually connecting those centroids
+so the lines are actually representing trips which are going from from this zone to another zone
+okay and the thickness of these lines is representing the amount of trips between the two zones
+for example if you if you consider few kind of lines which are very thin in thickness
+and there are a few lines which are very thick okay so this is representing the amount of
+trips between the two zones so this is what we do in trip distribution stage now previously we
+were just talking about one particular zone production and attraction to that zone and now
+we are actually talking about two zones okay how many trips are produced from one zone and which
+and where they are actually going as well okay so a particular od pair is which is origin and
+destination pair similarly if you want to know about trip distribution for for the belgian region
+this is the kind of graph that will actually produce based on the output of the trip distribution
+stage okay and these sort of graph that you have seen in the previous screen and also this screen
+is known as desired line diagram okay desired line diagram the thickness of these lines are
+actually representing the strength of interaction between the two zones okay and here when we say
+interaction it is basically the number of trips okay so what we do in in trip distribution
+we talk about trips with an origin in zone i or in zone a are distributed among the possible
+destination zones which are could be various of the zones in your study area okay and also vice
+versa and in the similar way trips that have destination in zone j are distributed among
+the possible origins as well okay so this is basically a kind of like coupling the trips
+to a particular origin destination pair uh beneath this particular slide you can see
+a kind of a matrix as well okay so the the first row of this matrix is actually specifying the
+number of zones you have in your study area for example zone a zone b zone c zone b and zone e
+and they are especially located you can see in the diagram as well which is below
+similarly if you see the first column it is also defined as the same zones a b c d and e
+so the first column is actually representing the origins here and the first row is representing
+the destinations so if you talk about one particular element of this matrix for example a to a
+if you talk about the cell which is
+which have an origin a and also destination a you see a number which is zero that means
+from a zero trips are actually produced and and and those trips which are produced from a
+have their destination a as well and the number is zero okay so there is no kind of like
+trips which are actually destined within that particular zone however you also see that there
+are 50 trips in total that are actually produced from a you see the sum of uh the numbers that are
+presented in the second row which is equals to 50 that means in total 50 trips has been produced
+from a and all of them are actually have a destination c which because you see all other
+values are equals to zero and in c there is number which is equals to 50
+so this is the idea of the trip distribution stage in which we actually try to create
+or try to know what are these these numbers within a matrix okay so what is the output
+of the previous stage which is trip generation and which is composed of trip production and
+trip attraction the output is is mentioned here as ti which is the trip production
+and the tj which is the trip attraction so if we if we if you see the last column of this matrix
+which is containing number 50 90 30 120 and 100 and if you take a sum of it which is equals to 390
+so these are all the number of trips that are actually produced from zone a b c b and e respectively
+okay so these are actually presented in the last column of this matrix
+and if you see the last row which is tj is the total number of trips that are attracted to each
+zone so zone a has attracted 20 trips zone b has attracted zero trips from all of the zones
+zone c has attracted 280 trips and then similarly zone d and e has attracted okay so these are
+coming from different zones in your study area and how they are actually distributed so the
+elements within this particular matrix are actually representing that distribution
+for example if you talk about number of trips that are attracted to zone a which is 20 and
+all of these are actually coming from zone d okay so yeah you can see this in a in a larger picture
+so all of these are actually coming from zone d which is this you can say line or this arrow
+which is actually representing 20 trips from zone d to zone a similarly you can draw all the
+lines here between the different zones to actually represent this od matrix in a graphical form
+and if if you don't want to represent in a graphical form it is usually represented in a form
+in the in the matrix manner which is you can also see in this particular slide so there are two ways
+to actually describe the output of of trip distribution stage so what we tried model in
+trip distribution is basically these numbers which you can see inside the the matrices
+then there was some question
+okay so we will come to the question later once I finish this these slides and then we
+will talk about those questions in more detail okay so I move on to the slide
+so now we move on to the next stage which is the model split last time we I mentioned that it
+is also known as transport mode choice as well or mode choice simply what we do in in in model
+split is to define previously what we have done we have defined a particular trip what is the
+origin and destination okay and between a particular origin and destination how many trips were there
+okay us so what we try to do in model split or or in this particular state is to describe the
+mode through which those trips have actually occurred between the origin and destination
+okay so now we will allocate the the transport mode to those trips for example
+you have seen that in the last slide that from zone a to zone c there are 50 trips
+okay which has so zone a has produced some trips and zone c has attracted those strips as well
+which the total number is 50 that you can see in one particular entry as well here
+of the matrix so how these 50 trips have been occurred in terms of the transport mode what
+transport mode they have actually used for example out of those 50 trips some of them have actually
+used just a bicycle some of them have actually used public transport and some of them actually used
+car so how many trips have been occurred using car how many trips have been occurred using public
+transport and how many trips have been occurred using bicycle so this is what we do in the model
+split stage so so we try to allocate the the type of transport mode the individuals or the or the
+trips have been utilized in order to move from point a to point b or from or between the two zones
+okay so there can be various modes
+that you can consider in your in your transport model and the usual classification that you
+can see in this particular slide is basically car public transport and non-motorized mode and then
+you can further divide these categories into further refinement of these modes for example drive
+for example in car you can you can be a driver or you can be a passenger okay public transport it
+could be park and ride type of access so you park your car somewhere at a particular transport
+hub and then from that point you move on from the public transport so major part of your trip
+is basically occurred through public transport and you can have a walk kind of access as well
+so you just simply walk from your home to bus stop and and took a took a bus and similarly
+when you are light from from the bus you again need to take a walk in order to reach to your
+destination okay sometimes there is also an access is known as kiss and ride okay so kiss
+and ride is kind of like someone is actually dropping you to a kind to a particular bus stop
+or to a transport hub and then and then you you took a public transport from that point onwards
+to reach to your destination so this is some kind of like further division between each major
+mode of transport and in non-motorized mode you may have battle and walk as well but now there are
+other categories of transport mode exist for example there are phenomena of car sharing as well
+okay there is also right sharing concept as well okay and you can also use taxi which you can't see
+in this particular categorization as well so taxi can be considered as a kind of
+private mode but it cannot be considered as a car because it has some other features
+and in developing countries there are other modes as well for example instead of car
+many trips have been actually occurred through other means which is which is also more price
+that could be like motorcycles I know that in Pakistan and in India and in in
+Beijing they are a lot of trips that have been occurred through motorcycles
+so each mode have some of their own characteristics and for example public transport has their own
+characteristics car has their own characteristics non-motorized modes have their own characteristics
+and based on these characteristics of the modes and also the the purpose and also personal
+characteristics are actually used to model that what
+will be the choice of an individual in order to move from point a okay so we will talk about
+this model is split in in more detail
+so we will talking about the what kind of mode the individual will actually select in order to
+move from point a to point b using different kinds of transport mode so and all transport
+mode have their own characteristics and and based on the purpose you may also decide about
+your transport mode based on the characteristics of the transport mode you decide about the
+transport mode and also some personal characteristics for example age gender and
+and also whether you have a driving license or not whether in your household there is a car ownership
+or not the decision about the public the use of transport mode will actually be dependent on
+and we will use all these factors in order to model this particular phenomenon and this is a
+very important stage within the transport modeling process and you will see a lot of
+creature that has been generated in order to understand how individuals are actually using
+their transport mode or choosing the transport mode in order to move from point a to point b
+why this is an important stage because you know there is a global phenomena now that
+everybody is now talking about sustainable modes of transport or sustainable transport
+which means that we need to to to also try to bring the notion of economy and environmental
+within the the transportation phenomena okay so environmentally it is not friendly that
+everybody is actually using car so that's why the public transport and non-motorized mode of
+transport are also encouraged using various you can say mechanism so that the so that the public
+people can actually use these mode of transport so how we can shift people from the non-environmental
+friendly transport mode for example car to public transport and for example car to non-motorized
+transport mode so all of these actually being studied in very much detail and people are
+devising various mechanism to actually understand this phenomenon this is kind of like very
+interesting and important stage within the transport modeling process so we will discuss
+more about motorless split in more detail in in the next few classes
+okay so so you have all seen this particular diagram in the case of a trip distribution
+stage as well so this is kind of like a desire line diagram which I already told you and
+representing the strength of movements between the two points in the study area okay how many
+trips are actually going from point A to point B for example if you see this lower region which is
+Brussels and this is the region which is Antwerp this is the region which is Ghent this may be I
+think Lege and somewhere here we have Hasselt as well so so these are all kind of like a kind of
+attracting points within within the Flanders region and
+and that is why you see that majority of the of the of the strength is actually or strength
+of the trips or majority of the lines are actually being pointed towards those kind of like cities
+so right now this particular output is basically representing a trip distribution output okay
+but it also says that it is considering all modes of all modes of transport okay
+so what we do basically in the model split stage is that we consider one particular type of
+transport mode and then we produce the desired line diagram again okay so that means if I go down
+further for example if I just talk about known motorized so this is the diagram which will
+actually look like again it is kind of like very similar the attraction points remains the same
+but the strength of the trips which has been occurred between these areas is basically
+very thin compared to that you have seen in the last case because now the trip distribution
+output has been further categorized into transport modes and only for those transport modes we have
+presented this output okay which is a non-motorized in this case so if I move back to this slide
+where you have the entire OD matrix of a particular study area and you see their total
+number of 390 trips that are being going or produced from somewhere and going towards somewhere okay
+how these 390 trips are distributed further in terms of modes so what you will see is that you
+have a layer of these matrices one particular matrix is for a particular transport mode okay
+that could be non-motorized another matrix could be in terms of car another matrix would be in
+terms of public transport so if you combine all those layer of matrices then it could become this
+one and if you further divide in terms of transport mode then then you have these matrices for each
+transport mode as well and and then you can use a matrix in order to actually create this sort of
+like a desired line diagram okay the last stage that we need to discuss is traffic assignment
+where you have now what you have done so far until the model is split stage that you have a matrix
+which is actually representing a particular transport mode as well okay so you have a
+matrix for car you have an OD matrix for public transport you have an OD matrix for
+non-motorized mode and now you take a network of each kind of like mode you remember last
+time we described that you require a network as well to which you need to actually assign those
+trips so this is what we do in traffic assignment that for a particular road network we assign
+the trips which is based on a particular mode of transport
+what is the assignment means that now we divide the trips between origin and destination that
+has been occurred through car in terms of how many routes or how many routes there are between
+point A and point B and once we know okay there are like four different routes available between
+points A and point B which can be traveled using car then all trips between origin and
+destination that has been occurred through car will be assigned among will be distributed among
+those four routes okay and once we distributed them then we know that how many number of vehicles
+are actually passing through a particular link of that route this is an output of the transport
+model so you will see a kind of an example here that red lines is representing the number of
+trips that has been assigned to a particular routes and the strength of the red lines here
+is actually representing that the amount of volume that is actually traveling
+on those particular routes this is the case of Flanders for very specific kind of
+of trips that have been moving from different points
+and here you can see an output which is actually representing as VOC okay
+so this this VOC is actually is a kind of
+that has been reported in in these kind of like diagrams so V is representing here as volume
+and C is actually representing here as the capacity and VOC is vehicle over capacity okay
+it is V by C ratio as well sometimes you will see that V by C vehicle over capacity ratio
+so how many vehicles are there on that road segment and what is the capacity of the road
+segment and if this becomes one that means whatever is the capacity those many vehicles are
+actually traveling and that is why it is a kind of like a condition which is severe in terms of
+the the traffic performance or you can say a road performance because if the vehicles which
+are flowing to a particular road is equal to the capacity of that particular road means
+there are enough number of vehicles on the road and it may cause condition and if the vehicles
+are larger for example if the V by C ratio is 1.2 1.3 or 1.4 that means vehicles are larger than
+the capacity and that actually represents the jam condition so for each time movement for example
+for morning hour for evening hour we actually produce these kind of results in order to see
+what is the V by C ratio on various links between the road network I also mentioned last time that
+we mostly focused on car related trips as well so that is consistent in terms of the V by C ratio
+as well because for cars we need to have the capacity and also for the vehicle which is actually
+representing cars as well here however if you talk about bicycle network or if you talk about
+public transport network there would be some other measures that is actually required to be
+used apart from this V by C ratio because in public transport we don't specify the V by C
+in public transport network we won't specify V by C ratio we have to actually specify that what is
+the capacity of the bus and how many people have actually boarded on the bus as well okay so
+they are different majors in order to represent the ways which is actually representing a condition
+on a particular type of network so for public transport there is another major and for bicycle
+I mean at the moment there V by C can also be efficient in that particular case but the researchers
+are still trying to understand how the capacity and the vehicles within the bicycle
+network can be can be actually determined and and represented in the same way as it is represented
+for car but for car it is quite extended is that that you represent it by V by C ratio
+or V over C ratio that you can see in this diagram so V by C is zero or in the ranges
+which is 0.5 that means there are less vehicle than the capacity and the condition is fine for
+movement which you can see here as well that in some way you can see orange or red I think
+there is no red but there are some some orange patches as well but most of the of the time it
+is green so that means the entire motorway road network is is almost performing very well at
+a particular time moment however there may be time moment where some patches could be red
+which is indicating traffic jam okay so how do we do this assignment process we will learn more
+in in in the class where we will discuss this assignment stage in more detail but basic idea
+is that you have the centroid of a particular zone okay and for that zone you know that how many
+trips are actually going from this zone to somewhere else uh using a particular kind of
+transport mode okay and you also know that somewhere else point as well for example zone
+C zone B zone E so you also know another centroid as well of the trip and based on these uh these
+output from from the previous stages and the availability of the network you determine how
+many different routes that are actually available to a particular trip how many different routes
+that are available to a particular trip between the movement from point A to point B and once you
+know that there are several routes available then you run a particular model that actually
+distribute trips among these routes and once you know that how many trips are actually distributed
+to a particular route then you can describe that okay on this link this much amount of vehicle will
+actually be be coming and in this way you know that for this link how much amount of traffic volume
+will be there as well so this is a kind of phenomena that is usually model in a traffic
+assignment stage sometimes this traffic assignment model is also known as route choice model because
+now we are actually selecting a route between two points between an oldie okay
+so you see a second point they are often the case that there are different routes possible
+between origin and destination even if only one means of transport is concealed for example if
+you are just considering car still for car there are several routes available okay so for example
+if I move from my home to university there may be like hundreds of routes which are actually
+available to me okay and which route I will actually select obviously that is giving me a
+less travel time or or maybe there may be some other consideration that I may think of for example
+number of signals which are or traffic lights that are that are actually coming in a on a
+that are there on a particular route so I may need to avoid those traffic lights as well because I
+don't want to be stopped and then go again maybe it is my character six so based on that I can
+actually choose a different route okay so there are various characteristics of those routes based
+on which one can actually identify this distribution pattern
+okay so at the final stage if you see the last point of this particular slide the transport
+flows on the links of different networks okay those flows imply certain travel times so if you
+move from point A to point B after your district after you've done the distribution of trips to
+a particular routes then you know that there are that many number of vehicles that are actually
+passing through that route and if there are more vehicles that means selecting a particular route
+that means there will be the the travel time of of those vehicle will be much larger okay because
+if the vehicle is more and more it is causing a congestion on that particular route
+and if there are less vehicle then there will be less congestion so so there is a kind of a
+like concept within the traffic assignment that if you assign more traffic to a particular route
+or more vehicles to a particular route it create more congestion on that particular route so the
+travel times may increase for for certain routes so so and in also in model split stages we
+we may use a kind of a characteristics of a mode as well because we also know the origin and
+destination of the trip and based on the travel time that a mode is actually providing
+the the particular trip has actually chosen a different mode for example public transport is
+providing 20 minutes and the car is actually providing 10 minutes to move from point A to
+point B obviously if the car is available to a particular individual he will actually choose car
+but in the in the traffic assignment stage we assign a route which is giving more time
+more more travel time to reach to that location and then there is a kind of like inconsistency
+okay in the in the first stage it has chosen car because it is rapid because travel time is less
+however it is assigned a route which is giving high travel time so that is why you see that is
+this is an inconsistency and and we need to ensure consistency and therefore we require
+a number of iterations so in the structure that you have seen in previous cases is this one
+there are iterations okay so once you have the assignment stages then you again go to
+to the model split and try to correct what was the travel time there and based on that the
+the choice may be different this time and then again you assign and the idea is to have the
+travel times consistent across at least assignment and the model split stage and if you use travel
+time in distribution as well for for distribution model then idea is to actually have consistency
+among these these variables across these three modes so that is why you need to actually do these
+iterative mechanism in order to ensure consistency so there are also optimization
+algorithm available that has been used so that the travel times among these stages will be consistent
+usually this this this iterative process is is within the assignment stage but now there are
+various models available through which you can do this iterative process in the model split
+stage and also in trip distribution stage and sometimes in trip generation stage but trip
+generation stage at the moment is considered independently however this iterative mechanism
+it's more sort of like between the distribution model split and assignment we will discuss more
+when we discuss the assignment stage in detail okay so now we move on to the next slide so
+there are various software that have been used in order to
+in order to develop a transport model there is a software known as TransCAD that is actually
+developed in Canada there is a software known as Vism that is a German product and there is a
+software known as Omnitrans I'm not sure the origin of this maybe it has come from Netherlands
+but I'm not sure yeah so these are softwares and there are some other softwares as well available
+for example there is a software known as EMME 2 as well or 3 there is a version 4 of that particular
+software is also available so the idea behind these softwares are very much similar that all of
+the them can actually do this these four stages of transport model so once you know the theory behind
+and once you know the practicality in terms of solving few exercises then the learning of
+these software will be very easy okay so you you basically know what the software is actually doing
+so and what are the different options that the software can actually provide you how you can
+you can use those different options so theoretical knowledge is very necessary and this is
+the course that is actually providing you that theoretical knowledge however in
+in this course we will we will not be able to consider any software but
+maybe you can use these concepts into into learning these softwares

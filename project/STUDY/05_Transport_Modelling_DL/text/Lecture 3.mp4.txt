@@ -1,0 +1,722 @@
+I am also sharing my presentation that is also uploaded on the blackboard ok so I hope
+everybody can see the presentation as well. So for last few lectures the first
+lectures was just an introduction that contains the introduction about all the
+four stages that we need to discuss throughout this course and the last two
+lectures were actually focused more on the last lecture and also work session is
+focused more on trip generation but now we move on to the next stage of the
+transport modeling process which is trip distribution and you can see that it
+mentioned in the slide that it is part one so this trip distribution contains
+two different types of modeling approaches and part one we will actually
+try to discuss the first one okay and in second part we will discuss the second
+approach of model okay so just a recap of what we have done previously it's a
+production model and what we have done in production model and what we have done
+in attraction model so in production number of trips produce in a zone as a
+function of individuals and some environmental properties is independent
+of the destination so we don't know where the trips are actually going okay at
+that point and also in the attraction model we try to predict or model the
+number of trips affected by our zone as a function of employment lands and
+accessibility kind of like variables and we also did not incorporate anything
+about the origin of those trips we just talk about a zone is affecting some
+number of trips from where they are actually coming that was not included in
+the attraction model
+so this is a sort of like a graphical representation of the step one which is
+blue circles are actually representing here productions red circles
+representing attractions and the and we also need to balance if these products
+and attractions are actually not equal to each other but now we will focus more
+on on the green arrows which you can see in this particular diagram and this is
+what we mean distribution for example if you see the P1 where they are actually
+going we now need to incorporate that particular notion into our modeling
+framework so so in distribution we are only talking about those green arrows
+that you can see so number of trip produce from a particular zone and where
+they are actually going okay so we need to distribute those number of trips which
+are generated from produce from a particular zone okay some recap of Newton's
+law of universal gravitation because one of the approach of the trip
+distribution modeling process is a following the notion of Newton's law of
+universal gravitation so according to Newton's law you know that the force of
+attraction between the two bodies are directly proportional to their masses
+okay and inversely proportional to the square of the distance between them and
+this is mathematically you can see the formula that is mentioned in the slide
+so inspired from the Newton's gravitation law there is a modeling approach that has
+been used and in the trip distribution modeling process which is known as the
+gravity model of trip distribution which is based on basically the similar
+principle on which the Newton's law of gravitation has been developed so in
+formases we have the number of trips that are actually produced from a
+particular zone are actually considered as a kind of an
+kind of an attraction factor between the two zones and obviously the distance
+is always considered as a kind of a repelling factor okay between the two
+zones so based on this the trips are actually distributed over all the zones
+in this study area we will talk about more about the gravity or gravity model
+in the next lecture where we will discuss how it has been actually derived
+from this Newton's law universal gravitation and what is the medical
+form of the gravity law and how it can be applied for the distribution problem
+so here in this slide we are just trying to recap that this particular law is
+being used as a kind of an inspiration to formulate the trip distribution model
+as a gravity law however there are two different types of modeling approaches
+that is being usually followed in trip distribution stage the first one is
+known as growth factor models that we in this particular slide and the other one
+is the gravity model which is basically inspired from the gravitational law so
+what are the advantages of the growth factor model and disadvantages of the
+growth factor model we first need to discuss that however for gravity model
+and what are their advantages and disadvantages and what are some
+practical concentration we will in the next lecture so what we mean by growth
+factor models if you see this particular slide for example we are mainly
+talking about the arrows okay so
+then growth factor on to that particular trip distribution matrix to obtain the
+new matrix okay so if I before trying before going into discussion of what
+are the advantages and disadvantages of a growth factor model I just want to
+mention that that what we mean by growth factor model so that you can understand
+further about its advantages and disadvantages so for example if you see
+this particular matrix in which in the rows you see zones in the first row
+there is a zone one and and in the last row before the total row there is a zone
+set okay and these many zones are actually representing the entire
+study area oh and also a number of columns that you can see in this particular
+matrix as well these are also representing zones yeah first row which is
+also representing the zones as well so and the elements of this particular
+zonal matrix is representing number of grips that are actually produced from
+zone number one and they are destined to zone number one they have been
+attracted to zone one so T11 that you can see as first element in the matrix is
+representing the number of trip that are actually produced from zone one and
+they have been attracted to zone number one and in the same manner you can
+actually interpret all those subscripts which are actually attached to the
+number of grips that are produced from a particular zone and they are attracted
+to a particular zone okay so I think we have discussed this further as well but
+to recap further so that we understand the growth factor model more
+appropriately you see that there is a last column which is a total column
+which is representing the summation of all the trips if you see the first row
+that are being produced from zone number one and they have been attracted to
+different zones and if you sum them across z it will be equals to O1 and
+similarly you have this summation for row 2, row 3 and row 4 and all the way
+until OZ which is representing the number of trips produced from zone Z okay
+similarly if you if you sum across the rows in the first column you will
+actually end up in having a number which is D1 and and this is total number of
+trips that are actually destined that are attracted to zone number one and
+similarly zone until DZ and finally we have a total number of trips that are
+produced or that are attracted and if the matrix origin and sorry if the
+production and attractions are balanced then this number will be equals to each
+other so so most important to me what this slide is actually representing you
+have already known but what I'm interested in representing this slide is
+that you also know the notations for example the subscript j we will mainly
+using for for attraction and subscript i we will be mainly using for origin okay
+origin zone and destination zones so if you are for example if you see the first
+row the last column where the notation summation is actually mentioned you see
+that the J is equals to 1 and it goes from 1 to Z okay on the top you see the
+Z is actually mentioned so what does it mean that we are summing the number of
+trips across by varying the J here so so so you have I always equals to one
+particular number okay and then J will actually keep changing so what we are
+doing basically for Tij J equals 1 to Z is your summing T11 plus T12 and so on
+until T1Z so what is changing is basically the subscript J which is keep
+changing in this so that is why in the summation sign underneath the summation
+sign so you see a subscript J so this well this subscript is keep changing and
+I is remains constant okay which is a particular row in which you are actually
+making a summation similarly if you see the last row where we have subscript i
+underneath the summation sign and here the I will actually change and J will
+remains constant yeah across each column you will do this summation but I will
+keep changing that means the row number is keep changing so it will be T11, T21, T31
+and then so on until TZ1 so you need to remember these kind of like
+mutations so because in gravity model and as we move on further we will be
+using those mutations heavily so it is important that you know what they are
+actually representing okay now we move back to the discussion of the growth
+factor model so the idea behind the growth factor model is that that you have
+something available already for a particular study area some sort of like
+distribution matrix already available and then you just apply a growth to that
+particular distribution matrix to end up with a new or to obtain a new OD
+matrix okay obtain a new trip distribution matrix so historical information is
+necessary and then you just apply a particular growth factor on those
+numbers to actually extend to enhance that particular number okay either you are
+reducing or either you are actually increasing for some entries of the
+matrix okay so this is the idea behind the growth factor models I think I will
+come to this slide later I want to discuss this particular slide first so
+that you will be able to understand the advantages and disadvantages of the
+growth factor model more appropriately so now we have how to determine this Tij
+from the OD matrix you see in the last slide that we have each entry of this
+particular matrix as Tij representing a particular origin zone j representing a
+particular destination zone so how we need to find out Tij remember we are
+coming from the trip generation stage which means that you already know O1
+O2 O3 and OZ and you also know what is the value of D1 D2 D3 okay so you know
+the last column and last row of the matrix but you don't know what are the
+entries or cell number which is actually area in this particular matrix so this
+is what we need to know okay so there are two types of models that I mentioned
+already growth factor models and gravity model and growth factor models are
+applied when there is some historic information on distribution of crypts
+is known and when gravity models are actually applied when there is no
+previous distribution is available okay you need to remember that your
+summation of OIs and your summation of DJs are always equals to each other okay
+so if you are summing the OIs means that you are actually summing all the
+productions from the zones and if you are summing all the jays that means you
+are summing all attraction from from your towards your zone so if these are not
+equal to each other you need to balance the matrix first before going into the
+trip distribution stage and you already know how we need to balance in most
+cases we use production model as we have seen that the production model is more
+accurate compared to the expression model we just increase or decrease the
+attraction based on the factor that is obtained by dividing the total number of
+crypts produced by total number of crypts are corrected okay so growth factor
+model is usually applied and now on we will try to discuss or understand more
+about growth factor model so the first thing about the growth factor model that
+it is some information is already available okay and by some information we
+mean that some sort of like distribution matrix some sort of like OD matrix is
+already available to you and then you apply certain factors to these values in
+order to make that particular matrix for a particular for a particular year
+it could be for a so that you have some previous years OD matrix available for
+the study area and then you just enhance the OD matrix of the previous year by
+some factor and that factor could be as growth factor and this is what we mean
+by the growth factor now there are various assumptions that you are making
+while applying this or scaling the your OD matrix by a certain parameter and
+that will lead us to discuss what are the advantages and limitation of this
+method obviously it is very simple because you have some previous information
+available and you just trying to enhance so it is a kind of like a simple method
+not a very complicated method and it also preserved observe trip background okay
+for example you have some previous OD matrix and you apply a particular growth
+factor those trips so the dynamics in which the trips were distributed from
+one zone to another zone that will keep that will be the preserved however the
+numbers will actually change okay because you are actually multiplying the
+previous entry into with some number and it is useful just only in short of
+planning okay so the growth factor models are not used or not applied when
+you are actually doing a long term planning for example you have a matrix
+available for last year and you want to predict what will be the situation in
+2030 for a particular study area in terms of trip distribution then you are
+doing it wrong because this growth factor model is just applicable only for the
+short term and by short term we means two to three years not more than that okay
+so this is the kind of advantage and also a disadvantage as well because you
+cannot do a long term planning because you are just only considering a
+particular growth factor and and not considering all other factors which are
+which are defining an underlying notion behind the trip distribution and that is
+actually we are considering in the gravity model so the limitations are it
+depends heavily on the observed trip pattern so whatever is the pattern that
+you have observed in the previous year that will keep intact however the
+number of trips may be enhanced because of the growth factor model that you are
+actually using and it do not consider changes in travel cost for example
+between the two zones if you have built a new road or there is a new facility or
+there is something for example a toll load has has been installed between the
+two zones then obviously the travel cost between the zones have been increased
+and there may be because of this not many trips will actually go from zone
+number one or a particular zone to another zone if this thing is incorporated
+okay because in growth factor model you are not considering the travel cost or
+any other kind of underlying notion in order to distribute the trips so so if
+if between the two zones it's something change in terms of the infrastructure
+that infrastructure component or the change in this infrastructure component
+is not present if you are just applying the growth factor model so therefore it
+is not very suitable to do some policy studies like introduction of a mode okay
+so usually if you this this kind of method is actually applied only for the
+short-term planning just for two to three years you you just have the previous
+metrics available and you try to enhance that previous matrix keeping all the
+the dynamics of between the zones intact and which is representing through the
+previous distribution matrix so these are some of the advantages and limitations
+some of them may you may not have fully understand but as we discuss growth
+factor model more hopefully you will be able to know more about or you will be
+the graphs idea more about what are the advantages and disadvantages okay so now
+we move on to the different types of growth factor model that are being used
+and the one very simplistic growth factor model is known as uniform growth
+factor model okay now you see we are keep using the notations in the box you
+see that we have the Tij the capital Tij and we have this small Tij as well okay
+so this capital Tij is basically representing new entries of a matrix
+that we need to develop okay that we need to forecast for let's suppose after
+two years so if we know the base matrix that you can see in the dive in the in
+this particular slide that you already have some sort of like base matrix
+available and for base matrix we use the notation which is a small Tij okay so a
+small Tij representing the each entries of of the matrix which is available to
+us as a historical matrix maybe for this year maybe for the last year and then
+you try to infer from this particular base matrix the new matrix which is the
+capital Tij okay so what do we mean by this growth factor is that we multiply
+each previous entry with a same number and that is in this particular slide
+represented as as tau okay and this tau is equals to total number of trips that
+were moving in the study area in the in the forecasted year divided by the total
+number of trips that were moving in the study area in your in the base here okay
+so it is basically a ratio of total number of trips so remember it for the
+forecasting here you should know that what will be the total number of trips
+that are moving in in a in a particular study area so you already came from the
+trip generation stage and you know that all the number of trips that are actually
+produced for the forecasted year and also number of trips that are attracted to
+the forecasted year as well so you know the last column and the last row okay
+and if you sum them then you have basically the the number of trips which
+are actually moving in the study area as as a total number of trips yeah for
+the forecasted year so this information should be available for the forecast
+year because this information can be derived from the first stage which is
+trip generation stage however what you don't know is the the the values that
+will go into the middle square box for each row and column cells that we need
+to determine based on the previous entries so you see I have circled the
+two things in the matrices the total which is for the forecasted year as
+1962 okay and the total number of trips that are moving in a particular study
+area for the previous base here is 1635 so you take a ratio between the two
+quantities and you find out what is the value of of top which is 1.2 in this
+particular case so once you know what is the value of top then this 1.2 needs to
+be multiplied with all entries of the base here to obtain the corresponding
+values for the new matrix okay so it is very simple in application and it is
+known as uniform growth vector model because you have used a single factor in
+order to find out the in order to find out the the entries of the new forecasted
+matrix so now you can see that we we just made this calculation to actually
+obtain those numbers within a within an OD matrix so 5 has been multiplied by
+1.2 and it will give you the value which is similar which is equals to around 6
+and in similar way if you see how this 250 has been changed to 300 we just need
+to multiply it by 1.2 so all entries that you see previously are just
+multiplied by 1.2 and the new matrix that has been developed which you can see
+that so so we just enhance one matrix with by multiplying with a constant value
+and that constant value is basically the based on the total number of scripts
+that are forecasted in year maybe in in two to three years time and for the base
+year you already know and you just take the ratio to actually obtain this this
+growth factor and you multiplied all the entries of the previous year base
+matrix to this growth factor to obtain the new matrix so you see now if you if
+you see the advantage it was listed that it preserved observed trip pattern so
+whatever the dynamics based on which we obtain the the base year matrix that has
+been preserved in the new matrix as well okay however every entry has been
+actually enhanced so the so the whole distribution and or the or the or in
+other words the underlying notion through which you have actually observed in the
+base year matrix that how the trips are distributed for example from zone number
+one to zone number four you see the total number of trips are 200 okay and for
+zone number one and zone number three the total number of trips that are being
+moved is is equals to hundred and for zone number one to zone number 250 so you
+see that from zone number one to other zones the trend is keep increasing okay
+550 hundred and 200 and and if you just multiply it by 1.2 that the trend is
+keep intact so it has not been changed it is not kind of like a phenomena that
+has been occur that for for zone number one to four the number of trips are
+actually decreased and for zone number one to three the number of trips are
+actually increased so so whatever the trend that you see previously the trend is
+is remains here pattern is remains here but only the number of trips have been
+enhanced so this is the idea behind what we have mentioned here as preserving the
+observed trip pattern so this is one of the advantage of the growth vector
+model that whatever the the observed trip pattern is reflected in the in the
+in the previous year we are using same same pattern in the in the forecasting
+here as well however the total number of trips are actually enhanced okay so we
+discuss the uniform growth factor model and now we try to discuss another growth
+factor model which is known as singly constrained growth factor model okay so
+this is another type of growth factor model but it is a bit complicated in a
+way that it is not just using one single factor for the entire matrix but it is
+using the the factors based on the number of zones in order to actually make in
+order to make the new matrix which is the forecasting matrix it is called
+singly constrained because either your the tau that the multiplying factor that
+you have used previously is origin is specific growth factor or either it will
+be destination is specific growth factor okay now again concentrate here on the
+notation so Tij the capital Tij is the entry of a of a particular entry of the
+new matrix okay I could be any zone origin zone j could be any destination
+zone and that is being multiplied with a particular factor which is tau i okay
+this is an origin specific growth factor so you see now previously we have just
+tau and now it is with a notation i and what does it mean that for each origin
+zone this tau will actually keep changing and that is why it is known as
+origin is specific growth factor and if you have a tau j which is destination
+is specific growth factor then you have a different symbol for that that factor
+and it will be a multiplied by the corresponding entry of of the previous
+base matrix to actually obtain the new matrix now we see more about application
+of this mathematical notation so that you can understand it better in this in
+this particular slide I have provided an example for the origin is specific
+growth factor model so we are talking about a singly constrained growth factor
+model but that singly constrained means that we are talking about origin is
+specific based singly constrained model so what you need to do in this
+particular growth factor model that along with the total number of trips that
+you have for the for the target here for the forecast year which is 1962 you
+have the the already obtained the total number of productions from each zone
+which you can see in the last column of the new matrix as well okay which is
+400 460 400 and 702 again these numbers would be available from the trip
+generation stage so you are moving towards the next stage okay so you
+already know what are the production from zone number one zone number two zone
+number three and zone number four which is giving you the total sum which is
+1962 and for the previous year matrix you already know these numbers as well
+because you can just sum across the columns and you actually obtain this
+total number of productions for each zone and what you do is you divide 400
+which is the target year production for for zone number one to the previous or
+the historic productions which is 355 in this particular case and that will give
+you a factor which is equals to 1.127 and that is tau 1 which is the factor
+for for zone number one similarly you obtain the factor for zone number two
+which is dividing 460 by 455 and it is equals to around 1.01 and you do it for
+zone number three and you do also it for zone number four so you have in total
+four different factors okay and these four different factors need to be
+multiplied with the corresponding entries according to the met formula that
+is provided at the top so we see the calculations now that if you see the
+colors in in greens for example for zone number one the the the first entry is
+is small t11 which is equals to 5 okay and for zone number one what is the
+growth factor that you have is 1.127 that you already calculated so you just
+multiply 5 by 1.127 to obtain a new value which is around 5.63 okay
+similarly if you see the next entry which is 50 okay and now the origin zone has
+been changed here okay so for this origin zone you have another factor which is
+46 which is obtained from 460 divided by 455 and it is equals to 1.01 so you
+just multiply 50 by 1.01 to actually obtain the new entry for for the
+forecasting or the target matrix and similarly you apply the you obtain
+top 3 as well and you do the same multiplication and then you obtain top
+4 as well and you do the same multiplication to obtain the entries of
+of the new matrix so for each row your your growth factor will actually be
+constant however across the rows it will keep changing because for each origin
+zone your growth factor is changing now the same thing you actually do for other
+entries of the matrix and finally you will actually obtain the new matrix which
+is representing the same number of total trip produced by each zone because you
+have just used these values in order to actually calculate the growth
+factor okay so this is what we mean by singly constrained growth factor model
+so there are two ways to do this singly constrained growth factor model one is
+the origin is specific growth factor model and the another one is the
+destination specific growth factor model and how you will obtain the growth
+factors is using the the the productions or attractions for the target
+here that you can actually calculate from the trip generation models okay there
+is another type of model as well which is known as the doubly constrained growth
+factor model so it is the enhanced stage of the previous one enhanced model from
+the previous one okay and it is based on the based on like two base two growth
+factors for each one one is for attraction and one is for production so
+for example you have the production and attraction values for zone number one
+two and three from the trip distribution model from the trip generation model okay
+and you have the previous year matrix for these three zones as well which is you
+can see in this particular slide as well okay so you have the production and
+attraction for the target here for the forecast studio from the trip generation
+stage and you have the previous year OD matrix available to you and this is the
+starting point this is the kind of like a data that is available to you to apply
+trip distribution model however what do we do now is we see that how this doubly
+constrained growth factor model is is being applied so that every thing is
+according to what we see in production and attraction so why we have this two
+growth factors because it has been mentioned in the literature that when
+you when there is two capabilities of a particular zone okay it is producing
+certain number of trips and it is attracting certain number of trips okay
+and the productions from a zone is actually dependent on some different
+factors and attraction towards the same zone is actually dependent on some other
+factors of that particular zone so if you want to apply a growth factor model
+there is a different growth in production and attraction for example
+you talk about a particular zone and in that zone maybe the population has been
+increased or maybe some other phenomena has been has been changed and because of
+which the production capacity or production capability of that particular
+zone has been changed okay or maybe there is some new developments have been
+made land use has been changed and and accessibility of that particular zone has
+been improved so for a particular zone the attraction capability is also
+changed as well so that's why this the idea of this two growth factors per zone
+has been generated that we are talking about production and attraction and for
+each phenomena your zone is actually behaving differently in terms of what
+will be the the future years because something is actually happening within
+the zone so instead of just having a uniform growth factor across all the
+zones instead of having just origin specific or attraction specific growth
+factors you are actually working with two types of growth factor for each zone
+okay so so now the mathematical notation that you can see in this this slide is
+is similar to seen previously but now you see two numbers that are being
+multiplied with the previous year met entry of the matrix okay AI and BJ so
+instead of tall now we are actually using a different notation which is AI and BJ
+so AI is actually representing a production is specific growth factor for
+a zone and BJ is representing the attraction is specific growth factor for
+a particular zone and if you keep on applying this numbers you will actually
+end up with with the new values of of Tij however in order to make things
+consistent consistent in a way that your your your entries of the distributions
+are always give you the same value of production and attraction that is
+required for the target here you need to solve that particular calculations or
+you need to make those particular calculations iteratively okay I will
+tell you in a minute what we mean by this iterative process okay so I have
+already talked about it so again if we if you see this example you have
+provided with a new production and attraction for these three zones and
+you have the old OD matrix available for for these for this study area that
+contains three zones and now your goal is to actually match your entries in a
+way that it gives you the production and attraction according to what you see in
+the new production and attraction so your goal is to to have production equals
+to nine hundred eight thirty eight and five fifty respectively for zone one two
+and three and another goal that you have is to have your trip attraction for zone
+one zone two and zone three as four ninety nine seven sixty six and one zero
+two three respectively that will give you the total number of trips which is
+equals to two to eight eight T that the total production and attraction are
+same that means the the data that you have derived from the trip generation
+stage is actually balanced okay you don't need to do any balancing now okay
+now we move on to the to the calculation part of of this doubly
+constrained growth factor model so so we just provided the same values as you can
+see in the last slide as well okay just repeated the metrics again here and then
+we calculate the the origin is specific growth factor the same way as we have
+done in the in the single constrained growth factor model so how you can
+calculate origin is specific growth factor simply dividing the new production
+with the old production values for each zone so nine hundred divided by nine
+ninety eight eight thirty eight divided by seven hundred and fifteen five fifty
+will be actually divided by nine thirty so in this way you actually obtain three
+origin is specific growth factor and at this level of iteration you simply
+assume that B1 B2 and B3 okay which are attraction is specific growth factor
+are equals to one so at first iteration we are not considering the attraction
+specific and using these these are actually said to one that means you are
+just working with with the singly constrained growth factor model in the
+first part of the iteration okay so what you did is basically you just applied
+a1 a2 and a3 you assume B1 B2 B3 is equals to one and when you do this
+process you will you will obtain a new matrix and and if you see the total and
+the goal figure for for the last two columns these are almost replicating the
+same values okay so your goal is to actually reach nine hundred and you
+arrive at around eight ninety eight point two something and your goal is to reach
+at eight thirty eight four zone two and you arrived around eight thirty six point
+five five and your goal is to have to arrive at five fifty and you reach at
+five forty eight so so you are your production from each zone is all is
+almost very similar to the goal that you wanted to to achieve however if you see
+after this iteration the numbers that you have obtained for for the attractions
+there they are very different from your goal at this point okay because you wanted
+to reach at four ninety nine for the first zone in terms of attraction okay
+and the number that you see is 640 which is too far it is there is so much
+difference and similarly you need to arrive at 766 for zone two and at the
+moment you have eight thirty seven and you need to arrive for zone three one
+zero two three but at the moment you have eight zero six so we move on to the
+next iteration okay and in the next iteration what we will do is we will we
+will do we will assume that now origin is specific growth factors are equals to
+one they are set to one and we calculate the attraction is specific growth
+factor and we do the similar process as you have seen in the first iteration
+okay so now we calculate B1 B2 and B3 based on the new metrics that you have
+just obtained after the first iteration so so 499 divide by 640 will give you
+the growth factor for for the for zone one as an attraction factor which is
+0.78 for B2 you do the same thing you obtain 0.91 and for B3 you applied the
+same formula in order to actually obtain the factor which is 1.27 okay and
+what you need to assume now that a1 a2 and a3 are equals to one in this
+particular formula that you see in this box okay so a all ai's are equals to one
+and bj's are actually being changed according to the new metrics that you
+have obtained once you have this new values of betas what you will do is for
+each zone you will apply you will do this multiplication and you will obtain
+the new metrics okay now you see that previously how our multiplication were
+actually performed it is according to the rows yeah so you see red circles for
+which we have actually used a1 and you see blue for which we have actually used
+a2 and you see a green for which we have actually used a3 for each row there
+was a different factors because these were original specific factors and now
+we are actually working with B attraction specific factors so for each
+column you have the same value but for but for each row the factor may have
+actually changed okay so that is the key thing that you need to remember that
+when you are working with with ai's and bj's okay so so this 491.4 from the
+previous metrics is multiplied by b1 to actually obtain 0.78 sorry sorry to
+obtained 3883 and 76.05 is actually multiplied again by 0.78 to obtain
+59.32 and then 7 2.57 is again multiplied by 0.78 to obtain it for zone the
+entry which is belonging to zone 3 and zone 1 which is 56.6 and you did this
+particular process in the same manner for other entries now you see that you're
+the goal for attraction and the the values of the attraction for each zone
+that you receive after this iteration is very similar to each other okay so you
+obtained 499.21 and your goal was just 499 and 762.06 for zone 2 your goal was
+766.1023.63 so these are kind of like very similar however in this process it
+actually changed your origin total okay your productions previously you see
+that it was very consistent with your goal but now it has been changed so what
+you do you do a second iteration okay which is now you assume that all b's
+are equals to 1 and you again calculate the origin is specific growth factor for
+the new matrix that you just obtained in the first iteration and you just apply
+the same process again and again for each row and you will see that you end up
+with another iteration which will give you as a new matrix in which the
+the production will be equals to each other as your goals but the attraction
+will actually change so you gain attraction factors so it for a study area in
+which there are like number of zones are actually limited for example let's
+suppose we have you are working with an OD matrix that contains 25 zones the
+number of iterations I think required is to actually achieve some sort of like
+consistent results in terms of production and fractions it will be around
+like 20 to 30 iterations okay however for this kind of like matrix which is just
+containing three zones you will achieve the good results after like three or four
+iterations so you see you first apply iteration one in which you consider
+origin is specific growth factors and then you apply a part two of iteration
+one in which you consider the attraction is specific growth factor and then
+iteration two contains two parts as well first one is based on origin specific
+growth factor then iteration two the part B which is the attraction is specific
+growth factor and so for each iteration you see there are two parts yeah because
+you're assuming one one type of growth factor as one and you are calculating
+others okay so how much error that can be considered as a kind of like acceptable
+error okay so you need to continue iterate until the error between columns and
+row total and the goal is smaller than a certain threshold and usually we
+considered as goal as 1% or 5% so you can actually develop a kind of a
+program in Excel as well to do this process okay because you know what to do
+so you can actually write a small script in Excel or you can write a small
+script in Python to actually do these calculations for you however in the exam
+or in the or in our exercises we will mainly concentrate it or focus more on
+calculating these things for a smaller study area that contains not more than
+three zones because these are actually manageable and within half an hour I
+think you can actually make four to five iterations to achieve the consistent
+results okay one thing that you need to remember is always perform a complete
+iteration okay part a of iteration and part b of iteration even if the error is
+already sufficiently small after the after the half iteration okay so there
+are two parts of each iteration and you need to perform the a complete iteration
+in order to to have the metrics consistent okay not just left at for
+example you are just performing iteration 3 and you then part a of the
+iteration 3 and then you see that okay you have already achieved your threshold
+value but you also need to apply part b of the iteration yeah iteration 3 in
+order to have more consistent result in terms of attraction so if I recap what
+we have discussed in in today's lecture is for trip distribution there is two
+types of model the first one is the growth factor model and the second one is
+the gravity model okay so the growth factor model are usually applied when
+there is some previous metrics available to us and we wanted to actually
+forecast to do for four years which is which is conceded as an adjacent year
+here after two years or after three years so it is usually used for short term
+planning not for long term planning like five years or ten years so five year
+ten years the growth factor will keep changing because every year there is
+something happening and the growth factor maybe change for each years okay
+and within the growth factor models you have three different types of models
+uniform growth factor model you have the singly constrained growth factor model
+and you have the doubly constrained growth factor model and I have also shown
+you that if you have the previous year metrics available how you can apply the
+uniform growth factor model how you can apply singly constrained growth factor
+model and how you can apply doubly constrained growth factor model so now
+we completed this part of the trip distribution and if you have any questions
+you can ask okay so there are many questions okay so for a small t is for
+base year the capital T is for the future year the forecasting year okay
+that your target here for which you wanted to find out your metrics in using
+the uniform growth factor model what if the sum of production and attractions
+are not equal so so the sum of the production and attraction need to be
+equal to each other because you have to actually do this process first before
+going into the trip distribution stage and that process is is a part of trip
+generation stage yeah it is known as balancing and I have already told you
+how you need to actually balance your production and production for for TOR 1
+why are we not considering 205 I'm not able to understand this question
+Karlsson what you intend to mention here
+okay so I have not really understood how the iterations are being done so so
+yes Karlsson can you say something about your question and I will repeat this doubly
+constrained growth factor model because I see something fusion among the students
+yes I was talking about the singly constrained group models yeah where it
+was the figure on zone one you say we are to multiply and you do not use the 205
+which I go and share my content again
+okay did you see the presentation yes single single right number
+it is you're talking about singly constrained growth factor models yes yeah
+yes
+where is this 205
+mm-hmm like you said you said to calculate them we are taking the we are
+taking four four hundred oh yeah so so you see that we have in singly constrained
+growth factor model we either work with origin or we work with
+destination or attraction okay so because if you see at the point where we
+have started this exercise the exercise that we have started is basically that
+we are available with origins is our total number of productions for each
+zone okay which is 400 460 400 and 702 okay and we want our new matrix develop
+in a way that we just wanted a singly constrained kind of like a trip
+distribution matrix which is based on origin okay so it has nothing to do
+with destination however from the trip generation stage it is possible that you
+also know the attraction as well but I have already told you that it depends on
+how much you believe in your results of your trip generation stage usually it
+has been the case that people are more sort of like believing in in in in in
+production models that the results come out from the production models are more
+accurate compared to the attraction ones so you more you believe more on the
+results of your production model and that is why that is one of the reason why
+you can actually use this growth factor model not the destination is specific
+growth factor model okay so that is the idea of the singly constrained growth
+factor model so that is why you you actually have the your your origin is
+specific growth factors and then you multiply each entry of your matrix with
+the corresponding zone growth factor to obtain the new matrix yeah if someone
+says that okay I believe more on the attraction models compared to my
+origin models compared to my production model then you can you can may use your
+destination is specific growth factor and in that process what you need to do
+you you should have the your destination is specific number of trips or use or
+attractions would be actually available to you and then you divide your
+attraction the for the forecasted year with the previous year attraction to
+obtain the growth factor and then use those growth factor for each attraction
+zone to obtain the entries of your matrix that will be the destination is
+specific gold factor or distribution matrix or origin destination matrix so
+that is the reason why we have not used 205 for singly constrained growth factor
+model you still have question
+okay so I said more people have questions about doubly constrained growth
+factor model and I was expecting the same Emmanuel do you have the same
+question for our question in relation to the doubly constrained growth factor
+model so I can repeat this once again yes thank you very much mine is just I've
+seen the example calculations they are clear to me what I wanted to ask we have
+seen that the growth factor models they are more suitable for in case of short
+time planning in case you are dealing with a long-term planning cases how do
+they are any other method that is used yeah there are any other there are other
+methods available and that is one method that we will discuss in the next class
+which is gravity model okay so at the moment we are just focus on the growth
+factor one okay thank you very much okay so I move on to discuss the doubly
+constrained growth factor model again if if if you have some confusion I hope it
+will be resolved in this second iteration of explanation okay so the doubly
+constrained growth factor model as the name indicate it has two growth factor
+per zone previously in the uniform growth factor model what we have seen is
+that for zones either they are actually origins or destinations we just
+considered one particular factor okay and all entries are actually multiplied
+by those factor it is very simple model and how was it is not very accurate to
+actually use just one factor for all zones in your study area so we move on
+to the another one which is the singly constrained in the singly constrained
+growth factor model what we see is that we constrained our distribution in a way
+that we are more believing either on productions or we are believing more
+on attraction depending upon the type of data that is available in order to
+actually forecast production and attractions and developing models for
+production and attractions this nature or or believing in whether the production
+model is is accurate or believing in whether the attraction model is
+actually dependent so the singly constrained models are basically based on
+that motion that you believe that your production is better so you just apply
+or find out your origin is specific growth factor models and if you believe
+that your attractions are forecasted better compared to production then you
+just apply the destination is specific growth factor which was the previous
+case in doubly constrained growth factor model what we see that it is the case
+in which you you see that okay you have done enough effort in the trip generation
+stage production and attractions are both accurately predicted or there are
+reasons to believe that both are accurate enough so what we see that instead
+of applying just origin is specific or destination is specific constrained
+model we apply to growth factor based approach which is doubly constrained
+growth factor model the formula is now to be slightly changed again you need to
+remember the notation I stand for origin B stand for sorry J stand for
+destination or attraction okay and small tij is the entry of the previous year
+matrix capital tij is the entry of the the future year matrix of the forecasted
+year matrix so what we have is but how you can actually apply this growth factor
+okay so there is a an iterative method that has been proposed by some
+researcher and if you wanted to know the name it is known as furnace furnace
+method and he actually resolved an issue that if you use my approach which is an
+iterative based approach of calculation then you will end up with your with a new
+matrix which is considered in terms of the total number of productions and
+attractions that you want to have in your future matrix so that is why we are
+actually using this iterative method over there there are some other authors
+they have actually proposed some other complicated method in order to solve
+this this particular problem but we are actually discussing this furnace method
+in order to solve this activity because if you just apply AI and BJ and then you
+just calculate tij it will give you with some results but those results are
+actually not consistent according to your production and attraction that you
+wanted to have in your in your future year matrix so that is why it is actually
+required to be solved iteratively okay so what we do in the first iteration
+okay before discussing the first iteration we see what is available to us
+we are available with a new production and attraction which is for the future
+year okay 900 838 550 and similarly for attraction for each zone we have 499
+766 and 1023 and we have available with the old OD matrix okay and we also did
+one check in terms of that the the production and attraction whether they
+are the sum they the sum of these numbers are equal to each other and we
+found that the total production attractions are equal to each other
+therefore there is no balancing which is required at this point so we move on to
+that to the doubly constrained growth factor method application okay so the
+first iteration what we do is we calculate origin a specific growth
+factor and we set our destination is specific growth factors equals to 1 so
+in this equation that you see the capital tij is equals to ai multiply bj
+multiply the small tij so all bj's are considered equal to 1 in the first I
+first part of iteration okay and only ai will be actually changed based on how
+you have calculated these ai's so so ai means you need to calculate a1 which is
+which is simply a method that we have used in the singly constrained growth
+factor model as well so that your goal is to actually reach at 900 so so you
+divide 900 by 998 similarly 838 by 715 and 550 by 930 to actually reach at those
+growth factors it is 0.9 1.17 and 0.59 okay and then you just simply apply this
+formula so so when you apply this formula you consider bj is equals to 1 in all
+your calculation for the first iteration for the first part of iteration okay so
+if you apply this formula for example we have the first entry of the matrix as 546
+okay so 546 is is small t11 okay and this needs to be multiplied with a1
+because we are talking about the first zone our i is equals to 1 here so it is
+multiplied with 0.90 so 546 multiplied by 0.90 and bj or you because the your
+attraction zone here is is 1 as well so b1 is equals to 1 because we set all
+beta destination is specific growth factors to 1 so 546 multiplied by 0.90
+multiplied by 1 it will give you a new value which is capital T11 for the
+iteration so if you did this multiplication you will end up with the value which is
+equals to 491.4 okay in similar way you you do it for the another entry of the
+matrix for example we considered 354 okay 354 is the entry between zone 1 and
+zone 2 so now your i is 1 so you again multiply it by 0.90 because because your
+origin is specific growth factor will remain same okay so small tij which is
+equals to t12 small t12 354 multiplied by 0.90 and now which factor so bj because
+now your attraction zone is equals to 2 so you will use b2 what is the value of b2
+you have set as equals to 1 in the first iteration okay so you will not use any
+value of you will just use multiplied by 1 so 354 multiplied by 0.90 multiplied
+by 1 will give you another value which is 318.6 so in the same way you you do
+this calculation to obtain the new values for the for your future in matrix okay once you
+calculated all the entries according to the formula that we have described you can actually
+make a total and that total will be different because you have done some operation on the
+previous matrix so the total will not follow what was the previous values but you will see
+that after application of the origin specific growth factor model your total or almost equal
+to your goal for for total number of productions however it is not matching the the attraction
+values or attraction goals so you do a next part of an iteration in the next part of
+iteration what you will do you will consider all a1 a2 a3 equals to 1 and you calculate
+b1 b2 and b3 how you will calculate b1 b2 and b3 the matrix that you obtain after application of
+the first part of an iteration you will use that matrix and you will divide your goal values with
+the value of attraction that you have obtained so 499 divided by 642 to obtain b1 and then
+766 divided by 837.42 to obtain b2 then 1023 divided by 806.01 to obtain b3 okay now you
+do the same process again to using these values of b1 b2 and b3 and keeping a1 a2 and a3 equals to
+1 so how you will do that so now the 491.4 will actually multiply with what is the 491.4 it
+is t11 a small t11 okay what is i1 j is also equals to 1 okay so if you apply this formula
+491.4 because your origin zone is 1 so a1 is equals to 1 here and your destination zone is
+also 1 so you will use b1 so b1 is 0.78 so 491.4 will actually multiply it by 0.78 and
+then it will give you a new value which you can see in the in the in this slide which is 383.29
+now we take any other entry to see how this calculation has been done for other entries for
+example you you take the green value the green circle value from the previous matrix 88.2 88.2
+is is what value t13 it is from zone 1 and going towards zone 3 so i is 1 j is 3 okay so 88.2 will
+multiply it by a1 a1 is equals to 1 and also multiplied by b3 because your attraction zone is
+is now 3 so what is the value of b3 1.27 so 88.2 multiplied by 1 multiplied by 1.27 will give
+you the value which is equals to 112.01 so in this way you complete all entries of your
+matrix and then you again do the total which you have done in the previous case as well
+now you will see that the the column totals are almost similar to what is the goal of your attraction
+but the row totals are actually now different okay previously it was the case that the goal
+row total was same as your goals but the column totals were not because now you have used
+attraction is specific growth factor so so it is the case that your column totals are similar to
+your goals okay so this this is the completion of one iteration in one iteration you do two process
+first assume b1 equals to 1 and then calculate a1's find a matrix based on a1 and then do this
+process for b1 okay in so you have for each iteration two parts a and b
+and then you perform another iteration
+which is iteration 2a and 2b in the same manner as I have just described for
+for origin is specific growth factor and also destination is specific growth factor
+and then you apply iteration 3 so you keep on doing these iterations until you will see that
+your row totals and your column totals are consistent with your goals that you have set
+in the very beginning okay your goal means that the production and retraction you wanted to arrive at
+so at what point you need to stop your iterations when you see that the errors between your your
+totals are less than 5% okay so the difference is basically occurring because you are actually
+rounding off the growth factors while you're in your calculation so that is why we we assume that
+if there is a difference of 5% and the values are consistent I hope now it is
+okay yeah what I will suggest you to actually do the same you have the slides
+okay and repeat your calculate repeat the calculation that are actually made in this particular
+slide okay and in the next work session we will do exercise on it as well okay
+okay so I think we have reached the the time to end the lecture
+so if you have any questions we will discuss more trip distribution stage further especially the
+gravity model application and also we will do exercises related to this doubly constrained
+model and also gravity model in the in the next work session okay so I will stop the recording now

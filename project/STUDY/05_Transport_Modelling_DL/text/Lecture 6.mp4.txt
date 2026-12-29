@@ -1,0 +1,665 @@
+start recording now and we move on to the presentation part. Okay so what we need to
+discuss today is the next and the last stage of the transport modeling the
+series that we are trying to discuss which contains four stages so we have
+already discussed generation we have already discussed trip distribution we
+have also seen and also solve some exercises in relation to transport mode
+choice so today we will discuss traffic assignment and this is I would say like
+the most difficult part of all of the three stages that you have seen and it
+will introduce you with some new concepts and so that we will go through with
+with those concepts as well so that is why I have divided this lecture into part
+one and part two we are today discussing part one of this lecture and in the next
+time we will discuss part two of this traffic assignment. Okay we start with
+discussion on traffic assignment now as with the definition that I have
+earlier in the first introductory lecture that in traffic assignment is the
+last stage and what we do in traffic assignment that whatever the origin
+distribution matrix that is in the form of different modes that is available to
+us as an input and one important other input is the road network that we need
+to have and this network could be for each mode of transport for which we
+have OD distribution matrix okay as you have seen in the case of the the transport
+mode twice the final output is in the form of matrix but we also know that what
+is the matrix for R and what is this matrix for bus or what is this matrix
+for any other type of transport mode which we are trying to consider in our
+study area so we have OD distribution matrix based on each mode of transport
+that we have considered in this study area so for each mode of transport along
+with this particular input what you require is the network for each mode of
+transport and at the moment what we limit ourselves to one type of road
+network which is the car road network okay and one type of input that we take
+from the distribution matrix which is the trip distribution matrix that is
+developed for car okay so we consider both these inputs together and then we
+will discuss how we can distribute the trips on to the road network the final
+output will be on each link of the road network we know we will know that what
+is the volume of traffic that is actually coming into peak hour or into all
+day so so that time period is also is kind of like a consideration that you
+need to know in advance okay for example you know that your trip distribution is
+for all day then you are actually distributing the trip which is for all
+day okay in one particular group however if your if your trip distribution
+matrix is reflecting a particular peak hour then you're trying to assign the
+assign those particular traffic for that particular peak hour okay so the
+traffic volume that you will get after this final result is the number of
+vehicles that are flowing on a particular link in the peak hour okay so this
+time period is kind of like a very early consideration that you need to take
+while you are actually developing your trip distribution matrix or maybe you
+are developing your generation or trip production and trip attraction kind of
+like outputs from the trip generation model okay so this is just kind of the
+example that I need to mention which is kind of like a road network that is
+available for the whole America and it is mostly based on national highways okay
+so the road network is there and the final volume that you will get from
+this kind of like procedure that is we will see in the traffic assignment
+state is something which can be actually visualized as you have seen in this
+particular figure so the the the the next slide will actually also showing you
+the similar kind of output but it is for it is for a different road network and
+that is for Flanders region of Belgium that contains key cities for that key
+cities that you can see here is somewhere here it is Antwerp this is
+Brussels this is Leuven and this is Ghent and here it is we have Hasselt as
+well and we are only talking about here in this particular diagram is is the
+in the traffic volume that is being assigned on the motorways okay however
+you can consider all different types of road network on your for your study
+area okay and you can clearly see that this is for a particular hour and for
+each link that you can see the traffic is actually denoted in terms of the
+vehicle over capacity okay sometimes this is known as V by C ratio sometimes it
+is known as vehicle over capacity okay VOC so so you need to remember this
+thing this this this the colors that are actually you can see in this particular
+diagram is basically a label of vehicle over capacity and it is in the range of
+green yellow and red and at the moment you don't see any red you can see few
+few oranges at around Antwerp city and around Brussels city okay which is this
+one and and this area that means that the based on what is the capacity of that
+particular link vehicle is almost equivalent to that particular capacity
+okay and green means that the vehicles are lesser compared to the capacity so
+what we mean by capacity is the number of vehicles a particular link and
+actually accommodate an hour okay so if you have if you have a road or link okay
+and it contains two lanes and so so how many vehicles that can actually flow
+from that particular link this is what we mean by the capacity okay and usually
+for this value is around 1800 to 2000 vehicles per hour that can actually
+accommodate by one particular lane of of a link so this is what some idea of
+what we mean by capacity it also depend on what is the speed limit because when
+you restrict the speed of the vehicle to actually pass from from from a
+particular link for example if it is a 50 kilometer per hour route it is a 70
+kilometer per hour road it is a 90 kilometer per hour obviously when the
+speed increases the the capacity of the link will also increase as well so
+so now we need to discuss what are the different methods or procedures that are
+actually being used in order to assign traffic on to the network okay and you
+also need to understand a few more things in relation to that particular
+assignment procedure okay so we have actually two methods here that are
+listed down number one is all or nothing method okay and another one is user
+equilibrium method so we will talk about both in a few few few minutes for both
+these methods the starting point is to find out the shortest path between the
+origin and destination and all assignment methods are basically dependent on on first
+finding out what is the shortest path between the between the two points from
+which you want to go from to actually make your trip so the question is that how
+do we determine the shortest path for example if you have a kind of a network
+which can be considered as a graph in a computer science languages so the graph
+contains graph contains two elements the first one is considered as node sometimes
+it is also known as vertex and then the another element is basically known as the
+edge and these edge contain some weight usually when we are talking about root
+network these this edge contain the resistance that this particular edge is
+actually provided okay so distance could be one major to reflect that resistance
+time could be one major to reflect that resistance okay that resistance means that
+how much time that this is quite so that you can actually move from B to E how much
+distance that you need to travel so that you can move from B to E so this edge
+contains some weight and that weight is actually known as the resistance of that
+particular edge and you see a number in the green here which is three two five
+three for all edges you are actually provided so this in the rope in the
+kind for in the transport road network this this is usually distance or travel
+time mostly okay so we have a road network that is considered as graph and
+the graph contains two two elements the first element is node the other element is
+is edge and then we actually determine the shortest path for example if you want to
+travel from A to F what will be the shortest path okay so if you see this
+particular graph do combinations or there are two possibilities that that you can
+actually see in order to go from A to F one possibility is to go to A to B and
+then go to A from B to C C to D D to E and then reach to F then in the
+combination is that you have the link you need to travel from link A to B and
+then from B to E and then they are two routes available and certain amount of
+vehicles which you know from your OD matrix certain amount of cars that
+actually want to go from A to F okay and this A is a kind of a link kind of a
+node which could be considered as a centroidal node of a particular zone or
+it could be that there is a there is a zone here and for this zone for for the
+centroidal zone is actually connected to A to to your node A in your root
+network and all of the trips that are actually being going from zone A to zone
+us some zone here that could be that could be zone
+zone 2 or zone 3 or zone 4 so from zone 1 which is actually connected to the
+centroid of zone 1 is actually connected to the node A via a dummy link okay so
+all of the trips that are actually going from zone 1 via node A and similarly
+all the trips which are actually destined towards zone 3 let's suppose they
+are actually the centroid of zone 3 is actually connected to node F okay so if
+you know that for zone 1 to 3 there are certain amount of trips that are actually
+passed that are actually using a mode which is car so there are two routes
+available in the road network through which they can actually reach to zone 3
+okay so they first will reach to node F and we are node F through dummy link
+they will actually reach to zone 3 in the similar manner from zone 1 through a
+dummy link which is actually connected centroid which is actually connected to a
+centroid they will move to point and move to node A and then they will actually
+transfer to an actual road network this is how you can overlay zones with with
+your road network we are dummy link I think we have discussed this in the
+first class as well anyway once you have transferred once you know that how
+many trips which are based on cars wanted to go from point A point F in your
+road network okay then what we mean by traffic assignment is to assign that
+for example like 1000 trips are actually wanted to go from A to F out of those
+1000 trips however how many will actually select a route which is passing
+which is this A, D, C, D, E and F or how many will actually select a route which is
+both of link between A, B, E and F so this is the actual output that you need
+to determine via traffic assignment procedure and by the way the list is
+more here I mean at the moment we will just try to see what we mean by all of
+nothing assignment and user will be one more thing is that all of them are
+actually dependent on finding out the shortest path that we will discuss in the
+next class that how we will determine this shortest path so we will try to
+discuss first all of nothing and user equilibrium some definition and then we
+will see in the next class what we mean by why shortest path okay so this slide
+is basically representing the all or nothing assignment philosophy or all
+or nothing assignment assumption or you can say the definition okay so all
+trips between an origin destination pair are allocated on the shorter path that
+connects this origin and destination okay for example if you see in the previous
+slide which is this particular network when you're trying to apply all or
+nothing assignment okay you first find out what is the shortest path which one
+is the shortest path so based on the edges let's suppose these edges are
+actually representing distance the weight of the edges are actually
+represented distance so what so there are two paths available in order to go
+from A to F and which one is the shortest one okay we first need to
+determine that so 3 plus 2 and then 3 this will become 8 and then you need to
+add 3 as well it will become 11 and then you have the next value which is equals
+to 2 total distance that need to cover if the person is actually selected or the
+root which is composed of link AB EC CD DE NF EF okay so the total amount of
+distance that person need to travel is around equivalent to how much 8 8 and
+please 11 11 plus 2 is 13 13 units okay and if a person will actually select
+this route which is the straight route that you can see in the network 3 plus
+5 8 and 10 so in comparison to the the previous route the next route the two
+routes that are actually available here in comparison to each other you see that
+the one route has a total distance of 13 and the another one is has a total
+distance of 10 so what will be the shortest route the shortest route will
+be composed of of these three link A to B then B to E and then E to F and what we
+mean by all or nothing assignment that for example two thousand or one thousand
+trips or one thousand vehicles in that particular hour that you already know
+which is the rush hour which may be a particular hour in the day that wanted
+to go from A to F so all those 1000 vehicle will actually be passed on to
+that particular shortest route this is what we mean by all nothing there is
+one assumption about this all-or-nothing assignment method assumption is that we
+are considering that these links as infinite capacity so whatever the number
+of trips that we have you're assigning it to the shortest path so that means
+you're considering that the that the capacity of your link is infinite there
+is no traffic jam that will occur and the vehicle will keep on freely passing
+from A to B and then B to E and then E to F so this is assumption and you're
+performing all over thing there is no condition that will actually be developed
+or in other words the capacity of your network is infinite okay and when the
+capacity is infinite so there will be no traffic jam and whatever the number of
+trips that are actually wanted to go from A to F they will actually select
+the shortest route okay so this is normally a general intuition as well
+that you first wanted to know what is the shortest route and if you know that
+the network is in free flow condition so obviously you will actually select the
+the shortest route that is connecting A to F okay so you will not select
+the route which is having which is which is having more
+resistance compared to the shortest route so this is the general idea of all
+other things assigned okay and you can clearly see from this statement as well
+all trips between an origin destination here are allocated on the shortest
+path that connects this origin and destination okay so the Google Maps okay
+as well if there is no updating of of the travel times okay and if there is no
+information that is available in real time that how much is the congestion on
+the network so it will always follow that algorithm to actually provide you the
+route that is the shortest one between the two points between the two between
+origin and destination okay however sometimes this many planning kind of
+applications now have some real-time information based on that based on this
+real-time information they are actually providing you kind of like of
+facilitating you in terms of that this route may contain now this much amount
+of time and if you follow in the route the travel time will be much lesser and
+sometimes when you are following a particular route based on some new
+information that is available the the trip planning kind of like application
+also providing you once you have traveled to a particular you can say
+path okay so the some new information that is available and then it may kind of
+like redirect now that there is another path now available in order to reach your
+destination which will be much shorter in terms of travel time okay because the
+distance is fixed so so the Google Maps application and also other applications
+if certain application is actually work on distances it will always provide you
+the shortest path in terms of distances and it will be there will be no update
+however I the transport planners believe that the travel time is more
+important resistance factor that needs to be considered in terms of route
+planning okay and sometimes it is a combination of both how much you wait
+on to distance and how much you wait to travel time so let's keep our discussion
+simplistic at this amount of time at this moment and we we for this particular
+graphical network we can see that these are available in terms of distances and
+based on distances the shortest path is basically this one you have a number of
+trips you consider that all links have infinite capacity and all the trips which
+are actually wanted to go from a to f they will use this a to f route compared
+to this route which is composed of these three links because this is the shortest
+path and this is what we mean by all or nothing so assumption is that you
+consider that your links carrying an infinite capacity so there is no
+capacity shoes on the link and whatever the amount of traffic that want to go
+from a to f they will be allocated to shortest path okay however this is not
+the case in real life and we do have a very limited amount of capacity
+especially when we when you're actually traveling into city where you have a
+speed limits as well which is which is also lowering down the capacity and so
+so the capacity so and we also see that there are frequent traffic jams within
+the city as well also sometimes on highways because whenever there is an
+accident in highways or because of some other you can say incident capacity
+becomes becomes a smaller or capacity of the highway is is is sometimes reduced
+and because of that reduction in the capacity also there are a few contra
+exams on the highway network as well and that reduction in capacity could be
+because of several reasons for example someone wants to exit from the highway
+okay and at an exit point there is a there is a traffic signal and their
+traffic signal is red and because so many vehicles want to take that
+particular exit and it will form a queue and on your in because of the queue one
+LAN or would be actually not functional and you can see that on your motorway
+network there is there is a there is a reduction in capacity okay and reduction
+in capacity is causing a traffic jam so so we need to deal with such conditions
+as well and and one of the way to actually assign traffic considering the
+capacity of the link as well is via this user equilibrium method okay so we need
+to discuss two methods all or nothing and user equilibrium so all or nothing you
+assume that the capacity of the network is infinite find out the shortest path
+assign all the traffic there as three things remember in all or nothing in
+user equilibrium now we are actually considering the capacity consideration
+into the network and based on the capacity concentration we basically
+assign the traffic on to the network so few things to remember here in terms of
+the notation because several formulation we actually used so what is the TIJR it
+is the number of trips from I to J via root R okay so so you have seen that we
+are using TIJ notation in the trip distribution stage as well but now we
+are adding one more subscript to it which is R so the number of trips that are
+going from node I node J via particular root okay so that root is is now
+notated with R and so so there is one more thing that you need to remember
+that there is one if you see this particular graph there are two routes
+available in order to reach from point A to point F okay and within the route
+there are different links they are different component of the routes as
+well and that component is A to B the link between A to B and then link between
+B to C and then link between C to D and then link between D to E and similarly
+link between A to F or you can say edges okay so route is a complete position of
+several link okay so this route is composed of link A to B B to E and E to F
+and this route is actually composed of link A to B B to C C to D E to E and E to
+F so you need to remember that what is the difference between route and link
+route is a combination of link so what is the work so this VA is the volume on
+link A similarly for link there is a capacity as well okay so it is possible
+that for a particular network you may have a different capacity for a
+particular link so that is why it is important that you define each for you
+define the capacity of each link in a similar way the volume on each link as
+well this volume is defined as number of trips a unit of time okay number of
+vehicles per unit of time remember this time needs to be defined at a very
+earlier stage set what time period you are talking about when you are developing
+a transport model it is rush hour kind of like traffic it is the whole day so
+so this unit will actually change whatever the unit of time that you have
+considered for your study area so usually if we do this exercise for a
+particular morning peak hour or evening peak hour so that's why we denote our
+vehicles as vehicles per hour and the capacity is also defined how much
+particular link can actually accommodate how much amount of vehicle that can
+actually pass from that link in an hour and again what will be the
+travel time that is actually required to pass that link okay so vehicle has
+entered to a particular link and vehicle need to exit to a particular link and
+while traveling on a particular link that is composed of certain distance okay
+there will be some time that has been consumed and this is the this is we
+denote as travel time on a link okay so this is TA and then based on these three
+you can say the properties of a link we we develop a function that is known as
+the resistance function okay also this function is known as Bureau of Public
+Roads function okay sometimes in the literature this is known as travel time
+function of a link okay and you can see that if you can analyze this equation so
+so the first component is basically this one okay so t naught will be actually
+multiplied by one so if you expand this one so you have t naught and then plus
+t naught multiplied by alpha then this you can say fraction and then that
+fractions have power beta as well so so so you can clearly see that this this
+function has two components one is this one okay t naught and then another one
+is the t naught is actually being multiplied by this fraction so what is t
+naught the t naught is the free flow travel time pass actually travel from
+that particular link okay then it can also be defined as the minimum travel
+time that is required to pass or travel to that particular link okay so for
+example of a link that has a distance of 10 kilometers okay a link that has a
+distance of 5 kilometer so assuming that there is no traffic on the road how
+much amount of time that is required to travel to that particular link okay
+obviously if the link is 10 kilometer you required more time and if the link is
+5 kilometer you required less time okay so it is basically a function of distance
+and also the speed limits that is actually defined on that particular
+let's suppose there is no speed limit for the time being so if there is no
+speed limit that means you can freely move to that particular link and the
+minimum time that is required to travel to that link is denoted as t naught okay
+and this t naught is then added with this particular component which is the
+second component so I hope you understand what we mean by the this t
+naught it is the minimum time okay you cannot travel less than that particular
+time from that particular link in any case okay for example you have a car
+and what is the the minimum travel time that that is actually required to travel
+from this link using a car now we have another component which is added to this
+free-flow travel time that means now we are increasing the travel time so this
+is the travel time on that link this TA okay and we have one component which is
+the minimum travel time that is required travel on the link and this minimum
+time is now added with another component and this component that you can see is
+based on alpha times VA divided by QA what is VA is the volume on link A what
+is QA it is the capacity of of the link A do you see this is the fraction that is
+known as V by C or V OC that you have seen in the previous slide as an example
+that I have provided this fraction is basically is is known as V by C ratio as
+well in the literature and this is defined as the volume or capacity volume on
+the link divided by the capacity so before the assignment stage you don't
+know what is the volume on that particular link okay so if the volume is
+0 that means this whole component will actually become 0 as well okay and then
+what you have is basically this this minimum time that is that is remaining
+in this particular function so the travel time is actually equals to the
+minimum travel time and if you have few vehicles on that particular link so this
+funk this component will become active and based on whatever is amount of
+vehicle and based on the values of alpha and beta it will then be multiplied
+with the T naught and that free flow travel time component will be added
+with another component the travel time will actually increase so as soon as
+your volumes values greater than 0 you see that you are actually creating an
+effect on the travel time okay so now we are no more talking about in terms of
+distance as a resistance but we are talking about travel time as a
+resistance okay resistance of the edges and you can clearly see that this
+resistance is a function of the volume on the link okay so there is minimum
+travel time and as soon as you in you see that there is a few vehicles that are
+there on on that link this volume will become increase and this component will
+become active and the travel time will become much higher if you have more
+value of the vehicle which is over capacity if it is more than one this
+will seriously affecting the travel time okay and because this alpha and beta so
+they may actually change the shape of the function as well drastically okay so
+this will increase the travel time exponentially okay so in this way we are
+actually incorporating the effect of ingestion on to the travel time which is
+the resistance for particular edge so if again if you see this particular figure
+okay so this three is no no more three now let's suppose this is that this three
+is basically the travel time this is the minimum travel time that is required
+to move from A to B if there are certain vehicles there this will be will
+become enhanced okay based on the number of vehicles that are there and also the
+values of this alpha and beta okay so they can translate the effect of volume
+on to the travel time so this alpha and beta is B is considered as a calibration
+parameter for each link and you may consider the default values as point
+five and beta value is equals to four so you now get the point of this resistance
+function that now we are considering the effect of some traffic that is present
+on the vehicle on to our resistance however before the assignment stage you
+don't know what is the amount of this VA so that means you have to actually
+perform an iterative way of assigning the traffic so that you know that at one
+stage what is the amount of traffic that is there and then based on that traffic
+travel time will become increased and because the travel time will become
+increased that route is more more a shortest route traffic will actually
+diverge to some other route as well that is providing much more lesser time
+compared to the root so in this way we assign traffic we will I will show you
+in the in the next few slides how you can actually use this function in order to
+assign your traffic so just giving you some idea that now you are incorporating
+the condition effect on to the travel time which is the travel time of an edge
+okay and that is actually causing the increase of overall increase of the time
+of the overall route and because the overall route is no more a shortest route
+in terms of travel time so the traffic will actually diverge to another route
+and this way it will go actually in a flip-flop way and at some time there will
+be an equilibrium and that is what we mean by this user equilibrium approach so
+now we are defining what we mean by this user equilibrium approach what are
+the assumptions assumption is that all travelers have full knowledge of the
+resistance in the node in the network and perceive them in the same way so
+this is the first assumption that we are consuming that all individuals or all
+travelers that you are conceding that are in your road network have the full
+knowledge of whatever the resistance that that are actually provided by the
+road network and they also perceive them in the same way so this is a very
+strong assumption that you're consumed and that all members or travelers that
+are actually traveling on the on the network have full knowledge they know
+what are the travel times and they also perceive those time in the same way this
+is quite a very strong assumption but this is what we need in order to use
+this principle which is a user equilibrium principle to assign the traffic on
+the network okay so remember this is just one way okay there are some other ways
+as well in which you don't need to make that assumption that is quite very
+strong assumption so the first principle of what is that has been published in
+1952 and according to this first principle of wardrobe FAA is automatically
+distributed among the links network in such a way that there is that equilibrium
+is achieved we are no travel can reduce their travel resistance by selecting a
+different route okay so this is statement the last part of this is
+statement is very necessary to remember that no traveler can reduce their travel
+resistance by selecting a different route that means if you if the we say
+that an equilibrium is is reached within the network then example from a to be F
+that you wanted to go for all for both these two routes the total travel time
+will be actually similar and and because of total travel time is similar so no
+traveler can actually reduce their travel resistance by selecting different
+routes okay so in other words that between the two origin destinations
+whatever the routes that are available it may provide the travel time or
+resistance which is equivalent to each other okay all routes have travel time
+equivalent to each other and then there is no more kind of like a selection
+criteria remaining okay because each route is actually providing the same
+resistance and the and the user do not have any option as to select any route
+okay because all routes will actually be have the same resistance so if this sort
+of like condition is achieved then we can say that an equilibrium is achieved
+and based on that equilibrium how much is the traffic on the road okay this is
+also mentioned whatever I have saying this is also mentioned in the results
+all routes between origin and destination have same travel resistance okay
+and unused routes between origin and destination may have a higher travel
+resistance okay and routes which are still for example like there are five
+routes or ten routes so for some routes there is this equilibrium has been
+reached okay the travel times are equal to each other okay and then there may be
+some other routes which are available for those routes the travel time may be
+much higher and people are actually not using those routes at all okay because
+they are unused but for whatever the routes on which the traffic will be
+assigned they have the same travel resistance okay so according to this
+principle how you can actually assign the traffic we see one example and I
+think once we discuss this example it will be about the time that we need to
+finish this lecture so in the next class what we will discuss is how to find the
+shortest route because this method is also based on on end up on also based
+on that notion okay but because we are actually now conceiving a very simple
+so it is not very important to to know that part right now but if you are
+dealing with a very large network then you first need to know how to determine
+the shortest path and then once you know the shortest path then you can also
+perform all-in-one thing assignment or this method as well which is the user
+anyway so the example that we need to discuss now is is a kind of a very
+typical example that is being taught in in traffic assignment
+procedures so we have a traffic that is going from A to B okay there are two
+routes available in order to go from A to B first route is going to town center
+okay from a city and the another route that is actually available is via a
+bypass okay and and for both these routes you are provided with its own cost
+okay so bypass has its own cost function there will be a minimum time that is
+required to pass that is required to use bypass okay and that is also minimum
+time when there may assume for example there is a night condition no traffic on
+the city center is still there will be some some minimum time that is actually
+required to move from A to B via city center as well that is based on the
+distance and then once you have some traffic in the town center or in the
+bypass the travel time is further increased from that minimum travel time
+so so instead of having too many links we have just two routes that are
+composed of two links okay each route is just one link okay right now we are
+just assuming that and based on these two links we are provided with with the
+travel time function okay and right now these travel time functions are kind of
+like a very very simplistic function okay and it is according to that function
+that I have just discussed it is a simplified form of that function so what
+we consider here is alpha maybe have some value okay but beta is equals to one
+because beta is equals to one so we know what is the value the capacity so we
+take alpha times one over the capacity and find out that fraction so that
+fraction here is 0.005 and that is also multiplied with 15 as well so so if you
+expand this one this t0 multiplied by 1 so t0 plus t0 times alpha times V over Q
+a remember we are considering beta is equals to one right now so if you so
+what value you don't have you you also know the value of alpha you also know
+the value of Q a for that particular link okay and you also know the value of
+t0 so you can actually solve that particular component okay and only VA
+will remains there so this way we have solved that component so you see 15 and
+then you have 0.05 times VB because why we are saying this VB because this cost
+function is for bypass and this cost function is for city town okay town
+center rule so you see here that if how these two functions are behaving with
+respect to the flow so if the flow increases travel time increases so these
+are a very linear function that we have and in the bypass because the speed
+limits are quite high okay so if the flow increases travel time will not increase
+that much as you see in the case of town center okay and also the minimum
+travel time that is required to to use town center is 10 units in terms of
+minutes let's suppose and the minimum travel time if you take bypass is 15
+minutes so obviously if this volume component is equals to 0 okay all or
+nothing assignment says that whatever is the shortest route all trip needs to be
+assigned there okay so if you see what will be the shortest route assuming that
+there is an infinite capacity and there will be no effect on travel time as
+because the link has infinite capacity and it can accommodate how much the
+volume that will be actually traveling to it very easily so the travel time will
+always remains at this point here just 15 and which is and okay so the shortest
+route is town center rule so all traffic will need to use this town center
+route and nobody will actually use bypass if we are considering that the
+assignment procedure that we need to use is all or nothing assignment and
+according to all anything assignment all traffic will actually use town center
+route because you are now incorporating the effect of condition you're now
+incorporating the effect of condition on to the network okay and and in order to
+incorporate that effect we are considering this travel time function
+and as soon as the volume increases from 0 it will start to increase our travel
+time at the moment on a linear fashion but for bypass the slope is smaller
+compared to town center so we move on from to discuss this assignment next so
+what is the wardrobe principle okay wardrobe principle says that at an
+equilibrium both routes will actually have the same resistance okay it means the
+travel time on this route sorry the travel time on center route and the
+travel time on high pass will equal to each other so what you can do is you can
+equate these two travel time function with each other okay so if you have
+equated these two fun with each other because you want to assign the traffic
+based on the wardrobe first principle which says that the travel resistance
+will be similar to each other then 15 plus 0.05 VB will equals to 10 plus 0.02 VB
+okay and now this equation contains two variables the first variable is VB and
+the second variable is ET and you know that how this VB and VT are related to
+each other which is based on the total volume so let's suppose there are 1000
+vehicles that you need to assign so this 1000 vehicle will be equals to VB plus
+VT so now you have two equations okay and you can solve this problem in a way
+that two variables two equation and the problem can equally be equally solved
+okay so you see here the first equation is this one the total volume will equals
+to VB plus VT and the second equation is actually this one in which we have put
+the value of VT based on this equation V minus VB V you already know because this
+is the total volume that need to be assigned and VB that you need to
+determine using this equation if you solve this equation you can find out the
+value of VB okay so the next step you see that we have solved this equation in
+terms of VB which is a function of V which means that for positive volumes only
+have the positive only has meaning for positive volumes and thus VT should be
+total volume should be greater than 200 divided by 0.08 which is equals to 250
+let's suppose we have the total value of V which is equals to 2000 okay so you
+just put value of V which is 2000 into here the 2000 multiplied by 0.8 minus
+200 will give you the value of VB okay and once you know the value of VB you
+can use this equation in order to find out the value of VT so 2000 minus
+whatever the result that you have got from there put here and then you can
+actually obtain VT this we have already carried out VB is 1400 VT is 600 and
+CT and CB which is the cost function you can put the values of VB here and VT
+here and you can see that the cost function has the same value which is 22
+minutes okay in this way you can solve the problem using the first principle of
+the water remember this is a very very small network that composed of only one
+link and in each route and also you add various simply simplification as well so
+usually the calculations are not that simple there are some algorithms that
+has been developed in order to solve a complex network
+okay so so what we do now in order to solve the complex problem so we use
+that particular formula that you can see below that is it is kind of a fraction
+and if the value of that particular fraction is low that means you have the
+solution that has been converged according to the wardrobes okay and what
+you see here is that is the addition in terms of the Tij and the Cij Cij is
+is the cost at equilibrium okay Cij is the cost of a root at equilibrium CijR is the cost of a
+particular root while you are actually kind of moving from i to j where there are
+different routes available and for each route there may be different cost and
+this is the cost at equilibrium so you take a subtraction and if this subtraction is
+so if this value is less than lesser that means you have this value which is also lesser
+and and that means you you reach to a point where the equilibrium is there
+okay so this is just a very
+simplified explanation of what the algorithms actually do it tries to do
+to solve the problem in an iterative way and every time when a particular iteration is formed
+you find what is the value of this delta and if delta is lesser and lesser and and is equals to
+zero that means you have actually reached two wardrobes principle and again you need to define
+certain threshold that is actually acceptable to you and based on that threshold is the if you
+reach to that particular value that means you have reached two wardrobes equilibrium condition
+okay so there are two different algorithms which are usually used and right now we will
+see the first one which is the incremental assignment the next class we will see what
+we mean by this msa method of successive averages and by the way this method of successive averages
+is also considered as a sort of like an optimization algorithm
+and if you know if you can learn what we mean by this method of successive averages you can
+actually use this this algorithm into your various you can say other problems where you need optimization
+either you want to maximize anything or either you want to minimize a certain thing
+okay so first we will see what we by this incremental assignment
+in incremental assignment we broke down the total trip matrix into proportional
+matrix and typical values are four so the first time we will use 0.4 of our matrix
+and then next time we will use 0.3 of that matrix and next time we will
+use 0.2 and then the last iteration we will go for 0.1 okay
+and then once you have done this particular step you need to perform all or nothing assignment
+for each increment okay and while doing so after performing all or nothing assignment
+you need to update the link cost okay via this function we will do one example and then you
+will know that what we mean by this this one so whatever is the previous volume based on the
+link cost function that are available we try to update the the link cost okay
+what are the disadvantage of of this incremental assignment
+because this is a kind of a method which is a very simplistic method okay so final result
+will not be a truly representative of what we mean by the converged wardrobe first equilibrium
+result okay and advantages are it is easy to program and can be interpreted as a structure
+of traffic jams during peak hours we will see an example to see how these three steps are performed
+for that problem that we have seen here okay
+which has easily be solved via wardrobe first principle because it contains just only two
+links two links you can actually easily solve this problem but if your number of links are higher
+and and the number of groups are higher and and your problem is more complex then it is very
+difficult to actually solve the problem only by using these three steps okay just equating two
+functions and then using this one to actually find out what are the volumes and what will be the
+travel time but anyway because we know the solution here based on this method so we'll see
+whether incremental assignment will actually provide us the same values of the results or not
+so so you see here in the first step what you need to do is is you need to divide the 2000
+which needs to be assigned to your network into four increments as a proportion okay
+so so you divide your 2000 and take the first proportion as 0.4 that will be equals to 800
+and then out for 2000 multiply by 0.3 that will be equals to 600 2000 multiply by 0.2 will become
+the 400 and 2000 multiply by 0.1 will become 200 so you perform your incremental assignment
+first to this 800 trips and then 600 and then 400 and 200 in total it will become 2000
+so this is the first step that you need to as you have seen previous slide as well okay
+total trip matrix is broken down into proportional matrices
+typical values are 0.4 0.3 and 0.2 so right now we are just using one value of the trip
+matrix because we know one origin and destination which is a and b that have two roots
+so that is why our matrix is just contained one value right now so this 200 is divided into 0.4
+0.3 0.2 and 0.1 as a fraction and this is equal to 800 600 400 okay so so you create this sort of
+table here and in the first column which is representing your the way you are trying to
+increment which is in the four steps so the second column is the first increment is of 800 600 400
+and 200 hour for the 00th row whatever the data that has been provided to you in terms of the
+cost function you just put in there okay because for the there is no flow you don't know anything
+so you so your v b and v t here are zeros okay flow from the city and flow from the bypass
+and because these are zeros what is the cost function value that you will get from these
+two functions that are available to you and n 15 because both of these are actually zero okay
+so you just put this into your first line so now you need to make these calculations that are there
+what is the next stage of your of your incremental assignment method the next stage is
+performing all or nothing assignment okay so you see from here that which route is actually
+providing least cost okay or least resistance so at the moment for shortest route is basically
+this city route because the cost from the city is 10 and the cost by bypass is equals to 15
+because the cost in the city is 10 so all of your first increment which is this 800 value
+will need to be assigned to the uh at the city okay
+so you have assigned this 800 into city now now you again find out based on this flow what
+are the costs okay so now you put your value of v p is equals to 800 here and then again calculate
+this value and because all of the trips are actually assigned to this v v or this is town
+center route so there is no volume that is actually flowing into uh to the bypass so the cost will
+remain as 15 you see here after this is step we have the new cost for the city which is 26
+and the cost for the bypass is remain same this is what we mean by this updating of the link cost
+based on whatever the volume that has been assigned to the link this is step has been performed okay
+and now you have the next increment which is of 600 so based on this updated link cost which
+will be the shortest path now shortest path is now the one which is providing the least cost now it is
+15 this 600 will need to be assigned to that 15 and that bypass route okay so the flow at the city
+will remain same which is the uh which is the cost of the uh which will be the flow at the city
+800 and based on this 800 you have the 26 but because now you have assigned 600 to the bypass
+the cost will change and it will become 15 according to whatever the cost function that is for bypass
+again you see what is the uh shortest route and for the next increment you again allocate
+uh uh your next increment to the shortest path so 800 will remain there because this is the
+shortest again so 600 it will become now 400 total flow on the bypass is now 1000 and again
+you calculate your update your uh your cost and because there is no new traffic that has been
+assigned to the city so the cost will remain same 26 however the bypass it will change because of
+this 100 additional traffic and the cost in the on the bypass is now 20 again for the last
+increment which one is the shortest one it is the bypass one okay so you assign that 200 to the
+bypass again and that has increased the cost by 21 of the bypass and for city it is keep
+remaining the same so you see you started with a very different cost but at a certain point
+they are trying to converge okay so bypass keep increasing and the cost of city because you have
+assigned too many traffic at the first stage so that is why it is now 26 okay
+this is a sort of like a disadvantage uh of this particular prop uh increment assignment
+method that after the four increments you still see that uh the cost are not same for both city
+and bypass so that is why there is uh there is uh there is some discrepancies and the discrepancies
+are are quite large at the moment because if you calculate this increment this value which is sort
+of like telling you that whether you're uh you reach at an equilibrium and then you
+calculate value for example 800 times 26 minus 21 and then you have 1200 21 minus 21 divided by
+2000 multiplied by 21 this value is is equivalent to 0.095 it is quite higher and usually the threshold
+is is very low for for this particular delta value that means it is not a very correct solution but
+because it is the way this this method has been designed okay however you can do one change
+instead of using this this proportions 0.4 0.3 0.2 and 0.1 you may have started with a very low
+increment okay maybe all of your 2000 trips are are divided into like 0.1 at some time okay 0.1
+0.1 0.1 and 0.1 so maybe that will actually provide you more correct result compared to this
+particular portion so you can uh the smaller increments can lead to a correct solution at
+the moment it is not correct okay so this is what we need to discuss in today's class so we started
+with uh uh with uh the definition of clever assignments okay we discussed that there are
+two methods all or nothing user equilibrium and both of these actually required uh
+that you need to find out shortest path for a smaller network you you can clearly see based
+on the weight differences or weight edges weight of edges however for a larger network there may
+be some kind of like algorithm that is providing you how the shortest path need to be find out
+between the two nodes okay and we will discuss that in the next class but because we are actually
+dealing with a smaller network now so we discuss what we mean by all or nothing assignment and what
+we mean by the user equilibrium and for a smaller network user equilibrium can be solved by creating
+the two travel time equations and another equation is v equals vb plus vt so two equations
+variables you can easily solve and you can find out the solution okay however if there is a large
+network okay then you need to use this fraction in order to find out whether you have reached to the
+to the converged solution according to wardrobes equilibrium and the goal is to have this delta
+value as low as possible and one method to actually solve this equilibrium assignment
+is through an incremental assignment and I have shown you the way how to perform this
+incremental assignment and we now move on to some question that you may have
+okay
+eij means the number of total trips between the two id uh two origin and destination okay
+i is origin j is destination so in our problem eij was actually 2000
+cij means the the the lowest cost that our route is actually providing you
+so in our incremental assignment problem that cij was actually 21
+and cij r is the cost of any other
+wire resistance function of two different link is equal it is not equal we need to equate it
+so that we are we are solving our assignment problem using a wardrobe principle and why
+we are equating because we wanted to solve our assignment problem in a way that it is reflecting
+the wardrobes principle and what is wardrobe principle that all used routes have equal
+traffic sorry all used routes have equal traffic resistance so that the equilibrium is defined in
+a way that there is no or the user cannot or travelers cannot choose a different route
+by by changing the different route that means it is the the overall cost can actually be reduced
+okay so the equilibrium condition is defined a way that that all travelers are actually having
+the same cost even though they are actually using different routes that is why we need to equate it
+the incremental assignment is not clear we will discuss
+an exercise in relation to this incremental assignment and that i think it will be more clear
+so usually if you are talking about shortest path sometimes distance is available and sometimes
+sometimes it is available so however for traffic assignment mostly we are using the numbers
+which are actually triple time any other question that you have
+okay so there is part two of this particular lecture as well in which we continuously trying to
+reflect on these concepts that you have seen in the first part and and things will be more clear to
+you and then we also have some exercises in relation to these concepts so that you may understand more
+about what we mean by traffic assignment okay so if you don't have any question then i suggest we
+close this session and and i'm stopping the recording

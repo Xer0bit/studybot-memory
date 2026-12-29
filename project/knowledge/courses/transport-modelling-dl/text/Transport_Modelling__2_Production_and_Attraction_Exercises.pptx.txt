@@ -1,0 +1,239 @@
+
+--- slide 1 ---
+Transport modelling
+Exercises part 1: generation (production and attraction)
+
+--- slide 2 ---
+Practical information
+Format of the exercise sessions
+Exercises right after theory
+Explanation on exercises
+Work on exercises
+(individual)
+I’m available for questions
+Explanation
+solution exercises
+For
+the whole class
+Detailed solutions
+It is important to understand
+how
+to solve the exercises, not the numerical result. Similar questions on the exam.
+2
+
+--- slide 3 ---
+Exercises part 1: generation
+Exercise 1
+2 zones in the study area:
+From statistical analyses we know:
+Production
+: 	#
+work-related trips =
+0.25 / inhabitant
+Attraction
+: 	#
+work-related trips =
+1 / job
+Calculate production and attraction of commuting trips for both zones. Verify whether balancing is needed.
+3
+
+--- slide 4 ---
+Exercises part 1: generation
+Exercise 1: solution
+Production
+Zone A:
+Zone B:
+Attraction
+Zone A:
+Zone B:
+4
+
+--- slide 5 ---
+Exercises part 1: generation
+Exercise 1: solution
+Production and attraction in balance ?
+Balancing required
+5
+
+--- slide 6 ---
+Exercises part 1: generation
+Exercise 1: solution
+Continued…
+Assume production model is most accurate:
+Attraction after balancing:
+6
+
+--- slide 7 ---
+Exercises part 1: generation
+Exercise 2
+Consider 1
+zone with following average HH characteristics:
+7
+per HH
+
+--- slide 8 ---
+Exercises part 1: generation
+Exercise 2
+(2)
+How
+many trips are
+generated?
+Assume that income increases by 30% and within 5 years, 50% of the HH without a car will now own a car
+How many trips are generated now?
+Is this the best approach to tackle this type of problem?
+8
+
+--- slide 9 ---
+Exercises part 1: generation
+Exercise 2: Solution
+Good approach ? No because of income change that cannot be taken into account
+9
+per HH
+
+--- slide 10 ---
+Exercises part 1: generation
+Exercise 3
+Data
+from a HH travel
+survey for
+3 zones
+10
+
+--- slide 11 ---
+Exercises part 1: generation
+Exercise 3
+(2)
+Two production models
+were
+estimated:
+Linear regression model
+where
+average number of trips per HH during rush hour
+number of employed HH members
+Category analysis model
+# employed HH members
+Income
+Low
+High
+1 or less
+0.8
+1.0
+2 or more
+1.2
+2.3
+11
+Cell value = average number of trips / HH
+
+--- slide 12 ---
+Exercises part 1: generation
+Exercise 3
+(3)
+Given the current (observed) production and
+assuming unaltered
+zone characteristics:
+Which
+model performs best?
+12
+
+--- slide 13 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Data
+from a HH travel
+survey for 3 zones
+Linear regression model
+where
+average number of trips per HH during rush hour
+number of employed HH members
+13
+
+--- slide 14 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Data
+from a HH travel
+survey for 3 zones
+Zone I:
+Zone II:
+Zone III:
+14
+
+--- slide 15 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Data
+from a HH travel
+survey for 3 zones
+Zone I:
+Zone II:
+Zone III:
+15
+
+--- slide 16 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Data
+from a HH travel
+survey for 3 zones
+Zone I:
+Zone II:
+Zone III:
+16
+
+--- slide 17 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Data
+from a HH travel
+survey for 3 zones
+Category analysis model
+17
+# employed HH members
+Income
+Low
+High
+1 or less
+0.8
+1.0
+2 or more
+1.2
+2.3
+Cell value = average number of trips / HH
+
+--- slide 18 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Data
+from a HH travel
+survey for 3 zones
+Zone I:
+Zone II:
+Zone III:
+18
+
+--- slide 19 ---
+Exercises part 1: generation
+Exercise 3: Solution
+Category analysis scores best (smallest difference with observations)
+Not by definition the best approach !
+19
+Linear regression
+Category
+analysis
+Observed
+Zone I
+7000 trips
+8000 trips
+8200
+trips
+Zone II
+24000 trips
+24000 trips
+24300 trips
+Zone III
+92000 trips
+92000 trips
+92500 trips
+
+--- slide 20 ---
+Questions ?

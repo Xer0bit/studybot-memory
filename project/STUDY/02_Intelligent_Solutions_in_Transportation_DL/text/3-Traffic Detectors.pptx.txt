@@ -1,0 +1,808 @@
+
+--- slide 1 ---
+Traffic Detectors
+Prof. Dr. Ansar Yasar
+
+--- slide 2 ---
+Aim
+To be familiar with different technologies used for traffic detection flow detection, measurement, surveillance...
+To understand the basis how different sensor systems work.
+To understand the capabilities and disadvantages of applied technologies.
+
+--- slide 3 ---
+Traffic Flow Sensors
+*
+Definition
+Traffic flow sensor
+is a device that indicates the presence or passage of vehicles and provide data that supports traffic management.
+History
+First sensor is reported to be applied in 1928 (Philadelphia, US), microphone mounted on pole to switch the traffic light. An example of early passive acoustic sensor…
+* What is really meant is:
+road
+traffic sensors!
+
+--- slide 4 ---
+Traffic Flow Sensor
+s
+Following
+sensor capabilities
+are of an importance:
+Counting (axle, vehicle)
+Detection of Presence
+Detection of Moving
+Speed Measurements
+Weight Measurements
+Heat
+Measurement
+Classification
+Classification criteria
+could differ (length, height, weight, number of axles, but also more sophisticated classes
+are asked
+, like emergency vehicle, vehicle with special permission to enter certain area ....)
+
+--- slide 5 ---
+Traffic Flow Sensors
+There are a lot of
+different types of sensors applied.
+T
+he most convenient is the classification on the basis of
+physical phenomenon
+used:
+Mechanical pressure (also converted into pneumatic, electrical pulse ...)
+.
+Sound (acoustic sensors).
+Opacity
+;
+lacking transparency or translucence (optical and infrared sensors and video image processors).
+Geomagnetism (magnetic sensors, magnetometers).
+Reflection of transmitted energy (infrared laser radar, ultrasonic sensors, and microwave radar sensors).
+Electromagnetic induction (inductive-loop detectors).
+Vibration (triboelectric, seismic, and inertia-switch sensors).
+
+--- slide 6 ---
+Traffic Flow Sensors
+Important is to understand the:
+Functionality
+:
+what the sensor really can do in normal/abnormal conditions, how robust/sensitive is the sensor,
+how accurate,
+how reliable ...
+Strengths and Weaknesses of each technology (and not necessarily all the technical details).
+Costs
+:
+purchase, installation,
+maintenance &amp; external cost
+, removing
+
+--- slide 7 ---
+Traffic Flow Sensors
+The sensor system – in general – consists of:
+Transducer
+; is the part of a sensor system that transmits and receives
+(is “
+active
+”)
+or simply receives
+(is “
+passive
+”)
+energy from the
+detection zone
+and converts the received signal into electrical form.
+Signal processing device
+(»
+controller«,«amplifier
+«)
+.
+Data processing device
+(»software«)
+.
+
+--- slide 8 ---
+Traffic Flow Sensors
+, technologies
+The sensor technologies will be overviewed in eight
+(9)
+groups:
+A	Pressure sensitive sensors
+B	Inductive-loop detectors
+C	Magnetic sensors
+(intrusive technologies)
+D	Microwave radar sensors
+E	Infrared sensors
+F	Ultrasonic sensors
+G	Acoustic sensors
+H	Video image processors
+I	Bluetooth &amp; WiFi detectors
+
+--- slide 9 ---
+Traffic Flow Sensors
+,
+technologies on the market
+
+--- slide 10 ---
+A.	Pressure sensitive sensors
+This principle is sometimes used to count passengers entering
+or exiting
+the board.
+A.1	Mechanical contact plate
+
+--- slide 11 ---
+A.	Pressure sensitive sensors
+A.2	Pneumatic tube:
+
+--- slide 12 ---
+A.	Pressure sensitive sensors
+A.2	Pneumatic tube:
+A rubber tube is placed on the surface of the road. When the vehicle passes, the air inside tube is pushed away. Air pressure engages the switch.
+Rubber tube can count axles. When two tubes are placed at a distance it is possible to calculate the speed.
+It is cheap solution, also cheap and simple to install and remove.
+The rubber tubes are not expensive, but must be changed often, because they wear out rapidly. Some inaccuracy appears because of bouncing, tubes also have an influence on driver’s behavior.
+
+--- slide 13 ---
+A.	 Pressure sensitive sensors
+A.2
+P
+neumatic tube:
+
+--- slide 14 ---
+A.	Pressure sensitive sensors
+As
+weight
+-in-
+motion
+(WIM)
+systems
+,
+following
+technologies
+can
+be
+implemented
+:
+Piezoelectric
+cables
+,
+Capacitance
+mats
+,
+Bridge
+WIM
+systems
+,
+deformation
+–
+strain
+gauges
+Bending
+plates
+(
+with
+strain
+gauges
+)
+and
+Hydraulic
+based
+load
+cells
+
+--- slide 15 ---
+A.	 Pressure sensitive sensors
+A.3
+P
+iezoelectric cable
+
+--- slide 16 ---
+A.	Pressure sensitive sensors
+A.3	Piezoelectric cable
+:
+Material, having the property to charge (small) electricity when deformed, is piezoelectric. If the charge is caused by friction, the phenomenon is called triboelectricity.
+The piezoelectric sensor consists of piezoelectric material in a coaxial cable and placed into road surface. When axle is passing by, a signal is produced, this must be amplified.
+Piezoelectric cable can count axles (when two, it can also measure speed), is reliable, not very expensive but some intrusion in road surface is needed.
+
+--- slide 17 ---
+A.	Pressure sensitive sensors
+A.3	Piezoelectric cable
+
+--- slide 18 ---
+A.	Pressure sensitive sensors
+A.3
+Piezoelectric cable
+
+--- slide 19 ---
+A.	Pressure sensitive sensors
+A.4	Capacitance mat, capacitive detector
+…
+the ability of a system to store an electric charge
+
+--- slide 20 ---
+A.	 Pressure sensitive sensors
+A.4	Capacitance mat,
+built-in
+
+--- slide 21 ---
+A.	Pressure sensitive sensors
+A.5	Bridge WIM systems:
+
+--- slide 22 ---
+A.	Pressure sensitive sensors
+A.5	Bridge WIM systems (strain gauge set up):
+
+--- slide 23 ---
+A.	Pressure sensitive sensors
+Bending plates
+(with
+strain gauges
+)
+
+--- slide 24 ---
+A.	 Pressure sensitive sensors
+A.5	Bending
+plate
+with
+strain
+gauges
+;
+(
+WIM)
+
+--- slide 25 ---
+A.	 Pressure sensitive sensors
+A.6	Hydraulic based load cell
+;
+weight-in-motion (WIM)
+
+--- slide 26 ---
+B	Inductive-loop detectors
+
+--- slide 27 ---
+B	Inductive-loop detectors
+
+--- slide 28 ---
+B	Inductive-loop detectors
+An inductive-loop detector
+senses the presence
+of a conductive
+metal object by inducing currents
+in the object, which reduce the loop inductance.
+A coil with a few windings of
+copper wire is installed under the road surface
+. The coil is connected to
+a source
+with an alternating current with a frequency in the range from 40 to 120 kHz. The
+loop creates an electromagnetic field above the road
+. The important properties of coil are self-inductance (L) and the loss resistance (R).
+The
+presence of the metal vehicle in the electromagnetic field of coil causes changes
+of self-inductance (decrease) and loss resistance (increase). An electronic circuit connected to the loop measures (consequences of) changes and indicates the presence of a vehicle.
+
+--- slide 29 ---
+B	Inductive-loop detectors
+For the classification,
+the vehicle footprint
+must be processed.
+The modern algothitms are quite accurate.
+
+--- slide 30 ---
+B	Inductive-loop detectors
+Many different loop sizes and shapes have been used, depends on the most important
+purpose of the loop
+(
+how sensitive);
+these can be, for example, detection of bicycles, axle counters, detections of passenger cars, trucks, busses, presence detectors etc.. The loop of dimensions of 1,5m (x 1,5m) is very often used on the roads as standard.
+Inductive loops is mature and well understood technology, modern detectors have capability to self-calibration, to compensate environmental changes etc.
+Loops that are installed close together are causing mutual influences, so different oscillator frequency must be used.
+
+--- slide 31 ---
+C	Magnetic sensors
+Magnetic sensors
+are
+passive devices
+that detect the presence of a ferrous metal object through the perturbation (magnetic anomaly) they cause in the Earth’s magnetic field.
+
+--- slide 32 ---
+C	Magnetic sensors
+Magnetic sensor, principle of work.
+
+--- slide 33 ---
+C	Magnetic sensors
+Two types of magnetic field sensors are used for traffic flow parameter measurement.
+C.1	Magnetometer
+The first type, the
+two-axis fluxgate magnetometer
+, detects changes in the vertical and horizontal components of the Earth’s magnetic field produced by a ferrous metal vehicle.
+C.2	Magnetic detector
+The second type of magnetic field sensor is the magnetic detector, more properly referred to as an
+induction or search coil magnetometer
+. It detects the vehicle signature by measuring the distortion in the magnetic flux lines induced by the change in the Earth’s magnetic field produced by a moving ferrous metal vehicle.
+
+--- slide 34 ---
+C
+Magnetic sensors
+
+--- slide 35 ---
+C
+Magnetic sensors
+Built-in ...
+Magnetic detectors are inserted horizontally below the roadway.
+T
+hey provide only passage data and not occupancy or presence data
+.
+
+--- slide 36 ---
+D
+Elect
+r
+omagnetic
+wave sensors
+Electromagnetic waves are spreading  (better: transmitting energy) at speed of  “
+c”
+(3 x 10
+8
+m/s
+) .
+Frequency (
+f
+) and wave length (
+λ
+) are connected by equation:
+c = f x
+λ
+.
+
+--- slide 37 ---
+D	Microwave radar sensors
+Microwave radar was developed for detecting objects in the period before and during World War II.
+Radar was originally an acronym for
+RA
+dio
+D
+etection
+A
+nd
+R
+anging.
+
+--- slide 38 ---
+D	Microwave radar sensors
+The term
+microwave
+refers to the wavelength of the transmitted energy, usually between 1 and 30 centimeters.
+This corresponds to a frequency range of 1 gigahertz (GHz) to 30 GHz.
+Radar is defined as “a device for transmitting electromagnetic signals and receiving echoes from objects of interest (i.e., targets) within its volume of coverage”.
+
+--- slide 39 ---
+D	Microwave radar sensors
+The waveform is important.
+
+--- slide 40 ---
+D.1	Radar – continuous wave (CW)
+The detection principle is based on the so-called
+Doppler Effect
+– the frequency change of the reflected signal.
+Doppler waveform radar detects vehicle passage and provides measurements of
+vehicle count
+and
+speed
+.
+They
+cannot detect
+stopped vehicles and
+the distance
+!
+Radar are (have been) used for speed measurement (only).
+
+--- slide 41 ---
+D
+.2
+Microwave radar – (FMCW)
+D.
+2 	F
+requency modulated
+continuous
+w
+ave (FMCW)
+radar
+
+--- slide 42 ---
+D.
+2
+Radar – frequency modulated
+continuous
+w
+ave
+(FMCW)
+Microwave sensors that transmit a frequency modulated continuous wave (FMCW) detect vehicle presence as well as vehicle passage.
+They can detect stopped vehicles
+and provide measurements of lane occupancy, vehicle count, speed, and vehicle length grouped into several length bins.
+
+--- slide 43 ---
+D
+.2
+Microwave radar – (FMCW)
+D.
+2 	F
+requency modulated
+continuous
+w
+ave (FMCW)
+radar
+
+--- slide 44 ---
+D.
+3
+Radar –
+pulse
+When
+pulses
+are transmitted, the time difference between transition and reception of the radar determines
+the distance
+.
+Note: The transmitted beam (of “inexpensive radar”) is not narrow enough, to be implemented for the speed measurement in the daily praxis.
+
+--- slide 45 ---
+E	Infrared sensors
+E.1	Active infrared
+Active infrared sensors illuminate detection zones with low power infrared energy transmitted by laser diodes operating in the near infrared region of the electromagnetic spectrum at 0.85 mm.
+A portion of the transmitted energy is reflected or scattered by vehicles («mirror«) back towards the sensor.
+
+--- slide 46 ---
+E	Infrared sensors
+E.1	Active infrared,
+»laser-radar«
+Laser radars
+are active sensors in that they transmit energy in the
+near infrared spectrum
+. The laser beam is
+narrow
+enough to be pointed to the chosen vehicle. Laser pulse measure
+the distance
+between the »laser« and observed vehicle. The
+sequence of pulses
+make possible to determine the speed.
+Laser pulses are used to detect the presence and the speed of vehicles on the road. Lasers can be used as »laser speed gun«.
+
+--- slide 47 ---
+E	Infrared sensors
+E.1	Active infrared,
+“laser scanner”
+Models are available that:
+scan infrared beams over one or two lanes or
+use multiple laser diode sources to emit a number of fixed beams that cover the desired lane width.
+
+--- slide 48 ---
+E	Infrared sensors
+E.1	Active infrared,
+“laser scanner”
+
+--- slide 49 ---
+E	Infra
+red sensors
+E.1
+Active infrared scanner
+-
+“Lidar”
+
+--- slide 50 ---
+E	Infrared sensors
+E.1	Active infrared,
+“laser scanner”
+Modern laser sensors produce two- and three-dimensional imagery of vehicles suitable for vehicle classification. Their ability to classify vehicles has found application on toll roads.
+
+--- slide 51 ---
+E	Infrared sensors
+E.1	Active infrared
+Infrared sensors are sensitive to the weather condition (fog, heavy rain or snow can interrupt the beam). Transmitting and receiving len
+s
+es must be protected to dirt…
+Active infrared sensors have important capability
+; they can be used to transmit traffic information
+to the drivers.
+
+--- slide 52 ---
+E	Infrared sensors
+E.2	Passive infrared detectors
+Passive sensors transmit no energy of their own. Rather they detect energy from two sources:
+Energy emitted from vehicles, road surfaces, and other objects in their field-of-view.
+Energy emitted by the atmosphere and reflected by vehicles, road surfaces, or other objects into the sensor aperture.
+
+--- slide 53 ---
+E	Infrared sensors
+E.2	Passive infrared detectors
+The technology was developed for military purposes (night vision).
+Infrared cameras found their application
+to detect overheated vehicles
+.
+
+--- slide 54 ---
+E	Infrared sensors
+E.2	Passive infrared detectors
+The technology was developed for military purposes (night vision).
+Infrared cameras found their application
+to detect overheated vehicles
+.
+
+--- slide 55 ---
+F	Ultrasonic sensors
+Ultrasonic sensors are widely used in Japan; the declared reason why they don't use induction loops is to discourage pavement cutting on existing highways.
+Temperature change and extreme air turbulence may affect the performance of ultrasonic sensors. Temperature compensation is built into some models.
+Large pulse repetition periods may degrade occupancy measurement on freeways with vehicles traveling at high speeds as an insufficient number of pulses is transmitted and reflected from the vehicle while in the sensor’s detection zone.
+
+--- slide 56 ---
+F	Ultrasonic sensors
+Ultrasonic sensors transmit pressure waves of sound energy at a frequency between 25 and 50 kHz, which are above the human audible range.
+F.1	Ultrasonic sensors (pulse)
+Most ultrasonic sensors operate with pulse waveforms and provide vehicle count, presence, and occupancy information.
+
+--- slide 57 ---
+F	Ultrasonic sensors
+F.1	Ultrasonic sensors (pulse)
+Pulse-shape waveforms measure distances to the road surface and vehicle surface by detecting the portion of the transmitted energy that is reflected towards the sensor from an area defined by the transmitter’s beam width. When a distance other than that to the background road surface is measured, the sensor interprets that measurement as the presence of a vehicle. The received ultrasonic energy is converted into electrical energy. This energy is then analyzed by signal processing electronics that is either collocated with the transducer or placed in a roadside controller.
+Pulsed energy transmitted at two known and closely spaced incident angles allows vehicular speed to be calculated by recording the time at which the vehicle crosses each beam. Since the beams are a known distance apart, the speed can be calculated as beam separation distance divided by the time to traverse the beams.
+
+--- slide 58 ---
+F	Ultrasonic sensors
+F.1	Ultrasonic sensors (pulse)
+The range-measuring ultrasonic sensor transmits a series of pulses of width between 0.02 and 2.5
+ms
+and repetition period typically 33 to 170
+ms.
+The sensor measures the time for the pulse to arrive at the vehicle and return to the transmitter.
+The receiver is gated on and off with a user-adjustable interval that differentiates between pulses reflected from the road surface and those reflected from vehicles.
+
+--- slide 59 ---
+F	Ultrasonic sensors
+F.2	Ultrasonic sensors (continuous wave)
+Constant frequency ultrasonic sensors measure speed using the Doppler principle. It is mounted overhead facing approaching traffic at a 45-deg incidence angle. It has two transducers, one for transmitting and one for receiving. The Doppler ultrasonic sensor detects the passage of a vehicle by a shift in the frequency of the received signal.
+
+--- slide 60 ---
+G
+Passive acoustic array sensors
+Acoustic sensors
+measure vehicle passage, presence, and speed by detecting acoustic energy or audible sounds produced by vehicular traffic from a variety of sources within each vehicle and from the interaction of vehicle’s tires with the road.
+When a vehicle passes through the detection zone, an increase in
+sound energy
+is recognized by the signal processing algorithm and a vehicle presence signal is generated.
+Sounds from locations outside the detection zone are attenuated.
+
+--- slide 61 ---
+G
+Passive acoustic array sensors
+Single lane and multiple lane models of acoustic sensors are marketed.
+Both use a two-dimensional array of microphones to detect the sounds produced by approaching vehicles.
+
+--- slide 62 ---
+H
+Video image processors
+(VIP’s)
+Video cameras were introduced to traffic management for roadway surveillance based on their ability to transmit closed-circuit television (CCTV) imagery to a
+human
+operator for
+interpretation
+.
+Present-day traffic mangers utilize video image processing (VIP) to
+automatically analyze
+the scene of interest and extract information for traffic surveillance and management.
+A video image processor (VIP) system typically consists of:
+one or more
+cameras
+,
+a microprocessor-based computer for
+digitizing
+and
+analyzing
+the imagery,
+and
+software
+for
+interpreting
+the images and converting them into traffic flow data.
+A VIP can replace several in-ground inductive loops, provide detection of vehicles across several lanes, and perhaps lower maintenance costs.
+
+--- slide 63 ---
+H
+Video image processors
+(VIP’s)
+VIP's have a capability to scan wide area and are therefore suitable to determine spatial traffic flow parameters like: density, queuing, speed profiles etc...
+VIP's has been also applied as Automatic Incident Detectors and widely as automatic License Plate Reading
+;
+including
+reading
+plates indicating hazardous materials transported!
+VIP's can be implemented as:
+Readers (based on OCR technologies),
+Static detectors ("
+point detection systems”
+),
+Tracking systems,
+Spatial analysis systems.
+
+--- slide 64 ---
+H
+Video image processors
+(VIP’s)
+Licence plate recognition:
+Image segmentation, character box
+
+--- slide 65 ---
+H
+Video image processors
+(VIP’s)
+Licence plate recognition:
+Character recognition
+
+--- slide 66 ---
+H
+Video image processors
+(VIP’s)
+Vehicle detection
+:
+Background frame differencing
+
+--- slide 67 ---
+H
+Video image processors
+(VIP’s)
+2D vehicle classification
+
+--- slide 68 ---
+H
+Video image processors
+(VIP’s)
+3D, spatial traffic flow analysis
+
+--- slide 69 ---
+H
+Video image processors
+(VIP’s)
+
+--- slide 70 ---
+I
+Bluetooth &amp; WiFi devices detector
+I
+t
+is possible to measure
+travel times and flow by detecting Bluetooth and Wi-Fi-devices
+;
+mobile phones, tablets and hands-free installations
+(
+appr
+.
+50% of all passing vehicles, bicycles and pedestrians
+)
+
+--- slide 71 ---
+Traffic Flow Sensor
+s
+B
+Inductive loop
+Flexible design to satisfy large variety of applications.
+Mature, well understood technology.
+Large experience base.
+Provides basic traffic parameters (e.g., volume, presence, occupancy, speed, headway, and gap).
+Insensitive to inclement weather such as rain, fog, and snow.
+Provides best accuracy for count data as compared with other commonly used techniques.
+Common standard for obtaining accurate occupancy measurements.
+High frequency excitation models provide classification data.
+C.1
+Magnetometer
+Less susceptible than loops to stresses of traffic:
+Insensitive to inclement weather such as snow, rain, and fog.
+Some models transmit data over wireless radio frequency (RF) link.
+C.2
+Magnetic
+(induction or search
+coil magnetometer)
+Can be used where loops are not feasible (e.g., bridge decks).
+Some models are installed under roadway without need for pavement cuts. However, boring under roadway is required.
+Insensitive to inclement weather such as snow, rain, and fog.
+Less susceptible than loops to stresses of traffic.
+D
+Microwave
+radar
+Typically insensitive to inclement weather at the relatively short ranges encountered in traffic management applications.
+Direct measurement of speed.
+Multiple lane operation available.
+Technology
+strengths
+overview
+(Source: FHWA, US DOT)
+
+--- slide 72 ---
+Traffic Flow Sensor
+s
+E.1
+Active infrared
+Transmits multiple beams for accurate measurement of vehicle position, speed, and class.
+Multiple lane operation available.
+E.2
+Passive infrared
+Multi
+-
+zone passive sensors measure speed.
+F
+Ultrasonic
+Multiple lane operation available.
+Capable of over
+-
+height vehicle detection.
+Large Asian (Japanese) experience base.
+G
+Acoustic
+Passive detection.
+Insensitive to precipitation.
+Multiple lane operation available in some models.
+H
+Video processing
+Monitors multiple lanes and multiple detection zones/lane.
+Easy to add and modify detection zones.
+Rich array of data available.
+Provides wide-area detection when information gathered at one camera location can be linked to another.
+Technology
+strengths
+overview
+(2)
+
+--- slide 73 ---
+Traffic Flow Sensor
+s
+B
+Inductive loop
+Installation requires pavement cut.
+Improper installation decreases pavement life.
+Installation and maintenance require lane closure.
+Wire loops subject to stresses of traffic and temperature.
+Multiple loops usually required to monitor a location.
+Detection accuracy may decrease when design requires detection of a large variety of vehicle classes.
+C.1
+Magnetometer
+Installation requires pavement cut.
+Improper installation decreases pavement life.
+Installation and maintenance require lane closure.
+Models with small detection zones require multiple units for full lane detection.
+C.2
+Magnetic
+(induction or search
+coil magnetometer)
+Installation requires pavement cut or boring under roadway.
+Cannot detect stopped vehicles unless special sensor layouts and signal processing software are used.
+D
+Microwave
+radar
+Continuous wave (CW) Doppler sensors cannot detect stopped vehicles.
+E.1
+Active infrared
+Operation may be affected by fog when visibility is less than 6 m or blowing snow is present.
+Installation and maintenance, including periodic lens cleaning, require lane closure.
+Technology
+weakness
+overview
+(Source: FHWA, US DOT)
+
+--- slide 74 ---
+Traffic Flow Sensor
+s
+E.2
+Passive infrared
+Passive sensor may have reduced vehicle sensitivity in heavy rain, snow and dense fog.
+Some models not recommended for presence detection.
+F
+Ultrasonic
+Environmental conditions such as temperature change and extreme air turbulence can affect performance. Temperature compensation is built into some models.
+Large pulse repetition periods may degrade occupancy measurement on freeways with vehicles traveling at moderate to high speeds.
+G
+Acoustic
+Cold temperatures may affect vehicle count accuracy.
+Specific models are not recommended with slow-moving vehicles in stop-and-go traffic.
+H
+Video processing
+Installation and maintenance, including periodic lens cleaning, require lane closure when camera is mounted over roadway (lane closure may not be required when camera is mounted at side of roadway)
+Performance affected by inclement weather such as fog, rain, and snow; vehicle shadows; vehicle projection into adjacent lanes; occlusion; day-to-night transition; vehicle/road contrast; and water, salt grime, icicles, and cobwebs on camera lens.
+Reliable nighttime signal requires street lighting
+Requires 9- to 15-m camera mounting height for optimum presence detection and speed measurement.
+Some models susceptible to camera motion caused by strong winds or vibration of camera mounting structure.
+Technology
+weakness
+overview
+(2)
