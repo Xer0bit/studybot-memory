@@ -23,9 +23,9 @@ quizzes and tests that unlock further content. Keep going until nothing openable
 gh auth login
 # 3. Pull the brain
 gh repo clone Xer0bit/studybot-memory ~/studybot-memory
-# 4. Install the two skills
+# 4. Install the skills
 mkdir -p ~/.hermes/skills/autonomous-ai-agents
-cp -r ~/studybot-memory/skills/studybot ~/.hermes/skills/
+cp -r ~/studybot-memory/skills/studybot ~/studybot-memory/skills/studybot-exam-prep ~/.hermes/skills/
 cp -r ~/studybot-memory/skills/studybot-blackboard-automation ~/.hermes/skills/autonomous-ai-agents/
 # 5. Put the project text where the notes expect it
 mkdir -p ~/Desktop/StudyBot
