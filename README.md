@@ -57,10 +57,15 @@ debug port, drives Blackboard with the helper script, and verifies every result 
 Gaps: Hermes's own injected memory store is not exported (the skill is re-read instead). Videos, slides,
 cookies and the browser login stay on the original machine: sign in again and re-download files if needed.
 
+## Exams
+Do NOT attempt, answer or submit any graded or proctored exam, and not the Exam assignment upload. Use
+`skills/studybot-exam-prep/` instead: it prepares the student to sit his own exams (dates, formats, drills, mocks).
+
 ## Repo map
 - `skills/studybot-memory/memory/studybot-memory.md`  durable lessons and rules
 - `skills/studybot-memory/memory/current-status.md`    where each course stands
 - `skills/studybot-memory/scripts/blackboard_cdp.py`   helper to drive the browser (see below)
+- `skills/studybot-exam-prep/`                         exam formats, revision plan, drills (preparation only)
 - `skills/studybot-blackboard-automation/`             full skill, scripts, references (read SKILL.md first)
 - `project/STUDY/*/notes`, `project/transcripts`       study notes and lecture transcripts
 - `project/study/SUBMIT_PACK`                          assignment drafts (not submitted)
